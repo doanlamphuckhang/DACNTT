@@ -1,0 +1,55 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 289,
+        "output_tokens": 408,
+        "seconds": 43.96570157899987
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm đối tượng có nguy cơ cao hơn trong giai đoạn trung niên",
+        "name": "Nam giới",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm đối tượng có nguy cơ cao hơn ở người lớn tuổi",
+        "name": "Nữ giới",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng sức khỏe được đề cập trong mối liên hệ với giới tính và tuổi tác",
+        "name": "Huyết áp cao",
+        "type": "bệnh"
+      },
+      {
+        "description": "Giai đoạn tuổi tác ảnh hưởng đến nguy cơ mắc bệnh theo giới",
+        "name": "Trung niên",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Giai đoạn tuổi tác ảnh hưởng đến nguy cơ mắc bệnh theo giới",
+        "name": "Người lớn tuổi",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "giới tính, trung niên, nguy cơ",
+        "relation": "Nam giới có khả năng phát triển huyết áp cao cao hơn nữ giới trong giai đoạn trung niên",
+        "source": "Nam giới",
+        "target": "Huyết áp cao"
+      },
+      {
+        "keywords": "giới tính, người lớn tuổi, nguy cơ",
+        "relation": "Nữ giới có khả năng phát triển huyết áp cao cao hơn nam giới ở người lớn tuổi",
+        "source": "Nữ giới",
+        "target": "Huyết áp cao"
+      }
+    ]
+  },
+  "result_sha256": "46ce252c741c75415308394469deff1650dc122a517244a7da5bcf627078f998",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

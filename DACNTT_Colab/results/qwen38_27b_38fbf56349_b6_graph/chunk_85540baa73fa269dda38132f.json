@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 339,
+        "output_tokens": 695,
+        "seconds": 74.51017207199948
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh được chẩn đoán bằng xét nghiệm máu",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Trạng thái tiền tiểu đường được chẩn đoán bằng xét nghiệm máu",
+        "name": "prediabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tiểu đường thai kỳ được chẩn đoán bằng xét nghiệm máu",
+        "name": "gestational diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Phương pháp chẩn đoán các loại tiểu đường",
+        "name": "blood tests",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số đường huyết, còn gọi là đường trong máu",
+        "name": "blood glucose level",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thiết bị đo đường huyết mua tại quầy, không dùng để chẩn đoán",
+        "name": "blood glucose meter",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Người thực hiện chẩn đoán tiểu đường",
+        "name": "doctor",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, bác sĩ, tiểu đường",
+        "relation": "Bác sĩ có thể chẩn đoán bệnh tiểu đường bằng xét nghiệm máu",
+        "source": "doctor",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "chẩn đoán, bác sĩ, tiền tiểu đường",
+        "relation": "Bác sĩ có thể chẩn đoán tiền tiểu đường bằng xét nghiệm máu",
+        "source": "doctor",
+        "target": "prediabetes"
+      },
+      {
+        "keywords": "chẩn đoán, bác sĩ, tiểu đường thai kỳ",
+        "relation": "Bác sĩ có thể chẩn đoán tiểu đường thai kỳ bằng xét nghiệm máu",
+        "source": "doctor",
+        "target": "gestational diabetes"
+      },
+      {
+        "keywords": "xét nghiệm máu, đường huyết, mức khỏe mạnh",
+        "relation": "Xét nghiệm máu cho thấy mức đường huyết có cao hơn mức khỏe mạnh hay không",
+        "source": "blood tests",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "xét nghiệm máu, loại tiểu đường",
+        "relation": "Xét nghiệm máu giúp xác định loại tiểu đường",
+        "source": "blood tests",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "máy đo đường huyết, không chẩn đoán, tiểu đường",
+        "relation": "Máy đo đường huyết mua tại quầy không thể chẩn đoán bệnh tiểu đường",
+        "source": "blood glucose meter",
+        "target": "diabetes"
+      }
+    ]
+  },
+  "result_sha256": "ac0cc8b23a6dfa88beda2b8056690d54e89b855675d55f962eb5811be86ba6a6",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

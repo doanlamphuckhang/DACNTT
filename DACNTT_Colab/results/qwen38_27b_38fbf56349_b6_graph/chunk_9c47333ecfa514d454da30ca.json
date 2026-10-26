@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 373,
+        "output_tokens": 862,
+        "seconds": 93.1231375790012
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý được hướng dẫn chẩn đoán và điều trị trong tài liệu",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số sinh lý cần được đo lường",
+        "name": "huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tư thế đo chuẩn: ngồi ghế tựa, cánh tay duỗi thẳng, nếp khuỷu ngang mức tim",
+        "name": "tư thế ngồi",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tư thế thay thế để đo huyết áp",
+        "name": "tư thế nằm",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tư thế đo bổ sung, đặc biệt cho nhóm nguy cơ cao",
+        "name": "tư thế đứng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm đối tượng cần đo thêm huyết áp tư thế đứng",
+        "name": "người cao tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh lý nền khiến người bệnh cần đo thêm huyết áp tư thế đứng",
+        "name": "bệnh đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng cần xác định thông qua việc đo huyết áp tư thế đứng",
+        "name": "hạ huyết áp tư thế",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, điều trị, đo lường",
+        "relation": "Việc chẩn đoán và điều trị tăng huyết áp dựa trên việc đo huyết áp",
+        "source": "tăng huyết áp",
+        "target": "huyết áp"
+      },
+      {
+        "keywords": "tư thế chuẩn, vị trí đo",
+        "relation": "Tư thế đo chuẩn cho huyết áp là ngồi ghế tựa, cánh tay duỗi thẳng, nếp khuỷu ngang mức tim",
+        "source": "huyết áp",
+        "target": "tư thế ngồi"
+      },
+      {
+        "keywords": "tư thế thay thế",
+        "relation": "Có thể đo huyết áp ở tư thế nằm",
+        "source": "huyết áp",
+        "target": "tư thế nằm"
+      },
+      {
+        "keywords": "tư thế thay thế",
+        "relation": "Có thể đo huyết áp ở tư thế đứng",
+        "source": "huyết áp",
+        "target": "tư thế đứng"
+      },
+      {
+        "keywords": "khuyến cáo, nhóm đối tượng",
+        "relation": "Người cao tuổi nên đo thêm huyết áp ở tư thế đứng",
+        "source": "người cao tuổi",
+        "target": "tư thế đứng"
+      },
+      {
+        "keywords": "khuyến cáo, bệnh nền",
+        "relation": "Người có bệnh đái tháo đường nên đo thêm huyết áp ở tư thế đứng",
+        "source": "bệnh đái tháo đường",
+        "target": "tư thế đứng"
+      },
+      {
+        "keywords": "mục đích đo, chẩn đoán biến chứng",
+        "relation": "Đo huyết áp tư thế đứng nhằm xác định có hạ huyết áp tư thế hay không",
+        "source": "tư thế đứng",
+        "target": "hạ huyết áp tư thế"
+      }
+    ]
+  },
+  "result_sha256": "c3d3b773716ee49858d49725aa6c5874aa081f48f6dc35d042f34610387bc152",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

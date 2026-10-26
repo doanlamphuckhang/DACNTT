@@ -1,0 +1,144 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 441,
+        "output_tokens": 1366,
+        "seconds": 146.84432731299603
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý chính được đề cập trong các yếu tố nguy cơ tim mạch.",
+        "name": "Tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Một trong các yếu tố nguy cơ tim mạch.",
+        "name": "Rối loạn lipid máu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Một trong các yếu tố nguy cơ tim mạch.",
+        "name": "Đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số xét nghiệm nước tiểu liên quan đến nguy cơ tim mạch.",
+        "name": "Microalbumin niệu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số chức năng thận, nguy cơ khi < 60 ml/ph.",
+        "name": "Mức lọc cầu thận ước tính",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố nguy cơ dựa trên độ tuổi (nam > 55, nữ > 65).",
+        "name": "Tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Yếu tố di truyền/nhóm nguy cơ (nam < 55, nữ < 65).",
+        "name": "Tiền sử gia đình mắc bệnh tim mạch sớm",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng sức khỏe liên quan đến nguy cơ tim mạch.",
+        "name": "Thừa cân/béo phì",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thói quen sinh hoạt gây nguy cơ tim mạch.",
+        "name": "Hút thuốc lá, thuốc lào",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thói quen sinh hoạt gây nguy cơ tim mạch.",
+        "name": "Uống nhiều rượu, bia",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thói quen sinh hoạt gây nguy cơ tim mạch.",
+        "name": "Ít hoạt động thể lực",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thói quen ăn uống là yếu tố nguy cơ đối với THA.",
+        "name": "Chế độ ăn quá nhiều muối",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "yếu tố nguy cơ, tim mạch",
+        "relation": "Là yếu tố nguy cơ tim mạch liên quan đến Tăng huyết áp",
+        "source": "Rối loạn lipid máu",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, tim mạch",
+        "relation": "Là yếu tố nguy cơ tim mạch liên quan đến Tăng huyết áp",
+        "source": "Đái tháo đường",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, xét nghiệm",
+        "relation": "Là yếu tố nguy cơ tim mạch liên quan đến Tăng huyết áp",
+        "source": "Microalbumin niệu",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, chỉ số thận",
+        "relation": "Là yếu tố nguy cơ tim mạch khi < 60 ml/ph liên quan đến Tăng huyết áp",
+        "source": "Mức lọc cầu thận ước tính",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, độ tuổi",
+        "relation": "Là yếu tố nguy cơ tim mạch khi nam > 55 tuổi, nữ > 65 tuổi liên quan đến Tăng huyết áp",
+        "source": "Tuổi",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, di truyền",
+        "relation": "Là yếu tố nguy cơ tim mạch khi nam trước 55, nữ trước 65 tuổi liên quan đến Tăng huyết áp",
+        "source": "Tiền sử gia đình mắc bệnh tim mạch sớm",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, béo phì",
+        "relation": "Là yếu tố nguy cơ tim mạch liên quan đến Tăng huyết áp",
+        "source": "Thừa cân/béo phì",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, lối sống",
+        "relation": "Là yếu tố nguy cơ tim mạch liên quan đến Tăng huyết áp",
+        "source": "Hút thuốc lá, thuốc lào",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, lối sống",
+        "relation": "Là yếu tố nguy cơ tim mạch liên quan đến Tăng huyết áp",
+        "source": "Uống nhiều rượu, bia",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, lối sống",
+        "relation": "Là yếu tố nguy cơ tim mạch liên quan đến Tăng huyết áp",
+        "source": "Ít hoạt động thể lực",
+        "target": "Tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, chế độ ăn",
+        "relation": "Là yếu tố nguy cơ đối với THA",
+        "source": "Chế độ ăn quá nhiều muối",
+        "target": "Tăng huyết áp"
+      }
+    ]
+  },
+  "result_sha256": "50ff3a5e33815404072d3bafa4d5fad3f0769d9b745eef1500d04665ecd11f67",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 334,
+        "output_tokens": 893,
+        "seconds": 96.72386623200146
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng sức khỏe có nguy cơ bị ảnh hưởng bởi nhiều yếu tố.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các thói quen lối sống không lành mạnh làm tăng nguy cơ mắc bệnh.",
+        "name": "unhealthy lifestyle habits",
+        "type": "lối sống"
+      },
+      {
+        "description": "Lối sống lành mạnh giúp giảm nguy cơ phát triển bệnh.",
+        "name": "healthy lifestyle",
+        "type": "lối sống"
+      },
+      {
+        "description": "Yếu tố nguy cơ không thể thay đổi.",
+        "name": "age",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tiền sử gia đình là yếu tố nguy cơ không thể thay đổi.",
+        "name": "family history",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Yếu tố di truyền là yếu tố nguy cơ không thể thay đổi.",
+        "name": "genetics",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Giống nòi và dân tộc là yếu tố nguy cơ không thể thay đổi.",
+        "name": "race and ethnicity",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Giới tính là yếu tố nguy cơ không thể thay đổi.",
+        "name": "sex",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các biến chứng đi kèm với bệnh cao huyết áp.",
+        "name": "complications",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "risk factors, lifestyle, hypertension",
+        "relation": "Unhealthy lifestyle habits raise the risk of high blood pressure.",
+        "source": "unhealthy lifestyle habits",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "prevention, lifestyle, risk reduction",
+        "relation": "A healthy lifestyle can lower the risk for developing high blood pressure.",
+        "source": "healthy lifestyle",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "non-modifiable risk, demographics",
+        "relation": "Age is a risk factor for high blood pressure that cannot be changed.",
+        "source": "age",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "non-modifiable risk, genetics",
+        "relation": "Family history is a risk factor for high blood pressure that cannot be changed.",
+        "source": "family history",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "non-modifiable risk, heredity",
+        "relation": "Genetics is a risk factor for high blood pressure that cannot be changed.",
+        "source": "genetics",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "non-modifiable risk, demographics",
+        "relation": "Race and ethnicity are risk factors for high blood pressure that cannot be changed.",
+        "source": "race and ethnicity",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "non-modifiable risk, demographics",
+        "relation": "Sex is a risk factor for high blood pressure that cannot be changed.",
+        "source": "sex",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "disease progression, health outcomes",
+        "relation": "High blood pressure is associated with complications.",
+        "source": "high blood pressure",
+        "target": "complications"
+      }
+    ]
+  },
+  "result_sha256": "34b5a8330f22f05428173e4b4bc953ca8f9a0cfd9613235c4ad267d2661dfe96",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

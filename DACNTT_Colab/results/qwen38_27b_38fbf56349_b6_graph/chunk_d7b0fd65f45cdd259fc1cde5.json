@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 575,
+        "output_tokens": 955,
+        "seconds": 103.52777900599904
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường, đối tượng chính của hướng dẫn chẩn đoán và điều trị.",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng cấp cứu cần xử trí khi glucose máu thấp.",
+        "name": "hạ glucose máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số xét nghiệm để xác định mức đường huyết.",
+        "name": "glucose máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thuốc hạ áp bị khuyến cáo tránh dùng do tác dụng mạnh, khó kiểm soát.",
+        "name": "nifedipine loại tác dụng nhanh",
+        "type": "thuốc"
+      },
+      {
+        "description": "Dung dịch uống chứa 10-15g glucose cho bệnh nhân còn tỉnh.",
+        "name": "nước đường",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Dung dịch tiêm/truyền tĩnh mạch dùng khi bệnh nhân không uống được.",
+        "name": "glucose 20%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Dung dịch dùng để duy trì đường huyết sau khi xử trí ban đầu.",
+        "name": "glucose 10%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Cơ sở y tế tuyến cơ sở thực hiện các bước xử trí ban đầu.",
+        "name": "trạm y tế xã",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ĐTĐ, cấp cứu, biến chứng",
+        "relation": "Hạ glucose máu là biến chứng cấp cứu cần xử trí trong quản lý ĐTĐ.",
+        "source": "ĐTĐ",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "chẩn đoán, ngưỡng, triệu chứng",
+        "relation": "Chẩn đoán hạ glucose máu dựa trên xét nghiệm glucose máu < 3,9mmol/L (70mg/dL) hoặc triệu chứng lâm sàng.",
+        "source": "hạ glucose máu",
+        "target": "glucose máu"
+      },
+      {
+        "keywords": "điều trị, uống, liều lượng",
+        "relation": "Bệnh nhân còn uống được được chỉ định dùng 01 cốc nước đường (10-15g glucose) để xử trí.",
+        "source": "hạ glucose máu",
+        "target": "nước đường"
+      },
+      {
+        "keywords": "điều trị, tiêm tĩnh mạch, liều lượng",
+        "relation": "Bệnh nhân không uống được được chỉ định tiêm/truyền tĩnh mạch 75 mL glucose 20% (tương đương 15g glucose).",
+        "source": "hạ glucose máu",
+        "target": "glucose 20%"
+      },
+      {
+        "keywords": "duy trì, truyền dịch, ngưỡng",
+        "relation": "Sau khi glucose máu chưa đạt 5 mmol/L, duy trì bằng truyền dung dịch glucose 10%.",
+        "source": "hạ glucose máu",
+        "target": "glucose 10%"
+      },
+      {
+        "keywords": "chống chỉ định, an toàn, hạ áp",
+        "relation": "Tránh dùng nifedipine loại tác dụng nhanh tại trạm y tế xã do tác dụng hạ HA mạnh, khó kiểm soát.",
+        "source": "nifedipine loại tác dụng nhanh",
+        "target": "trạm y tế xã"
+      },
+      {
+        "keywords": "chuyển tuyến, tiêu chí, cấp cứu",
+        "relation": "Nếu ý thức không cải thiện sau xử trí tại trạm y tế xã, cần chuyển tuyến trên.",
+        "source": "hạ glucose máu",
+        "target": "trạm y tế xã"
+      }
+    ]
+  },
+  "result_sha256": "2a512b7df2f79284a4f358391d7daada4e3c5da09525643462a5a39739bacc00",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

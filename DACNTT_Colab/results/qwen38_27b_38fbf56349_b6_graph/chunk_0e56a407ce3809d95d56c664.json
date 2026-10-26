@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 515,
+        "output_tokens": 791,
+        "seconds": 85.94117619900499
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc phổ biến nhất dùng để điều trị cholesterol máu cao.",
+        "name": "Statins",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng cholesterol trong máu cao.",
+        "name": "high blood cholesterol",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đau cơ, một tác dụng phụ có thể xảy ra khi dùng statins.",
+        "name": "muscle pain",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Xét nghiệm máu để tìm kiếm tổn thương cơ.",
+        "name": "blood test",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tổn thương cơ, hiếm gặp khi dùng statins.",
+        "name": "muscle damage",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thực phẩm (tươi hoặc nước ép) ảnh hưởng đến quá trình chuyển hóa statins ở gan.",
+        "name": "grapefruit",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bệnh nhiễm trùng do virus HIV.",
+        "name": "HIV",
+        "type": "bệnh"
+      },
+      {
+        "description": "Người lớn sống chung với HIV.",
+        "name": "Adults living with HIV",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, cholesterol",
+        "relation": "Statins là thuốc phổ biến nhất dùng để điều trị high blood cholesterol.",
+        "source": "Statins",
+        "target": "high blood cholesterol"
+      },
+      {
+        "keywords": "tác dụng phụ, đau cơ",
+        "relation": "Một số người báo cáo có muscle pain khi dùng Statins.",
+        "source": "Statins",
+        "target": "muscle pain"
+      },
+      {
+        "keywords": "chẩn đoán, xét nghiệm",
+        "relation": "Nếu có muscle pain, bác sĩ có thể chỉ định blood test để kiểm tra tổn thương cơ.",
+        "source": "muscle pain",
+        "target": "blood test"
+      },
+      {
+        "keywords": "tổn thương cơ, kiểm tra",
+        "relation": "Blood test được sử dụng để tìm kiếm muscle damage.",
+        "source": "blood test",
+        "target": "muscle damage"
+      },
+      {
+        "keywords": "hiếm gặp, biến chứng",
+        "relation": "Muscle damage do Statins gây ra là hiếm gặp.",
+        "source": "Statins",
+        "target": "muscle damage"
+      },
+      {
+        "keywords": "tương tác, chuyển hóa gan",
+        "relation": "Grapefruit ảnh hưởng đến cách gan phân hủy một số Statins.",
+        "source": "grapefruit",
+        "target": "Statins"
+      },
+      {
+        "keywords": "lợi ích, HIV",
+        "relation": "Adults living with HIV có thể được hưởng lợi từ việc dùng Statins hàng ngày.",
+        "source": "Adults living with HIV",
+        "target": "Statins"
+      }
+    ]
+  },
+  "result_sha256": "4fd40419c0ea9f2c57ba5264b9a9bef8e2891ec78a0e6902daad86c5496eb4ff",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

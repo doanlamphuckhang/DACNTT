@@ -1,0 +1,1098 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:55:16+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 1,
+          "end": 905,
+          "origin": "top_unit",
+          "score": 0.8525064587593079,
+          "start": 730,
+          "text": "b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân."
+        },
+        {
+          "citation_id": 6,
+          "end": 897,
+          "origin": "top_unit",
+          "score": 0.847797155380249,
+          "start": 545,
+          "text": "Các yếu tố thúc đẩy sự xuất hiện đái tháo đường có nhiễm toan ketone và/hoặc có tăng áp lực thẩm thấu phổ biến là không tuân thủ điều trị insulin, nhiễm trùng, nhồi máu cơ tim, tai biến mạch não hoặc do dùng các thuốc như corticoid, lợi tiểu… - Nhiễm toan lactic là tình trạng toan chuyển hóa với tăng khoảng trống anion do tăng lactate máu > 5 mmol/L."
+        },
+        {
+          "citation_id": 2,
+          "end": 356,
+          "origin": "top_unit",
+          "score": 0.8472302556037903,
+          "start": 258,
+          "text": "Tổn thương thần kinh gây giảm tiết mồ hôi và khô da, làm da người bệnh dễ nứt nẻ, loét và hoại tử."
+        },
+        {
+          "citation_id": 1,
+          "end": 645,
+          "origin": "top_unit",
+          "score": 0.8429117202758789,
+          "start": 363,
+          "text": "a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            730,
+            905
+          ],
+          [
+            363,
+            645
+          ]
+        ],
+        "2": [
+          [
+            258,
+            356
+          ]
+        ],
+        "6": [
+          [
+            545,
+            897
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.03225806451612903,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4730147946e1fc86263481d4c0ead5a6a931b2e976627879395806da822c121e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          52,
+          53
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              669.2,
+              238.6,
+              684.7
+            ],
+            "page": 52
+          },
+          {
+            "bbox": [
+              85.1,
+              693.3,
+              527.1,
+              707.8
+            ],
+            "page": 52
+          },
+          {
+            "bbox": [
+              103.1,
+              708.5,
+              527.1,
+              767.6
+            ],
+            "page": 52
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              285.8,
+              85.5
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.1,
+              106.5
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              103.1,
+              107.0,
+              355.5,
+              121.4
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              128.0,
+              526.9,
+              142.5
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              103.1,
+              143.0,
+              317.5,
+              157.4
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              164.0,
+              527.1,
+              178.5
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              103.1,
+              179.0,
+              527.1,
+              223.3
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              229.6,
+              324.8,
+              244.2
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              250.8,
+              505.9,
+              265.3
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              271.8,
+              483.2,
+              286.3
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              292.8,
+              527.0,
+              307.3
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              103.1,
+              307.8,
+              203.2,
+              322.2
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              328.8,
+              505.7,
+              343.3
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              349.8,
+              419.8,
+              364.3
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              370.8,
+              344.2,
+              385.3
+            ],
+            "page": 53
+          }
+        ],
+        "retrieval_score": 0.03131881575727918,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Bàn chân người ĐTĐ: a) Tổn thương bàn chân bắt đầu ở những ngón chân, ô mô ngón bị mất cảm giác, đặc biệt những nơi ngón đã bị biến dạng và/ hoặc thiếu máu. Những ngón chân dễ bị chấn thương, dễ hình thành những cục chai, ổ loét, nhiễm trùng và hoại thư. Tổn thương thần kinh gây giảm tiết mồ hôi và khô da, làm da người bệnh dễ nứt nẻ, loét và hoại tử. b) Triệu chứng bàn chân thường gặp: - Đau về đêm, thậm chí đau cách hồi, lạnh chi, chậm đổ đầy máu tĩnh mạch sau khi giơ chân lên cao, có thể mất mạch khi khám - Da vùng chân tái khi giơ chân cao, teo lớp mỡ dưới da, mất lông bàn ngón chân, móng dày lên, nhiễm nấm móng, hoại tử - Teo cơ do tổn thương thần kinh vận động, dẫn đến biến dạng bàn chân do mất cân bằng giữa hai hệ thống cơ gấp và cơ duõi. Do biến dạng bàn chân nên sẽ tạo ra những vùng chịu trọng lực đặc biệt, tạo thuận lợi xuất hiện loét và hoại tử chân c) Phân độ bàn chân theo Wagner và Meggit - Độ 0: Không có tổn thương nhưng có các yếu tố nguy cơ như các chai chân. - Độ 1: Loét nông ở những nơi chịu sự tỳ đè lớn (mô út, mô cái, gót chân) - Độ 2: Loét sâu có nhiễm trùng tại chỗ, có tổn thương thần kinh, nhưng chưa có tổn thương xương. - Độ 3: Có viêm mô tế bào, đôi khi hình thành ổ áp xe. Có thể có viêm xương. - Độ 4: Hoại tử ngón, phần trước của bàn chân hoặc gót chân. - Độ 5: Hoại tử nặng rộng và sâu của bàn chân.",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 4. Bàn chân người ĐTĐ:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "2027a9ea46c26d228d78ddf83c47d0a7e1915f341f268cfa6a1d34e06ef8bec4",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          53
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              391.7,
+              527.1,
+              406.2
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              103.1,
+              406.7,
+              303.2,
+              421.1
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              427.5,
+              490.1,
+              457.1
+            ],
+            "page": 53
+          }
+        ],
+        "retrieval_score": 0.030776515151515152,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "d) Thực hiện đánh giá bàn chân toàn diện ít nhất mỗi năm một lần để xác định các yếu tố nguy cơ của loét và cắt cụt chi. e) Tất cả các BN ĐTĐ phải được kiểm tra bàn chân vào mỗi lần khám bệnh.",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 4. Bàn chân người ĐTĐ:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.028985507246376812,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              324.1,
+              297.0,
+              571.7,
+              732.5
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.027745885954841176,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "8. Người bệnh đến khám lần đầu hoặc ĐTĐ đang quản lý điều trị có diễn biến bất thường cấp tính: - Triệu chứng tăng glucose máu (khát, uống nhiều, tiểu nhiều, gầy sút); Mất nước (da khô, véo da dương tính, môi se, khô niêm mạc miệng. - Glucose máu lúc đói > 16,7 mmol/L (hoặc 300mg/dL) - Rối loạn ý thức không có hạ glucose máu (nghi do tăng áp lực thẩm thấu). - Hạ glucose máu tái diễn, hôn mê hạ glucose máu (sau xử lý cấp cứu). - Có cơn đau thắt ngực mới xuất hiện, triệu chứng của thiếu máu não thoáng qua (TBMMN hồi phục nhanh), hoặc TBMMN thực sự. - Sốt cao có kèm glucose máu tăng cao, sốt kéo dài, ho kéo dài (nghi lao phổi), các bệnh nhiễm trùng nặng (viêm phổi, nhiễm trùng tiết niệu nặng có sốt...) 9. NB đến khám lần đầu hoặc ĐTĐ đang quản lý, diễn biến bất thường, biến chứng: - Loét bàn chân - Đau chân khi đi (nghi viêm tắc TM, ĐM chân), tê bì giảm cảm giác chân. - Phù (nghi do suy thận). - Giảm thị lực tiến triển",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 8. Người bệnh đến khám lần đầu hoặc ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          44
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              122.4,
+              158.5,
+              136.7
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              142.9,
+              527.1,
+              157.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              157.9,
+              469.2,
+              172.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              178.9,
+              527.1,
+              193.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              193.9,
+              485.0,
+              208.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              229.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              229.8,
+              527.1,
+              318.9
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              325.5,
+              527.1,
+              340.0
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              340.6,
+              527.1,
+              384.8
+            ],
+            "page": 44
+          }
+        ],
+        "retrieval_score": 0.02651914295749912,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Đại cương - Đái tháo đường có nhiễm toan ketone, toan lactic và tăng đường huyết có tăng áp lực thẩm thấu là những biến chứng cấp tính đe dọa tính mạng BN. - Tỷ lệ BN đái tháo đường nhập viện vì nhiễm toan ketone cao hơn nhưng tỷ lệ tử vong lại thấp hơn (bằng 1/10) so với BN ĐTĐ có tăng áp lực thẩm thấu. - Cơ chế bệnh sinh của đái tháo đường nhiễm toan ketone và đái tháo đường có tăng áp lực thẩm thấu đều do hậu quả của thiếu insulin (tuyệt đối hoặc tương đối) và tăng các hormone đối nghịch (như glucagon, cortisol, GH, catecholamine…). Các yếu tố thúc đẩy sự xuất hiện đái tháo đường có nhiễm toan ketone và/hoặc có tăng áp lực thẩm thấu phổ biến là không tuân thủ điều trị insulin, nhiễm trùng, nhồi máu cơ tim, tai biến mạch não hoặc do dùng các thuốc như corticoid, lợi tiểu… - Nhiễm toan lactic là tình trạng toan chuyển hóa với tăng khoảng trống anion do tăng lactate máu > 5 mmol/L. Nhiễm toan lactic ở BN đái tháo đường chủ yếu có liên quan với điều trị thuốc biaguanide. Tuy hiếm gặp nhưng toan lactic do metformin có tỷ lệ tử vong rất cao, có thể đến 45-50%.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 1. Đại cương",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3d1419d9a38759860246160bec757f34b9e25c471d8ca6943caf3aaf1e9d1a00",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03149801587301587,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "People with diabetes may have problems with their feet because high blood glucose levels can damage blood vessels and nerves. To help prevent foot problems, wear comfortable and supportive shoes and take care of your feet before, during, and after physical activity. Take care of your feet before, during, and after physical activity.",
+        "title": "Healthy Living with Diabetes / How can physical activity help manage my diabetes? / Stay safe during physical activity / Take care of your feet",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      },
+      {
+        "chunk_id": "d49d4c628426caea04ae350e280a93749d6ea132c3fb28e138e58aa822ee863b",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_foot_care",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03131881575727918,
+        "source_label": "NIDDK, Chăm sóc bàn chân",
+        "text": "You may have foot problems, but feel no pain in your feet. Checking your feet each day will help you spot problems early before they get worse. A good way to remember is to check your feet each evening when you take off your shoes. Also check between your toes. If you have trouble bending over to see your feet, try using a mirror to see them, or ask someone else to look at your feet. Look for problems such as cuts, sores, or red spots swelling or fluid-filled blisters ingrown toenails, in which the edge of your nail grows into your skin corns or calluses, which are spots of rough skin caused by too much rubbing or pressure on the same spot plantar warts, which are flesh-colored growths on the bottom of the feet athlete’s foot warm spots If you have certain foot problems that make it more likely you will develop a sore on your foot, your doctor may recommend taking the temperature of the skin on different parts of your feet. A “hot spot” can be the first sign that a blister or an ulcer is starting. Cover a blister, cut, or sore with a bandage. Smooth corns and calluses as explained below.",
+        "title": "Diabetes & Foot Problems / What can I do to keep my feet healthy? / Check your feet every day",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-064",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16407344799881685,
+        "input_tokens": 314,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11072397232056,
+        "reasoning": "off",
+        "seconds": 0.8224724210012937,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.510923675079665
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7369327080014045,
+        "input_tokens": 3542,
+        "output_tokens": 336,
+        "peak_gpu_gib": 56.91606330871582,
+        "reasoning": "low",
+        "seconds": 37.0327081180003,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.073060466692745
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1623790400008147,
+        "input_tokens": 121,
+        "output": "{\"vi\": \"mát xa bàn chân hằng ngày phòng loét chân do đái tháo đường\", \"en\": \"daily foot massage prevent diabetic foot ulcers\"}",
+        "output_tokens": 34,
+        "peak_gpu_gib": 56.06264686584473,
+        "reasoning": "off",
+        "seconds": 3.699781360999623,
+        "stage": "rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.18973222536959
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6704316940013086,
+        "input_tokens": 3311,
+        "output_tokens": 376,
+        "peak_gpu_gib": 56.85791635513306,
+        "reasoning": "low",
+        "seconds": 40.98074781700052,
+        "stage": "answer_revision",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.175039988997456
+      }
+    ],
+    "model_question": "Mát xa bàn chân hằng ngày có giúp phòng loét chân do đái tháo đường không?",
+    "omitted": [],
+    "question": "Mát xa bàn chân hằng ngày có giúp phòng loét chân do đái tháo đường không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether daily foot massage helps prevent diabetic foot ulcers.\n\nLet me review the provided documents for any mention of foot massage (mát xa bàn chân) in the context of preventing diabetic foot ulcers.\n\nLooking through the documents:\n- [1] mentions: \"BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân.\" - This is about self-examination of feet, not massage.\n- [2] describes foot complications in diabetes but does not mention massage.\n- [3] mentions comprehensive foot assessment at least once a year and checking feet at every visit.\n- [4] is about physical exercise recommendations.\n- [5] mentions foot ulcers as a reason for referral.\n- [6] is about acute complications.\n- [7] mentions wearing comfortable shoes and taking care of feet before, during, and after physical activity.\n- [8] mentions checking feet every day, looking for problems, using a mirror, covering blisters, etc.\n\nNone of the documents mention foot massage (mát xa) as a method to prevent diabetic foot ulcers. The documents mention:\n- Self-examination of feet (tự khám chân hàng ngày)\n- Wearing appropriate shoes\n- Comprehensive foot assessment at least once a year\n- Checking feet every day for problems\n\nBut no document mentions massage as a preventive measure. Therefore, I should answer that the documents do not provide evidence for this specific question.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "4730147946e1fc86263481d4c0ead5a6a931b2e976627879395806da822c121e",
+      "2027a9ea46c26d228d78ddf83c47d0a7e1915f341f268cfa6a1d34e06ef8bec4",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+      "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+      "3d1419d9a38759860246160bec757f34b9e25c471d8ca6943caf3aaf1e9d1a00",
+      "d49d4c628426caea04ae350e280a93749d6ea132c3fb28e138e58aa822ee863b"
+    ],
+    "review_state": "abstain",
+    "revision": {
+      "accepted": false,
+      "added_documents": [
+        "a090c8b1469389a8ecf7bd1371e71e089c430e776d1e6e442822063affc4493d",
+        "e622582231c45b537624b08bb68f59f26be45db5c5ffb47d0c9c8dd47aa09f72"
+      ],
+      "after": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "initial_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "policy": "claim_quote_revision",
+      "reason": "no_supported_claim",
+      "revised_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "trigger": "abstained"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 82.99,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 37.049,
+      "retrieve": 0.017,
+      "revise": 44.783,
+      "route": 0.826,
+      "verify": 0.001,
+      "verify_revision": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.03225806451612903
+          },
+          {
+            "chunk_id": "4730147946e1fc86263481d4c0ead5a6a931b2e976627879395806da822c121e",
+            "score": 0.03131881575727918
+          },
+          {
+            "chunk_id": "2027a9ea46c26d228d78ddf83c47d0a7e1915f341f268cfa6a1d34e06ef8bec4",
+            "score": 0.030776515151515152
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.028985507246376812
+          },
+          {
+            "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+            "score": 0.027745885954841176
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.02651914295749912
+          },
+          {
+            "chunk_id": "3d1419d9a38759860246160bec757f34b9e25c471d8ca6943caf3aaf1e9d1a00",
+            "score": 0.03149801587301587
+          },
+          {
+            "chunk_id": "d49d4c628426caea04ae350e280a93749d6ea132c3fb28e138e58aa822ee863b",
+            "score": 0.03131881575727918
+          }
+        ],
+        "query": "Mát xa bàn chân hằng ngày có giúp phòng loét chân do đái tháo đường không?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "2027a9ea46c26d228d78ddf83c47d0a7e1915f341f268cfa6a1d34e06ef8bec4",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.031746031746031744
+          },
+          {
+            "chunk_id": "4730147946e1fc86263481d4c0ead5a6a931b2e976627879395806da822c121e",
+            "score": 0.03131881575727918
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.02797339593114241
+          },
+          {
+            "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+            "score": 0.027346637102734665
+          },
+          {
+            "chunk_id": "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+            "score": 0.02666666666666667
+          },
+          {
+            "chunk_id": "3d1419d9a38759860246160bec757f34b9e25c471d8ca6943caf3aaf1e9d1a00",
+            "score": 0.031746031746031744
+          },
+          {
+            "chunk_id": "a090c8b1469389a8ecf7bd1371e71e089c430e776d1e6e442822063affc4493d",
+            "score": 0.031544957774465976
+          }
+        ],
+        "language": "vi",
+        "query": "mát xa bàn chân hằng ngày phòng loét chân do đái tháo đường",
+        "stage": "rewrite"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "e622582231c45b537624b08bb68f59f26be45db5c5ffb47d0c9c8dd47aa09f72",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "f8764ed556c8c50b478070b79ebca27f2983134c9bbc000e50b1cc7c81ae112f",
+            "score": 0.0315136476426799
+          },
+          {
+            "chunk_id": "3d1419d9a38759860246160bec757f34b9e25c471d8ca6943caf3aaf1e9d1a00",
+            "score": 0.030330882352941176
+          },
+          {
+            "chunk_id": "4ed45c94576da4b91221ad8a03a6e57c0eaec0e6fef9f88db2cd4b1471d7d683",
+            "score": 0.030117753623188408
+          },
+          {
+            "chunk_id": "d97743565fcea377ac8d84e20cbc9677e87d7a20e77631e634746a62f9852e74",
+            "score": 0.029957522915269395
+          },
+          {
+            "chunk_id": "a090c8b1469389a8ecf7bd1371e71e089c430e776d1e6e442822063affc4493d",
+            "score": 0.029906956136464335
+          },
+          {
+            "chunk_id": "cbc2f0b785684dab0fdef976ea46649f7d19e487e71adb42c79f96754edd77e8",
+            "score": 0.029571646010002173
+          },
+          {
+            "chunk_id": "6d3ff23dbac0f053459454d3229a70761fd87d1e3df904353fe6d7595e5058d2",
+            "score": 0.02857142857142857
+          }
+        ],
+        "language": "en",
+        "query": "daily foot massage prevent diabetic foot ulcers",
+        "stage": "rewrite"
+      },
+      {
+        "accepted": false,
+        "reason": "no_supported_claim",
+        "stage": "revise"
+      },
+      {
+        "skipped": "no_answer",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "1ebb824bd89ef7552d0b93aa058092e0e32b7e618ec50905f8fd7741c8f6adbd",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

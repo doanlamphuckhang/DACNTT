@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 301,
+        "output_tokens": 381,
+        "seconds": 41.135484300000826
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các bệnh đi kèm cần được quản lý",
+        "name": "bệnh đồng mắc",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các biến chứng phát sinh cần được điều trị",
+        "name": "biến chứng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Hành động can thiệp y tế",
+        "name": "điều trị",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cơ sở y khoa để thực hiện điều trị",
+        "name": "hướng dẫn chuyên môn",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, bệnh phối hợp, hướng dẫn",
+        "relation": "Điều trị các bệnh phối hợp theo hướng dẫn chuyên môn",
+        "source": "điều trị",
+        "target": "bệnh đồng mắc"
+      },
+      {
+        "keywords": "điều trị, biến chứng, hướng dẫn",
+        "relation": "Điều trị các biến chứng nếu có theo hướng dẫn chuyên môn",
+        "source": "điều trị",
+        "target": "biến chứng"
+      },
+      {
+        "keywords": "hướng dẫn, điều trị, chuyên môn",
+        "relation": "Là cơ sở để thực hiện điều trị cho bệnh và biến chứng",
+        "source": "hướng dẫn chuyên môn",
+        "target": "điều trị"
+      }
+    ]
+  },
+  "result_sha256": "b99d7008ba94a63c79e61e4e22283a0e454b32bfdf8d2caf2be2788122910536",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

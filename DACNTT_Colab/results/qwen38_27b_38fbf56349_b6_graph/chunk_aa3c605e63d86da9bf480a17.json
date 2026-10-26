@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 405,
+        "output_tokens": 737,
+        "seconds": 79.2246313100004
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý nền được đề cập trong nguyên tắc chế độ ăn.",
+        "name": "Đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp can thiệp dinh dưỡng cho bệnh nhân.",
+        "name": "chế độ ăn",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số cần kiểm soát không tăng nhiều sau ăn và không hạ xa bữa ăn.",
+        "name": "đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố cần duy trì ở mức bình thường.",
+        "name": "hoạt động thể lực",
+        "type": "lối sống"
+      },
+      {
+        "description": "Cần duy trì ở mức hợp lý.",
+        "name": "cân nặng",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố nguy cơ cần tránh làm tăng.",
+        "name": "tăng huyết áp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Yếu tố nguy cơ cần tránh làm tăng.",
+        "name": "rối loạn chuyển hóa Lipid máu",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "dinh dưỡng, điều trị, nguyên tắc",
+        "relation": "Chế độ ăn là nguyên tắc cơ bản trong điều trị bệnh Đái tháo đường.",
+        "source": "chế độ ăn",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "kiểm soát, sau ăn, hạ đường huyết",
+        "relation": "Chế độ ăn không làm tăng đường huyết nhiều sau ăn và không làm hạ đường huyết xa bữa ăn.",
+        "source": "chế độ ăn",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "duy trì, thể lực",
+        "relation": "Chế độ ăn giúp duy trì hoạt động thể lực bình thường.",
+        "source": "chế độ ăn",
+        "target": "hoạt động thể lực"
+      },
+      {
+        "keywords": "duy trì, cân nặng hợp lý",
+        "relation": "Chế độ ăn giúp duy trì cân nặng hợp lý.",
+        "source": "chế độ ăn",
+        "target": "cân nặng"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, tránh tăng",
+        "relation": "Chế độ ăn không làm tăng yếu tố nguy cơ tăng huyết áp.",
+        "source": "chế độ ăn",
+        "target": "tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, tránh tăng",
+        "relation": "Chế độ ăn không làm tăng yếu tố nguy cơ rối loạn chuyển hóa Lipid máu.",
+        "source": "chế độ ăn",
+        "target": "rối loạn chuyển hóa Lipid máu"
+      }
+    ]
+  },
+  "result_sha256": "c4527c06b08e5087391314f2eca3dde5753e8ff09e00094068beb4b71097f71e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

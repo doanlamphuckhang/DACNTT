@@ -1,0 +1,118 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 320,
+        "output_tokens": 981,
+        "seconds": 105.9970691960043
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số sức khỏe được đánh giá qua tiền sử và khám lâm sàng",
+        "name": "blood cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Dấu hiệu thể chất của cholesterol máu rất cao",
+        "name": "xanthomas",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các bệnh lý tim mạch hoặc mạch máu liên quan đến yếu tố nguy cơ",
+        "name": "heart or blood vessel diseases",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thói quen ăn uống được hỏi trong quá trình đánh giá",
+        "name": "eating habits",
+        "type": "lối sống"
+      },
+      {
+        "description": "Mức độ hoạt động thể chất được hỏi trong quá trình đánh giá",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tiền sử gia đình liên quan đến nguy cơ bệnh tim mạch",
+        "name": "family history",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các loại thuốc đang sử dụng được hỏi trong quá trình đánh giá",
+        "name": "medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Khám lâm sàng để tìm dấu hiệu bất thường",
+        "name": "physical exam",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tiền sử, đánh giá",
+        "relation": "Nhà cung cấp dịch vụ y tế hỏi về thói quen ăn uống",
+        "source": "healthcare provider",
+        "target": "eating habits"
+      },
+      {
+        "keywords": "tiền sử, đánh giá",
+        "relation": "Nhà cung cấp dịch vụ y tế hỏi về hoạt động thể chất",
+        "source": "healthcare provider",
+        "target": "physical activity"
+      },
+      {
+        "keywords": "tiền sử, nguy cơ",
+        "relation": "Nhà cung cấp dịch vụ y tế hỏi về tiền sử gia đình",
+        "source": "healthcare provider",
+        "target": "family history"
+      },
+      {
+        "keywords": "tiền sử, thuốc",
+        "relation": "Nhà cung cấp dịch vụ y tế hỏi về các loại thuốc đang dùng",
+        "source": "healthcare provider",
+        "target": "medicines"
+      },
+      {
+        "keywords": "nguy cơ, tim mạch",
+        "relation": "Thói quen ăn uống là yếu tố nguy cơ cho bệnh tim hoặc mạch máu",
+        "source": "eating habits",
+        "target": "heart or blood vessel diseases"
+      },
+      {
+        "keywords": "nguy cơ, tim mạch",
+        "relation": "Hoạt động thể chất là yếu tố nguy cơ cho bệnh tim hoặc mạch máu",
+        "source": "physical activity",
+        "target": "heart or blood vessel diseases"
+      },
+      {
+        "keywords": "nguy cơ, di truyền",
+        "relation": "Tiền sử gia đình là yếu tố nguy cơ cho bệnh tim hoặc mạch máu",
+        "source": "family history",
+        "target": "heart or blood vessel diseases"
+      },
+      {
+        "keywords": "khám, dấu hiệu",
+        "relation": "Khám lâm sàng kiểm tra dấu hiệu xanthomas",
+        "source": "physical exam",
+        "target": "xanthomas"
+      },
+      {
+        "keywords": "triệu chứng, cholesterol cao",
+        "relation": "Xanthomas là dấu hiệu của cholesterol máu rất cao",
+        "source": "xanthomas",
+        "target": "blood cholesterol"
+      },
+      {
+        "keywords": "khám, nguyên nhân",
+        "relation": "Khám lâm sàng tìm kiếm các tình trạng sức khỏe khác gây cholesterol máu cao",
+        "source": "physical exam",
+        "target": "blood cholesterol"
+      }
+    ]
+  },
+  "result_sha256": "3ced120efc92a604d2be98300fd1af908d779ba06342b8dc7fcdef85dc7bafac",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

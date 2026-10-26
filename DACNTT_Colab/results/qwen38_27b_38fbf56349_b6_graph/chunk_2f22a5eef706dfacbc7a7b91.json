@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 424,
+        "output_tokens": 1315,
+        "seconds": 141.3659489280003
+      }
+    ],
+    "entities": [
+      {
+        "description": "Loại insulin hỗn hợp bắt đầu tác dụng sau 15-60 phút và kéo dài 10-16 giờ.",
+        "name": "premixed insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc điều trị đái tháo đường, có nhiều loại khác nhau.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số đường huyết cần được quản lý tốt.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bác sĩ tư vấn và điều chỉnh phác đồ điều trị.",
+        "name": "doctor",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mức độ hoạt động thể chất ảnh hưởng đến việc dùng thuốc.",
+        "name": "activity level",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chế độ ăn uống và đồ uống cần được xem xét khi dùng insulin.",
+        "name": "diet",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tuổi tác là yếu tố cần cân nhắc khi lựa chọn thuốc.",
+        "name": "age",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Lối sống tổng thể ảnh hưởng đến việc hấp thu insulin.",
+        "name": "lifestyle",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thời gian cơ thể hấp thu insulin.",
+        "name": "insulin absorption time",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chi phí của các loại insulin khác nhau.",
+        "name": "cost",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nguồn hỗ trợ tài chính cho việc chăm sóc đái tháo đường.",
+        "name": "financial help",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Việc chăm sóc và điều trị bệnh đái tháo đường.",
+        "name": "diabetes care",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "insulin, loại, hỗn hợp",
+        "relation": "Premixed insulin là một loại insulin hỗn hợp.",
+        "source": "premixed insulin",
+        "target": "insulin"
+      },
+      {
+        "keywords": "thời gian, tác dụng, 15-60 phút",
+        "relation": "Thời gian bắt đầu tác dụng của premixed insulin là 15 đến 60 phút.",
+        "source": "premixed insulin",
+        "target": "insulin absorption time"
+      },
+      {
+        "keywords": "thời gian, kéo dài, 10-16 giờ",
+        "relation": "Thời gian kéo dài tác dụng của premixed insulin là 10 đến 16 giờ.",
+        "source": "premixed insulin",
+        "target": "insulin absorption time"
+      },
+      {
+        "keywords": "bác sĩ, tư vấn, lựa chọn thuốc",
+        "relation": "Bác sĩ sẽ xem xét các lựa chọn thuốc cùng với bệnh nhân.",
+        "source": "doctor",
+        "target": "premixed insulin"
+      },
+      {
+        "keywords": "bác sĩ, hoạt động, thảo luận",
+        "relation": "Bác sĩ thảo luận về mức độ hoạt động của bệnh nhân.",
+        "source": "doctor",
+        "target": "activity level"
+      },
+      {
+        "keywords": "bác sĩ, ăn uống, thảo luận",
+        "relation": "Bác sĩ thảo luận về chế độ ăn uống và đồ uống của bệnh nhân.",
+        "source": "doctor",
+        "target": "diet"
+      },
+      {
+        "keywords": "bác sĩ, đường huyết, kiểm soát",
+        "relation": "Bác sĩ xem xét mức độ kiểm soát đường huyết của bệnh nhân.",
+        "source": "doctor",
+        "target": "blood glucose levels"
+      },
+      {
+        "keywords": "bác sĩ, tuổi, xem xét",
+        "relation": "Bác sĩ xem xét tuổi tác của bệnh nhân.",
+        "source": "doctor",
+        "target": "age"
+      },
+      {
+        "keywords": "bác sĩ, lối sống, xem xét",
+        "relation": "Bác sĩ xem xét lối sống của bệnh nhân.",
+        "source": "doctor",
+        "target": "lifestyle"
+      },
+      {
+        "keywords": "bác sĩ, hấp thu, thời gian",
+        "relation": "Bác sĩ xem xét thời gian cơ thể bệnh nhân hấp thu insulin.",
+        "source": "doctor",
+        "target": "insulin absorption time"
+      },
+      {
+        "keywords": "chi phí, insulin, khác nhau",
+        "relation": "Một số loại insulin có chi phí cao hơn các loại khác.",
+        "source": "cost",
+        "target": "insulin"
+      },
+      {
+        "keywords": "hỗ trợ tài chính, chăm sóc, đái tháo đường",
+        "relation": "Có các nguồn tài nguyên để nhận hỗ trợ tài chính cho việc chăm sóc đái tháo đường.",
+        "source": "financial help",
+        "target": "diabetes care"
+      }
+    ]
+  },
+  "result_sha256": "9d97188e0167f6ed01a211c5ba5b0a2a7e96d102cce6c724a93d8d209d50b396",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

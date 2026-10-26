@@ -1,0 +1,128 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 375,
+        "output_tokens": 1181,
+        "seconds": 126.90492212899971
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nền chính được đề cập trong việc lập kế hoạch ăn uống.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chuyên gia y tế hoặc đội ngũ chăm sóc sức khỏe tư vấn thời gian ăn uống.",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các loại thuốc điều trị đái tháo đường ảnh hưởng đến thời điểm ăn uống.",
+        "name": "medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Mức độ hoạt động thể chất ảnh hưởng đến kế hoạch ăn uống.",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Lịch trình làm việc là yếu tố quyết định thời gian ăn uống.",
+        "name": "work schedule",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các tình trạng sức khỏe hoặc bệnh lý khác đi kèm.",
+        "name": "other health conditions",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm thuốc điều trị đái tháo đường có thể gây hạ đường huyết.",
+        "name": "sulfonylureas",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc insulin có thể làm giảm đường huyết quá mức khi tập luyện hoặc bỏ bữa.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số đường huyết trong máu.",
+        "name": "blood glucose level",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng đường huyết giảm quá thấp (được mô tả là 'drop too low').",
+        "name": "hypoglycemia",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tư vấn, thời gian ăn uống, đái tháo đường",
+        "relation": "Tư vấn cho người bệnh đái tháo đường về thời điểm nên ăn hoặc uống.",
+        "source": "health care professional",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "thuốc, thời điểm ăn, đái tháo đường",
+        "relation": "Loại thuốc điều trị đái tháo đường ảnh hưởng đến thời điểm tốt nhất để ăn.",
+        "source": "medicines",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "hoạt động thể chất, thời điểm ăn, đái tháo đường",
+        "relation": "Mức độ hoạt động thể chất ảnh hưởng đến thời điểm tốt nhất để ăn.",
+        "source": "physical activity",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "lịch trình làm việc, thời điểm ăn, đái tháo đường",
+        "relation": "Lịch trình làm việc ảnh hưởng đến thời điểm tốt nhất để ăn.",
+        "source": "work schedule",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "bệnh lý khác, thời điểm ăn, đái tháo đường",
+        "relation": "Các tình trạng sức khỏe khác ảnh hưởng đến thời điểm tốt nhất để ăn.",
+        "source": "other health conditions",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "tư vấn, ăn uống, hoạt động thể chất",
+        "relation": "Đội ngũ chăm sóc sức khỏe tư vấn việc ăn trước, trong hoặc sau hoạt động thể chất.",
+        "source": "health care team",
+        "target": "physical activity"
+      },
+      {
+        "keywords": "sulfonylureas, hạ đường huyết, tập luyện",
+        "relation": "Sulfonylureas có thể làm đường huyết giảm quá thấp trong khi tập luyện hoặc bỏ bữa.",
+        "source": "sulfonylureas",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "insulin, hạ đường huyết, tập luyện",
+        "relation": "Insulin có thể làm đường huyết giảm quá thấp trong khi tập luyện hoặc bỏ bữa.",
+        "source": "insulin",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "hoạt động thể chất, hạ đường huyết, thuốc",
+        "relation": "Hoạt động thể chất có thể dẫn đến đường huyết giảm quá thấp khi dùng thuốc.",
+        "source": "physical activity",
+        "target": "hypoglycemia"
+      },
+      {
+        "keywords": "bỏ bữa, trì hoãn bữa ăn, hạ đường huyết",
+        "relation": "Bỏ hoặc trì hoãn bữa ăn có thể dẫn đến đường huyết giảm quá thấp khi dùng thuốc.",
+        "source": "skip or delay a meal",
+        "target": "hypoglycemia"
+      }
+    ]
+  },
+  "result_sha256": "79931be2e740eb5ccd9f106935cb07e1b7f1c3afcf07b1dff25dc244230331b1",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

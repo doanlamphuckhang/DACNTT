@@ -1,0 +1,61 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 314,
+        "output_tokens": 400,
+        "seconds": 43.05455122100011
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hành động uống chất lỏng để duy trì cân bằng nước",
+        "name": "Drinking liquids",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng mất quá nhiều nước trong cơ thể",
+        "name": "dehydration",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Cách để giữ cho cơ thể đủ nước",
+        "name": "Drinking water",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Đồ uống thể thao thường chứa nhiều đường và calo",
+        "name": "Sports drinks",
+        "type": "thuốc"
+      },
+      {
+        "description": "Các hoạt động thể chất ở mức độ vừa phải",
+        "name": "moderate physical activities",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hydration, water loss, prevention",
+        "relation": "Drinking liquids helps prevent dehydration",
+        "source": "Drinking liquids",
+        "target": "dehydration"
+      },
+      {
+        "keywords": "hydration, water intake",
+        "relation": "Drinking water is a way to stay hydrated",
+        "source": "Drinking water",
+        "target": "Drinking liquids"
+      },
+      {
+        "keywords": "sugar, calories, unnecessary",
+        "relation": "You don’t need Sports drinks for most moderate physical activities",
+        "source": "Sports drinks",
+        "target": "moderate physical activities"
+      }
+    ]
+  },
+  "result_sha256": "d493415d12ba5ee8426b68064d099f25ef5ff5eb34a4bf061ecae81408fbbb37",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

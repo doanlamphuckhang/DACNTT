@@ -1,0 +1,116 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 364,
+        "output_tokens": 964,
+        "seconds": 103.91589927500036
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc điều trị đái tháo đường",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Bệnh đái tháo đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Phương pháp tiêm insulin bằng kim và ống tiêm",
+        "name": "needle and syringe",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bút tiêm insulin",
+        "name": "insulin pen",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Máy bơm insulin",
+        "name": "insulin pump",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Máy hít insulin",
+        "name": "Inhalers",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Máy tiêm insulin không kim",
+        "name": "insulin jet injectors",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hệ thống tụy nhân tạo",
+        "name": "Artificial pancreas systems",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cơ quan quản lý thực phẩm và dược phẩm Hoa Kỳ (được gán loại này do không có loại 'cơ quan' trong danh sách cho phép, nhưng thực chất là tổ chức phê duyệt)",
+        "name": "U.S. Food and Drug Administration (FDA)",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bác sĩ (được gán loại này do không có loại 'chuyên gia y tế' trong danh sách cho phép)",
+        "name": "doctor",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đái tháo đường, điều trị, insulin",
+        "relation": "Người mắc bệnh đái tháo đường thường sử dụng insulin",
+        "source": "diabetes",
+        "target": "insulin"
+      },
+      {
+        "keywords": "phương pháp dùng thuốc, tiêm",
+        "relation": "Insulin có thể được dùng bằng kim và ống tiêm",
+        "source": "insulin",
+        "target": "needle and syringe"
+      },
+      {
+        "keywords": "phương pháp dùng thuốc, bút tiêm",
+        "relation": "Insulin có thể được dùng bằng bút tiêm insulin",
+        "source": "insulin",
+        "target": "insulin pen"
+      },
+      {
+        "keywords": "phương pháp dùng thuốc, máy bơm",
+        "relation": "Insulin có thể được dùng bằng máy bơm insulin",
+        "source": "insulin",
+        "target": "insulin pump"
+      },
+      {
+        "keywords": "phương pháp dùng thuốc, hít",
+        "relation": "Insulin có thể được dùng bằng máy hít, ít phổ biến hơn",
+        "source": "insulin",
+        "target": "Inhalers"
+      },
+      {
+        "keywords": "phương pháp dùng thuốc, tiêm không kim",
+        "relation": "Insulin có thể được dùng bằng máy tiêm không kim, ít phổ biến hơn",
+        "source": "insulin",
+        "target": "insulin jet injectors"
+      },
+      {
+        "keywords": "phê duyệt, FDA, tụy nhân tạo",
+        "relation": "Hệ thống tụy nhân tạo đã được FDA phê duyệt",
+        "source": "Artificial pancreas systems",
+        "target": "U.S. Food and Drug Administration (FDA)"
+      },
+      {
+        "keywords": "tư vấn y tế, lựa chọn điều trị",
+        "relation": "Bác sĩ tư vấn về các lựa chọn sử dụng insulin",
+        "source": "doctor",
+        "target": "insulin"
+      }
+    ]
+  },
+  "result_sha256": "2630ef6a2d5bfac6f88637f90b4fd370437eee0ad14ee4538b643b6bf6c36178",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

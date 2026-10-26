@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 574,
+        "output_tokens": 1416,
+        "seconds": 152.9479343139974
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng y khoa có các dấu hiệu cảnh báo như đau ngực, khó thở.",
+        "name": "heart attack",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng y khoa có các dấu hiệu cảnh báo đột ngột như yếu liệt, rối loạn ngôn ngữ.",
+        "name": "stroke",
+        "type": "bệnh"
+      },
+      {
+        "description": "Dấu hiệu cảnh báo của nhồi máu cơ tim, kéo dài hơn vài phút hoặc tái phát.",
+        "name": "pain or pressure in your chest",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Khó thở, là một trong các dấu hiệu cảnh báo của nhồi máu cơ tim.",
+        "name": "shortness of breath",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Buồn nôn, có thể xuất hiện ở cả nam và nữ khi có dấu hiệu nhồi máu cơ tim.",
+        "name": "nausea",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Yếu hoặc tê liệt mặt, tay, chân một bên, là dấu hiệu cảnh báo đột quỵ.",
+        "name": "weakness or numbness of your face, arm, or leg",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mất phương hướng hoặc rối loạn nhận thức, là dấu hiệu cảnh báo đột quỵ.",
+        "name": "confusion",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Đau đầu dữ dội đột ngột, là dấu hiệu cảnh báo đột quỵ.",
+        "name": "sudden, severe headache",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Nhóm đối tượng có thể trải qua các triệu chứng nhồi máu cơ tim khác biệt như đau lan ra sau lưng, cổ, họng.",
+        "name": "Women",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm người bệnh có tổn thương thần kinh do đái tháo đường, có thể không nhận thấy đau ngực.",
+        "name": "People with diabetes-related nerve damage",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Hành động gọi cấp cứu ngay lập tức khi xuất hiện dấu hiệu cảnh báo.",
+        "name": "Call 9-1-1",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh đau thắt ngực, cần biết cách và thời điểm tìm kiếm điều trị y tế.",
+        "name": "angina",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "heart attack, warning signs, chest pain",
+        "relation": "Là dấu hiệu cảnh báo của nhồi máu cơ tim",
+        "source": "pain or pressure in your chest",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "heart attack, warning signs, breathing",
+        "relation": "Là dấu hiệu cảnh báo của nhồi máu cơ tim",
+        "source": "shortness of breath",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "heart attack, warning signs, gastrointestinal",
+        "relation": "Là dấu hiệu cảnh báo của nhồi máu cơ tim",
+        "source": "nausea",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "stroke, warning signs, neurological",
+        "relation": "Là dấu hiệu cảnh báo của đột quỵ",
+        "source": "weakness or numbness of your face, arm, or leg",
+        "target": "stroke"
+      },
+      {
+        "keywords": "stroke, warning signs, cognitive",
+        "relation": "Là dấu hiệu cảnh báo của đột quỵ",
+        "source": "confusion",
+        "target": "stroke"
+      },
+      {
+        "keywords": "stroke, warning signs, headache",
+        "relation": "Là dấu hiệu cảnh báo của đột quỵ",
+        "source": "sudden, severe headache",
+        "target": "stroke"
+      },
+      {
+        "keywords": "women, heart attack, symptoms",
+        "relation": "Có thể trải qua các triệu chứng nhồi máu cơ tim như đau ngực, buồn nôn, mệt mỏi kéo dài",
+        "source": "Women",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "diabetes, nerve damage, heart attack, atypical symptoms",
+        "relation": "Có thể không nhận thấy đau ngực khi có dấu hiệu nhồi máu cơ tim",
+        "source": "People with diabetes-related nerve damage",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "emergency response, heart attack, treatment",
+        "relation": "Là biện pháp cần thực hiện ngay khi có dấu hiệu cảnh báo nhồi máu cơ tim",
+        "source": "Call 9-1-1",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "emergency response, stroke, treatment",
+        "relation": "Là biện pháp cần thực hiện ngay khi có dấu hiệu cảnh báo đột quỵ",
+        "source": "Call 9-1-1",
+        "target": "stroke"
+      },
+      {
+        "keywords": "angina, medical treatment, heart disease",
+        "relation": "Người bệnh cần biết cách tìm kiếm điều trị y tế khi có dấu hiệu liên quan",
+        "source": "angina",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "stroke, prognosis, time-sensitive",
+        "relation": "Có thể gây tổn thương vĩnh viễn nếu không được đưa đến bệnh viện trong vòng một giờ",
+        "source": "stroke",
+        "target": "permanent damage"
+      }
+    ]
+  },
+  "result_sha256": "3ec106e5f126547749804860bc7606fc3e86c31e1eb85f481d7b43f16aa71a9e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

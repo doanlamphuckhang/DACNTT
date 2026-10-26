@@ -1,0 +1,522 @@
+[
+  {
+    "slide": "ppt/slides/slide1.xml",
+    "text": [
+      "TRƯỜNG ĐẠI HỌC TÔN ĐỨC THẮNG",
+      "BÁO CÁO GIỮA KỲ NGHIÊN CỨU",
+      "KOA Agentic-RAG System",
+      "Evidence-Grounded Agentic Retrieval-Augmented Generation\nfor Knee Osteoarthritis Clinical Guidelines",
+      "Phạm Hồng Đăng Khoa\nNguyễn Hoàng Khang",
+      "Scientific snapshot: ac4ade7     E1-v2 prospective protocol",
+      "TDTU-inspired academic theme",
+      "01 / 18"
+    ],
+    "colors": {
+      "FFFFFF": 5,
+      "194B93": 5,
+      "506074": 8,
+      "172B43": 4,
+      "D5222A": 1
+    }
+  },
+  {
+    "slide": "ppt/slides/slide2.xml",
+    "text": [
+      "Yêu cầu của QA trên guideline KOA",
+      "Nguồn: content contract §3; Lewis et al. (2020); Xiong et al. (2024)",
+      "02 / 18",
+      "Câu hỏi về\nguideline",
+      "Đoạn bằng chứng\nliên quan",
+      "Câu trả lời\nđủ căn cứ?",
+      "Các điều kiện cần kiểm chứng",
+      "Nguồn",
+      "Phù hợp phạm vi và phiên bản đã khóa",
+      "Nội dung",
+      "Bao phủ các nghĩa vụ thông tin từ câu hỏi",
+      "Phát biểu",
+      "Từng claim có bằng chứng và trích dẫn truy vết"
+    ],
+    "colors": {
+      "FFFFFF": 12,
+      "194B93": 16,
+      "C9D3DF": 1,
+      "506074": 4,
+      "EAF0F7": 3,
+      "172B43": 12
+    }
+  },
+  {
+    "slide": "ppt/slides/slide3.xml",
+    "text": [
+      "Cơ sở phương pháp và khoảng trống thiết kế",
+      "Tham chiếu: Lewis (2020); Asai (2024); Yan (2024); Min (2023)",
+      "03 / 18",
+      "Hướng tiếp cận",
+      "Cơ chế tham chiếu",
+      "RAG",
+      "Truy xuất để hỗ trợ sinh câu trả lời",
+      "Self-RAG",
+      "Phản tư về truy xuất và nội dung sinh",
+      "Corrective RAG",
+      "Đánh giá bằng chứng và truy xuất sửa lỗi",
+      "FActScore",
+      "Đánh giá hỗ trợ ở mức phát biểu nguyên tử",
+      "Khoảng trống đặt ra trong đề tài",
+      "Nối nghĩa vụ từ câu hỏi với PRE, kiểm chứng claim ở POST\nvà kiểm soát hành động bằng guard xác định."
+    ],
+    "colors": {
+      "FFFFFF": 13,
+      "194B93": 7,
+      "C9D3DF": 41,
+      "506074": 4,
+      "172B43": 18,
+      "EAF0F7": 4
+    }
+  },
+  {
+    "slide": "ppt/slides/slide4.xml",
+    "text": [
+      "Vì sao cần KOA-GuidelineBench?",
+      "Nguồn: content contract §3–4; docs/benchmark.md §1, §3",
+      "04 / 18",
+      "Thiết kế phục vụ ba yêu cầu đánh giá của nghiên cứu",
+      "Đã bao phủ mọi phần\ncủa câu hỏi?",
+      "Task B: bundle cố định\nTách kiểm tra sufficiency",
+      "Đã giữ đúng\nnguồn và phiên bản?",
+      "Scope khóa + provenance\nKiểm tra source alignment",
+      "Thiếu evidence:\nhệ thống làm gì tiếp?",
+      "Task C: retrieval + gating\nQuan sát recovery và dừng",
+      "Thiết kế benchmark chưa xác lập ưu thế hay chất lượng lâm sàng."
+    ],
+    "colors": {
+      "FFFFFF": 20,
+      "194B93": 11,
+      "C9D3DF": 4,
+      "506074": 6,
+      "172B43": 12,
+      "EAF0F7": 3
+    }
+  },
+  {
+    "slide": "ppt/slides/slide5.xml",
+    "text": [
+      "Từ nguồn guideline đến hợp đồng benchmark",
+      "Nguồn: content contract §4; docs/benchmark.md §2–4; rc0.2.0",
+      "05 / 18",
+      "5 nguồn\nguideline",
+      "276 EvidenceUnits\nID + locator + hash",
+      "170 SemanticIntents\nMetadata câu hỏi\n+ source scope",
+      "Task contracts\nB: bundle cố định\nC: truy xuất động",
+      "Governance\nAllowlist\nProvenance\nRelease",
+      "Khóa phạm vi\nvà phiên bản",
+      "Đơn vị có truy vết",
+      "Không phải gold",
+      "Tách sufficiency\nvà recovery",
+      "Chặn rò rỉ\nGiữ provenance",
+      "rc0.2.0: internal review candidate, public_release = false"
+    ],
+    "colors": {
+      "FFFFFF": 36,
+      "194B93": 21,
+      "C9D3DF": 1,
+      "506074": 16,
+      "EAF0F7": 5,
+      "172B43": 10
+    }
+  },
+  {
+    "slide": "ppt/slides/slide6.xml",
+    "text": [
+      "Task B và Task C đo hai vấn đề khác nhau",
+      "Nguồn: content contract §4; docs/benchmark.md §3–3.1",
+      "06 / 18",
+      "Task B: sufficiency",
+      "Task C: recovery + gating",
+      "Câu hỏi + source scope",
+      "2 bundle cố định mỗi cặp\n5 cặp, 10 lượt xuất hiện\n9 bundle riêng, 4 intents",
+      "Đủ cho\ncâu hỏi?",
+      "Giữ evidence để xét verifier",
+      "16 ca DEV tiếng Anh\nCâu hỏi + locked source scope",
+      "Truy xuất corpus 276 EU\nE₀ hoặc E₀ ∪ E₁",
+      "Đủ bằng\nchứng?",
+      "Truy xuất động để xét recovery",
+      "Gold Task B chỉ gắn với bundle cố định, không chuyển sang E₀/E₁."
+    ],
+    "colors": {
+      "FFFFFF": 21,
+      "194B93": 21,
+      "C9D3DF": 2,
+      "506074": 4,
+      "EAF0F7": 6,
+      "172B43": 14,
+      "D5222A": 2
+    }
+  },
+  {
+    "slide": "ppt/slides/slide7.xml",
+    "text": [
+      "Ranh giới dữ liệu bắt đầu từ khâu xây dựng",
+      "Nguồn: content contract §4; docs/benchmark.md §4; BA1-D1 và BA1-D2",
+      "07 / 18",
+      "Giữ chuẩn chấm độc lập, giữ dấu vết kiểm toán",
+      "RUNTIME_VISIBLE\nCâu hỏi + source scope\nEvidence + locators",
+      "Input\nallowlist",
+      "Planner / runtime\nTự dự đoán\nMaterialObligation[]",
+      "Loại khỏi input runtime",
+      "EVALUATOR_ONLY\nCanonical obligations\nReference answers + gold",
+      "REVIEWER_AUDIT_ONLY\nAdjudication + lineage\nPhục vụ kiểm toán",
+      "Tách chuẩn chấm khỏi suy luận và giữ audit phục vụ kiểm toán."
+    ],
+    "colors": {
+      "FFFFFF": 28,
+      "194B93": 12,
+      "C9D3DF": 1,
+      "506074": 4,
+      "EAF0F7": 3,
+      "172B43": 11,
+      "D5222A": 10
+    }
+  },
+  {
+    "slide": "ppt/slides/slide8.xml",
+    "text": [
+      "DV-OGEC-RAG: dữ liệu và điều khiển",
+      "Nguồn: content contract §5; system-architecture; agentic-workflow. Sơ đồ native rút gọn.",
+      "08 / 18",
+      "Điều khiển",
+      "Evidence / provenance",
+      "Correction ≤ 1     Revision ≤ 1",
+      "Câu hỏi",
+      "Planner\nPlan freeze",
+      "MedCPT + FAISS\nE₀ / E₁",
+      "PRE\nđủ?",
+      "Generator",
+      "Đủ",
+      "EvidenceMemory\nE₀ ∪ E₁, nguồn",
+      "Memory dùng tại PRE,\nGenerator và POST",
+      "Correction ≤ 1\nPRE kiểm lại",
+      "Thiếu",
+      "Claim\nDecomposer",
+      "POST v4\nđạt?",
+      "PolicyGuard\nACCEPT/ABSTAIN",
+      "Revision ≤ 1\nMemory hiện có",
+      "Claims / POST mới",
+      "Mọi action có hiệu lực qua guard. PRE/POST còn thiếu: ABSTAIN có guard. Lỗi: FAILED_*"
+    ],
+    "colors": {
+      "FFFFFF": 78,
+      "194B93": 49,
+      "C9D3DF": 1,
+      "506074": 6,
+      "286553": 10,
+      "EAF0F7": 10,
+      "172B43": 20,
+      "EEF6F2": 1,
+      "875A11": 2,
+      "D5222A": 2
+    }
+  },
+  {
+    "slide": "ppt/slides/slide9.xml",
+    "text": [
+      "Planner và PRE theo từng obligation",
+      "Nguồn: content contract §5; workflow Steps 1–2. Trạng thái ví dụ hoàn toàn giả định.",
+      "09 / 18",
+      "Illustrative Scenario",
+      "S: nguồn, phiên bản và phạm vi tượng trưng đã khóa",
+      "Trong guideline S về KOA, khuyến nghị giáo dục/tự quản lý gồm\nnội dung gì, cho đối tượng nào và kèm điều kiện gì?",
+      "Planner\nChỉ nhận câu hỏi",
+      "Plan đã freeze\nBind nguồn S",
+      "MaterialObligation[] dự đoán",
+      "O1  Nội dung khuyến nghị",
+      "O2  Đối tượng /\nđiều kiện áp dụng",
+      "PRE giả định trên E₀",
+      "O1: COVERED",
+      "O2: MISSING",
+      "FULL: mọi obligation COVERED\nNguồn hợp lệ\n0 discrepancy chưa giải quyết",
+      "INSUFFICIENT\nO2 chưa COVERED",
+      "Không nhận gold từ evaluator"
+    ],
+    "colors": {
+      "FFFFFF": 26,
+      "194B93": 16,
+      "C9D3DF": 1,
+      "506074": 10,
+      "875A11": 8,
+      "172B43": 10,
+      "EAF0F7": 4,
+      "EEF6F2": 1,
+      "286553": 5,
+      "FFF7E9": 2
+    }
+  },
+  {
+    "slide": "ppt/slides/slide10.xml",
+    "text": [
+      "Correction nhắm O2 và PRE kiểm lại",
+      "Nguồn: content contract §5; workflow Steps 3–4. Correction ≤ 1 và recheck bắt buộc.",
+      "10 / 18",
+      "Illustrative Scenario",
+      "E₀: O1 COVERED, O2 MISSING",
+      "PRE\nINSUFFICIENT",
+      "Còn lượt\ncorrection?",
+      "Guard cho RETRIEVE E₁ nhắm O2\nNguồn S đã khóa\nGiả định có qualifier còn thiếu",
+      "used = 0",
+      "EvidenceMemory = E₀ ∪ E₁",
+      "PRE kiểm lại\nbắt buộc",
+      "PRE\nđủ?",
+      "O1, O2: COVERED\nGuard cho GENERATE",
+      "Đủ (giả định)",
+      "ABSTAIN có guard\nVẫn thiếu / hết lượt",
+      "hết lượt correction",
+      "Còn thiếu"
+    ],
+    "colors": {
+      "FFFFFF": 43,
+      "194B93": 16,
+      "C9D3DF": 1,
+      "506074": 6,
+      "875A11": 20,
+      "FFF7E9": 2,
+      "EAF0F7": 4,
+      "172B43": 8,
+      "EEF6F2": 2,
+      "286553": 10
+    }
+  },
+  {
+    "slide": "ppt/slides/slide11.xml",
+    "text": [
+      "POST nguyên tử và revision từ memory",
+      "Nguồn: content contract §5; staged POST v4; workflow Steps 5–8. Revision ≤ 1.",
+      "11 / 18",
+      "Illustrative Scenario",
+      "Qualifier của O2 đã có trong memory",
+      "Candidate\nC1: nội dung\nC2: thiếu qualifier",
+      "Claim\nDecomposer",
+      "POST v4\npair / diagnosis / remedies\nCanonical validation",
+      "POST\nđạt?",
+      "ACCEPT\nqua guard",
+      "Đạt",
+      "REVISE ≤ 1, nếu có thể sửa\nChỉ EvidenceMemory hiện có\nKhôi phục qualifier cho C2",
+      "NEEDS_REVISION",
+      "Hủy claims / POST cũ\nAnswer mới + revision_of",
+      "Decompose mới\nRồi POST mới",
+      "ABSTAIN\nqua guard",
+      "Còn fail / hết lượt sửa"
+    ],
+    "colors": {
+      "FFFFFF": 46,
+      "194B93": 25,
+      "C9D3DF": 1,
+      "506074": 6,
+      "875A11": 11,
+      "EAF0F7": 7,
+      "172B43": 13,
+      "EEF6F2": 1,
+      "286553": 6,
+      "FFF7E9": 1
+    }
+  },
+  {
+    "slide": "ppt/slides/slide12.xml",
+    "text": [
+      "Controller xác định cho mọi action",
+      "Nguồn: content contract §5; workflow §4. DecisionPolicy đề xuất, guard xác định cho phép, executor thực hiện.",
+      "12 / 18",
+      "Illustrative Scenario",
+      "PRE thiếu O2, correction_used = 0",
+      "ValidActionSet\nCác action hợp lệ",
+      "DecisionPolicy\nRulesPolicy xác định\nĐề xuất RETRIEVE",
+      "PolicyGuard\nCho phép?",
+      "Guard kiểm phase, lượt correction,\nnguồn S, provenance và ngân sách",
+      "ActionExecutor\nRETRIEVE E₁ cho O2",
+      "allowed",
+      "E₁ vào EvidenceMemory\nPRE kiểm lại bắt buộc",
+      "Ba loại kết thúc, phân biệt theo hợp đồng",
+      "ACCEPT\nCOMPLETED_ANSWER",
+      "ABSTAIN có guard\nCOMPLETED_ABSTAIN",
+      "FAILED_*\nGuard / provider / schema /\nretrieval fault",
+      "reject",
+      "fault"
+    ],
+    "colors": {
+      "FFFFFF": 29,
+      "194B93": 18,
+      "C9D3DF": 1,
+      "506074": 6,
+      "875A11": 5,
+      "EAF0F7": 4,
+      "172B43": 9,
+      "EEF6F2": 2,
+      "286553": 5,
+      "FFF7E9": 1,
+      "FBEFF0": 1,
+      "D5222A": 11
+    }
+  },
+  {
+    "slide": "ppt/slides/slide13.xml",
+    "text": [
+      "Câu hỏi nghiên cứu và đóng góp dự kiến",
+      "Nguồn: content contract §3 và §6; protocol e1-v2.refined-full-primary.v2",
+      "13 / 18",
+      "RQ1",
+      "A1 so với G",
+      "PRE theo nghĩa vụ và PRE generic khác nhau\nra sao về chất lượng quyết định dựa trên bằng chứng?",
+      "RQ2",
+      "A1 so với A0",
+      "Hiển thị câu hỏi gốc thay đổi initial PRE readiness\nra sao khi giữ cùng Plan, E₀ và policy FULL?",
+      "RQ3",
+      "A0 so với G",
+      "FULL PRE nguyên bản khác PRE generic ra sao\ntrên cùng downstream v4?",
+      "Đóng góp dự kiến: hợp đồng benchmark, dual verification,\nguard xác định và protocol so sánh có thể tái lập."
+    ],
+    "colors": {
+      "FFFFFF": 11,
+      "194B93": 15,
+      "C9D3DF": 4,
+      "506074": 4,
+      "172B43": 8
+    }
+  },
+  {
+    "slide": "ppt/slides/slide14.xml",
+    "text": [
+      "Thiết kế ba nhánh E1-v2",
+      "Nguồn: protocol e1-v2.refined-full-primary.v2; phỏng theo Hình 05",
+      "14 / 18",
+      "RQ1: A1/G (chính)    RQ2: A1/A0 (ablation)    RQ3: A0/G (hỗ trợ)\n16 câu hỏi × 3 replicates × 3 nhánh = 144 cells (48 preparations chung)",
+      "Nhánh",
+      "Đầu vào tại PRE",
+      "PRE và corrective retrieval",
+      "A0",
+      "Plan + E₀\nẨn câu hỏi gốc tại PRE",
+      "FULL theo từng obligation\nQuery theo obligation",
+      "A1",
+      "Câu hỏi + cùng Plan + cùng E₀",
+      "Cùng instruction/schema/gating A0\nQuery theo obligation",
+      "G",
+      "Câu hỏi + E₀ + public SourcePolicy\n+ prior gaps; không có Plan tại PRE",
+      "Generic sufficiency boolean\nQuery theo generic gaps",
+      "Cả 3 nhánh nhận cùng Plan ở downstream: Generator, POST v4, revision và guard"
+    ],
+    "colors": {
+      "FFFFFF": 14,
+      "194B93": 10,
+      "C9D3DF": 49,
+      "506074": 4,
+      "172B43": 18,
+      "EAF0F7": 6
+    }
+  },
+  {
+    "slide": "ppt/slides/slide15.xml",
+    "text": [
+      "Triển khai và khả năng tái lập",
+      "Nguồn: architecture; experimental design; content contract §5–6",
+      "15 / 18",
+      "Retrieval cục bộ đã pin",
+      "Thuộc tính",
+      "Cấu hình",
+      "Encoders",
+      "MedCPT query / article",
+      "FAISS",
+      "IndexFlatIP",
+      "Kích thước",
+      "276 vectors × 768 chiều",
+      "Runtime",
+      "float32 CPU, offline",
+      "Truy xuất",
+      "top-k = 8, không reranker",
+      "Hợp đồng và kiểm toán",
+      "Typed interfaces giữa các vai trò\n\nRunStore giữ identities và provenance\n\nBudget được giữ trước dispatch\n\nJev: tùy chọn, đang waitlist",
+      "Cận trên: initial ≤ 1, corrective ≤ 1, revision ≤ 1\nTối đa 34 LLM requests / cell + 1 Planner chung / block"
+    ],
+    "colors": {
+      "FFFFFF": 13,
+      "194B93": 9,
+      "C9D3DF": 49,
+      "506074": 6,
+      "172B43": 22,
+      "EAF0F7": 6
+    }
+  },
+  {
+    "slide": "ppt/slides/slide16.xml",
+    "text": [
+      "Kết quả kỹ thuật tại baseline ac4ade7",
+      "Tại baseline ac4ade7. Nguồn: aggregate receipts đã có, không chạy lại khi biên soạn",
+      "16 / 18",
+      "Native MOCK qualification, 0 real-provider API calls",
+      "Hạng mục",
+      "Kết quả baseline",
+      "Diễn giải",
+      "MOCK pilot",
+      "9/9 terminal cells\n3 shared preparations",
+      "Vận hành controller và retrieval",
+      "MOCK full",
+      "144/144 terminal cells\n48 shared preparations",
+      "Kịch bản fake SDK xác định",
+      "Critical tests",
+      "129/129 PASS\n0 fail / error / skip",
+      "Kiểm tra kỹ thuật có receipt",
+      "Regression",
+      "PARTIAL: 103/109 modules\n1.400 PASS, 21 SKIP\n6 RESOURCE_BLOCKED",
+      "Composite inventory\nChưa hoàn tất full suite",
+      "E1-v2 REAL PROVIDER: NOT_EXECUTED",
+      "Clinical quality: NOT_EVALUABLE, 0/16 items đủ điều kiện"
+    ],
+    "colors": {
+      "FFFFFF": 17,
+      "194B93": 8,
+      "C9D3DF": 61,
+      "506074": 4,
+      "172B43": 24,
+      "EAF0F7": 6,
+      "D5222A": 4
+    }
+  },
+  {
+    "slide": "ppt/slides/slide17.xml",
+    "text": [
+      "Giới hạn và bước tiếp theo",
+      "Nguồn: content contract §8–9; các bước LIVE/scoring cần gate riêng",
+      "17 / 18",
+      "Giới hạn suy luận",
+      "16 ca DEV, lịch sử hiệu chỉnh DEV\n\nCó thể có intents hoặc ca liên quan\n\nGating phụ thuộc Plan dự đoán\n\nGiới hạn ngôn ngữ của MedCPT\n\nA1/G khác nhau theo cả gói policy",
+      "Milestone kỹ thuật kế tiếp",
+      "Hoàn tất 6 modules\nRESOURCE_BLOCKED\ntrên host đủ tài nguyên",
+      "Giữ kiểm tra version/baseline\nCommit headroom ≥ 3 GiB",
+      "Provider và LIVE cần gate riêng.\nOwner scoring trước kết luận so sánh."
+    ],
+    "colors": {
+      "FFFFFF": 7,
+      "194B93": 7,
+      "C9D3DF": 2,
+      "506074": 6,
+      "172B43": 6
+    }
+  },
+  {
+    "slide": "ppt/slides/slide18.xml",
+    "text": [
+      "Kết luận và trao đổi",
+      "Scientific baseline ac4ade7; E1-v2 real-provider execution và clinical scoring còn chờ",
+      "18 / 18",
+      "Kiểm soát bằng chứng\ntrước và sau sinh câu trả lời",
+      "Framework có typed contracts và guard xác định",
+      "Native MOCK xác nhận vận hành kỹ thuật",
+      "RQ1–RQ3 cần thực thi và đánh giá độc lập",
+      "Trao đổi"
+    ],
+    "colors": {
+      "FFFFFF": 7,
+      "194B93": 7,
+      "C9D3DF": 1,
+      "506074": 4,
+      "D5222A": 1,
+      "172B43": 6
+    }
+  }
+]

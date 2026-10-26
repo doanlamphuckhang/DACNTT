@@ -1,0 +1,110 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 566,
+        "output_tokens": 941,
+        "seconds": 101.71922730600636
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số đo đường huyết qua mao mạch",
+        "name": "Đường máu mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thời điểm đo đường huyết trước bữa ăn",
+        "name": "Trước ăn",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời điểm đo đường huyết 1 giờ sau ăn",
+        "name": "Sau ăn 1h",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời điểm đo đường huyết 2 giờ sau ăn",
+        "name": "Sau ăn 2h",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng đường huyết dưới ngưỡng an toàn",
+        "name": "Đường máu thấp",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hành động xử trí khi đường máu thấp",
+        "name": "Ăn ngay",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Kết quả đường huyết vượt ngưỡng trên",
+        "name": "Đường máu bất thường quá cao (HI)",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Kết quả đường huyết dưới ngưỡng dưới",
+        "name": "Đường máu bất thường quá thấp (LO)",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Nhân viên y tế chịu trách nhiệm xử trí y khoa",
+        "name": "Bác sỹ",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Người được đo và theo dõi đường huyết",
+        "name": "Bệnh nhân",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đường huyết, ngưỡng, mmol/L",
+        "relation": "Mục tiêu kết quả trước ăn là < 5,3 mmol/L",
+        "source": "Đường máu mao mạch",
+        "target": "Trước ăn"
+      },
+      {
+        "keywords": "đường huyết, ngưỡng, mmol/L",
+        "relation": "Mục tiêu kết quả sau ăn 1h là < 7,8 mmol/L",
+        "source": "Đường máu mao mạch",
+        "target": "Sau ăn 1h"
+      },
+      {
+        "keywords": "đường huyết, ngưỡng, mmol/L",
+        "relation": "Mục tiêu kết quả sau ăn 2h là < 6,7 mmol/L",
+        "source": "Đường máu mao mạch",
+        "target": "Sau ăn 2h"
+      },
+      {
+        "keywords": "xử trí, hạ đường huyết, dinh dưỡng",
+        "relation": "Dặn dò bệnh nhân ăn ngay nếu đường máu thấp",
+        "source": "Đường máu thấp",
+        "target": "Ăn ngay"
+      },
+      {
+        "keywords": "cảnh báo, y tế, xử trí",
+        "relation": "Báo bác sỹ khi kết quả đường máu bất thường quá cao",
+        "source": "Đường máu bất thường quá cao (HI)",
+        "target": "Bác sỹ"
+      },
+      {
+        "keywords": "cảnh báo, y tế, xử trí",
+        "relation": "Báo bác sỹ khi kết quả đường máu bất thường quá thấp",
+        "source": "Đường máu bất thường quá thấp (LO)",
+        "target": "Bác sỹ"
+      },
+      {
+        "keywords": "giao tiếp, kết quả, theo dõi",
+        "relation": "Bệnh nhân được thông báo kết quả đường máu mao mạch",
+        "source": "Bệnh nhân",
+        "target": "Đường máu mao mạch"
+      }
+    ]
+  },
+  "result_sha256": "7d726d62eab16adbb1aff5a63738627995a6731622c9a882d29af2de1bbfe26c",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,105 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 452,
+        "output_tokens": 918,
+        "seconds": 98.84522475299991
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao làm tim hoạt động quá sức và gây tổn thương thận.",
+        "name": "High blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh thận, một trong những biến chứng của huyết áp cao.",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh thận do đái tháo đường (Diabetic Kidney Disease).",
+        "name": "DKD",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mục tiêu huyết áp cần đạt được, thường là dưới 140/90 mm Hg cho người đái tháo đường.",
+        "name": "blood pressure goal",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm thuốc hạ huyết áp có tên kết thúc bằng -pril, giúp bảo vệ thận.",
+        "name": "ACE inhibitors",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc hạ huyết áp có tên kết thúc bằng -sartan, giúp bảo vệ thận.",
+        "name": "ARBs",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tổn thương thận, có thể được làm chậm tiến triển bằng thuốc hạ áp.",
+        "name": "kidney damage",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm đối tượng không an toàn khi sử dụng ACE inhibitors và ARBs.",
+        "name": "women who are pregnant",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các loại thuốc hạ huyết áp nói chung giúp làm chậm tổn thương thận.",
+        "name": "Medicines that lower blood pressure",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng, nguyên nhân",
+        "relation": "High blood pressure can cause kidney disease.",
+        "source": "High blood pressure",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "mục tiêu điều trị, ngưỡng",
+        "relation": "The blood pressure goal for most people with diabetes is below 140/90 mm Hg to control High blood pressure.",
+        "source": "blood pressure goal",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "điều trị, bảo vệ thận",
+        "relation": "Medicines that lower blood pressure can help slow kidney damage.",
+        "source": "Medicines that lower blood pressure",
+        "target": "kidney damage"
+      },
+      {
+        "keywords": "bảo vệ thận, đái tháo đường",
+        "relation": "ACE inhibitors have been found to slow kidney damage in people with diabetes who have high blood pressure and DKD.",
+        "source": "ACE inhibitors",
+        "target": "kidney damage"
+      },
+      {
+        "keywords": "bảo vệ thận, đái tháo đường",
+        "relation": "ARBs have been found to slow kidney damage in people with diabetes who have high blood pressure and DKD.",
+        "source": "ARBs",
+        "target": "kidney damage"
+      },
+      {
+        "keywords": "chống chỉ định, an toàn",
+        "relation": "ACE inhibitors are not safe for women who are pregnant.",
+        "source": "ACE inhibitors",
+        "target": "women who are pregnant"
+      },
+      {
+        "keywords": "chống chỉ định, an toàn",
+        "relation": "ARBs are not safe for women who are pregnant.",
+        "source": "ARBs",
+        "target": "women who are pregnant"
+      }
+    ]
+  },
+  "result_sha256": "d85114dee5077142bd25a4de427b0dd4a2f286f99600b4504e4ee42938e4c1a9",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

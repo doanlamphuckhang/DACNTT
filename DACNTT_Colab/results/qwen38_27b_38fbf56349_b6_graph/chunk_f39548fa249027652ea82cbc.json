@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 312,
+        "output_tokens": 448,
+        "seconds": 48.13903512500019
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số đường huyết cao, còn gọi là đường trong máu",
+        "name": "High blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các mạch máu trong thận bị tổn thương",
+        "name": "blood vessels in your kidneys",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tiểu đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Huyết áp cao",
+        "name": "high blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thận, cơ quan bị tổn thương",
+        "name": "kidneys",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "damage, blood vessels, glucose",
+        "relation": "High blood glucose can damage the blood vessels in your kidneys",
+        "source": "High blood glucose",
+        "target": "blood vessels in your kidneys"
+      },
+      {
+        "keywords": "function, damage, efficiency",
+        "relation": "When the blood vessels are damaged, they don’t work as well",
+        "source": "blood vessels in your kidneys",
+        "target": "kidneys"
+      },
+      {
+        "keywords": "comorbidity, development, association",
+        "relation": "Many people with diabetes also develop high blood pressure",
+        "source": "diabetes",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "damage, hypertension, renal injury",
+        "relation": "high blood pressure can also damage your kidneys",
+        "source": "high blood pressure",
+        "target": "kidneys"
+      }
+    ]
+  },
+  "result_sha256": "5ecdad26d3cb0b9f7e812ad6ab411494d1646b5cf2ca1497bace655f9560f932",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

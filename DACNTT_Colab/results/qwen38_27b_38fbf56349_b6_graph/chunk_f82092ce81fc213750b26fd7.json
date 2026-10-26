@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 685,
+        "output_tokens": 1533,
+        "seconds": 165.61969098799455
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao được chẩn đoán dựa trên các ngưỡng cụ thể.",
+        "name": "Tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh nền đi kèm với tăng huyết áp trong ngữ cảnh tài liệu.",
+        "name": "Đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số huyết áp dùng để chẩn đoán và đặt mục tiêu điều trị.",
+        "name": "Huyết áp tâm thu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp dùng để chẩn đoán và đặt mục tiêu điều trị.",
+        "name": "Huyết áp tâm trương",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Gồm công thức máu, điện giải, bộ mỡ, phân tích nước tiểu.",
+        "name": "Xét nghiệm cơ bản",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tăng huyết áp do các nguyên nhân bệnh lý khác gây ra.",
+        "name": "Tăng huyết áp thứ phát",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một trong các nguyên nhân gây tăng huyết áp thứ phát.",
+        "name": "Hẹp động mạch thận",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một trong các nguyên nhân gây tăng huyết áp thứ phát.",
+        "name": "Cường aldosteron",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một trong các nguyên nhân gây tăng huyết áp thứ phát.",
+        "name": "Hội chứng Cushing",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng tổn thương thận ảnh hưởng đến mục tiêu huyết áp.",
+        "name": "Biến chứng thận",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm thuốc dùng để điều trị tăng huyết áp.",
+        "name": "Thuốc hạ áp",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Yếu tố lối sống có thể gây tăng huyết áp thứ phát.",
+        "name": "Ăn quá nhiều muối",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, ngưỡng huyết áp, ĐTĐ",
+        "relation": "Tăng huyết áp ở người bệnh đái tháo đường được chẩn đoán khi huyết áp tâm thu ≥ 130 mmHg và/hoặc huyết áp tâm trương ≥ 80 mmHg sau hai lần đo ở hai ngày khác nhau.",
+        "source": "Tăng huyết áp",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "xét nghiệm, albumin, điện giải",
+        "relation": "Các xét nghiệm cơ bản cần làm ở người bệnh tăng huyết áp bao gồm công thức máu, các chất điện giải, bộ mỡ, phân tích nước tiểu chú trọng tìm albumin hoặc đạm.",
+        "source": "Tăng huyết áp",
+        "target": "Xét nghiệm cơ bản"
+      },
+      {
+        "keywords": "kháng trị, đa thuốc, loại trừ",
+        "relation": "Cần đánh giá loại trừ tăng huyết áp thứ phát khi huyết áp không kiểm soát được dù đã phối hợp từ ba loại thuốc trở lên.",
+        "source": "Tăng huyết áp thứ phát",
+        "target": "Thuốc hạ áp"
+      },
+      {
+        "keywords": "nguyên nhân, bệnh lý mạch máu",
+        "relation": "Hẹp động mạch thận là một trong các nguyên nhân có thể gây tăng huyết áp thứ phát.",
+        "source": "Tăng huyết áp thứ phát",
+        "target": "Hẹp động mạch thận"
+      },
+      {
+        "keywords": "nguyên nhân, nội tiết",
+        "relation": "Cường aldosteron là một trong các nguyên nhân có thể gây tăng huyết áp thứ phát.",
+        "source": "Tăng huyết áp thứ phát",
+        "target": "Cường aldosteron"
+      },
+      {
+        "keywords": "nguyên nhân, nội tiết",
+        "relation": "Hội chứng Cushing là một trong các nguyên nhân có thể gây tăng huyết áp thứ phát.",
+        "source": "Tăng huyết áp thứ phát",
+        "target": "Hội chứng Cushing"
+      },
+      {
+        "keywords": "lối sống, chế độ ăn",
+        "relation": "Ăn quá nhiều muối là một trong các yếu tố lối sống có thể gây tăng huyết áp thứ phát.",
+        "source": "Tăng huyết áp thứ phát",
+        "target": "Ăn quá nhiều muối"
+      },
+      {
+        "keywords": "mục tiêu điều trị, ngưỡng huyết áp",
+        "relation": "Mục tiêu huyết áp tâm thu là < 140 mmHg nếu chưa có biến chứng thận và < 130 mmHg nếu đã có biến chứng thận.",
+        "source": "Huyết áp tâm thu",
+        "target": "Biến chứng thận"
+      },
+      {
+        "keywords": "mục tiêu điều trị, ngưỡng huyết áp",
+        "relation": "Mục tiêu huyết áp tâm trương là < 80 mmHg nếu chưa có biến chứng thận và < 80 mmHg nếu đã có biến chứng thận.",
+        "source": "Huyết áp tâm trương",
+        "target": "Biến chứng thận"
+      },
+      {
+        "keywords": "chẩn đoán, tiêu chuẩn",
+        "relation": "Chẩn đoán tăng huyết áp dựa trên huyết áp tâm thu ≥ 130 mmHg.",
+        "source": "Tăng huyết áp",
+        "target": "Huyết áp tâm thu"
+      },
+      {
+        "keywords": "chẩn đoán, tiêu chuẩn",
+        "relation": "Chẩn đoán tăng huyết áp dựa trên huyết áp tâm trương ≥ 80 mmHg.",
+        "source": "Tăng huyết áp",
+        "target": "Huyết áp tâm trương"
+      },
+      {
+        "keywords": "phân loại, nguyên nhân",
+        "relation": "Tăng huyết áp thứ phát là dạng tăng huyết áp do các nguyên nhân bệnh lý cụ thể gây ra, cần được loại trừ trong các trường hợp nghi ngờ.",
+        "source": "Tăng huyết áp thứ phát",
+        "target": "Tăng huyết áp"
+      }
+    ]
+  },
+  "result_sha256": "a98ac589fe5d142d091891c8c069670b209ac773c8caf1787ad70e471d6844af",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

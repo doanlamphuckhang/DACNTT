@@ -1,0 +1,110 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 395,
+        "output_tokens": 904,
+        "seconds": 97.74605708300078
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thủ thuật đo lường vòng eo trong quy trình khám",
+        "name": "Đo vòng eo",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số khối cơ thể cần được đo",
+        "name": "BMI",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Việc kiểm tra tình trạng phù ở bệnh nhân",
+        "name": "khám phù",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Huyết áp cần được đo",
+        "name": "HA",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh đái tháo đường",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Xét nghiệm điện giải cần chú ý trong kết quả",
+        "name": "điện giải đồ",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm đánh giá chức năng gan",
+        "name": "chức năng gan",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm đánh giá chức năng thận",
+        "name": "chức năng thận",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm nồng độ cholesterol trong máu",
+        "name": "cholesterol máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thủ thuật khám bàn chân cho bệnh nhân ĐTĐ",
+        "name": "khám bàn chân",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đo lường, quy trình khám",
+        "relation": "Đo vòng eo và BMI là các bước đầu tiên trong quy trình khám",
+        "source": "Đo vòng eo",
+        "target": "BMI"
+      },
+      {
+        "keywords": "quy trình khám, bước 1",
+        "relation": "Đo vòng eo, BMI và khám phù được thực hiện cùng nhau",
+        "source": "Đo vòng eo",
+        "target": "khám phù"
+      },
+      {
+        "keywords": "đo HA, mạch ngoại vi",
+        "relation": "Đo HA và bắt mạch ngoại vi là các bước tiếp theo sau đo vòng eo",
+        "source": "HA",
+        "target": "bắt mạch ngoại vi"
+      },
+      {
+        "keywords": "ĐTĐ, bàn chân, loét",
+        "relation": "Bệnh nhân ĐTĐ cần được khám bàn chân để kiểm tra cảm giác, vết chai, loét",
+        "source": "ĐTĐ",
+        "target": "khám bàn chân"
+      },
+      {
+        "keywords": "xét nghiệm, kết quả XN",
+        "relation": "Điện giải đồ và chức năng gan là các xét nghiệm cần chú ý trong kết quả XN",
+        "source": "điện giải đồ",
+        "target": "chức năng gan"
+      },
+      {
+        "keywords": "xét nghiệm, kết quả XN",
+        "relation": "Chức năng gan và chức năng thận là các xét nghiệm cần chú ý trong kết quả XN",
+        "source": "chức năng gan",
+        "target": "chức năng thận"
+      },
+      {
+        "keywords": "xét nghiệm, kết quả XN",
+        "relation": "Chức năng thận và cholesterol máu là các xét nghiệm cần chú ý trong kết quả XN",
+        "source": "chức năng thận",
+        "target": "cholesterol máu"
+      }
+    ]
+  },
+  "result_sha256": "c20efd0fd950ede9524173a082a88d381fff56bbf252ce02bdb6b3d83e66bf75",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

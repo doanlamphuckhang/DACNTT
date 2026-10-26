@@ -1,0 +1,61 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 299,
+        "output_tokens": 404,
+        "seconds": 43.5050399870006
+      }
+    ],
+    "entities": [
+      {
+        "description": "A type of nerve damage affecting feet, legs, hands, and arms.",
+        "name": "Peripheral neuropathy",
+        "type": "bệnh"
+      },
+      {
+        "description": "A condition associated with a high prevalence of peripheral neuropathy.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Body parts typically affected by peripheral neuropathy.",
+        "name": "feet and legs",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Body parts sometimes affected by peripheral neuropathy.",
+        "name": "hands and arms",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "The patient group where peripheral neuropathy is common.",
+        "name": "people with diabetes",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nerve damage, location, typical",
+        "relation": "typically affects the feet and legs",
+        "source": "Peripheral neuropathy",
+        "target": "feet and legs"
+      },
+      {
+        "keywords": "nerve damage, location, occasional",
+        "relation": "sometimes affects the hands and arms",
+        "source": "Peripheral neuropathy",
+        "target": "hands and arms"
+      },
+      {
+        "keywords": "prevalence, diabetes, statistic",
+        "relation": "About one-third to one-half of people with diabetes have peripheral neuropathy",
+        "source": "people with diabetes",
+        "target": "Peripheral neuropathy"
+      }
+    ]
+  },
+  "result_sha256": "14c31164bad29f3e7ce2ec2ea484854655b90ab4debb3f3a1109039ee3c4fa4b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

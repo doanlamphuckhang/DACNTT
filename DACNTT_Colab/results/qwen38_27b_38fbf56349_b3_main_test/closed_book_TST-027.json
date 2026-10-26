@@ -1,0 +1,999 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T13:05:06+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người đái tháo đường típ 2 cần được khám mắt (đáy mắt có thuốc giãn đồng tử hoặc chụp ảnh võng mạc) ngay tại thời điểm chẩn đoán, vì bệnh có thể đã tồn tại nhiều năm trước khi được phát hiện."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nếu ít nhất một hoặc hai lần khám hằng năm liên tiếp không phát hiện bệnh võng mạc đái tháo đường và không có yếu tố nguy cơ cao, có thể giãn khoảng cách khám ra mỗi 1–2 năm."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "claim_inconsistent_with_source",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          50
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              119.4,
+              243.3,
+              134.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              143.3,
+              549.1,
+              157.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              158.5,
+              138.9,
+              172.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              179.3,
+              527.1,
+              193.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              194.4,
+              527.1,
+              223.7
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              230.4,
+              527.1,
+              276.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              283.0,
+              290.2,
+              297.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              303.6,
+              541.5,
+              319.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              326.0,
+              412.0,
+              340.5
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              346.9,
+              522.9,
+              361.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              362.1,
+              439.2,
+              376.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              382.8,
+              527.1,
+              397.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              398.0,
+              193.4,
+              412.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              418.7,
+              527.1,
+              433.2
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              433.8,
+              527.1,
+              478.1
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              95.5,
+              485.6,
+              517.4,
+              499.9
+            ],
+            "page": 50
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Biến chứng mắt ĐTĐ: a) Biến chứng nặng là bệnh võng mạc tăng sinh do ĐTĐ. Có 2 thể bệnh võng mạc chính: - Bệnh võng mạc không tăng sinh (viêm võng mạc tổn thương nền): giai đoạn sớm : Vi phình mạch, xuất huyết hình chấm, xuất huyết - phù võng mạc có thể gây tổn thương tại hoàng điểm và gây mù Bệnh võng mạc tăng sinh do ĐTĐ: Tăng sinh mao mạch, tổ chức xơ tại võng mạc → tắc mạch máu nhỏ → thiếu ôxy tại võng mạc kích thích sự phát triển mạch máu mới. Nặng xuất huyết dịch kính, bong võng mạc → mù. b) Đục thuỷ tinh thể: Biểu hiện 2 thể: - Thể dưới vỏ: tiến triển nhanh cả 2 mắt → hình ảnh bông tuyết dưới vỏ thuỷ tinh thể - Thể lão hoá: thường gặp ở người lớn, ở nhân thuỷ tinh thể. c) Glaucoma: Xảy ra ở 6 % BN ĐTĐ, thường là Glaucoma góc mở. Glaucoma góc đóng ít gặp, gặp trong trường hợp có tân mạch ở mống mắt. d) BN ĐTĐ típ 2 cần được khám mắt toàn diện, đo thị lực tại thời điểm được chẩn đoán bệnh ĐTĐ. e) Nếu không có bằng chứng về bệnh võng mạc ở một hoặc nhiều lần khám mắt hàng năm và đường huyết được kiểm soát tốt, có thể xem xét khám mắt 2 năm một lần. Nếu bệnh võng mạc đang tiến triển hoặc đe dọa đến thị lực, phải khám mắt thường xuyên hơn. KHUYẾN CÁO VỀ BIẾN CHỨNG VÕNG MẠC DO ĐÁI THÁO ĐƯỜNG",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.1. Biến chứng mắt ĐTĐ:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "888965e273db9a36342745e36c59b105fb7bd122b39577b671bb61e775e3cfd4",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          50
+        ],
+        "regions": [
+          {
+            "bbox": [
+              90.5,
+              602.7,
+              522.4,
+              617.2
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              106.6,
+              617.8,
+              522.4,
+              647.1
+            ],
+            "page": 50
+          }
+        ],
+        "retrieval_score": 0.03200204813108039,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2. Nếu lần tầm soát đầu tiên cho kết quả bình thường (không có biến chứng võng mạc do ĐTĐ), người bệnh sẽ được tầm soát mỗi 1-2 năm một lần. Theo dõi sát hơn sẽ do bác sĩ chuyên khoa mắt quyết định.",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 2. Nếu lần tầm soát đầu tiên cho kết quả bình thường (không có biến chứng võng",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.03177805800756621,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Khám đáy mắt | Lần đầu: x | Tái khám: 3 - 6 tháng/lần, tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.029437229437229435,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "08ea99f1abeff3b5c7f630a46a7cba753315186ab2b13f5d1543cb6ea275f45f",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.02862400327131466,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Creatinin, tính eGFR | Lần đầu: x | Tái khám: Xét nghiệm lần khám đầu, làm lại mỗi năm hoặc theo yêu cầu lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.02803921568627451,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: HbA1c | Lần đầu: x | Tái khám: Mỗi 3 tháng hoặc khi nhập viện không có thông số tham khảo của những lần khám trước",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a0d1b7059259cfe7f9a3e84641cca31984ef496d3155bf2d0d3bd4e2217d7d23",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_tests",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03177805800756621,
+        "source_label": "NIDDK, Xét nghiệm và chẩn đoán",
+        "text": "Adults and children with normal diabetes test results should be retested every 3 years.1 If your blood glucose levels are higher than the target range, but not high enough to be diagnosed with diabetes, doctors will diagnose you with prediabetes. Having prediabetes is serious because it raises the chance of developing type 2 diabetes. But developing type 2 diabetes can be prevented. Adults and children diagnosed with prediabetes should be tested for type 2 diabetes every year.",
+        "title": "Diabetes Tests & Diagnosis / Who should be tested for diabetes? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      },
+      {
+        "chunk_id": "5fe1fb8ddd9f43d0763bc70347e605e909816d442927dd80e203427cd805ffea",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_tests",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.029910714285714284,
+        "source_label": "NIDDK, Xét nghiệm và chẩn đoán",
+        "text": "Experts recommend routine testing for type 2 diabetes if you have certain risk factors. You may have a higher risk of developing type 2 diabetes if you are age 35 or older American Indian, Black or African American, Asian American, Hispanic/Latino, or Pacific Islander overweight or have obesity and have at least one other risk factor a woman who had gestational diabetes Take the American Diabetes Association Diabetes Risk Test to see if you are at risk for type 2 diabetes.",
+        "title": "Diabetes Tests & Diagnosis / Who should be tested for diabetes? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-027",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16281250800057023,
+        "input_tokens": 333,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.116490840911865,
+        "reasoning": "off",
+        "seconds": 0.8051291090014274,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.69425775535783
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16286601699903258,
+        "input_tokens": 272,
+        "output_tokens": 538,
+        "peak_gpu_gib": 56.10121726989746,
+        "reasoning": "low",
+        "seconds": 57.41216942099891,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.370835581127208
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16338049700061674,
+        "input_tokens": 204,
+        "output": "{\"translations\": [\"People with type 2 diabetes need to have an eye examination (fundus examination with mydriatic drugs or retinal photography) at the time of diagnosis, because the disease may have existed for many years before being detected.\"]}",
+        "output_tokens": 52,
+        "peak_gpu_gib": 56.08436346054077,
+        "reasoning": "off",
+        "seconds": 5.591610395000316,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.299646492984435
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16271696900003008,
+        "input_tokens": 224,
+        "output": "{\n  \"translations\": [\n    \"Những người mắc đái tháo đường type 2 cần có một cuộc kiểm tra mắt (khám đáy mắt với thuốc giãn đồng tử hoặc chụp ảnh võng mạc) tại thời điểm chẩn đoán, vì bệnh có thể đã tồn tại trong nhiều năm trước khi được phát hiện.\"\n  ]\n}",
+        "output_tokens": 72,
+        "peak_gpu_gib": 56.0888876914978,
+        "reasoning": "off",
+        "seconds": 7.6923985140001605,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.359889489469383
+      }
+    ],
+    "model_question": "Người đái tháo đường típ 2 cần khám mắt lần đầu khi nào, và nếu nhiều lần khám hằng năm không thấy bệnh võng mạc thì có thể giãn lịch khám ra sao?",
+    "omitted": [],
+    "question": "Người đái tháo đường típ 2 cần khám mắt lần đầu khi nào, và nếu nhiều lần khám hằng năm không thấy bệnh võng mạc thì có thể giãn lịch khám ra sao?",
+    "raw_answer": "- Người đái tháo đường típ 2 cần được khám mắt (đáy mắt có thuốc giãn đồng tử hoặc chụp ảnh võng mạc) ngay tại thời điểm chẩn đoán, vì bệnh có thể đã tồn tại nhiều năm trước khi được phát hiện.\n- Nếu ít nhất một hoặc hai lần khám hằng năm liên tiếp không phát hiện bệnh võng mạc đái tháo đường và không có yếu tố nguy cơ cao, có thể giãn khoảng cách khám ra mỗi 1–2 năm.",
+    "reasoning": "low",
+    "reasoning_text": "The question asks about:\n1. When should a person with type 2 diabetes have their first eye exam?\n2. If multiple annual exams show no diabetic retinopathy, how can the screening interval be extended?\n\nLet me recall the guidelines:\n\nFor type 2 diabetes:\n- First eye exam: should be done at the time of diagnosis (or within the first year). This is different from type 1 diabetes, where the first exam is recommended 5 years after diagnosis.\n- For type 2 diabetes, since the disease can be present for years before diagnosis, retinopathy may already be present, so the first screening should be done at diagnosis.\n\nRegarding extending the interval:\n- If dilated retinal examination shows no retinopathy (and no other risk factors), the interval between exams can be extended to every 1-2 years.\n- Some guidelines (like ADA) state that if two consecutive annual exams show no retinopathy, the interval can be extended to every 2-3 years.\n- The key conditions for extending: no retinopathy on at least two consecutive annual exams, and good glycemic control.\n\nLet me be more precise:\n- ADA recommends: For type 2 diabetes, a dilated eye exam should be done at diagnosis.\n- If one or two annual exams show no retinopathy, the interval can be extended to every 1-2 years.\n- The ADA 2024 Standards of Care states: \"In persons with type 2 diabetes, if dilated retinal examination is not available, retinal photography is a reasonable alternative.\"\n- Regarding interval: \"If one or two annual exams show no retinopathy and no risk for retinopathy, an interval of 1-2 years between exams may be reasonable.\"\n\nSo the answer is:\n1. First exam: at the time of diagnosis of type 2 diabetes.\n2. Extension: if 1-2 consecutive annual exams show no retinopathy and no risk factors, the interval can be extended to every 1-2 years.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+      "888965e273db9a36342745e36c59b105fb7bd122b39577b671bb61e775e3cfd4",
+      "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "08ea99f1abeff3b5c7f630a46a7cba753315186ab2b13f5d1543cb6ea275f45f",
+      "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+      "a0d1b7059259cfe7f9a3e84641cca31984ef496d3155bf2d0d3bd4e2217d7d23",
+      "5fe1fb8ddd9f43d0763bc70347e605e909816d442927dd80e203427cd805ffea"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 72.201,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 57.416,
+      "retrieve": 0.015,
+      "route": 0.808,
+      "verify": 13.879
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "888965e273db9a36342745e36c59b105fb7bd122b39577b671bb61e775e3cfd4",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+            "score": 0.03177805800756621
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.029437229437229435
+          },
+          {
+            "chunk_id": "08ea99f1abeff3b5c7f630a46a7cba753315186ab2b13f5d1543cb6ea275f45f",
+            "score": 0.02862400327131466
+          },
+          {
+            "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+            "score": 0.02803921568627451
+          },
+          {
+            "chunk_id": "a0d1b7059259cfe7f9a3e84641cca31984ef496d3155bf2d0d3bd4e2217d7d23",
+            "score": 0.03177805800756621
+          },
+          {
+            "chunk_id": "5fe1fb8ddd9f43d0763bc70347e605e909816d442927dd80e203427cd805ffea",
+            "score": 0.029910714285714284
+          }
+        ],
+        "query": "Người đái tháo đường típ 2 cần khám mắt lần đầu khi nào, và nếu nhiều lần khám hằng năm không thấy bệnh võng mạc thì có thể giãn lịch khám ra sao?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Người đái tháo đường típ 2 cần được khám mắt (đáy mắt có thuốc giãn đồng tử hoặc chụp ảnh võng mạc) ngay tại thời điểm chẩn đoán, vì bệnh có thể đã tồn tại nhiều năm trước khi được phát hiện.\n- Nếu ít nhất một hoặc hai lần khám hằng năm liên tiếp không phát hiện bệnh võng mạc đái tháo đường và không có yếu tố nguy cơ cao, có thể giãn khoảng cách khám ra mỗi 1–2 năm.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Người đái tháo đường típ 2 cần được khám mắt (đáy mắt có thuốc giãn đồng tử hoặc chụp ảnh võng mạc) ngay tại thời điểm chẩn đoán, vì bệnh có thể đã tồn tại nhiều năm trước khi được phát hiện.",
+          "- Nếu ít nhất một hoặc hai lần khám hằng năm liên tiếp không phát hiện bệnh võng mạc đái tháo đường và không có yếu tố nguy cơ cao, có thể giãn khoảng cách khám ra mỗi 1–2 năm."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.2721524238586426,
+          "binding": "not_table",
+          "claim": "Người đái tháo đường típ 2 cần được khám mắt (đáy mắt có thuốc giãn đồng tử hoặc chụp ảnh võng mạc) ngay tại thời điểm chẩn đoán, vì bệnh có thể đã tồn tại nhiều năm trước khi được phát hiện.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.026145637035369873,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 39,
+            "kept": 37,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 846,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 854,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0058160144835710526,
+              0.9680383801460266,
+              0.026145637035369873
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.2721524238586426,
+                0.725845217704773,
+                0.0020023698452860117
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2247498780488968,
+                0.7721227407455444,
+                0.0031273849308490753
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.10557150840759277,
+                0.8919563889503479,
+                0.0024720828514546156
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Những người mắc đái tháo đường type 2 cần có một cuộc kiểm tra mắt (khám đáy mắt với thuốc giãn đồng tử hoặc chụp ảnh võng mạc) tại thời điểm chẩn đoán, vì bệnh có thể đã tồn tại trong nhiều năm trước khi được phát hiện.",
+            "binding": "not_table",
+            "english": "People with type 2 diabetes need to have an eye examination (fundus examination with mydriatic drugs or retinal photography) at the time of diagnosis, because the disease may have existed for many years before being detected.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "unit_mismatch"
+          ],
+          "claim": "Nếu ít nhất một hoặc hai lần khám hằng năm liên tiếp không phát hiện bệnh võng mạc đái tháo đường và không có yếu tố nguy cơ cao, có thể giãn khoảng cách khám ra mỗi 1–2 năm.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.05669543147087097,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 39,
+            "kept": 37,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 830,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 838,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "number_not_in_premise",
+              "comparator_mismatch",
+              "unit_mismatch",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0024349165614694357,
+              0.9408696293830872,
+              0.05669543147087097
+            ],
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.12756188213825226,
+                0.8556652069091797,
+                0.016772925853729248
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.04000852257013321,
+                0.9511110186576843,
+                0.008880454115569592
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.027522819116711617,
+                0.9632954597473145,
+                0.009181706234812737
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "e27093e337cbe2ac295b185b9a0d22b9265704d80eca1bede70eb300916ec499",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 657,
+        "output_tokens": 1461,
+        "seconds": 157.96307708399945
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nền được đề cập trong các chiến lược điều trị insulin.",
+        "name": "đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Loại insulin được khởi đầu khi không đạt mục tiêu glucose huyết với thuốc uống.",
+        "name": "insulin nền",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin được xem xét thêm trước bữa ăn khi HbA1c chưa đạt mục tiêu.",
+        "name": "insulin nhanh",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin tiêm dưới da 2 lần mỗi ngày, là một lựa chọn thay thế.",
+        "name": "insulin hỗn hợp",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin người tiêm 1-2 lần/ngày, cần cách nhau 11-12 giờ.",
+        "name": "insulin người NPH",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin analog tiêm 1 lần/ngày.",
+        "name": "glargine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin analog tiêm 1 lần/ngày.",
+        "name": "detemir",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin analog tiêm 1 lần/ngày, liều khởi đầu 10 đơn vị.",
+        "name": "Degludec",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nguy cơ cần thận trọng tránh khi khởi đầu điều trị bằng sulfonylurea hoặc insulin.",
+        "name": "hạ glucose máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số được dùng để đánh giá mục tiêu điều trị khi glucose huyết đói đã đạt.",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số cần đạt mục tiêu trước khi xem xét thêm insulin nhanh.",
+        "name": "glucose huyết đói",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân cần thận trọng đặc biệt khi khởi đầu điều trị.",
+        "name": "BN lớn tuổi",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, khởi đầu, mục tiêu",
+        "relation": "Khởi đầu điều trị khi không đạt mục tiêu glucose huyết với thuốc uống.",
+        "source": "insulin nền",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "mục tiêu, glucose huyết đói",
+        "relation": "Mục tiêu là đạt được mức glucose huyết đói.",
+        "source": "insulin nền",
+        "target": "glucose huyết đói"
+      },
+      {
+        "keywords": "HbA1c, mục tiêu, thêm thuốc",
+        "relation": "Xem xét thêm khi glucose huyết đói đạt nhưng HbA1c vẫn chưa đạt mục tiêu.",
+        "source": "insulin nhanh",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "lựa chọn, tiêm dưới da, 2 lần/ngày",
+        "relation": "Là một lựa chọn thay thế tiêm dưới da 2 lần mỗi ngày.",
+        "source": "insulin hỗn hợp",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "NPH, insulin nền, tần suất tiêm",
+        "relation": "Là một dạng insulin nền tiêm 1-2 lần/ngày.",
+        "source": "insulin người NPH",
+        "target": "insulin nền"
+      },
+      {
+        "keywords": "glargine, analog, 1 lần/ngày",
+        "relation": "Là insulin analog dùng làm insulin nền tiêm 1 lần/ngày.",
+        "source": "glargine",
+        "target": "insulin nền"
+      },
+      {
+        "keywords": "detemir, analog, 1 lần/ngày",
+        "relation": "Là insulin analog dùng làm insulin nền tiêm 1 lần/ngày.",
+        "source": "detemir",
+        "target": "insulin nền"
+      },
+      {
+        "keywords": "Degludec, liều khởi đầu, 10 đơn vị",
+        "relation": "Là insulin analog dùng làm insulin nền tiêm 1 lần/ngày với liều khởi đầu 10 đơn vị.",
+        "source": "Degludec",
+        "target": "insulin nền"
+      },
+      {
+        "keywords": "NPH, khoảng cách tiêm, tránh chồng liều",
+        "relation": "Hai mũi tiêm nên cách nhau 11-12 giờ để tránh chồng liều dẫn đến nguy cơ hạ đường huyết.",
+        "source": "insulin người NPH",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "lớn tuổi, thận trọng, hạ glucose máu",
+        "relation": "Cần thận trọng tránh nguy cơ hạ glucose máu khi khởi đầu điều trị bằng insulin.",
+        "source": "BN lớn tuổi",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "liều khởi đầu, 0,1-0,2 đơn vị/kg",
+        "relation": "Liều khởi đầu 0,1 – 0,2 đơn vị/kg cân nặng phụ thuộc mức độ tăng glucose huyết.",
+        "source": "insulin nền",
+        "target": "glucose huyết đói"
+      },
+      {
+        "keywords": "basal-bolus, chuyển phác đồ, không đạt mục tiêu",
+        "relation": "Có thể chuyển sang phác đồ insulin nền – insulin nhanh trước mỗi bữa ăn (basal-bolus) nếu vẫn không đạt mục tiêu.",
+        "source": "insulin nhanh",
+        "target": "insulin nền"
+      }
+    ]
+  },
+  "result_sha256": "5b27c1462a807700347db2ad1768bab3d98325b47303647a29e54b8842884b96",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 720,
+        "output_tokens": 1439,
+        "seconds": 155.33793544299988
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc hạ glucose máu đường uống nhóm biguanide, liều thường dùng 500-2000 mg/ngày.",
+        "name": "Metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số được metformin làm giảm khoảng 1 – 1,5%.",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng bệnh lý là chống chỉ định hoặc cần thận trọng khi dùng metformin.",
+        "name": "suy thận",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Độ lọc cầu thận ước tính, ngưỡng < 30 mL/phút là chống chỉ định, 30-45 mL/phút cần giảm liều.",
+        "name": "eGFR",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tác dụng phụ nguy hiểm, nguy cơ tăng ở bệnh nhân suy thận hoặc nghiện rượu mạn.",
+        "name": "nhiễm acid lactic",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm bệnh nhân cần thận trọng khi sử dụng metformin.",
+        "name": "BN > 80 tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tác dụng phụ thường gặp của metformin.",
+        "name": "buồn nôn",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tác dụng phụ thường gặp của metformin.",
+        "name": "tiêu chảy",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hấp thu bị giảm bởi metformin, ít khi gây thiếu máu.",
+        "name": "vitamin B12",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yêu cầu ngưng metformin 24 giờ trước khi chụp hình với thuốc này.",
+        "name": "thuốc cản quang",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng bệnh lý là chống chỉ định của metformin.",
+        "name": "suy tim nặng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nguy cơ có thể được metformin làm giảm, tuy bằng chứng chưa rõ ràng.",
+        "name": "nguy cơ tim mạch",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạ đường huyết, hiệu quả điều trị",
+        "relation": "Metformin làm giảm HbA1c khoảng 1 – 1,5%.",
+        "source": "Metformin",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "chống chỉ định, thận",
+        "relation": "Metformin chống chỉ định ở bệnh nhân suy thận với eGFR < 30 mL/phút.",
+        "source": "Metformin",
+        "target": "suy thận"
+      },
+      {
+        "keywords": "điều chỉnh liều, chức năng thận",
+        "relation": "Cần giảm liều Metformin khi eGFR trong khoảng 30-45 mL/phút.",
+        "source": "Metformin",
+        "target": "eGFR"
+      },
+      {
+        "keywords": "tác dụng phụ, nguy cơ",
+        "relation": "Metformin có nguy cơ gây nhiễm acid lactic, đặc biệt ở bệnh nhân suy thận hoặc nghiện rượu mạn.",
+        "source": "Metformin",
+        "target": "nhiễm acid lactic"
+      },
+      {
+        "keywords": "nhóm nguy cơ, thận trọng",
+        "relation": "Cần thận trọng khi dùng Metformin ở bệnh nhân lớn tuổi hơn 80.",
+        "source": "Metformin",
+        "target": "BN > 80 tuổi"
+      },
+      {
+        "keywords": "tác dụng phụ, tiêu hóa",
+        "relation": "Buồn nôn là tác dụng phụ thường gặp của Metformin.",
+        "source": "Metformin",
+        "target": "buồn nôn"
+      },
+      {
+        "keywords": "tác dụng phụ, tiêu hóa",
+        "relation": "Tiêu chảy là tác dụng phụ thường gặp của Metformin.",
+        "source": "Metformin",
+        "target": "tiêu chảy"
+      },
+      {
+        "keywords": "thiếu hụt dinh dưỡng, hấp thu",
+        "relation": "Metformin làm giảm hấp thu vitamin B12 nhưng ít khi gây thiếu máu.",
+        "source": "Metformin",
+        "target": "vitamin B12"
+      },
+      {
+        "keywords": "tương tác, quy trình chụp",
+        "relation": "Cần ngưng Metformin 24 giờ trước khi chụp hình với thuốc cản quang.",
+        "source": "Metformin",
+        "target": "thuốc cản quang"
+      },
+      {
+        "keywords": "chống chỉ định, tim mạch",
+        "relation": "Metformin chống chỉ định trong trường hợp suy tim nặng.",
+        "source": "Metformin",
+        "target": "suy tim nặng"
+      },
+      {
+        "keywords": "lợi ích tim mạch, bằng chứng",
+        "relation": "Metformin có thể làm giảm nguy cơ tim mạch, tuy bằng chứng chưa rõ ràng.",
+        "source": "Metformin",
+        "target": "nguy cơ tim mạch"
+      },
+      {
+        "keywords": "phòng ngừa, bảo vệ thận",
+        "relation": "Cần cho bệnh nhân uống đủ nước hoặc truyền dịch để phòng ngừa suy thận do thuốc cản quang khi dùng Metformin.",
+        "source": "Metformin",
+        "target": "suy thận"
+      }
+    ]
+  },
+  "result_sha256": "38580a9daa1c74c1366d5134db235005aadab8ec98f96262d1bfee53d1aaba1a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

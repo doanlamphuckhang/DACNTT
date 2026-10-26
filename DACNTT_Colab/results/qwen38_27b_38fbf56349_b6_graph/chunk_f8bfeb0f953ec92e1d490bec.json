@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 398,
+        "output_tokens": 753,
+        "seconds": 81.77328680199571
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý được đề cập trong hướng dẫn chẩn đoán và điều trị.",
+        "name": "Tăng huyết áp ở người bệnh đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số huyết áp được đo để đánh giá mức độ tăng huyết áp.",
+        "name": "Huyết áp tâm thu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp được đo để đánh giá mức độ tăng huyết áp.",
+        "name": "Huyết áp tâm trương",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Phương tiện điều trị dùng khi huyết áp không giảm sau can thiệp không dùng thuốc.",
+        "name": "Thuốc",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Biện pháp không dùng thuốc được chỉ định trong giai đoạn đầu.",
+        "name": "Chế độ dinh dưỡng",
+        "type": "lối sống"
+      },
+      {
+        "description": "Biện pháp không dùng thuốc được chỉ định trong giai đoạn đầu.",
+        "name": "Luyện tập",
+        "type": "lối sống"
+      },
+      {
+        "description": "Đối tượng áp dụng hướng dẫn điều trị.",
+        "name": "Người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, phương tiện, thuốc",
+        "relation": "Điều trị bao gồm các phương tiện không dùng thuốc và thuốc.",
+        "source": "Tăng huyết áp ở người bệnh đái tháo đường",
+        "target": "Thuốc"
+      },
+      {
+        "keywords": "ngưỡng huyết áp, 130-139 mmHg, 80-89 mmHg, 3 tháng",
+        "relation": "Khi huyết áp tâm thu trong khoảng 130-139 mmHg và huyết áp tâm trương trong khoảng 80-89 mmHg, có thể không dùng thuốc trong vòng tối đa 3 tháng.",
+        "source": "Huyết áp tâm thu",
+        "target": "Huyết áp tâm trương"
+      },
+      {
+        "keywords": "dinh dưỡng, chỉ định, không dùng thuốc",
+        "relation": "Chỉ dẫn chế độ dinh dưỡng phù hợp với người bệnh trong giai đoạn không dùng thuốc.",
+        "source": "Người bệnh đái tháo đường",
+        "target": "Chế độ dinh dưỡng"
+      },
+      {
+        "keywords": "luyện tập, chỉ định, không dùng thuốc",
+        "relation": "Chỉ dẫn luyện tập phù hợp với người bệnh trong giai đoạn không dùng thuốc.",
+        "source": "Người bệnh đái tháo đường",
+        "target": "Luyện tập"
+      },
+      {
+        "keywords": "huyết áp cao, dùng thuốc, sau 3 tháng",
+        "relation": "Nếu sau 3 tháng huyết áp còn cao sẽ dùng thuốc.",
+        "source": "Huyết áp tâm thu",
+        "target": "Thuốc"
+      }
+    ]
+  },
+  "result_sha256": "851a7ef5d6a0c597118dbc8a1a123a4f9c93bb84c6cc0a61e27ba217d51547cc",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

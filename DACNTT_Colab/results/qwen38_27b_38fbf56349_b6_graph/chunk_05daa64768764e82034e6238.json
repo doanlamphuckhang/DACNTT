@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 349,
+        "output_tokens": 1158,
+        "seconds": 125.21016075099942
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường type 2",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Khát nước tăng",
+        "name": "increased thirst",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tiểu nhiều",
+        "name": "increased urination",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Đói tăng",
+        "name": "increased hunger",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Cảm thấy mệt mỏi",
+        "name": "feeling tired",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mờ mắt",
+        "name": "blurred vision",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tê bì hoặc châm chích ở chân hoặc tay",
+        "name": "numbness or tingling in the feet or hands",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Vết thương không lành",
+        "name": "sores that do not heal",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Giảm cân không rõ nguyên nhân",
+        "name": "unexplained weight loss",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Bệnh tim",
+        "name": "heart disease",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các vấn đề sức khỏe liên quan đến đái tháo đường",
+        "name": "diabetes-related health problems",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "increased thirst is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "increased thirst"
+      },
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "increased urination is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "increased urination"
+      },
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "increased hunger is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "increased hunger"
+      },
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "feeling tired is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "feeling tired"
+      },
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "blurred vision is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "blurred vision"
+      },
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "numbness or tingling in the feet or hands is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "numbness or tingling in the feet or hands"
+      },
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "sores that do not heal is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "sores that do not heal"
+      },
+      {
+        "keywords": "symptoms, diabetes",
+        "relation": "unexplained weight loss is a symptom of diabetes",
+        "source": "diabetes",
+        "target": "unexplained weight loss"
+      },
+      {
+        "keywords": "classification, diabetes",
+        "relation": "type 2 diabetes is a type of diabetes",
+        "source": "type 2 diabetes",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "complications, type 2 diabetes",
+        "relation": "type 2 diabetes can lead to diabetes-related health problems",
+        "source": "type 2 diabetes",
+        "target": "diabetes-related health problems"
+      },
+      {
+        "keywords": "complications, examples",
+        "relation": "blurred vision is an example of diabetes-related health problems",
+        "source": "diabetes-related health problems",
+        "target": "blurred vision"
+      },
+      {
+        "keywords": "complications, examples",
+        "relation": "heart disease is an example of diabetes-related health problems",
+        "source": "diabetes-related health problems",
+        "target": "heart disease"
+      }
+    ]
+  },
+  "result_sha256": "35c24bf455fad2f84497372cfb10f0ba40b95ce2ea7c38edccc98c21c5f5f79e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

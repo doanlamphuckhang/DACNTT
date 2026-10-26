@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 388,
+        "output_tokens": 1212,
+        "seconds": 130.89791165699717
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số huyết áp nguy hiểm cao",
+        "name": "Readings above 180/120 mm HG",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Can thiệp y tế khẩn cấp",
+        "name": "immediate medical attention",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cơ quan bị tổn thương",
+        "name": "organs",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Đau đầu dữ dội đột ngột",
+        "name": "sudden, severe headache",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Khó thở",
+        "name": "Difficulty breathing",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Đau dữ dội đột ngột ở bụng, ngực hoặc lưng",
+        "name": "sudden, severe pain in your abdomen, chest, or back",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tê bì hoặc yếu cơ",
+        "name": "Numbness or weakness",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Thay đổi thị lực đột ngột",
+        "name": "sudden change in vision",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Rối loạn ngôn ngữ",
+        "name": "Problems talking",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tăng huyết áp",
+        "name": "High blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhồi máu cơ tim",
+        "name": "heart attack",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đột quỵ",
+        "name": "stroke",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "huyết áp, khẩn cấp, 180/120",
+        "relation": "Readings above 180/120 mm HG require immediate medical attention",
+        "source": "Readings above 180/120 mm HG",
+        "target": "immediate medical attention"
+      },
+      {
+        "keywords": "tổn thương, cơ quan, huyết áp cao",
+        "relation": "Blood pressure this high can damage your organs",
+        "source": "Readings above 180/120 mm HG",
+        "target": "organs"
+      },
+      {
+        "keywords": "triệu chứng, đau đầu, cấp cứu",
+        "relation": "sudden, severe headache is a symptom to call 9-1-1 for High blood pressure",
+        "source": "sudden, severe headache",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "triệu chứng, khó thở, cấp cứu",
+        "relation": "Difficulty breathing is a symptom to call 9-1-1 for High blood pressure",
+        "source": "Difficulty breathing",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "triệu chứng, đau ngực, cấp cứu",
+        "relation": "sudden, severe pain in your abdomen, chest, or back is a symptom to call 9-1-1 for High blood pressure",
+        "source": "sudden, severe pain in your abdomen, chest, or back",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "triệu chứng, tê liệt, cấp cứu",
+        "relation": "Numbness or weakness is a symptom to call 9-1-1 for High blood pressure",
+        "source": "Numbness or weakness",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "triệu chứng, thị lực, cấp cứu",
+        "relation": "sudden change in vision is a symptom to call 9-1-1 for High blood pressure",
+        "source": "sudden change in vision",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "triệu chứng, ngôn ngữ, cấp cứu",
+        "relation": "Problems talking is a symptom to call 9-1-1 for High blood pressure",
+        "source": "Problems talking",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "biến chứng, nhồi máu cơ tim, nguy cơ",
+        "relation": "High blood pressure can lead to heart attack",
+        "source": "High blood pressure",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "biến chứng, đột quỵ, nguy cơ",
+        "relation": "High blood pressure can lead to stroke",
+        "source": "High blood pressure",
+        "target": "stroke"
+      }
+    ]
+  },
+  "result_sha256": "d2dc5544c947b9412d45666c5d9a83c879de11e07b3f14dd1c64160e6aa8b517",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

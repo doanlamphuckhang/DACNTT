@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 351,
+        "output_tokens": 694,
+        "seconds": 75.02883372500219
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biện pháp dự phòng được đề cập trong tài liệu.",
+        "name": "Chế độ tiết thực hợp lý",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biện pháp dự phòng thông qua hoạt động thể chất.",
+        "name": "Tăng cường vận động-tập luyện thể lực",
+        "type": "lối sống"
+      },
+      {
+        "description": "Biện pháp tầm soát và dự phòng.",
+        "name": "Xét nghiệm lipid máu định kỳ",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Yếu tố nguy cơ cần xét nghiệm lipid máu.",
+        "name": "đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Yếu tố nguy cơ cần xét nghiệm lipid máu.",
+        "name": "béo phì",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng bệnh lý cần được phát hiện và điều trị.",
+        "name": "rối loạn lipid máu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hành động can thiệp khi phát hiện bệnh.",
+        "name": "điều trị sớm",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "dự phòng, dinh dưỡng",
+        "relation": "Chế độ tiết thực hợp lý là biện pháp dự phòng rối loạn lipid máu",
+        "source": "Chế độ tiết thực hợp lý",
+        "target": "rối loạn lipid máu"
+      },
+      {
+        "keywords": "dự phòng, thể dục",
+        "relation": "Tăng cường vận động-tập luyện thể lực là biện pháp dự phòng rối loạn lipid máu",
+        "source": "Tăng cường vận động-tập luyện thể lực",
+        "target": "rối loạn lipid máu"
+      },
+      {
+        "keywords": "tầm soát, yếu tố nguy cơ",
+        "relation": "Xét nghiệm lipid máu định kỳ nhất là đối với người có yếu tố nguy cơ như đái tháo đường",
+        "source": "Xét nghiệm lipid máu định kỳ",
+        "target": "đái tháo đường"
+      },
+      {
+        "keywords": "tầm soát, yếu tố nguy cơ",
+        "relation": "Xét nghiệm lipid máu định kỳ nhất là đối với người có yếu tố nguy cơ như béo phì",
+        "source": "Xét nghiệm lipid máu định kỳ",
+        "target": "béo phì"
+      },
+      {
+        "keywords": "can thiệp, điều trị",
+        "relation": "Khi đã phát hiện có rối loạn lipid máu nên điều trị sớm",
+        "source": "rối loạn lipid máu",
+        "target": "điều trị sớm"
+      }
+    ]
+  },
+  "result_sha256": "2e0cdaae6c59dcec9ce6185d57da7d314cfe84d00894147849f68ff157712d74",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,37 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 341,
+        "output_tokens": 358,
+        "seconds": 38.782801309000206
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý được đề cập trong hướng dẫn chẩn đoán và điều trị.",
+        "name": "Đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Danh sách các thuốc cần thiết cho việc điều trị.",
+        "name": "Danh mục thuốc thiết yếu",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Văn bản quy trình y tế ban hành kèm theo quyết định.",
+        "name": "Hướng dẫn chẩn đoán và điều trị",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cơ quan ban hành quyết định (ghi chú: đây là tổ chức, nhưng trong ngữ cảnh trích xuất thực thể y khoa hẹp, thường không phải là nhóm người bệnh, tuy nhiên do giới hạn loại thực thể, ta sẽ loại bỏ hoặc gán vào nhóm khác nếu phù hợp. Tuy nhiên, yêu cầu là trích xuất thực thể y khoa. Bộ Y tế không phải",
+        "name": "Bộ Y tế",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": []
+  },
+  "result_sha256": "574d3411385dfc908f1d590106d2d197a784ae7ada895475767c3edc801d5a30",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

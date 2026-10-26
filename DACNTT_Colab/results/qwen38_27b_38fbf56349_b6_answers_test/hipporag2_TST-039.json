@@ -1,0 +1,1355 @@
+{
+  "result": {
+    "baseline": {
+      "label": "HippoRAG 2",
+      "name": "hipporag2",
+      "paper": "Gutierrez et al., ICML 2025, arXiv:2502.14802",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T07:21:26+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                7
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 820,
+                  "start": 669,
+                  "text": "d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc;"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Cả đái tháo đường và hút thuốc (kể cả sản phẩm thuốc lá và thuốc lá điện tử) đều làm thu hẹp mạch máu."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                8
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 8,
+                  "end": 250,
+                  "start": 112,
+                  "text": "Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Cả đái tháo đường và hút thuốc làm tăng nguy cơ: nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt, hoặc cắt cụt chi."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1,
+                8
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 698,
+                  "start": 365,
+                  "text": "You are also more likely to develop kidney disease if you have diabetes and smoke don’t follow your diabetes eating plan eat foods high in salt are not active are overweight have heart disease have a family history of kidney failure If you have diabetes, you are more likely to develop kidney disease if you have high blood pressure."
+                },
+                {
+                  "citation_id": 8,
+                  "end": 250,
+                  "start": 112,
+                  "text": "Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation."
+                },
+                {
+                  "citation_id": 8,
+                  "end": 338,
+                  "start": 251,
+                  "text": "Secondhand smoke can also affect the health of your family or others who live with you."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Người đái tháo đường có hút thuốc thì khả năng mắc bệnh thận cao hơn."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                8
+              ],
+              "claim": 3,
+              "evidence": [
+                {
+                  "citation_id": 8,
+                  "end": 338,
+                  "start": 251,
+                  "text": "Secondhand smoke can also affect the health of your family or others who live with you."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Khói thuốc thụ động (secondhand smoke) cũng có thể ảnh hưởng đến sức khỏe của người gia đình hoặc những người sống chung."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 4,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            365,
+            698
+          ]
+        ],
+        "7": [
+          [
+            669,
+            820
+          ]
+        ],
+        "8": [
+          [
+            112,
+            250
+          ],
+          [
+            251,
+            338
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "9eb5d5761a5d647d0eaf2e3269b3afcbc1368ddfb7b4c908206354b3e12a8778",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.00211909920618129,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Having diabetes for a longer time increases the chances that you will have kidney damage. If you have diabetes, you are more likely to develop kidney disease if your blood glucose is too high blood pressure is too high African Americans, American Indians, and Hispanics/Latinos develop diabetes, kidney disease, and kidney failure at a higher rate than Caucasians. You are also more likely to develop kidney disease if you have diabetes and smoke don’t follow your diabetes eating plan eat foods high in salt are not active are overweight have heart disease have a family history of kidney failure If you have diabetes, you are more likely to develop kidney disease if you have high blood pressure.",
+        "title": "Diabetic Kidney Disease / What increases my chances of developing diabetic kidney disease?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0020648729979760145,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Type 2 diabetes is the most common form of diabetes. Type 2 diabetes develops when your pancreas doesn’t produce enough insulin, and your body has trouble using insulin, a condition called insulin resistance. Insulin resistance is when the cells in your muscles, fat, and liver don’t respond well to insulin. When there isn’t enough insulin to balance blood glucose levels, they begin to rise. When blood glucose levels are higher than normal but not high enough to be diagnosed as type 2 diabetes, you have a condition called prediabetes. You have type 2 diabetes when health care professionals diagnose your blood glucose level as being too high. Researchers don’t fully know what causes problems with insulin production and insulin resistance in type 2 diabetes. However, people are more likely to develop type 2 diabetes if they have overweight, obesity, or a large waist size. are age 35 or older. Children and teens can also develop type 2 diabetes, but the risk increases as a person gets older. have a family history of type 2 diabetes. are African American, American Indian, Asian American, Hispanic, Latino, or Pacific Islander. are not physically active, because of a job that requires sitting for long periods of time or because of difficulty moving their body. smoke, including tobacco products and e-cigarettes, or are exposed to secondhand smoke. have prediabetes. have a history of gestational diabetes, a type of diabetes that develops during pregnancy, or gave birth to a baby weighing 9 pounds or more. You can’t change some of these risk factors, such as your age, family history, or race. However, you may be able to change some risk factors and prevent or delay type 2 diabetes by maintaining a healthy weight, being physically active, and stopping smoking. You may be able to prevent type 2 diabetes by maintaining a healthy weight and being physically active.",
+        "title": "Symptoms & Causes of Diabetes / What causes type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      },
+      {
+        "chunk_id": "8f1bc52f295a8f726c5480d8906c2eb153561b46399bdd85ffecdc520b61f947",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0020552655758146335,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "Your provider may use a risk calculator to estimate your risk of having a stroke or heart attack or dying from a heart or blood vessel disease. This information can help you both choose the best treatment to prevent long-term complications.\n\nFor example, the Atherosclerotic Cardiovascular Disease (ASCVD) Risk Estimator considers your cholesterol levels, age, sex, race, and blood pressure. It also factors in if you smoke or take medicines to manage high blood pressure or cholesterol.\n\nKeep in mind that your cholesterol numbers and your risk score are only part of the story. You should talk to your provider to learn what the numbers mean for you. Also, the ASCVD Risk Estimator Plus isn’t the only type of risk calculator — and that’s a good thing, because no single risk calculator is right for everyone. For example, your provider might use the Predicting Risk of cardiovascular disease EVENTs (PREVENTTM) app to help assess your risk for serious complication. Studies show that some calculators overestimate risk for certain groups, while others may underestimate risk. Talk with your provider about your personal risk level.",
+        "title": "High Blood Pressure Treatment / Risk calculators",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0013446985092987326,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "59c70afb8c69223f90eaab1b1de109de7a4004a6b3aa085eb92ad7485346b228",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              200.3,
+              383.1,
+              214.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              220.8,
+              527.0,
+              265.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              88.5,
+              271.5,
+              527.0,
+              286.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              106.5,
+              286.7,
+              130.7,
+              301.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              307.5,
+              325.8,
+              322.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              328.4,
+              258.9,
+              342.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              349.4,
+              527.1,
+              363.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              121.1,
+              364.5,
+              446.1,
+              378.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              385.4,
+              412.0,
+              399.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              406.3,
+              409.0,
+              420.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              427.3,
+              527.1,
+              441.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              121.1,
+              442.4,
+              361.9,
+              456.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              88.5,
+              463.2,
+              336.9,
+              477.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              484.2,
+              526.6,
+              513.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              520.1,
+              527.1,
+              534.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              535.3,
+              354.2,
+              549.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              556.1,
+              526.8,
+              570.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              571.2,
+              313.6,
+              585.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              592.1,
+              527.0,
+              606.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              607.2,
+              527.0,
+              651.4
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.0013240806945846663,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3. Phân tầng nguy cơ tim mạch, thận ở BN ĐTĐ típ 2 Trong lựa chọn thuốc và phương pháp điều trị cho BN ĐTĐ típ 2 cần đánh giá nguy cơ cao hay tiền sử bệnh lý tim mạch do xơ vữa (BTMDXV) và bệnh lý suy tim, suy thận để có thể ra quyết định điều trị hợp lý. a) Phân nhóm BN có nguy cơ cao hoặc đã có BTMDXV, bệnh thận mạn hay suy tim: - BN có BTMDXV chiếm ưu thế bao gồm: + BN có tiền sử BTMDXV + BN có nguy cơ BTMDXV cao: BN ≥ 55 tuổi có hẹp động mạch vành, động mạch cảnh hoặc động mạch chi dưới > 50% hoặc dày thất trái - BN có Suy tim hay bệnh thận mạn chiếm ưu thế bao gồm: + BN suy tim phân suất tống máu thất trái LVEF<45%, + BN có bệnh thận mạn (đặc biệt nếu eGFR 30-60 mL/phút/1,73m2 hoặc UACR >30 mg/g, đặc biệt UACR>300 mg/g) b) Phân tầng nguy cơ tim mạch trên BN ĐTĐ: Các yếu tố nguy cơ (YTNC) tim mạch chính bao gồm: Tuổi, tăng huyết áp, rối loạn lipid máu, hút thuốc lá, béo phì - Nguy cơ trung bình: BN trẻ (ĐTĐ típ 1, <35 tuổi hoặc típ 2, <50 tuổi), có thời gian bệnh ĐTĐ <10 năm không có YTNC khác - Nguy cơ cao: Thời gian phát hiện bệnh ĐTĐ ≥10 năm chưa có tổn thương cơ quan đích và có thêm bất kỳ YTNC nào - Nguy cơ rất cao: BN ĐTĐ kèm bệnh tim mạch hoặc tổn thương cơ quan đích (có đạm niệu hay suy thận được định nghĩa khi eGFR <30 mL/ph/1.73m2, phì đại thất trái hoặc có bệnh võng mạc) hoặc có ≥ 3 YTNC chính hoặc ĐTĐ típ 1 khởi phát sớm, có thời gian mắc bệnh >20 năm",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 3. Phân tầng nguy cơ tim mạch, thận ở BN ĐTĐ típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "ee5725bd4ccaff3cb644af6aec7e2a4a1a2baf7e3ba000abc72dd5d949075001",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          214
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              254.8,
+              192.0,
+              266.8
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              274.3,
+              443.3,
+              286.3
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              294.1,
+              271.0,
+              306.1
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              313.9,
+              484.9,
+              339.7
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              347.5,
+              484.9,
+              373.3
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              239.5,
+              405.7,
+              302.5,
+              419.8
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              469.7,
+              484.9,
+              509.4
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              515.9,
+              484.9,
+              541.9
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              548.4,
+              332.3,
+              560.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              567.0,
+              485.0,
+              656.1
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              662.0,
+              301.9,
+              674.0
+            ],
+            "page": 214
+          }
+        ],
+        "retrieval_score": 0.0012010829210586558,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "V. THEO DÕI ĐIỀU TRỊ Đo huyết áp người bệnh nằm và ngồi mỗi khi người bệnh đến khám bệnh.\nNên theo dõi huyết áp liên tục tại nhà.\nKhi dùng thuốc ức chế hệ renin và lợi tiểu cần theo dõi ĐLCT và kali huyết nhất là khi bắt đầu dùng thuốc hoặc tăng liều.\nNếu dùng thuốc lợi tiểu kéo dài, cần chú trọng kiểm tra kali, nhất là ở người bệnh lớn tuổi.\nSUY TIM - Định nghĩa suy tim: Khi tim hoạt động trong tình trạng áp lực đổ đầy máu bình thường nhưng không thể bơm đủ máu để đáp ứng nhu cầu của cơ thể, đưa đến các đáp ứng không thích hợp như sung huyết, khó thở và mệt, tăng nguy cơ đột tử.\n- Suy tim sung huyết là từ được sử dụng khi triệu chứng sung huyết nổi bật. Tuy nhiên nhiều người bệnh suy tim không có triệu chứng này dù BNP/ ProBNP gia tăng.\n- Suy tim tâm thu: khi phân suất tống máu <45%.\n- Suy tim tâm trương: có triệu chứng suy tim khi phân suất tống máu ≥45%. ĐTĐ làm tăng nguy cơ suy tim từ 3-5 lần, nữ nhiều hơn nam. Tăng huyết áp, bệnh mạch vành thường kết hợp với ĐTĐ và/hoặc hội chứng chuyển hóa là nguyên nhân hàng đầu của suy tim ở các nước phát triển. Ở các nước đang phát triển, nguyên nhân thường gặp là bệnh van tim hậu thấp, nhiễm HIV, bệnh ký sinh trùng, suy dinh dưỡng thiếu sinh tố B1.\nHút thuốc lá cũng liên hệ mạnh với suy tim.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / V. THEO DÕI ĐIỀU TRỊ",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              73.2,
+              550.3,
+              567.8,
+              678.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              679.3,
+              571.8,
+              721.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              722.4,
+              569.9,
+              750.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              751.2,
+              549.7,
+              793.7
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.0011969333787779427,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Giáo dục, tư vấn cho người bệnh tăng huyết áp 1. Tích cực thay đổi lối sống: a) Chế độ ăn hợp lý: - Giảm ăn mặn, đảm bảo đủ kali và các yếu tố vi lượng; - Tăng cường rau xanh, quả tươi, nhiều mầu sắc, ưu tiên các loại hạt thô, dầu thực vật; - Hạn chế thức ăn nhiều cholesterol và axít béo no; cân đối dầu thực vật và mỡ động vật; - Hạn chế thức ăn chế biến sẵn, đồ uống ngọt có gas. b) Duy trì cân nặng lý tưởng: BMI 18,5 đến 22,9 kg/m2; vòng bụng <90cm (nam) và <80cm (nữ); c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ). Không uống rượu nhiều cùng một lúc; d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc; e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động); f) Tránh lo âu, căng thẳng; cần có thời gian thư giãn, nghỉ ngơi hợp lý, tránh bị lạnh đột ngột. 2. Tuân thủ điều trị, không tự ý bỏ thuốc hoặc giảm liều khi không có chỉ định của Bác sỹ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Giáo dục, tư vấn cho người bệnh tăng huyết áp",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "fd22179372a1ec7c743f4fb725e9f37573bcb0b7b4e0b90c239ee539274593fc",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0010489757777315482,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "Both diabetes and smoking—including using tobacco products and e-cigarettes—cause your blood vessels to narrow. Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation. Secondhand smoke can also affect the health of your family or others who live with you. If you smoke or use other tobacco products, stop. Ask for help. You don’t have to do it alone.",
+        "title": "Healthy Living with Diabetes / Should I quit smoking?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-039",
+    "method": "graph",
+    "mode": "hipporag2",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.18683029200474266,
+        "input_tokens": 290,
+        "output": "{\"facts\": [\"F2\", \"F4\", \"F5\"]}",
+        "output_tokens": 16,
+        "peak_gpu_gib": 57.170878887176514,
+        "reasoning": "off",
+        "seconds": 1.8391845979931531,
+        "stage": "hipporag_filter",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.699507389012815
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6902794889901998,
+        "input_tokens": 3427,
+        "output_tokens": 333,
+        "peak_gpu_gib": 57.9526891708374,
+        "reasoning": "low",
+        "seconds": 36.784949515000335,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.052615387285165
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16523830800724681,
+        "input_tokens": 299,
+        "output": "{\n  \"translations\": [\n    \"According to NIDDK, smoking affects people with diabetes as follows: Both diabetes and smoking increase the risk of: heart attack, stroke, nerve damage, kidney disease, eye disease, or amputation.\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: People with diabetes who smoke have a higher likelihood of developing kidney disease.\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Secondhand smoke can also affect the health of family members or those who live together.\"\n  ]\n}",
+        "output_tokens": 122,
+        "peak_gpu_gib": 57.172916889190674,
+        "reasoning": "off",
+        "seconds": 13.190179978002561,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.24930518032817
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16451492700434756,
+        "input_tokens": 280,
+        "output": "{\n  \"translations\": [\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt, hoặc cắt cụt chi.\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Người mắc đái tháo đường có hút thuốc có khả năng cao hơn trong việc phát triển bệnh thận.\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Khói thuốc thụ động cũng có thể ảnh hưởng đến sức khỏe của các thành viên gia đình hoặc những người sống cùng.\"\n  ]\n}",
+        "output_tokens": 167,
+        "peak_gpu_gib": 57.16861438751221,
+        "reasoning": "off",
+        "seconds": 18.077386460005073,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.238061064273621
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16521020499931183,
+        "input_tokens": 531,
+        "output": "{\"verdicts\": [\"same\", \"same\", \"same\"]}",
+        "output_tokens": 15,
+        "peak_gpu_gib": 57.231287479400635,
+        "reasoning": "off",
+        "seconds": 1.7243817240087083,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.698769994574732
+      }
+    ],
+    "model_question": "Theo NIDDK, hút thuốc lá ảnh hưởng thế nào đến người đái tháo đường?",
+    "omitted": [],
+    "question": "Theo NIDDK, hút thuốc lá ảnh hưởng thế nào đến người đái tháo đường?",
+    "raw_answer": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:\n\n- Cả đái tháo đường và hút thuốc (kể cả sản phẩm thuốc lá và thuốc lá điện tử) đều làm thu hẹp mạch máu.\n- Cả đái tháo đường và hút thuốc làm tăng nguy cơ: nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt, hoặc cắt cụt chi [8].\n- Người đái tháo đường có hút thuốc thì khả năng mắc bệnh thận cao hơn [1].\n- Khói thuốc thụ động (secondhand smoke) cũng có thể ảnh hưởng đến sức khỏe của người gia đình hoặc những người sống chung [8].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about how smoking affects people with diabetes according to NIDDK. Let me look through the provided documents for NIDDK sources that mention smoking and diabetes.\n\nFrom document [1] (NIDDK, Diabetic Kidney Disease): \"You are also more likely to develop kidney disease if you have diabetes and smoke\"\n\nFrom document [8] (NIDDK, Healthy Living with Diabetes): \"Both diabetes and smoking—including using tobacco products and e-cigarettes—cause your blood vessels to narrow. Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation. Secondhand smoke can also affect the health of your family or others who live with you.\"\n\nSo the NIDDK documents provide information about how smoking affects people with diabetes. Let me compile the answer from these two NIDDK sources.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "9eb5d5761a5d647d0eaf2e3269b3afcbc1368ddfb7b4c908206354b3e12a8778",
+      "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+      "8f1bc52f295a8f726c5480d8906c2eb153561b46399bdd85ffecdc520b61f947",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "59c70afb8c69223f90eaab1b1de109de7a4004a6b3aa085eb92ad7485346b228",
+      "ee5725bd4ccaff3cb644af6aec7e2a4a1a2baf7e3ba000abc72dd5d949075001",
+      "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+      "fd22179372a1ec7c743f4fb725e9f37573bcb0b7b4e0b90c239ee539274593fc"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 74.724,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 36.798,
+      "hipporag_filter": 1.843,
+      "verify": 35.832
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "9eb5d5761a5d647d0eaf2e3269b3afcbc1368ddfb7b4c908206354b3e12a8778",
+            "score": 0.00211909920618129
+          },
+          {
+            "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+            "score": 0.0020648729979760145
+          },
+          {
+            "chunk_id": "8f1bc52f295a8f726c5480d8906c2eb153561b46399bdd85ffecdc520b61f947",
+            "score": 0.0020552655758146335
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.0013446985092987326
+          },
+          {
+            "chunk_id": "59c70afb8c69223f90eaab1b1de109de7a4004a6b3aa085eb92ad7485346b228",
+            "score": 0.0013240806945846663
+          },
+          {
+            "chunk_id": "ee5725bd4ccaff3cb644af6aec7e2a4a1a2baf7e3ba000abc72dd5d949075001",
+            "score": 0.0012010829210586558
+          },
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.0011969333787779427
+          },
+          {
+            "chunk_id": "fd22179372a1ec7c743f4fb725e9f37573bcb0b7b4e0b90c239ee539274593fc",
+            "score": 0.0010489757777315482
+          }
+        ],
+        "query": "Theo NIDDK, hút thuốc lá ảnh hưởng thế nào đến người đái tháo đường?",
+        "stage": "retrieve"
+      },
+      {
+        "candidates": 5,
+        "facts": 3,
+        "stage": "hipporag"
+      }
+    ],
+    "variant": "hipporag2",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:\n\n- Cả đái tháo đường và hút thuốc (kể cả sản phẩm thuốc lá và thuốc lá điện tử) đều làm thu hẹp mạch máu.\n- Cả đái tháo đường và hút thuốc làm tăng nguy cơ: nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt, hoặc cắt cụt chi.\n- Người đái tháo đường có hút thuốc thì khả năng mắc bệnh thận cao hơn.\n- Khói thuốc thụ động (secondhand smoke) cũng có thể ảnh hưởng đến sức khỏe của người gia đình hoặc những người sống chung.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:",
+          "- Cả đái tháo đường và hút thuốc (kể cả sản phẩm thuốc lá và thuốc lá điện tử) đều làm thu hẹp mạch máu.",
+          "- Cả đái tháo đường và hút thuốc làm tăng nguy cơ: nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt, hoặc cắt cụt chi.",
+          "- Người đái tháo đường có hút thuốc thì khả năng mắc bệnh thận cao hơn.",
+          "- Khói thuốc thụ động (secondhand smoke) cũng có thể ảnh hưởng đến sức khỏe của người gia đình hoặc những người sống chung."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9629616141319275,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Cả đái tháo đường và hút thuốc (kể cả sản phẩm thuốc lá và thuốc lá điện tử) đều làm thu hẹp mạch máu.",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.4557439982891083,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 68,
+            "kept": 64,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 1372,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 1001,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 781,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 806,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.44211384654045105,
+              0.10214211046695709,
+              0.4557439982891083
+            ],
+            "unit_index": 18,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            7
+          ],
+          "supporting_units": [
+            [
+              7,
+              9
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9629616141319275,
+                0.034266967326402664,
+                0.0027714346069842577
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9605696797370911,
+                0.034035686403512955,
+                0.005394583102315664
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9398188591003418,
+                0.05560140684247017,
+                0.0045798043720424175
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9476964473724365,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Cả đái tháo đường và hút thuốc làm tăng nguy cơ: nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt, hoặc cắt cụt chi.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 84,
+            "kept": 84,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            8
+          ],
+          "supporting_units": [
+            [
+              8,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9476964473724365,
+                0.05230355262756348,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9400268793106079,
+                0.05997312068939209,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9127672910690308,
+                0.08723270893096924,
+                0.0
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt, hoặc cắt cụt chi.",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Both diabetes and smoking increase the risk of: heart attack, stroke, nerve damage, kidney disease, eye disease, or amputation.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9722011089324951,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Người đái tháo đường có hút thuốc thì khả năng mắc bệnh thận cao hơn.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 84,
+            "kept": 84,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            1,
+            8
+          ],
+          "supporting_units": [
+            [
+              1,
+              2
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9722011089324951,
+                0.027798891067504883,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9692398309707642,
+                0.03076016902923584,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9614841341972351,
+                0.03851586580276489,
+                0.0
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Người mắc đái tháo đường có hút thuốc có khả năng cao hơn trong việc phát triển bệnh thận.",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: People with diabetes who smoke have a higher likelihood of developing kidney disease.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9151208400726318,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Khói thuốc thụ động (secondhand smoke) cũng có thể ảnh hưởng đến sức khỏe của người gia đình hoặc những người sống chung.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 84,
+            "kept": 84,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            8
+          ],
+          "supporting_units": [
+            [
+              8,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9151208400726318,
+                0.08487915992736816,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9016526341438293,
+                0.09834736585617065,
+                0.0
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.8781466484069824,
+                0.12185335159301758,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Khói thuốc thụ động cũng có thể ảnh hưởng đến sức khỏe của các thành viên gia đình hoặc những người sống cùng.",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Secondhand smoke can also affect the health of family members or those who live together.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "spans": {
+        "1": [
+          [
+            365,
+            698
+          ]
+        ],
+        "7": [
+          [
+            669,
+            820
+          ]
+        ],
+        "8": [
+          [
+            112,
+            250
+          ],
+          [
+            251,
+            338
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "d43d33733f9758fe1ba4867b819b98d45bb5a678c53fb6ed763691de66bb4e9f",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

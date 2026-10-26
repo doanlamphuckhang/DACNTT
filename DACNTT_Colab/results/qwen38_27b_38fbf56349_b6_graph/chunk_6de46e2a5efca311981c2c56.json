@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 711,
+        "output_tokens": 1380,
+        "seconds": 148.7322539149991
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thực phẩm cần hạn chế sử dụng",
+        "name": "thực phẩm tăng đường huyết nhanh",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm thực phẩm nên sử dụng",
+        "name": "thực phẩm tăng đường huyết trung bình-thấp",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thực phẩm nên tăng cường sử dụng",
+        "name": "rau xanh",
+        "type": "lối sống"
+      },
+      {
+        "description": "Loại chất béo có nhiều trong nguồn gốc động vật",
+        "name": "chất béo bão hòa",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Loại chất béo có nhiều trong nguồn gốc thực vật",
+        "name": "chất béo không bão hòa",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số cần kiểm soát dưới 300mg/ngày",
+        "name": "Cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thực phẩm nên tránh do chứa nhiều chất béo bão hòa",
+        "name": "thịt mỡ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nguồn chất béo nên chọn thay thế mỡ động vật",
+        "name": "dầu thực vật",
+        "type": "lối sống"
+      },
+      {
+        "description": "Dầu không nên sử dụng lại",
+        "name": "dầu đã sử dụng ở nhiệt độ cao",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chất đạm với nhu cầu 15-20% tổng năng lượng",
+        "name": "Protein",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân tiểu đường cụ thể được khuyến cáo",
+        "name": "BN ĐTĐ không có Proteine niệu, không có suy thận",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mức cung cấp Protein khuyến cáo",
+        "name": "1g-1,2g/kg cân nặng/ ngày",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạn chế, đường huyết, khoai lang, bánh mỳ",
+        "relation": "Cần hạn chế sử dụng vì làm tăng đường huyết nhanh",
+        "source": "thực phẩm tăng đường huyết nhanh",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "nên dùng, đường huyết, rau xanh",
+        "relation": "Nên sử dụng vì làm tăng đường huyết ở mức trung bình-thấp",
+        "source": "thực phẩm tăng đường huyết trung bình-thấp",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "chất béo bão hòa, 10%, năng lượng",
+        "relation": "Nên dưới 10% tổng năng lượng",
+        "source": "chất béo bão hòa",
+        "target": "tổng năng lượng"
+      },
+      {
+        "keywords": "cholesterol, 300mg, ngày",
+        "relation": "Nên dưới 300mg/ngày",
+        "source": "Cholesterol",
+        "target": "tổng năng lượng"
+      },
+      {
+        "keywords": "tránh, thịt mỡ, chất béo bão hòa",
+        "relation": "Là nguồn thực phẩm nên tránh do chứa nhiều chất béo bão hòa",
+        "source": "thịt mỡ",
+        "target": "chất béo bão hòa"
+      },
+      {
+        "keywords": "thay thế, dầu thực vật, mỡ động vật",
+        "relation": "Nên chọn để thay thế cho mỡ động vật",
+        "source": "dầu thực vật",
+        "target": "mỡ động vật"
+      },
+      {
+        "keywords": "không nên, dầu tái sử dụng, nhiệt độ cao",
+        "relation": "Không nên sử dụng lại",
+        "source": "dầu đã sử dụng ở nhiệt độ cao",
+        "target": "sức khỏe"
+      },
+      {
+        "keywords": "protein, 15-20%, năng lượng",
+        "relation": "Nhu cầu là 15 – 20% tổng năng lượng",
+        "source": "Protein",
+        "target": "tổng năng lượng"
+      },
+      {
+        "keywords": "BN ĐTĐ, protein, 1g-1,2g/kg",
+        "relation": "Được khuyến cáo mức cung cấp Protein là 1g-1,2g/kg cân nặng/ ngày",
+        "source": "BN ĐTĐ không có Proteine niệu, không có suy thận",
+        "target": "Protein"
+      },
+      {
+        "keywords": "chuyển hóa, chất bột đường, acid béo no",
+        "relation": "Có thể chuyển thành acid béo no trong cơ thể",
+        "source": "chất bột đường",
+        "target": "acid béo no"
+      },
+      {
+        "keywords": "tổng hợp, chất đạm, acid béo không no",
+        "relation": "Không thể tổng hợp acid béo không no",
+        "source": "chất đạm",
+        "target": "acid béo không no"
+      },
+      {
+        "keywords": "chất béo, 20-25%, năng lượng",
+        "relation": "Nhu cầu là 20 - 25% tổng năng lượng",
+        "source": "chất béo",
+        "target": "tổng năng lượng"
+      }
+    ]
+  },
+  "result_sha256": "d9d62384c97488b3da10807a34d339e54ed2552dc944d7ab0b9358157455c42d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

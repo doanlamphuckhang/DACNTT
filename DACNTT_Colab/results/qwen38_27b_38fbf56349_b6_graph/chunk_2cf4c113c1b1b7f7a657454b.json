@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 567,
+        "output_tokens": 1430,
+        "seconds": 154.74318379099714
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các hoạt động dùng đến sức cơ dẫn đến tiêu thụ năng lượng, bao gồm sinh hoạt hàng ngày và bài tập luyện.",
+        "name": "Hoạt động thể lực",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm đối tượng bệnh nhân tăng huyết áp và đái tháo đường cần tăng cường hoạt động thể lực.",
+        "name": "Bệnh nhân THA- ĐTĐ",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số đường huyết trong máu, được giảm nhờ hoạt động thể lực.",
+        "name": "Glucose máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hormone điều hòa đường huyết, độ nhạy cảm được tăng lên nhờ hoạt động thể lực.",
+        "name": "Insulin",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số khối lượng cơ thể, được giảm và duy trì nhờ hoạt động thể lực.",
+        "name": "Cân nặng",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số áp lực máu trong lòng mạch, được giảm nhờ hoạt động thể lực.",
+        "name": "Huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng bất thường về lipid trong máu, được cải thiện nhờ hoạt động thể lực.",
+        "name": "Rối loạn Lipid máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chức năng hoạt động của hệ tim mạch, được cải thiện nhờ hoạt động thể lực.",
+        "name": "Hoạt động tim mạch",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Trạng thái căng thẳng, được giảm nhờ hoạt động thể lực.",
+        "name": "Stress",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mức độ hài lòng và sức khỏe tổng thể, được duy trì và cải thiện nhờ hoạt động thể lực.",
+        "name": "Chất lượng cuộc sống",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hình thức tập luyện cụ thể cần thực hiện ít nhất 2 lần/tuần nếu sức khỏe cho phép.",
+        "name": "Tập luyện đối kháng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thói quen ít vận động cần tránh trong quản lý bệnh.",
+        "name": "Ngồi một chỗ quá lâu",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tăng cường, mức độ vừa, tần suất",
+        "relation": "Hoạt động thể lực được khuyến cáo cho bệnh nhân THA- ĐTĐ với mức độ vừa, ≥ 30 phút/ngày x 5 ngày/tuần.",
+        "source": "Hoạt động thể lực",
+        "target": "Bệnh nhân THA- ĐTĐ"
+      },
+      {
+        "keywords": "giảm, sử dụng glucose",
+        "relation": "Hoạt động thể lực giúp giảm glucose máu do tăng sử dụng glucose.",
+        "source": "Hoạt động thể lực",
+        "target": "Glucose máu"
+      },
+      {
+        "keywords": "tăng nhạy cảm",
+        "relation": "Hoạt động thể lực giúp tăng nhạy cảm Insulin.",
+        "source": "Hoạt động thể lực",
+        "target": "Insulin"
+      },
+      {
+        "keywords": "giảm cân, duy trì",
+        "relation": "Hoạt động thể lực giúp giảm cân và duy trì cân nặng.",
+        "source": "Hoạt động thể lực",
+        "target": "Cân nặng"
+      },
+      {
+        "keywords": "giảm huyết áp",
+        "relation": "Hoạt động thể lực giúp giảm huyết áp.",
+        "source": "Hoạt động thể lực",
+        "target": "Huyết áp"
+      },
+      {
+        "keywords": "giảm rối loạn lipid",
+        "relation": "Hoạt động thể lực giúp giảm rối loạn Lipid máu.",
+        "source": "Hoạt động thể lực",
+        "target": "Rối loạn Lipid máu"
+      },
+      {
+        "keywords": "cải thiện tim mạch",
+        "relation": "Hoạt động thể lực giúp cải thiện hoạt động tim mạch.",
+        "source": "Hoạt động thể lực",
+        "target": "Hoạt động tim mạch"
+      },
+      {
+        "keywords": "giảm stress",
+        "relation": "Hoạt động thể lực giúp giảm stress.",
+        "source": "Hoạt động thể lực",
+        "target": "Stress"
+      },
+      {
+        "keywords": "cải thiện chất lượng sống",
+        "relation": "Hoạt động thể lực giúp duy trì và cải thiện chất lượng cuộc sống.",
+        "source": "Hoạt động thể lực",
+        "target": "Chất lượng cuộc sống"
+      },
+      {
+        "keywords": "tập đối kháng, 2 lần/tuần, điều kiện sức khỏe",
+        "relation": "Bệnh nhân cần tập luyện đối kháng ít nhất 2 lần/tuần nếu sức khỏe cho phép.",
+        "source": "Bệnh nhân THA- ĐTĐ",
+        "target": "Tập luyện đối kháng"
+      },
+      {
+        "keywords": "tránh, ít vận động",
+        "relation": "Bệnh nhân cần tránh ngồi một chỗ quá lâu.",
+        "source": "Bệnh nhân THA- ĐTĐ",
+        "target": "Ngồi một chỗ quá lâu"
+      },
+      {
+        "keywords": "phần thành phần, rèn luyện",
+        "relation": "Tập luyện đối kháng là một phần của việc tăng cường hoạt động thể lực.",
+        "source": "Hoạt động thể lực",
+        "target": "Tập luyện đối kháng"
+      }
+    ]
+  },
+  "result_sha256": "cc9e3154ba6aa7f2d568f62b1ad0bdc9c763e6020b1c67b2d305ea24f3b1b555",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

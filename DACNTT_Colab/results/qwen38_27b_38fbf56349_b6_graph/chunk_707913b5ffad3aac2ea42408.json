@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 432,
+        "output_tokens": 1002,
+        "seconds": 107.84391810099987
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thiết bị tiêm insulin có hình dáng như bút viết, có kim tiêm, có thể dùng một lần hoặc dùng lại với hộp mực.",
+        "name": "insulin pen",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thuốc được chứa trong bút tiêm insulin hoặc hộp mực.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại bút tiêm insulin được cung cấp sẵn insulin và dùng một lần.",
+        "name": "disposable insulin pens",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hộp mực chứa insulin được lắp vào bút tiêm dùng lại và thay thế sau khi sử dụng.",
+        "name": "insulin cartridge",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Phương pháp tiêm truyền thống, có chi phí thấp hơn bút tiêm insulin.",
+        "name": "needles and syringes",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bút tiêm insulin dùng lại, có thể có chức năng ghi nhớ liều lượng và thời gian.",
+        "name": "reusable pens",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bút tiêm insulin thông minh có thể lập trình để tính liều và cung cấp báo cáo dữ liệu tải xuống.",
+        "name": "connected insulin pens",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Liều lượng insulin được tính toán, ghi nhớ hoặc điều chỉnh.",
+        "name": "insulin doses",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bác sĩ tham gia điều chỉnh liều insulin dựa trên dữ liệu từ bút tiêm.",
+        "name": "doctor",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tiêm, thiết bị, thuốc",
+        "relation": "Insulin pen là phương tiện để tiêm insulin.",
+        "source": "insulin pen",
+        "target": "insulin"
+      },
+      {
+        "keywords": "dùng một lần, sẵn có",
+        "relation": "Một số bút tiêm insulin được cung cấp sẵn insulin và dùng một lần.",
+        "source": "disposable insulin pens",
+        "target": "insulin"
+      },
+      {
+        "keywords": "hộp mực, thay thế, lắp ráp",
+        "relation": "Một số bút tiêm insulin có chỗ lắp hộp mực insulin để thay thế sau khi dùng.",
+        "source": "insulin pen",
+        "target": "insulin cartridge"
+      },
+      {
+        "keywords": "so sánh, chi phí, độ dễ dùng",
+        "relation": "Nhiều người thấy bút tiêm insulin dễ sử dụng hơn nhưng có chi phí cao hơn kim và ống tiêm.",
+        "source": "insulin pen",
+        "target": "needles and syringes"
+      },
+      {
+        "keywords": "thuận tiện, liều lượng",
+        "relation": "Bút tiêm insulin là cách thuận tiện để dùng insulin.",
+        "source": "insulin pen",
+        "target": "insulin doses"
+      },
+      {
+        "keywords": "ghi nhớ, liều lượng, thời gian",
+        "relation": "Một số bút dùng lại có chức năng ghi nhớ để gọi lại liều lượng và thời gian tiêm.",
+        "source": "reusable pens",
+        "target": "insulin doses"
+      },
+      {
+        "keywords": "tính toán, lập trình, thông minh",
+        "relation": "Bút tiêm insulin thông minh có thể được lập trình để tính toán liều insulin.",
+        "source": "connected insulin pens",
+        "target": "insulin doses"
+      },
+      {
+        "keywords": "dữ liệu, điều chỉnh, báo cáo",
+        "relation": "Bút tiêm insulin thông minh cung cấp báo cáo dữ liệu tải xuống giúp bác sĩ và bệnh nhân điều chỉnh liều insulin.",
+        "source": "connected insulin pens",
+        "target": "doctor"
+      }
+    ]
+  },
+  "result_sha256": "058cca7a048c9c576e7257d95cb2d34e364514e106c95343ac1385b9079d182e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

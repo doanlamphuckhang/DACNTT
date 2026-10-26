@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 444,
+        "output_tokens": 913,
+        "seconds": 98.08433816300021
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hormone cần thiết để sử dụng glucose làm nguồn năng lượng.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp có thể được ngăn ngừa bằng cách giảm liều insulin trước khi vận động.",
+        "name": "low blood glucose",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tình trạng đường huyết cao có thể xảy ra nếu giảm liều insulin trước khi vận động.",
+        "name": "high blood glucose",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hóa chất được cơ thể tạo ra khi sử dụng chất béo làm nguồn năng lượng thay vì glucose.",
+        "name": "ketones",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng y tế khẩn cấp do nồng độ ketone cao trong máu.",
+        "name": "diabetic ketoacidosis (DKA)",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Loại đái tháo đường thường gặp nhất ở những người bị DKA.",
+        "name": "type 1 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Loại đái tháo đường có thể bị DKA nếu mất khả năng sản xuất insulin.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Xét nghiệm nước tiểu để kiểm tra mức độ ketone.",
+        "name": "urine test for ketones",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "physical activity, prevention, dosage",
+        "relation": "Việc dùng ít insulin hơn trước khi hoạt động thể chất có thể giúp ngăn ngừa đường huyết thấp.",
+        "source": "insulin",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "physical activity, risk, dosage",
+        "relation": "Việc dùng ít insulin hơn trước khi hoạt động thể chất có thể làm tăng khả năng bị đường huyết cao.",
+        "source": "insulin",
+        "target": "high blood glucose"
+      },
+      {
+        "keywords": "metabolism, energy source, fat",
+        "relation": "Nếu cơ thể không có đủ insulin, nó sẽ sử dụng chất béo làm năng lượng và tạo ra ketone.",
+        "source": "insulin",
+        "target": "ketones"
+      },
+      {
+        "keywords": "blood levels, cause, emergency",
+        "relation": "Nồng độ ketone cao trong máu có thể dẫn đến tình trạng nhiễm toan ceton do đái tháo đường (DKA).",
+        "source": "ketones",
+        "target": "diabetic ketoacidosis (DKA)"
+      },
+      {
+        "keywords": "prevalence, patient group",
+        "relation": "DKA phổ biến nhất ở những người mắc đái tháo đường type 1.",
+        "source": "diabetic ketoacidosis (DKA)",
+        "target": "type 1 diabetes"
+      },
+      {
+        "keywords": "occasional, insulin production loss",
+        "relation": "Đôi khi DKA có thể ảnh hưởng đến những người mắc đái tháo đường type 2 đã mất khả năng sản xuất insulin.",
+        "source": "diabetic ketoacidosis (DKA)",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "monitoring, medical advice",
+        "relation": "Bác sĩ có thể khuyên bệnh nhân cần xét nghiệm nước tiểu để kiểm tra mức độ ketone.",
+        "source": "urine test for ketones",
+        "target": "ketones"
+      }
+    ]
+  },
+  "result_sha256": "8b0fca568dda150a005152dcea20dc031d2b6732a58dadcaa06d077d105b1397",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

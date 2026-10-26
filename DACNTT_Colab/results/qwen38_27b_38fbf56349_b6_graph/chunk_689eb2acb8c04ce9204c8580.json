@@ -1,0 +1,105 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 351,
+        "output_tokens": 928,
+        "seconds": 100.01128625099955
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm biến chứng bao gồm bệnh tim thiếu máu cục bộ, nhồi máu cơ tim, đột quỵ, bệnh mạch máu ngoại vi.",
+        "name": "biến chứng mạch máu lớn",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một dạng của biến chứng mạch máu lớn.",
+        "name": "bệnh tim thiếu máu cục bộ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Một dạng của biến chứng mạch máu lớn.",
+        "name": "nhồi máu cơ tim",
+        "type": "bệnh"
+      },
+      {
+        "description": "Một dạng của biến chứng mạch máu lớn.",
+        "name": "đột quị",
+        "type": "bệnh"
+      },
+      {
+        "description": "Một dạng của biến chứng mạch máu lớn.",
+        "name": "bệnh mạch máu ngoại vi",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số cần hỏi trong bệnh sử đối với phụ nữ.",
+        "name": "cân nặng các con lúc sinh",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm đối tượng cần hỏi về kế hoạch sinh con và ngừa thai.",
+        "name": "phụ nữ trong lứa tuổi sinh sản",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thông tin cần hỏi về dự định sinh sản của người bệnh.",
+        "name": "kế hoạch sinh con",
+        "type": "lối sống"
+      },
+      {
+        "description": "Phương pháp tránh thai mà người bệnh đang sử dụng.",
+        "name": "phương pháp ngừa thai",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng, mạch máu lớn, tim",
+        "relation": "biến chứng mạch máu lớn bao gồm bệnh tim thiếu máu cục bộ",
+        "source": "biến chứng mạch máu lớn",
+        "target": "bệnh tim thiếu máu cục bộ"
+      },
+      {
+        "keywords": "biến chứng, mạch máu lớn, tim",
+        "relation": "biến chứng mạch máu lớn bao gồm nhồi máu cơ tim",
+        "source": "biến chứng mạch máu lớn",
+        "target": "nhồi máu cơ tim"
+      },
+      {
+        "keywords": "biến chứng, mạch máu lớn, thần kinh",
+        "relation": "biến chứng mạch máu lớn bao gồm đột quị",
+        "source": "biến chứng mạch máu lớn",
+        "target": "đột quị"
+      },
+      {
+        "keywords": "biến chứng, mạch máu lớn, ngoại vi",
+        "relation": "biến chứng mạch máu lớn bao gồm bệnh mạch máu ngoại vi",
+        "source": "biến chứng mạch máu lớn",
+        "target": "bệnh mạch máu ngoại vi"
+      },
+      {
+        "keywords": "bệnh sử, phụ nữ, cân nặng",
+        "relation": "cần hỏi cân nặng các con lúc sinh của phụ nữ",
+        "source": "phụ nữ trong lứa tuổi sinh sản",
+        "target": "cân nặng các con lúc sinh"
+      },
+      {
+        "keywords": "bệnh sử, sinh sản, kế hoạch",
+        "relation": "cần hỏi về kế hoạch sinh con của người bệnh",
+        "source": "phụ nữ trong lứa tuổi sinh sản",
+        "target": "kế hoạch sinh con"
+      },
+      {
+        "keywords": "bệnh sử, ngừa thai, sinh sản",
+        "relation": "cần hỏi người bệnh có dùng phương pháp nào để ngừa thai",
+        "source": "phụ nữ trong lứa tuổi sinh sản",
+        "target": "phương pháp ngừa thai"
+      }
+    ]
+  },
+  "result_sha256": "633a96bb6c8f87b3a4ce85e60a7e046a6128e9119fe8bd2d8bc5f64fcfcf380a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

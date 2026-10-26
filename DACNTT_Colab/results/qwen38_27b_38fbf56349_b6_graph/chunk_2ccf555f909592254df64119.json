@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 388,
+        "output_tokens": 1097,
+        "seconds": 117.69855959000006
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường type 2",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mức đường huyết",
+        "name": "blood glucose level",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thay đổi lối sống",
+        "name": "lifestyle changes",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bữa ăn và đồ uống lành mạnh",
+        "name": "healthy meals and beverages",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hạn chế calo",
+        "name": "limiting calories",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tình trạng thừa cân hoặc béo phì",
+        "name": "overweight or obesity",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Hoạt động thể chất",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thuốc điều trị tiểu đường",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Viên thuốc tiểu đường",
+        "name": "diabetes pills",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Insulin",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Phụ nữ mang thai",
+        "name": "pregnant",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhập viện điều trị",
+        "name": "hospital for treatment",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "type 2 diabetes, kiểm soát, đường huyết",
+        "relation": "Một số người mắc type 2 diabetes có thể kiểm soát blood glucose level bằng cách thực hiện lifestyle changes",
+        "source": "lifestyle changes",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "lối sống, dinh dưỡng",
+        "relation": "Lifestyle changes bao gồm tiêu thụ healthy meals and beverages",
+        "source": "lifestyle changes",
+        "target": "healthy meals and beverages"
+      },
+      {
+        "keywords": "lối sống, calo, thừa cân",
+        "relation": "Lifestyle changes bao gồm limiting calories nếu có overweight or obesity",
+        "source": "lifestyle changes",
+        "target": "limiting calories"
+      },
+      {
+        "keywords": "lối sống, vận động",
+        "relation": "Lifestyle changes bao gồm thực hiện physical activity",
+        "source": "lifestyle changes",
+        "target": "physical activity"
+      },
+      {
+        "keywords": "type 2 diabetes, thuốc",
+        "relation": "Nhiều người mắc type 2 diabetes cần dùng diabetes medicines",
+        "source": "type 2 diabetes",
+        "target": "diabetes medicines"
+      },
+      {
+        "keywords": "nhóm thuốc, viên thuốc",
+        "relation": "Diabetes medicines có thể bao gồm diabetes pills",
+        "source": "diabetes medicines",
+        "target": "diabetes pills"
+      },
+      {
+        "keywords": "nhóm thuốc, insulin",
+        "relation": "Diabetes medicines có thể bao gồm insulin",
+        "source": "diabetes medicines",
+        "target": "insulin"
+      },
+      {
+        "keywords": "type 2 diabetes, đa trị liệu, đường huyết",
+        "relation": "Theo thời gian, người mắc type 2 diabetes có thể cần nhiều hơn một loại diabetes medicine để kiểm soát blood glucose level",
+        "source": "type 2 diabetes",
+        "target": "diabetes medicines"
+      },
+      {
+        "keywords": "insulin, thai kỳ",
+        "relation": "Ngay cả khi không dùng insulin thường xuyên, người bệnh có thể cần insulin khi đang pregnant",
+        "source": "insulin",
+        "target": "pregnant"
+      },
+      {
+        "keywords": "insulin, nhập viện",
+        "relation": "Ngay cả khi không dùng insulin thường xuyên, người bệnh có thể cần insulin khi đang hospital for treatment",
+        "source": "insulin",
+        "target": "hospital for treatment"
+      }
+    ]
+  },
+  "result_sha256": "197ddf57ebeec4ce936e0a910d1ad4c9deca491b69f67ffdb734e9222ac7237c",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

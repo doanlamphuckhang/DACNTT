@@ -1,0 +1,132 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 638,
+        "output_tokens": 1276,
+        "seconds": 137.71465584399994
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biến chứng mắt nặng của đái tháo đường, đặc trưng bởi tăng sinh mao mạch và tổ chức xơ.",
+        "name": "Bệnh võng mạc tăng sinh do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Giai đoạn sớm của biến chứng võng mạc, bao gồm vi phình mạch và xuất huyết.",
+        "name": "Bệnh võng mạc không tăng sinh",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biểu hiện nặng của bệnh võng mạc tăng sinh, có thể dẫn đến mù.",
+        "name": "Xuất huyết dịch kính",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Biến chứng nặng gây mù, xảy ra trong bệnh võng mạc tăng sinh.",
+        "name": "Bong võng mạc",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng mắt với hai thể: dưới vỏ (tiến triển nhanh) và lão hoá.",
+        "name": "Đục thuỷ tinh thể",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng mắt xảy ra ở 6% bệnh nhân ĐTĐ, thường là thể góc mở.",
+        "name": "Glaucoma",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm bệnh nhân đái tháo đường típ 2 cần được khám mắt toàn diện.",
+        "name": "BN ĐTĐ típ 2",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Biện pháp kiểm tra mắt cần thực hiện khi chẩn đoán ĐTĐ.",
+        "name": "Khám mắt toàn diện",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thủ tục đo lường thị lực tại thời điểm chẩn đoán.",
+        "name": "Đo thị lực",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Điều kiện cho phép giãn khoảng cách khám mắt lên 2 năm/lần.",
+        "name": "Đường huyết được kiểm soát tốt",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tần suất khám mắt có thể áp dụng nếu không có võng mạc và đường huyết ổn định.",
+        "name": "Khám mắt 2 năm một lần",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Yêu cầu khi bệnh võng mạc tiến triển hoặc đe dọa thị lực.",
+        "name": "Khám mắt thường xuyên hơn",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng mắt, ĐTĐ, nặng",
+        "relation": "Bệnh võng mạc tăng sinh do ĐTĐ ở mức nặng có thể gây xuất huyết dịch kính.",
+        "source": "Bệnh võng mạc tăng sinh do ĐTĐ",
+        "target": "Xuất huyết dịch kính"
+      },
+      {
+        "keywords": "biến chứng mắt, tiến triển",
+        "relation": "Xuất huyết dịch kính có thể dẫn đến bong võng mạc.",
+        "source": "Xuất huyết dịch kính",
+        "target": "Bong võng mạc"
+      },
+      {
+        "keywords": "biến chứng mắt, hậu quả",
+        "relation": "Bong võng mạc gây mù.",
+        "source": "Bong võng mạc",
+        "target": "mù"
+      },
+      {
+        "keywords": "biến chứng mắt, giai đoạn sớm",
+        "relation": "Bệnh võng mạc không tăng sinh có thể gây phù võng mạc.",
+        "source": "Bệnh võng mạc không tăng sinh",
+        "target": "phù võng mạc"
+      },
+      {
+        "keywords": "biến chứng mắt, tần suất",
+        "relation": "Glaucoma xảy ra ở 6% bệnh nhân ĐTĐ.",
+        "source": "Glaucoma",
+        "target": "BN ĐTĐ"
+      },
+      {
+        "keywords": "sàng lọc, chẩn đoán",
+        "relation": "BN ĐTĐ típ 2 cần được khám mắt toàn diện tại thời điểm chẩn đoán.",
+        "source": "BN ĐTĐ típ 2",
+        "target": "Khám mắt toàn diện"
+      },
+      {
+        "keywords": "sàng lọc, chẩn đoán",
+        "relation": "BN ĐTĐ típ 2 cần được đo thị lực tại thời điểm chẩn đoán.",
+        "source": "BN ĐTĐ típ 2",
+        "target": "Đo thị lực"
+      },
+      {
+        "keywords": "theo dõi, điều kiện",
+        "relation": "Nếu đường huyết được kiểm soát tốt và không có võng mạc, có thể khám mắt 2 năm một lần.",
+        "source": "Đường huyết được kiểm soát tốt",
+        "target": "Khám mắt 2 năm một lần"
+      },
+      {
+        "keywords": "theo dõi, nguy cơ",
+        "relation": "Nếu bệnh võng mạc đang tiến triển hoặc đe dọa thị lực, phải khám mắt thường xuyên hơn.",
+        "source": "Bệnh võng mạc đang tiến triển",
+        "target": "Khám mắt thường xuyên hơn"
+      }
+    ]
+  },
+  "result_sha256": "bbad36b6c45052bebc651d707c61a1779a115dfe42b292fa3304aed5075e65c4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

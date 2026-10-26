@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 369,
+        "output_tokens": 505,
+        "seconds": 54.5259514749996
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thủ tục đo huyết áp cần thực hiện ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút.",
+        "name": "đo huyết áp",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số sức khỏe được đo và ghi nhận, giá trị cuối cùng là trung bình của hai lần đo cuối cùng.",
+        "name": "huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng số đo huyết áp giữa 2 lần đo chênh nhau trên 10mmHg, yêu cầu đo lại.",
+        "name": "chênh lệch huyết áp trên 10mmHg",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Yêu cầu nghỉ ngơi tối thiểu 5 phút trước khi đo lại nếu có chênh lệch huyết áp.",
+        "name": "nghỉ trên 5 phút",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất đo, khoảng cách thời gian, huyết áp",
+        "relation": "Đo huyết áp ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút để xác định chỉ số huyết áp.",
+        "source": "đo huyết áp",
+        "target": "huyết áp"
+      },
+      {
+        "keywords": "điều kiện đo lại, nghỉ ngơi, chênh lệch 10mmHg",
+        "relation": "Nếu huyết áp chênh nhau trên 10mmHg, cần nghỉ trên 5 phút trước khi đo lại.",
+        "source": "chênh lệch huyết áp trên 10mmHg",
+        "target": "nghỉ trên 5 phút"
+      },
+      {
+        "keywords": "giá trị ghi nhận, trung bình, hai lần đo cuối",
+        "relation": "Giá trị huyết áp ghi nhận là trung bình của hai lần đo cuối cùng sau khi đã thực hiện quy trình đo.",
+        "source": "huyết áp",
+        "target": "đo huyết áp"
+      }
+    ]
+  },
+  "result_sha256": "1ec3456d16c9f830bb66f244eef010a9a8f3e6016c5fec88b96a8feac850432f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

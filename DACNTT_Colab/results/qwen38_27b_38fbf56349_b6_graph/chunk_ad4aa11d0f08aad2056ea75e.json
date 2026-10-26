@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 462,
+        "output_tokens": 835,
+        "seconds": 90.49126897599854
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm bệnh nhân nội trú đang sử dụng thuốc glucocorticoid",
+        "name": "Bệnh nhân có dùng glucocorticoid",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm thuốc bao gồm hydrocortison, prednison, prednisolon, methylprenisolon",
+        "name": "glucocorticoid tác dụng trung bình",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin được thêm vào phác đồ điều trị",
+        "name": "insulin nhanh",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc glucocorticoid dùng làm chuẩn để tính liều insulin",
+        "name": "prednison",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc bao gồm dexamethason",
+        "name": "glucocorticoid tác dụng kéo dài",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin nền được điều chỉnh liều",
+        "name": "insulin nền",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc glucocorticoid tác dụng kéo dài",
+        "name": "dexamethason",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "glucocorticoid, insulin nhanh, liều dùng",
+        "relation": "Bệnh nhân dùng glucocorticoid tác dụng trung bình 1 lần buổi sáng được chỉ định thêm insulin nhanh",
+        "source": "Bệnh nhân có dùng glucocorticoid",
+        "target": "glucocorticoid tác dụng trung bình"
+      },
+      {
+        "keywords": "liều insulin, prednison, tỷ lệ",
+        "relation": "Liều insulin nhanh thêm là 0,1 IU/ngày với mỗi 10 mg prednison",
+        "source": "insulin nhanh",
+        "target": "prednison"
+      },
+      {
+        "keywords": "phân chia liều, bữa ăn, thời điểm dùng",
+        "relation": "Liều insulin nhanh được chia 3 lần: 20% trước ăn sáng, 40% trước ăn trưa và 40% trước ăn tối",
+        "source": "insulin nhanh",
+        "target": "Bệnh nhân có dùng glucocorticoid"
+      },
+      {
+        "keywords": "dexamethason, liều insulin, cân nặng",
+        "relation": "Bệnh nhân dùng glucocorticoid tác dụng kéo dài (dexamethason) được chỉ định thêm insulin 0,1 IU/kg/ngày",
+        "source": "Bệnh nhân có dùng glucocorticoid",
+        "target": "glucocorticoid tác dụng kéo dài"
+      },
+      {
+        "keywords": "insulin nền, tỷ lệ phân chia",
+        "relation": "25% liều insulin thêm được cộng vào insulin nền",
+        "source": "insulin nền",
+        "target": "Bệnh nhân có dùng glucocorticoid"
+      },
+      {
+        "keywords": "insulin nhanh, tỷ lệ phân chia, bữa ăn",
+        "relation": "75% liều insulin thêm là insulin nhanh chia đều 3 lần trước các bữa ăn",
+        "source": "insulin nhanh",
+        "target": "Bệnh nhân có dùng glucocorticoid"
+      }
+    ]
+  },
+  "result_sha256": "42ad7fc5eaf2a320176ec22fd5595d380fc9fa07d834d20064e57b2dc9a4e394",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

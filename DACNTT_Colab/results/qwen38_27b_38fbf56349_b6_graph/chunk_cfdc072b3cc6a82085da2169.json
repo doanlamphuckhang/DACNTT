@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 428,
+        "output_tokens": 1309,
+        "seconds": 141.65186859200185
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng sức khỏe có thể được ngăn ngừa và gây ra các biến chứng.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Lối sống lành mạnh cho tim mạch giúp ngăn ngừa bệnh.",
+        "name": "heart-healthy lifestyle",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các hệ quả sức khỏe đi kèm với bệnh cao huyết áp.",
+        "name": "complications",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Hợp chất cần được hạn chế trong chế độ ăn.",
+        "name": "salt (sodium)",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khoáng chất có lợi, có nhiều trong trái cây và rau củ.",
+        "name": "potassium",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chất cần tránh hoặc hạn chế để bảo vệ tim mạch.",
+        "name": "alcohol",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Hoạt động thể chất thường xuyên giúp hạ huyết áp.",
+        "name": "physical activity",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mức cân nặng lý tưởng cần hướng tới.",
+        "name": "healthy weight",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thói quen cần bỏ để ngăn ngừa bệnh.",
+        "name": "smoking",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chỉ số cần được kiểm soát.",
+        "name": "cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức đường huyết cần được kiểm soát.",
+        "name": "blood sugar levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố tâm lý cần được quản lý.",
+        "name": "stress",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ngăn ngừa, lối sống, tim mạch",
+        "relation": "Lối sống lành mạnh cho tim giúp ngăn ngừa bệnh cao huyết áp.",
+        "source": "heart-healthy lifestyle",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "ngăn ngừa, biến chứng, sức khỏe",
+        "relation": "Lối sống lành mạnh cho tim giúp ngăn ngừa các biến chứng của bệnh cao huyết áp.",
+        "source": "heart-healthy lifestyle",
+        "target": "complications"
+      },
+      {
+        "keywords": "nguyên nhân, hậu quả, bệnh lý",
+        "relation": "Bệnh cao huyết áp có thể dẫn đến các biến chứng.",
+        "source": "high blood pressure",
+        "target": "complications"
+      },
+      {
+        "keywords": "chế độ ăn, hạn chế, natri",
+        "relation": "Lối sống lành mạnh cho tim bao gồm việc chọn thực phẩm ít muối (natri).",
+        "source": "heart-healthy lifestyle",
+        "target": "salt (sodium)"
+      },
+      {
+        "keywords": "chế độ ăn, bổ sung, kali",
+        "relation": "Lối sống lành mạnh cho tim bao gồm việc chọn thực phẩm giàu kali.",
+        "source": "heart-healthy lifestyle",
+        "target": "potassium"
+      },
+      {
+        "keywords": "hạn chế, rượu bia, thói quen",
+        "relation": "Lối sống lành mạnh cho tim yêu cầu tránh hoặc hạn chế rượu bia.",
+        "source": "heart-healthy lifestyle",
+        "target": "alcohol"
+      },
+      {
+        "keywords": "vận động, hạ áp, hiệu quả",
+        "relation": "Hoạt động thể chất thường xuyên giúp hạ huyết áp.",
+        "source": "physical activity",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "cân nặng, mục tiêu, sức khỏe",
+        "relation": "Lối sống lành mạnh cho tim hướng tới việc đạt cân nặng khỏe mạnh.",
+        "source": "heart-healthy lifestyle",
+        "target": "healthy weight"
+      },
+      {
+        "keywords": "bỏ thuốc, thói quen, phòng ngừa",
+        "relation": "Lối sống lành mạnh cho tim yêu cầu bỏ hút thuốc.",
+        "source": "heart-healthy lifestyle",
+        "target": "smoking"
+      },
+      {
+        "keywords": "kiểm soát, mỡ máu, chỉ số",
+        "relation": "Lối sống lành mạnh cho tim bao gồm việc kiểm soát mức cholesterol.",
+        "source": "heart-healthy lifestyle",
+        "target": "cholesterol"
+      },
+      {
+        "keywords": "kiểm soát, đường huyết, chỉ số",
+        "relation": "Lối sống lành mạnh cho tim bao gồm việc kiểm soát mức đường huyết.",
+        "source": "heart-healthy lifestyle",
+        "target": "blood sugar levels"
+      },
+      {
+        "keywords": "quản lý, căng thẳng, tâm lý",
+        "relation": "Lối sống lành mạnh cho tim bao gồm việc quản lý căng thẳng.",
+        "source": "heart-healthy lifestyle",
+        "target": "stress"
+      }
+    ]
+  },
+  "result_sha256": "e5a360e1888e4d8be465b30682e80d11e6b4b3233f525bedab4a7d3685d00bc3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

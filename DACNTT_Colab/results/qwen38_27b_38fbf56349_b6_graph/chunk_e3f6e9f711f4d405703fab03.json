@@ -1,0 +1,133 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 374,
+        "output_tokens": 1091,
+        "seconds": 117.77472402400235
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc viên hạ glucose máu đường uống",
+        "name": "Pioglitazone (TZD)",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thụ thể được hoạt hóa bởi Pioglitazone",
+        "name": "PPARγ",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số sinh lý được tăng lên nhờ cơ chế tác dụng",
+        "name": "nhạy cảm với insulin",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng giảm đường huyết, không xảy ra khi dùng đơn độc",
+        "name": "hạ glucose máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Lipid máu bị giảm khi dùng thuốc",
+        "name": "triglycerides",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol tốt bị tăng khi dùng thuốc",
+        "name": "HDL-cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tác dụng phụ của Pioglitazone",
+        "name": "Tăng cân",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tác dụng phụ của Pioglitazone",
+        "name": "Phù",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tác dụng phụ của Pioglitazone",
+        "name": "Suy tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tác dụng phụ của Pioglitazone",
+        "name": "Gãy xương",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Ung thư bàng quang, tác dụng phụ của Pioglitazone",
+        "name": "K bàng quang",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cơ chế tác dụng, thụ thể",
+        "relation": "Hoạt hóa thụ thể PPARγ",
+        "source": "Pioglitazone (TZD)",
+        "target": "PPARγ"
+      },
+      {
+        "keywords": "cơ chế tác dụng, insulin",
+        "relation": "Tăng nhạy cảm với insulin",
+        "source": "Pioglitazone (TZD)",
+        "target": "nhạy cảm với insulin"
+      },
+      {
+        "keywords": "ưu điểm, an toàn, đơn độc",
+        "relation": "Dùng đơn độc không gây hạ glucose máu",
+        "source": "Pioglitazone (TZD)",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "ưu điểm, lipid máu",
+        "relation": "Giảm triglycerides",
+        "source": "Pioglitazone (TZD)",
+        "target": "triglycerides"
+      },
+      {
+        "keywords": "ưu điểm, lipid máu",
+        "relation": "Tăng HDL-cholesterol",
+        "source": "Pioglitazone (TZD)",
+        "target": "HDL-cholesterol"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Gây tăng cân",
+        "source": "Pioglitazone (TZD)",
+        "target": "Tăng cân"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Gây phù",
+        "source": "Pioglitazone (TZD)",
+        "target": "Phù"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Gây suy tim",
+        "source": "Pioglitazone (TZD)",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Gây gãy xương",
+        "source": "Pioglitazone (TZD)",
+        "target": "Gãy xương"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Gây ung thư bàng quang",
+        "source": "Pioglitazone (TZD)",
+        "target": "K bàng quang"
+      }
+    ]
+  },
+  "result_sha256": "166958a7b5554fee9ff35a579a1ab35726470b35a297333cfe0cc222fcb9be85",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

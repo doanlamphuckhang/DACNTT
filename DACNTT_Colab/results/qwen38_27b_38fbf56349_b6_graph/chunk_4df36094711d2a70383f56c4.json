@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 609,
+        "output_tokens": 988,
+        "seconds": 106.68707971600088
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tăng huyết áp, bệnh lý chính được đề cập trong phác đồ điều trị.",
+        "name": "THA",
+        "type": "bệnh"
+      },
+      {
+        "description": "Cơ sở y tế nơi thực hiện phát hiện, chẩn đoán, xử trí và theo dõi THA.",
+        "name": "trạm y tế xã",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mức huyết áp cần đạt được trong quá trình điều trị.",
+        "name": "HA mục tiêu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức độ tăng huyết áp nhẹ, là ngoại lệ cho việc phối hợp sớm 2 thuốc.",
+        "name": "THA độ I",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm đối tượng đặc biệt cần lưu ý khi áp dụng phác đồ phối hợp thuốc.",
+        "name": "người ≥ 80 tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm thuốc dùng để điều trị THA, cần được cá thể hóa.",
+        "name": "thuốc hạ huyết áp",
+        "type": "thuốc"
+      },
+      {
+        "description": "Mức độ nguy cơ tim mạch có thể được quản lý tốt tại trạm y tế xã nếu có phác đồ hiệu quả.",
+        "name": "nguy cơ tim mạch cao - rất cao",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các bệnh lý phối hợp khác đi kèm với THA.",
+        "name": "bệnh đồng mắc",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, điều trị, cơ sở y tế",
+        "relation": "Đa số các trường hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế xã.",
+        "source": "THA",
+        "target": "trạm y tế xã"
+      },
+      {
+        "keywords": "quản lý, phác đồ, tuyến trên",
+        "relation": "THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao nếu đã có phác đồ hiệu quả từ tuyến trên.",
+        "source": "THA",
+        "target": "nguy cơ tim mạch cao - rất cao"
+      },
+      {
+        "keywords": "đồng mắc, quản lý, phác đồ",
+        "relation": "THA có thể quản lý tốt tại trạm y tế xã kể cả khi có nhiều bệnh đồng mắc nếu đã có phác đồ hiệu quả từ tuyến trên.",
+        "source": "THA",
+        "target": "bệnh đồng mắc"
+      },
+      {
+        "keywords": "phối hợp thuốc, mục tiêu điều trị",
+        "relation": "Nên phối hợp sớm 2 thuốc để nhanh chóng đạt HA mục tiêu trừ các trường hợp THA độ I.",
+        "source": "THA",
+        "target": "HA mục tiêu"
+      },
+      {
+        "keywords": "ngoại lệ, độ I, điều trị",
+        "relation": "Các trường hợp THA độ I là ngoại lệ không bắt buộc phối hợp sớm 2 thuốc để đạt HA mục tiêu.",
+        "source": "THA độ I",
+        "target": "HA mục tiêu"
+      },
+      {
+        "keywords": "người cao tuổi, ngoại lệ, điều trị",
+        "relation": "Người ≥ 80 tuổi là trường hợp ngoại lệ không bắt buộc phối hợp sớm 2 thuốc để đạt HA mục tiêu.",
+        "source": "người ≥ 80 tuổi",
+        "target": "HA mục tiêu"
+      },
+      {
+        "keywords": "cá thể hóa, lựa chọn thuốc",
+        "relation": "Cần cá thể hóa các lựa chọn thuốc hạ huyết áp khi điều trị THA hoặc khi có chỉ định ưu tiên.",
+        "source": "thuốc hạ huyết áp",
+        "target": "THA"
+      }
+    ]
+  },
+  "result_sha256": "6536ac2f22cd956525b7fa05595356575590b781b4b476a2c93c76b05331a30a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,144 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 638,
+        "output_tokens": 1536,
+        "seconds": 165.16974182400008
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 2, có thể dự phòng hoặc làm chậm xuất hiện.",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Gồm dinh dưỡng hợp lý, luyện tập thể dục, giúp dự phòng bệnh.",
+        "name": "lối sống lành mạnh",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tỷ lệ người trưởng thành mắc đái tháo đường trên toàn quốc.",
+        "name": "tỷ lệ hiện mắc đái tháo đường",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng mắc bệnh nhưng chưa được phát hiện trong cộng đồng.",
+        "name": "đái tháo đường chưa được chẩn đoán",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Rối loạn chuyển hóa đường huyết, tiền đề của đái tháo đường.",
+        "name": "rối loạn dung nạp glucose",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chỉ số đường huyết lúc đói bất thường.",
+        "name": "rối loạn glucose huyết lúc đói",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Giai đoạn trước khi mắc đái tháo đường.",
+        "name": "tiền ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tỷ lệ người bệnh đã được xác định mắc bệnh.",
+        "name": "ĐTĐ được chẩn đoán",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tỷ lệ người bệnh chưa được phát hiện.",
+        "name": "ĐTĐ chưa được chẩn đoán",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng người bệnh đang được theo dõi và điều trị.",
+        "name": "ĐTĐ được quản lý tại cơ sở y tế",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng người bệnh không được theo dõi y tế.",
+        "name": "ĐTĐ chưa được quản lý",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm đối tượng từ 18 tuổi trở lên được khảo sát.",
+        "name": "người trưởng thành",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "dự phòng, lối sống, dinh dưỡng, thể dục",
+        "relation": "Tuân thủ lối sống lành mạnh giúp dự phòng hoặc làm chậm xuất hiện 70% trường hợp ĐTĐ típ 2.",
+        "source": "lối sống lành mạnh",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "dịch tễ, 2012, toàn quốc, 5,42%",
+        "relation": "Năm 2012, tỷ lệ hiện mắc đái tháo đường trên toàn quốc ở người trưởng thành là 5,42%.",
+        "source": "tỷ lệ hiện mắc đái tháo đường",
+        "target": "người trưởng thành"
+      },
+      {
+        "keywords": "chưa chẩn đoán, cộng đồng, 63,6%",
+        "relation": "Tỷ lệ đái tháo đường chưa được chẩn đoán trong cộng đồng là 63,6% (năm 2012).",
+        "source": "đái tháo đường chưa được chẩn đoán",
+        "target": "tỷ lệ hiện mắc đái tháo đường"
+      },
+      {
+        "keywords": "rối loạn dung nạp, 2003, 7,3%",
+        "relation": "Tỷ lệ rối loạn dung nạp glucose toàn quốc năm 2003 là 7,3%.",
+        "source": "rối loạn dung nạp glucose",
+        "target": "người trưởng thành"
+      },
+      {
+        "keywords": "glucose lúc đói, 2003, 1,9%",
+        "relation": "Tỷ lệ rối loạn glucose huyết lúc đói toàn quốc năm 2003 là 1,9%.",
+        "source": "rối loạn glucose huyết lúc đói",
+        "target": "người trưởng thành"
+      },
+      {
+        "keywords": "tiền đái tháo đường, 2015, 3,6%",
+        "relation": "Năm 2015, tỷ lệ tiền ĐTĐ ở nhóm tuổi 18-69 toàn quốc là 3,6%.",
+        "source": "tiền ĐTĐ",
+        "target": "người trưởng thành"
+      },
+      {
+        "keywords": "chẩn đoán, 31,1%, STEPwise",
+        "relation": "Trong số người mắc ĐTĐ, tỷ lệ được chẩn đoán là 31,1% (năm 2015).",
+        "source": "ĐTĐ được chẩn đoán",
+        "target": "tiền ĐTĐ"
+      },
+      {
+        "keywords": "chưa chẩn đoán, 69,9%, STEPwise",
+        "relation": "Trong số người mắc ĐTĐ, tỷ lệ chưa được chẩn đoán là 69,9% (năm 2015).",
+        "source": "ĐTĐ chưa được chẩn đoán",
+        "target": "tiền ĐTĐ"
+      },
+      {
+        "keywords": "quản lý y tế, 28,9%",
+        "relation": "Trong số người được chẩn đoán, tỷ lệ được quản lý tại cơ sở y tế là 28,9%.",
+        "source": "ĐTĐ được quản lý tại cơ sở y tế",
+        "target": "ĐTĐ được chẩn đoán"
+      },
+      {
+        "keywords": "chưa quản lý, 71,1%",
+        "relation": "Trong số người được chẩn đoán, tỷ lệ chưa được quản lý là 71,1%.",
+        "source": "ĐTĐ chưa được quản lý",
+        "target": "ĐTĐ được chẩn đoán"
+      },
+      {
+        "keywords": "IDF, 2019, 6%",
+        "relation": "Năm 2019, tỷ lệ người trưởng thành mắc ĐTĐ tại Việt Nam là 6% theo IDF.",
+        "source": "tỷ lệ hiện mắc đái tháo đường",
+        "target": "người trưởng thành"
+      }
+    ]
+  },
+  "result_sha256": "28e197eadf3dfcd81023b51e04041d9494ceda120af4ba4457f7d085274a0b8e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,105 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 643,
+        "output_tokens": 1038,
+        "seconds": 112.69167340100103
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc có cơ chế tăng thải glucose qua thận, độc lập với insulin.",
+        "name": "Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2, đối tượng điều trị chính của nhóm thuốc.",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chất được lọc qua cầu thận và tái hấp thu ở ống thận gần.",
+        "name": "Glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Kênh đồng vận chuyển Natri-glucose giúp tái hấp thu khoảng 90% glucose lọc qua cầu thận.",
+        "name": "SGLT2",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc điều trị ĐTĐ, có thể phối hợp với SGLT2 để giảm liều.",
+        "name": "Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp, không xảy ra khi dùng nhóm thuốc SGLT2.",
+        "name": "Hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số sức khỏe được cải thiện, giảm khoảng 3kg khi dùng thuốc.",
+        "name": "Cân nặng",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp giảm khoảng 2-4 mmHg khi dùng thuốc.",
+        "name": "Huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hệ thống cơ quan chịu tác dụng bảo vệ từ nhóm thuốc SGLT2.",
+        "name": "Hệ thống tim mạch- thận",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tái hấp thu, cầu thận, ống thận gần",
+        "relation": "SGLT2 giúp tái hấp thu khoảng 90% glucose lọc qua cầu thận.",
+        "source": "SGLT2",
+        "target": "Glucose"
+      },
+      {
+        "keywords": "kiểm soát đường huyết, giai đoạn bệnh",
+        "relation": "Thuốc ức chế SGLT2 kiểm soát đường huyết hiệu quả và lâu dài ở mọi giai đoạn của bệnh ĐTĐ típ 2.",
+        "source": "Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "phối hợp, giảm liều",
+        "relation": "Khi phối hợp cùng với Insulin, thuốc có tác dụng làm giảm liều insulin.",
+        "source": "Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2",
+        "target": "Insulin"
+      },
+      {
+        "keywords": "an toàn, độc lập insulin",
+        "relation": "Thuốc không gây hạ đường huyết.",
+        "source": "Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2",
+        "target": "Hạ đường huyết"
+      },
+      {
+        "keywords": "giảm cân, mỡ tạng",
+        "relation": "Thuốc gây giảm cân khoảng 3kg (khoảng 3% trọng lượng cơ thể), chủ yếu là mỡ và mỡ tạng.",
+        "source": "Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2",
+        "target": "Cân nặng"
+      },
+      {
+        "keywords": "giảm huyết áp, yếu tố nguy cơ tim mạch",
+        "relation": "Thuốc làm giảm huyết áp khoảng 2-4 mmHg.",
+        "source": "Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2",
+        "target": "Huyết áp"
+      },
+      {
+        "keywords": "bảo vệ tim mạch, thận",
+        "relation": "Bên cạnh tác dụng kiểm soát đường huyết, thuốc còn có tác dụng trên hệ thống tim mạch- thận.",
+        "source": "Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2",
+        "target": "Hệ thống tim mạch- thận"
+      }
+    ]
+  },
+  "result_sha256": "feb86153f6a758a20ffe75d6395cc103ffc681c1899b567a4c1136c2c0d586c8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

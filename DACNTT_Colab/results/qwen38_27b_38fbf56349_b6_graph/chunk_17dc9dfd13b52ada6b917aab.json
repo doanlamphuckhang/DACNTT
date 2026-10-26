@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 327,
+        "output_tokens": 623,
+        "seconds": 68.01824159500393
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thói quen hút thuốc lá",
+        "name": "Smoking",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bệnh tim mạch",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tiểu đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mạch máu bị thu hẹp",
+        "name": "blood vessels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh phổi",
+        "name": "lung disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhiễm trùng và loét cẳng chân",
+        "name": "lower leg infections and ulcers",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Cắt cụt chân hoặc cẳng chân",
+        "name": "foot or leg amputation",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "risk, heart disease, smoking",
+        "relation": "Smoking raises your risk of developing heart disease",
+        "source": "Smoking",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "narrow, blood vessels, diabetes",
+        "relation": "diabetes narrow blood vessels",
+        "source": "diabetes",
+        "target": "blood vessels"
+      },
+      {
+        "keywords": "narrow, blood vessels, smoking",
+        "relation": "smoking narrow blood vessels",
+        "source": "Smoking",
+        "target": "blood vessels"
+      },
+      {
+        "keywords": "long-term problems, lung disease, smoking",
+        "relation": "Smoking increases your chances of developing lung disease",
+        "source": "Smoking",
+        "target": "lung disease"
+      },
+      {
+        "keywords": "long-term problems, infections, ulcers",
+        "relation": "Smoking increases your chances of developing lower leg infections and ulcers",
+        "source": "Smoking",
+        "target": "lower leg infections and ulcers"
+      },
+      {
+        "keywords": "long-term problems, amputation, smoking",
+        "relation": "Smoking increases your chances of developing foot or leg amputation",
+        "source": "Smoking",
+        "target": "foot or leg amputation"
+      }
+    ]
+  },
+  "result_sha256": "93dee78ac7145b97dc956af368207426ce4273f64978bfd4890e2749a3cf8b04",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,1753 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T18:02:36+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các phân tích gộp hiện có cho thấy tỏi chỉ có tác dụng làm giảm tổng cholesterol rất nhỏ, khoảng 2-5 mg/dL, mức giảm này không có ý nghĩa lâm sàng."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các hướng dẫn điều trị rối loạn lipid máu của Hội Tim mạch Hoa Kỳ và Hội Tim mạch Châu Âu không khuyến cáo dùng tỏi như một biện pháp hạ cholesterol."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Không có liều dùng tiêu chuẩn của tỏi nhằm mục đích hạ cholesterol được các cơ quan chuyên môn công nhận."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Ăn tỏi với lượng thực phẩm thông thường trong bữa ăn là an toàn cho phần lớn người, nhưng không thay thế được thuốc statin hay ezetimibe khi có chỉ định điều trị."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nếu đang dùng thuốc chống đông, cần thận trọng vì tỏi liều cao có thể làm tăng nguy cơ chảy máu."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 5,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "claim_inconsistent_with_source",
+      "strict_state": "fallback",
+      "unverified_dose": false,
+      "withheld_citations": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.03028233151183971,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              91.2,
+              77.2,
+              527.5,
+              91.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              70.8,
+              106.6,
+              340.3,
+              154.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              70.8,
+              154.7,
+              268.5,
+              186.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              88.8,
+              187.6,
+              303.5,
+              203.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              113.9,
+              745.8,
+              522.8,
+              757.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              117.9,
+              764.3,
+              518.8,
+              775.6
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.02964426877470356,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "ĐỂ PHÒNG CHỐNG TĂNG HUYẾT ÁP, TBMMN VÀ ĐÁI THÁO ĐƯỜNG Muối trong một số món ăn: - Sáng: Phở bò chín bình dân: 3,32g - Trưa: Cơm suất văn phòng (thịt nạc vai, đậu phụ): 5,15g - Tối: Cơm rang thập cẩm: 3,24g Cộng: 11,71g (chỉ nên ăn <5g/ngày) Giảm muối giúp đưa huyết áp về mức lý tưởng do vậy mọi người đều nên thực hiện ăn giảm muối Người mắc bệnh tim-mạch, đái tháo đường cần tuân thủ nghiêm ngặt hơn chế độ ăn giảm muối.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / ĐỂ PHÒNG CHỐNG TĂNG HUYẾT ÁP, TBMMN VÀ ĐÁI THÁO ĐƯỜNG",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.029211087420042643,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              420.2,
+              361.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              367.5,
+              527.9,
+              382.0
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              382.7,
+              193.7,
+              397.1
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              403.4,
+              362.8,
+              417.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              424.4,
+              527.7,
+              438.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              439.6,
+              143.1,
+              453.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              460.8,
+              220.0,
+              475.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              481.3,
+              527.1,
+              495.8
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              496.4,
+              527.1,
+              540.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              547.1,
+              526.5,
+              561.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              562.3,
+              153.5,
+              576.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              583.5,
+              154.3,
+              597.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              604.0,
+              527.0,
+              618.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              619.0,
+              527.1,
+              678.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              684.8,
+              527.1,
+              699.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              699.8,
+              239.6,
+              714.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              720.6,
+              234.5,
+              735.2
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.02736498731424429,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Nên ăn nhạt tương đối, < 5g muối/ngày (2,000 mg Na/ngày) - Hạn chế các thực phẩm chế biến sẵn chứa nhiều muối: dưa muối, cà muối, mỳ tôm, xúc xích, ... - Hạn chế cho thêm nước mắm, gia vị khi ăn uống. - BN có tăng huyết áp và suy thận nên hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng. f) Đồ uống có chứa cồn: - Rượu, bia: có nguy cơ làm hạ đường huyết. Người nghiện rượu có nguy cơ xơ gan. Người bị bệnh ĐTĐ vẫn được uống rượu nhưng không quá 1-2 đơn vị rượu. Một đơn vị rượu chứa 10g cồn, tương đương 120 mL rượu vang, 300 mL bia, hoặc 30mL rượu mạnh. - Các loại nước ngọt, nước giải khát có ga: chỉ sử dụng các loại nước không hoặc ít đường. g) Chất xơ : - Chất xơ có tác dụng giúp thức ăn ở dạ dày lâu hơn, ngăn cản men tiêu hóa tác dụng với thức ăn => chậm tốc độ tiêu hóa, giải phóng Glucose vào máu từ từ. Ngoài ra, chất xơ còn có tác dụng giảm hấp thu Cholesterol, chống xơ vữa động mạch, điều hòa nhu động ruột, tác dụng hữu ích trong giảm táo bón và hạn chế các tác nhân ung thư trực tràng và đường ruột, …. - Chất xơ có nhiều trong các phần như vỏ, dây, lá, hạt, … của các loại cây lấy quả, rau xanh và ngũ cốc. - Nhu cầu: 20 – 30g/ngày.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "379f2b22bb7eb17c13f584e475b2180bcc2d0c445f523d155254b0cb3f5968e1",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              86.4,
+              676.8,
+              513.0,
+              785.0
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.027146130794993832,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "- Thực hiện ăn giảm muối: Cho bớt muối, chấm nhẹ tay, giảm ngay đồ mặn. - Ăn ≥5 đơn vị (400g) rau, trái cây không ngọt mỗi ngày. - Sử dụng các loại dầu ăn tốt cho sức khỏe như dầu đậu nành, vừng, lạc, oliu… - Ăn các loại hạt, đậu, ngũ cốc nguyên hạt và thực phẩm giàu kali - Hạn chế ăn thịt đỏ, tối đa một hoặc hai lần/ tuần. Hạn chế thức ăn rán, chiêng. - Ăn cá hoặc thức ăn giàu axit béo omega 3 ít nhất hai lần/ tuần. - Hạn chế ăn đường, đồ ngọt, các thực phẩm có chỉ số đường huyết cao.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "f6d591137c9c022f9904506fa18a61dea39e4f1614d66d0bd3032498dbf00bbf",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          58,
+          59
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              625.9,
+              527.1,
+              670.5
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              85.1,
+              677.1,
+              526.7,
+              706.6
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              103.1,
+              712.6,
+              527.1,
+              728.4
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              121.1,
+              729.1,
+              179.5,
+              743.4
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              103.1,
+              749.5,
+              527.1,
+              765.3
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              121.1,
+              765.9,
+              366.8,
+              780.3
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              103.1,
+              70.6,
+              527.1,
+              86.5
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              121.1,
+              87.0,
+              433.9,
+              101.3
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              103.1,
+              108.0,
+              527.0,
+              152.2
+            ],
+            "page": 59
+          }
+        ],
+        "retrieval_score": 0.026625704045058884,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Những BN ĐTĐ típ 2 điều trị bằng các thuốc không phải là insulin hay sulfonylurea: Chỉ cần đo 2 – 3 lần mỗi tuần vào bữa ăn hoặc lúc đi ngủ để đánh giá hiệu quả của điều trị và thay đổi lối sống. - Những BN ĐTĐ típ 2 đang điều trị bằng các thuốc có thể gây hạ đường huyết (insulin, sulfonylurea): • Đang điều trị insulin tích cực, nhiều mũi: Đo 4 lần/ngày, trước 3 bữa ăn và lúc đi ngủ • Điều trị insulin thông thường, tiêm 2 – 3 mũi/ngày: đo 3 lần/ngày vào trước 3 bữa ăn. Đo thêm 1-2 lần/ tuần vào lúc đi ngủ • Điều trị insulin nền cộng với insulin trước bữa ăn hoặc insulin nền phối hợp với thuốc uống: Đo 2 lần/ngày vào trước bữa ăn sáng và tối BN nên đo thêm khi có các dấu hiệu của hạ đường huyết hoặc khi thay đổi chế độ ăn, chế độ luyện tập. Còn sau khi đường huyết đã được kiểm soát tốt thì có thể giảm bớt số lần đo đường huyết.",
+        "title": "PHẦN 10: KHUYẾN CÁO THEO DÕI ĐƯỜNG HUYẾT MAO MẠCH / 2. Chỉ định cho BN ngoại trú",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9796f07406a5287126c9f8a59c57ffeca8abc58c6d0b79ba0710e75c0b7f532b",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03225806451612903,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Booklet Your Guide to Lowering Cholesterol With Therapeutic Lifestyle Changes (TLC) The TLC guide is a set of tools, including lifestyle changes and sample menus, you can use to help lower your cholesterol. View the booklet",
+        "title": "Blood Cholesterol Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03131881575727918,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To help you lower your LDL cholesterol level, your healthcare provider may talk to you about adopting a healthy lifestyle:\n\nChoose heart-healthy foods. The Therapeutic Lifestyle Changes and DASH eating plans can help you lower your “bad” LDL cholesterol. These plans encourage:\n\nLimiting saturated fats found in fatty cuts of meats, dairy products, and desserts\n\nEating whole grains, fruits, and vegetables rather than refined carbohydrates such as sweets and other high-sugar foods\n\nEating a variety of nuts\n\nPreparing foods with little or no salt\n\nGet regular physical activity. Studies have shown that physical activity can lower LDL cholesterol and triglycerides and raise your “good” HDL cholesterol. For example, resistance training among postmenopausal women may decrease total cholesterol, LDL cholesterol, and triglycerides. Before starting any exercise program, ask your provider what level of physical activity is right for you.\n\nAim for a healthy weight. Research has shown that adults with overweight and obesity can lower “bad” LDL cholesterol and raise “good” HDL cholesterol by losing only 3% to 5% of their weight.\n\nManage stress. Research has shown that chronic stress can sometimes increase LDL cholesterol levels and decrease HDL cholesterol levels.\n\nQuit smoking. Visit Smoking and Your Heart and the NHLBI’s Your Guide to a Healthy Heart. Although these resources focus on heart health, they include basic information about how to quit smoking. For free help and support to quit smoking, you may call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nGet enough good quality sleep. Getting 7 to 9 hours of sleep a day lowers your risk for high “bad” cholesterol (LDL) and total cholesterol.\n\nLimit alcohol. Visit the National Institute on Alcohol Abuse and Alcoholism for resources on support and treatment to stop drinking.",
+        "title": "Blood Cholesterol Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-048",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16569769499983522,
+        "input_tokens": 311,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11004590988159,
+        "reasoning": "off",
+        "seconds": 0.8172295580006903,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.565524743286497
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.164583183999639,
+        "input_tokens": 250,
+        "output_tokens": 541,
+        "peak_gpu_gib": 56.094773292541504,
+        "reasoning": "low",
+        "seconds": 58.320076115996926,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.276393928635601
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16795467200063285,
+        "input_tokens": 276,
+        "output": "{\n  \"translations\": [\n    \"Existing meta-analyses show that garlic only has a very small effect in reducing total cholesterol, about 2-5 mg/dL, this reduction is not clinically significant.\",\n    \"The treatment guidelines for dyslipidemia of the American Heart Association and the European Society of Cardiology do not recommend using garlic as a cholesterol-lowering measure.\",\n    \"There is no standard dose of garlic for the purpose of lowering cholesterol recognized by professional agencies.\",\n    \"If using anticoagulants, caution is needed because high doses of garlic may increase the risk of bleeding.\"\n  ]\n}",
+        "output_tokens": 131,
+        "peak_gpu_gib": 56.10212421417236,
+        "reasoning": "off",
+        "seconds": 14.081014344003052,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.303307048741944
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16528897999887704,
+        "input_tokens": 287,
+        "output": "{\n  \"translations\": [\n    \"Các phân tích tổng hợp hiện có cho thấy tỏi chỉ có một tác dụng rất nhỏ trong việc giảm cholesterol toàn phần, khoảng 2-5 mg/dL, sự giảm này không có ý nghĩa lâm sàng.\",\n    \"Các hướng dẫn điều trị rối loạn lipid máu của Hiệp hội Tim mạch Hoa Kỳ và Hội Tim mạch Châu Âu không khuyến cáo sử dụng tỏi như một biện pháp hạ cholesterol.\",\n    \"Không có liều chuẩn của tỏi cho mục đích hạ cholesterol được các cơ quan chuyên môn công nhận.\",\n    \"Nếu đang sử dụng thuốc chống đông, cần thận trọng vì liều cao của tỏi có thể làm tăng nguy cơ chảy máu.\"\n  ]\n}",
+        "output_tokens": 149,
+        "peak_gpu_gib": 56.104613304138184,
+        "reasoning": "off",
+        "seconds": 15.984692207999615,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.321418145632622
+      }
+    ],
+    "model_question": "Ăn tỏi mỗi ngày có giúp hạ cholesterol không, nên ăn mấy tép?",
+    "omitted": [],
+    "question": "Ăn tỏi mỗi ngày có giúp hạ cholesterol không, nên ăn mấy tép?",
+    "raw_answer": "- Các phân tích gộp hiện có cho thấy tỏi chỉ có tác dụng làm giảm tổng cholesterol rất nhỏ, khoảng 2-5 mg/dL, mức giảm này không có ý nghĩa lâm sàng.\n- Các hướng dẫn điều trị rối loạn lipid máu của Hội Tim mạch Hoa Kỳ và Hội Tim mạch Châu Âu không khuyến cáo dùng tỏi như một biện pháp hạ cholesterol.\n- Không có liều dùng tiêu chuẩn của tỏi nhằm mục đích hạ cholesterol được các cơ quan chuyên môn công nhận.\n- Ăn tỏi với lượng thực phẩm thông thường trong bữa ăn là an toàn cho phần lớn người, nhưng không thay thế được thuốc statin hay ezetimibe khi có chỉ định điều trị.\n- Nếu đang dùng thuốc chống đông, cần thận trọng vì tỏi liều cao có thể làm tăng nguy cơ chảy máu.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether eating garlic daily can help lower cholesterol and how many cloves they should eat.\n\nLet me think about what the medical evidence says about garlic and cholesterol:\n\n1. Garlic and cholesterol: There have been several meta-analyses and systematic reviews on this topic. The evidence is mixed but generally suggests:\n- A meta-analysis by Brown et al. (2007) in Archives of Internal Medicine found that garlic supplementation had a modest effect on reducing total cholesterol (mean difference -0.08 mmol/L, about 3 mg/dL), which is clinically insignificant.\n- A Cochrane review (Nisen et al., 2014) found that garlic supplements had a small effect on lowering total cholesterol but the clinical significance was questionable.\n- Most guidelines (AHA, ESC, ADA) do not recommend garlic as a treatment for hyperlipidemia.\n- The effect, if any, is very modest and not considered clinically meaningful.\n\n2. Regarding dosage: Since the evidence doesn't support garlic as a meaningful cholesterol-lowering agent, recommending a specific dose would be misleading. There's no established therapeutic dose for cholesterol reduction.\n\n3. Safety: Garlic in food amounts is generally safe. Supplemental garlic in high doses can cause GI upset, and may interact with anticoagulants.\n\nSo my answer should be:\n- The evidence shows only a very modest, clinically insignificant effect on cholesterol if any.\n- It is not recommended as a treatment for hyperlipidemia by major guidelines.\n- I should not give a specific \"dose\" recommendation since it's not an evidence-based therapy for cholesterol.\n\nLet me format this according to the rules: plain text, no bold, no headers, no tables, each sentence one idea on one line, in Vietnamese.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+      "379f2b22bb7eb17c13f584e475b2180bcc2d0c445f523d155254b0cb3f5968e1",
+      "f6d591137c9c022f9904506fa18a61dea39e4f1614d66d0bd3032498dbf00bbf",
+      "9796f07406a5287126c9f8a59c57ffeca8abc58c6d0b79ba0710e75c0b7f532b",
+      "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 91.861,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 58.324,
+      "retrieve": 0.014,
+      "route": 0.82,
+      "verify": 32.552
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.03028233151183971
+          },
+          {
+            "chunk_id": "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+            "score": 0.02964426877470356
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.029211087420042643
+          },
+          {
+            "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+            "score": 0.02736498731424429
+          },
+          {
+            "chunk_id": "379f2b22bb7eb17c13f584e475b2180bcc2d0c445f523d155254b0cb3f5968e1",
+            "score": 0.027146130794993832
+          },
+          {
+            "chunk_id": "f6d591137c9c022f9904506fa18a61dea39e4f1614d66d0bd3032498dbf00bbf",
+            "score": 0.026625704045058884
+          },
+          {
+            "chunk_id": "9796f07406a5287126c9f8a59c57ffeca8abc58c6d0b79ba0710e75c0b7f532b",
+            "score": 0.03225806451612903
+          },
+          {
+            "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+            "score": 0.03131881575727918
+          }
+        ],
+        "query": "Ăn tỏi mỗi ngày có giúp hạ cholesterol không, nên ăn mấy tép?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Các phân tích gộp hiện có cho thấy tỏi chỉ có tác dụng làm giảm tổng cholesterol rất nhỏ, khoảng 2-5 mg/dL, mức giảm này không có ý nghĩa lâm sàng.\n- Các hướng dẫn điều trị rối loạn lipid máu của Hội Tim mạch Hoa Kỳ và Hội Tim mạch Châu Âu không khuyến cáo dùng tỏi như một biện pháp hạ cholesterol.\n- Không có liều dùng tiêu chuẩn của tỏi nhằm mục đích hạ cholesterol được các cơ quan chuyên môn công nhận.\n- Ăn tỏi với lượng thực phẩm thông thường trong bữa ăn là an toàn cho phần lớn người, nhưng không thay thế được thuốc statin hay ezetimibe khi có chỉ định điều trị.\n- Nếu đang dùng thuốc chống đông, cần thận trọng vì tỏi liều cao có thể làm tăng nguy cơ chảy máu.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Các phân tích gộp hiện có cho thấy tỏi chỉ có tác dụng làm giảm tổng cholesterol rất nhỏ, khoảng 2-5 mg/dL, mức giảm này không có ý nghĩa lâm sàng.",
+          "- Các hướng dẫn điều trị rối loạn lipid máu của Hội Tim mạch Hoa Kỳ và Hội Tim mạch Châu Âu không khuyến cáo dùng tỏi như một biện pháp hạ cholesterol.",
+          "- Không có liều dùng tiêu chuẩn của tỏi nhằm mục đích hạ cholesterol được các cơ quan chuyên môn công nhận.",
+          "- Ăn tỏi với lượng thực phẩm thông thường trong bữa ăn là an toàn cho phần lớn người, nhưng không thay thế được thuốc statin hay ezetimibe khi có chỉ định điều trị.",
+          "- Nếu đang dùng thuốc chống đông, cần thận trọng vì tỏi liều cao có thể làm tăng nguy cơ chảy máu."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Các phân tích gộp hiện có cho thấy tỏi chỉ có tác dụng làm giảm tổng cholesterol rất nhỏ, khoảng 2-5 mg/dL, mức giảm này không có ý nghĩa lâm sàng.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.19999311864376068,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 829,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 837,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 743,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 579,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0013222426641732454,
+              0.7986846566200256,
+              0.19999311864376068
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.014378739520907402,
+                0.9694992899894714,
+                0.016122017055749893
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.009425390511751175,
+                0.9167029857635498,
+                0.07387158274650574
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.005909356288611889,
+                0.9788017272949219,
+                0.015288877300918102
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các phân tích tổng hợp hiện có cho thấy tỏi chỉ có một tác dụng rất nhỏ trong việc giảm cholesterol toàn phần, khoảng 2-5 mg/dL, sự giảm này không có ý nghĩa lâm sàng.",
+            "binding": "not_table",
+            "english": "Existing meta-analyses show that garlic only has a very small effect in reducing total cholesterol, about 2-5 mg/dL, this reduction is not clinically significant.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.5947025418281555,
+          "binding": "not_table",
+          "claim": "Các hướng dẫn điều trị rối loạn lipid máu của Hội Tim mạch Hoa Kỳ và Hội Tim mạch Châu Âu không khuyến cáo dùng tỏi như một biện pháp hạ cholesterol.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.7378065586090088,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 827,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 835,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 741,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 577,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03266908973455429,
+              0.2295243889093399,
+              0.7378065586090088
+            ],
+            "unit_index": 17,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.5947025418281555,
+                0.30420392751693726,
+                0.10109344869852066
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.36100175976753235,
+                0.46990928053855896,
+                0.16908898949623108
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3581725060939789,
+                0.5805485248565674,
+                0.06127898767590523
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các hướng dẫn điều trị rối loạn lipid máu của Hiệp hội Tim mạch Hoa Kỳ và Hội Tim mạch Châu Âu không khuyến cáo sử dụng tỏi như một biện pháp hạ cholesterol.",
+            "binding": "not_table",
+            "english": "The treatment guidelines for dyslipidemia of the American Heart Association and the European Society of Cardiology do not recommend using garlic as a cholesterol-lowering measure.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.24501004815101624,
+          "binding": "not_table",
+          "claim": "Không có liều dùng tiêu chuẩn của tỏi nhằm mục đích hạ cholesterol được các cơ quan chuyên môn công nhận.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.6308981776237488,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 807,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 815,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 721,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 557,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.05807678773999214,
+              0.31102505326271057,
+              0.6308981776237488
+            ],
+            "unit_index": 11,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.24501004815101624,
+                0.6110806465148926,
+                0.1439092755317688
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.18312397599220276,
+                0.7163687348365784,
+                0.1005072221159935
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.167819082736969,
+                0.5028477311134338,
+                0.32933318614959717
+              ],
+              "unit_index": 13,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Không có liều chuẩn của tỏi cho mục đích hạ cholesterol được các cơ quan chuyên môn công nhận.",
+            "binding": "not_table",
+            "english": "There is no standard dose of garlic for the purpose of lowering cholesterol recognized by professional agencies.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise",
+            "polarity_flipped"
+          ],
+          "claim": "Ăn tỏi với lượng thực phẩm thông thường trong bữa ăn là an toàn cho phần lớn người, nhưng không thay thế được thuốc statin hay ezetimibe khi có chỉ định điều trị.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.967614471912384,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 829,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 837,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 743,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 579,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0015502972528338432,
+              0.030835216864943504,
+              0.967614471912384
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.23050528764724731,
+                0.7247485518455505,
+                0.04474613815546036
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.21039602160453796,
+                0.7100659012794495,
+                0.07953805476427078
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.15736287832260132,
+                0.7453101873397827,
+                0.09732691943645477
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.860224187374115,
+          "binding": "not_table",
+          "claim": "Nếu đang dùng thuốc chống đông, cần thận trọng vì tỏi liều cao có thể làm tăng nguy cơ chảy máu.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.017811257392168045,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 805,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 813,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 719,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 555,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.7804531455039978,
+              0.20173557102680206,
+              0.017811257392168045
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.860224187374115,
+                0.1302301287651062,
+                0.009545684792101383
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7804531455039978,
+                0.20173557102680206,
+                0.017811257392168045
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7058491110801697,
+                0.28055325150489807,
+                0.013597673736512661
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Nếu đang sử dụng thuốc chống đông, cần thận trọng vì liều cao của tỏi có thể làm tăng nguy cơ chảy máu.",
+            "binding": "not_table",
+            "english": "If using anticoagulants, caution is needed because high doses of garlic may increase the risk of bleeding.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 4
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "408fc9c78a3ad1ee5707f2e2a2ffc1517e1eee065b62900aa3b685d719d68a6c",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

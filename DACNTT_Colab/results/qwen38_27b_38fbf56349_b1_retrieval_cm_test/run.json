@@ -1,0 +1,12 @@
+{
+  "bundle": "5d7568f7e29857374cd12eafcbb4a5a2b8162ad0eb462f3acdb1bb8ebb708245",
+  "embedding_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "gold": "b21262b1d6fb29a952801a7ec147866ca6b248a8f162d8dd1b32aa4a0fec8d80",
+  "kind": "retrieval_comparison",
+  "methods": [
+    "bm25",
+    "dense",
+    "hybrid"
+  ],
+  "suite": "cm_test"
+}

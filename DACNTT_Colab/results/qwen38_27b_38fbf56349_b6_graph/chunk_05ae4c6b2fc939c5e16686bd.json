@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 356,
+        "output_tokens": 622,
+        "seconds": 67.39037251199989
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nền chính được đề cập trong hướng dẫn",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng thận liên quan đến đái tháo đường",
+        "name": "biến chứng thận do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng bệnh lý thận mạn tính",
+        "name": "bệnh thận mạn",
+        "type": "bệnh"
+      },
+      {
+        "description": "Một biểu hiện biến chứng của bệnh thận mạn",
+        "name": "Quá tải dịch",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Phương pháp đánh giá lâm sàng",
+        "name": "Bệnh sử",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Phương pháp đánh giá lâm sàng",
+        "name": "khám lâm sàng",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số theo dõi trong đánh giá lâm sàng",
+        "name": "cân nặng",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng, đái tháo đường",
+        "relation": "biến chứng thận do ĐTĐ là biến chứng của ĐTĐ típ 2",
+        "source": "biến chứng thận do ĐTĐ",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "biến chứng, thận mạn",
+        "relation": "Quá tải dịch là biến chứng của bệnh thận mạn",
+        "source": "Quá tải dịch",
+        "target": "bệnh thận mạn"
+      },
+      {
+        "keywords": "đánh giá, lâm sàng",
+        "relation": "Bệnh sử được dùng để đánh giá Quá tải dịch",
+        "source": "Bệnh sử",
+        "target": "Quá tải dịch"
+      },
+      {
+        "keywords": "đánh giá, lâm sàng",
+        "relation": "khám lâm sàng được dùng để đánh giá Quá tải dịch",
+        "source": "khám lâm sàng",
+        "target": "Quá tải dịch"
+      },
+      {
+        "keywords": "theo dõi, chỉ số",
+        "relation": "cân nặng được dùng để đánh giá Quá tải dịch",
+        "source": "cân nặng",
+        "target": "Quá tải dịch"
+      }
+    ]
+  },
+  "result_sha256": "cf79a03f70499822f510c3785441ee4eb154e4858ba871b30d13b9d2a14ea1d2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

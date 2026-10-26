@@ -1,0 +1,116 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 389,
+        "output_tokens": 1038,
+        "seconds": 112.53380531800212
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý được đề cập trong hướng dẫn chẩn đoán và điều trị.",
+        "name": "Suy tim mạn tính",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp hạn chế muối trong khẩu phần.",
+        "name": "hạn chế muối",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mức giới hạn natri khuyến cáo.",
+        "name": "2 gam Natri/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biện pháp hạn chế lượng nước uống.",
+        "name": "hạn chế nước",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mức giới hạn nước khuyến cáo.",
+        "name": "1500 ml/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Triệu chứng của người bệnh suy tim nặng.",
+        "name": "hạ natri huyết",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Ngưỡng natri máu thấp xác định hạ natri huyết.",
+        "name": "Na<135mEq/L",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân có triệu chứng hạ natri huyết.",
+        "name": "người bệnh suy tim nặng",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng nhiều người bệnh gặp phải.",
+        "name": "giữ cả muối và nước",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hạn chế của biện pháp nhịn nước trong điều trị.",
+        "name": "khó điều trị tình trạng hạ natri huyết bằng nhịn nước",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "suy tim, chế độ ăn, muối",
+        "relation": "Người bệnh cần chú ý hạn chế muối trong khẩu phần.",
+        "source": "Suy tim mạn tính",
+        "target": "hạn chế muối"
+      },
+      {
+        "keywords": "natri, liều lượng, khẩu phần",
+        "relation": "Mức hạn chế muối là khoảng 2 gam Natri/ngày.",
+        "source": "hạn chế muối",
+        "target": "2 gam Natri/ngày"
+      },
+      {
+        "keywords": "suy tim, nước, điều trị",
+        "relation": "Cần hạn chế nước khi có triệu chứng hạ natri huyết.",
+        "source": "Suy tim mạn tính",
+        "target": "hạn chế nước"
+      },
+      {
+        "keywords": "nước, thể tích, giới hạn",
+        "relation": "Mức hạn chế nước là khoảng 1500 ml/ngày.",
+        "source": "hạn chế nước",
+        "target": "1500 ml/ngày"
+      },
+      {
+        "keywords": "natri máu, ngưỡng, xét nghiệm",
+        "relation": "Hạ natri huyết được xác định khi Na<135mEq/L.",
+        "source": "hạ natri huyết",
+        "target": "Na<135mEq/L"
+      },
+      {
+        "keywords": "triệu chứng, suy tim nặng, natri",
+        "relation": "Hạ natri huyết là một trong các triệu chứng của người bệnh suy tim nặng.",
+        "source": "hạ natri huyết",
+        "target": "người bệnh suy tim nặng"
+      },
+      {
+        "keywords": "giữ muối, giữ nước, bệnh nhân",
+        "relation": "Nhiều người bệnh suy tim nặng giữ cả muối và nước.",
+        "source": "người bệnh suy tim nặng",
+        "target": "giữ cả muối và nước"
+      },
+      {
+        "keywords": "điều trị, hạn chế, hiệu quả",
+        "relation": "Việc giữ cả muối và nước khiến khó điều trị hạ natri huyết bằng nhịn nước.",
+        "source": "giữ cả muối và nước",
+        "target": "khó điều trị tình trạng hạ natri huyết bằng nhịn nước"
+      }
+    ]
+  },
+  "result_sha256": "e8318c117a54c40057f9c76fc8d1b1da345e2aa404961ed68bfa4aa664a9ce61",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

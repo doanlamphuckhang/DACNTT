@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 317,
+        "output_tokens": 296,
+        "seconds": 31.908707398000843
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nền tảng của việc phòng ngừa và làm chậm diễn tiến biến chứng",
+        "name": "Kiểm soát đường huyết chặt chẽ",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biến chứng thần kinh liên quan đến đái tháo đường",
+        "name": "biến chứng thần kinh do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Viết tắt của đái tháo đường",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phòng ngừa, kiểm soát đường huyết, biến chứng thần kinh",
+        "relation": "được xem là nền tảng của việc phòng ngừa và làm chậm diễn tiến",
+        "source": "Kiểm soát đường huyết chặt chẽ",
+        "target": "biến chứng thần kinh do ĐTĐ"
+      },
+      {
+        "keywords": "nguyên nhân, biến chứng thần kinh",
+        "relation": "là biến chứng do",
+        "source": "biến chứng thần kinh do ĐTĐ",
+        "target": "ĐTĐ"
+      }
+    ]
+  },
+  "result_sha256": "e34c74175c1f40211c154ff16a90c5022f11bd8441abbd03e3e41519fc925459",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

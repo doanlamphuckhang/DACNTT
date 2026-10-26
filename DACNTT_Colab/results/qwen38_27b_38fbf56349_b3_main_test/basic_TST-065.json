@@ -1,0 +1,1134 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:59:02+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 1,
+          "end": 1357,
+          "origin": "top_unit",
+          "score": 0.8594033718109131,
+          "start": 1123,
+          "text": "e) Các phương pháp điều trị tổng thể bao gồm một số các biện pháp sau: - Tư vấn, hỗ trợ, can thiệp thay đổi lối sống: không hút thuốc, không uống rượu bia, chế độ ăn và hoạt động thể lực (áp dụng cho tất cả người bệnh, các giai đoạn)."
+        },
+        {
+          "citation_id": 1,
+          "end": 1122,
+          "origin": "top_unit",
+          "score": 0.8574609756469727,
+          "start": 992,
+          "text": "d) Chất lượng chăm sóc, điều trị BN đái tháo đường cần được thường xuyên giám sát, lượng giá và hiệu chỉnh cho phù hợp 1-2 lần/năm"
+        },
+        {
+          "citation_id": 4,
+          "end": 611,
+          "origin": "top_unit",
+          "score": 0.8462658524513245,
+          "start": 509,
+          "text": "- BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ."
+        },
+        {
+          "citation_id": 3,
+          "end": 317,
+          "origin": "top_unit",
+          "score": 0.8429886102676392,
+          "start": 103,
+          "text": "- Thường xuyên hạ đường huyết (glucose <3,9 mmol/L) hoặc hạ đường huyết không có triệu chứng - HbA1c cao ≥ 7,0% và đường huyết dao động nhiều - Muốn hạ HbA1c < 7,0% mà không gây hạ đường huyết (glucose < 3,9mmol/L)"
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            1123,
+            1357
+          ],
+          [
+            992,
+            1122
+          ]
+        ],
+        "3": [
+          [
+            103,
+            317
+          ]
+        ],
+        "4": [
+          [
+            509,
+            611
+          ]
+        ]
+      },
+      "state": "abstain",
+      "withheld_citations": [
+        2
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              113.2,
+              392.7,
+              127.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              133.9,
+              527.0,
+              148.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              148.9,
+              527.1,
+              178.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              184.6,
+              400.9,
+              199.1
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              205.7,
+              527.1,
+              220.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              220.8,
+              527.1,
+              250.0
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              256.6,
+              527.1,
+              271.2
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              271.7,
+              527.1,
+              315.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              322.4,
+              527.1,
+              336.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              337.5,
+              527.1,
+              366.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              373.3,
+              527.1,
+              387.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              388.4,
+              387.2,
+              402.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              409.2,
+              473.1,
+              423.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              430.2,
+              527.1,
+              444.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              445.2,
+              527.1,
+              474.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              481.1,
+              339.1,
+              495.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              502.1,
+              256.5,
+              516.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Nguyên tắc điều trị cho người bệnh đái tháo đường a) Lập kế hoạch toàn diện, tổng thể, lấy người bệnh làm trung tâm, cá nhân hóa cho mỗi người mắc đái tháo đường, phát hiện và dự phòng sớm, tích cực các yếu tố nguy cơ, giảm các tai biến và biến cố. b) Đánh giá tổng thể và quyết định điều trị dựa trên cơ sở: - Tình trạng sức khỏe chung, bệnh lý đi kèm, các chức năng trong hoạt động thường ngày, thói quen sinh hoạt, điều kiện kinh tế, xã hội, yếu tố tâm lý, tiên lượng sống, cá thể hoá mục tiêu điều trị. - Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có. c) Dịch vụ tư vấn dinh dưỡng, hoạt động thể lực, tự theo dõi, hỗ trợ điều trị nên được triển khai, sẵn sàng cung cấp, hỗ trợ cho bác sỹ điều trị, điều dưỡng, nhân viên y tế, người chăm sóc và BN. d) Chất lượng chăm sóc, điều trị BN đái tháo đường cần được thường xuyên giám sát, lượng giá và hiệu chỉnh cho phù hợp 1-2 lần/năm e) Các phương pháp điều trị tổng thể bao gồm một số các biện pháp sau: - Tư vấn, hỗ trợ, can thiệp thay đổi lối sống: không hút thuốc, không uống rượu bia, chế độ ăn và hoạt động thể lực (áp dụng cho tất cả người bệnh, các giai đoạn). - Tư vấn tuân thủ điều trị, kiểm soát cân nặng - Thuốc uống hạ đường huyết",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.03076923076923077,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "35528be1a919aa4d4ab9b127aa814014d563494a8d7657c8bf826e761b268937",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          59
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              281.8,
+              527.1,
+              311.1
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              85.1,
+              317.2,
+              527.1,
+              331.8
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              103.1,
+              332.3,
+              217.0,
+              346.6
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              85.1,
+              353.1,
+              373.8,
+              367.6
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              85.1,
+              374.0,
+              519.5,
+              388.5
+            ],
+            "page": 59
+          }
+        ],
+        "retrieval_score": 0.03047794966520434,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Chỉ định đo đường huyết liên tục (continuous glucose monitoring – CGM) cho những BN đái tháo đường: - Thường xuyên hạ đường huyết (glucose <3,9 mmol/L) hoặc hạ đường huyết không có triệu chứng - HbA1c cao ≥ 7,0% và đường huyết dao động nhiều - Muốn hạ HbA1c < 7,0% mà không gây hạ đường huyết (glucose < 3,9mmol/L)",
+        "title": "PHẦN 10: KHUYẾN CÁO THEO DÕI ĐƯỜNG HUYẾT MAO MẠCH / 4. Chỉ định đo đường huyết liên tục (continuous glucose monitoring – CGM) cho những BN đái tháo đường:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.0293236301369863,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              180.4,
+              146.8,
+              431.7,
+              161.1
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              188.3,
+              527.1,
+              262.4
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              269.1,
+              527.1,
+              432.9
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.029206349206349208,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC Bệnh đái tháo đường là bệnh rối loạn chuyển hóa, có đặc điểm tăng glucose huyết mạn tính do khiếm khuyết về tiết insulin, về tác động của insulin, hoặc cả hai. Tăng glucose mạn tính trong thời gian dài gây nên những rối loạn chuyển hóa carbohydrate, protide, lipide, gây tổn thương ở nhiều cơ quan khác nhau, đặc biệt ở tim và mạch máu, thận, mắt, thần kinh. Theo Liên đoàn Đái tháo đường Quốc tế (IDF), năm 2019 toàn thế giới có 463 triệu người (trong độ tuổi 20-79) bị bệnh đái tháo đường (ĐTĐ), dự kiến sẽ đạt 578 triệu người vào năm 2030 và 700 triệu người vào năm 2045. Ước tính hơn 4 triệu người trong độ tuổi từ 20-79 đã tử vong vì các nguyên nhân liên quan đến ĐTĐ trong năm 2019. Bên cạnh đó, cùng với việc tăng sử dụng thực phẩm không thích hợp, ít hoặc không hoạt động thể lực ở trẻ em, bệnh ĐTĐ típ 2 đang có xu hướng tăng ở cả trẻ em, trở thành vấn đề sức khỏe cộng đồng nghiêm trọng. Bệnh ĐTĐ gây nên nhiều biến chứng nguy hiểm, là nguyên nhân hàng đầu gây bệnh tim mạch, mù lòa, suy thận, và cắt cụt chi.",
+        "title": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.027425373134328357,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1fb38ace5eb7eadb6c1b153f4a91a1f5e04af66a8d1abedc178a888cdec4d479",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0293236301369863,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Managing diabetes isn’t always easy. Feeling stressed, sad, or angry is common when you are living with diabetes. You may know what to do to stay healthy but may have trouble sticking with your plan over time. Long-term stress can raise your blood glucose and blood pressure, but you can learn ways to lower your stress. Try deep breathing, gardening, taking a walk, doing yoga, meditating, doing a hobby, or listening to your favorite music. Learn more about healthy ways to cope with stress.",
+        "title": "Diabetic Kidney Disease / How can I cope with the stress of managing my diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.029236022193768675,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Blood pressure is the force of your blood against the wall of your blood vessels. High blood pressure makes your heart work too hard. It can cause heart attack, stroke, and kidney disease. Your health care team will also work with you to help you set and reach your blood pressure goal. The blood pressure goal for most people with diabetes is below 140/90 mm Hg. Ask your health care team what your goal should be. Protect your kidneys by keeping your blood pressure under control. Medicines that lower blood pressure can also help slow kidney damage. Two types of blood pressure medicines, ACE inhibitors and ARBs, play a special role in protecting your kidneys. Each has been found to slow kidney damage in people with diabetes who have high blood pressure and DKD. The names of these medicines end in –pril or –sartan. ACE inhibitors and ARBs are not safe for women who are pregnant.",
+        "title": "Diabetic Kidney Disease / How can I keep my kidneys healthy if I have diabetes? / Control your blood pressure",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-065",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16406541500327876,
+        "input_tokens": 308,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.10936641693115,
+        "reasoning": "off",
+        "seconds": 0.809128574001079,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.65128265757015
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7562391560022661,
+        "input_tokens": 3631,
+        "output_tokens": 259,
+        "peak_gpu_gib": 56.93766975402832,
+        "reasoning": "low",
+        "seconds": 28.54794553100146,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.072456710369599
+      }
+    ],
+    "model_question": "Người đái tháo đường có nên xông hơi thường xuyên không?",
+    "omitted": [],
+    "question": "Người đái tháo đường có nên xông hơi thường xuyên không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether people with diabetes should regularly use steam baths/saunas (xông hơi).\n\nLet me review the provided documents to see if any of them mention xông hơi (steam bath/sauna):\n\n[1] - General principles of diabetes treatment: lifestyle changes, diet, exercise, medication\n[2] - Nutrition: protein for kidney complications, fruits, cholesterol, micronutrients\n[3] - CGM indications\n[4] - Exercise recommendations for type 2 diabetes\n[5] - Definition and epidemiology of diabetes\n[6] - Lifestyle modification: physical activity, assessment before exercise, exercise with complications, effects of diabetes medications and exercise\n[7] - Stress management for diabetes\n[8] - Blood pressure control for diabetic kidney disease\n\nNone of the provided documents mention xông hơi (steam bath/sauna) in any form. There is no evidence in the provided documents about whether people with diabetes should or should not use steam baths regularly.\n\nAccording to my instructions: \"Nếu tài liệu không có bằng chứng cho ý nào được hỏi, chỉ viết đúng: KHÔNG ĐỦ BẰNG CHỨNG\"\n\nI should respond with exactly that.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "35528be1a919aa4d4ab9b127aa814014d563494a8d7657c8bf826e761b268937",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "1fb38ace5eb7eadb6c1b153f4a91a1f5e04af66a8d1abedc178a888cdec4d479",
+      "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 29.58,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 28.564,
+      "retrieve": 0.014,
+      "route": 0.812,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.03076923076923077
+          },
+          {
+            "chunk_id": "35528be1a919aa4d4ab9b127aa814014d563494a8d7657c8bf826e761b268937",
+            "score": 0.03047794966520434
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.0293236301369863
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": 0.029206349206349208
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.027425373134328357
+          },
+          {
+            "chunk_id": "1fb38ace5eb7eadb6c1b153f4a91a1f5e04af66a8d1abedc178a888cdec4d479",
+            "score": 0.0293236301369863
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.029236022193768675
+          }
+        ],
+        "query": "Người đái tháo đường có nên xông hơi thường xuyên không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "a63eb0e2155466951c7100c9eb6d5c98b621392f4f2a61b3c97f3b87d1cd597b",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

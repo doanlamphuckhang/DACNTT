@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 560,
+        "output_tokens": 1519,
+        "seconds": 164.14964035400044
+      }
+    ],
+    "entities": [
+      {
+        "description": "Triệu chứng thường gặp trong suy tim, bao gồm khó thở khi gắng sức, phải ngồi và kịch phát về đêm.",
+        "name": "khó thở",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng thường gặp, liên quan đến tình trạng ứ dịch.",
+        "name": "phù vùng thấp",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tình trạng bệnh lý tim mạch có thể kèm theo các dấu hiệu như tĩnh mạch cổ nổi, gan to.",
+        "name": "suy tim sung huyết",
+        "type": "bệnh"
+      },
+      {
+        "description": "Dấu hiệu lâm sàng có thể xuất hiện kèm theo suy tim sung huyết.",
+        "name": "tĩnh mạch cổ nổi",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu lâm sàng có thể xuất hiện kèm theo suy tim sung huyết.",
+        "name": "gan to",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Giai đoạn bệnh mà bệnh nhân thường không bị phù nếu cung lượng tim lúc nghỉ còn bảo tồn.",
+        "name": "suy tim còn bù",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số quyết định việc bệnh nhân suy tim còn bù có bị phù hay lạnh tay chân.",
+        "name": "cung lượng tim lúc nghỉ",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm đối tượng có đặc điểm lâm sàng riêng khi bị suy tim mất bù cấp.",
+        "name": "người bệnh già",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng cấp tính ở người già, thường kèm sảng lẫn và giảm chức năng nhận thức sau điều trị.",
+        "name": "suy tim mất bù cấp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một trong những nguyên nhân có thể gây suy tim mất bù cấp ở người già.",
+        "name": "viêm phổi",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nguyên nhân có thể gây suy tim ở người già có đái tháo đường và bệnh cơ tim thiếu máu.",
+        "name": "hẹp van động mạch chủ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường, yếu tố nền kết hợp với bệnh cơ tim thiếu máu gây suy tim ở người già.",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "suy tim, khó thở, triệu chứng",
+        "relation": "Suy tim sung huyết thường gặp triệu chứng khó thở, bao gồm khó thở khi gắng sức, phải ngồi và kịch phát về đêm.",
+        "source": "suy tim sung huyết",
+        "target": "khó thở"
+      },
+      {
+        "keywords": "suy tim, phù, triệu chứng",
+        "relation": "Suy tim sung huyết thường gặp triệu chứng phù vùng thấp.",
+        "source": "suy tim sung huyết",
+        "target": "phù vùng thấp"
+      },
+      {
+        "keywords": "suy tim, tĩnh mạch cổ, dấu hiệu",
+        "relation": "Suy tim sung huyết có thể kèm thêm tĩnh mạch cổ nổi.",
+        "source": "suy tim sung huyết",
+        "target": "tĩnh mạch cổ nổi"
+      },
+      {
+        "keywords": "suy tim, gan to, dấu hiệu",
+        "relation": "Suy tim sung huyết có thể kèm thêm gan to.",
+        "source": "suy tim sung huyết",
+        "target": "gan to"
+      },
+      {
+        "keywords": "suy tim còn bù, cung lượng tim, phù",
+        "relation": "Bệnh nhân suy tim còn bù thường không bị phù nếu cung lượng tim lúc nghỉ còn bảo tồn.",
+        "source": "suy tim còn bù",
+        "target": "cung lượng tim lúc nghỉ"
+      },
+      {
+        "keywords": "suy tim còn bù, cung lượng tim, lạnh tay chân",
+        "relation": "Nếu cung lượng tim lúc nghỉ thấp, người bệnh suy tim còn bù sẽ lạnh tay chân.",
+        "source": "suy tim còn bù",
+        "target": "cung lượng tim lúc nghỉ"
+      },
+      {
+        "keywords": "người già, suy tim mất bù, sảng lẫn",
+        "relation": "Người bệnh già bị suy tim mất bù cấp thường hay sảng lẫn.",
+        "source": "người bệnh già",
+        "target": "suy tim mất bù cấp"
+      },
+      {
+        "keywords": "suy tim mất bù, nhận thức, người già",
+        "relation": "Sau khi điều trị qua cơn cấp tính của suy tim mất bù, chức năng nhận thức của người bệnh già thường giảm.",
+        "source": "suy tim mất bù cấp",
+        "target": "người bệnh già"
+      },
+      {
+        "keywords": "viêm phổi, suy tim mất bù, nguyên nhân",
+        "relation": "Viêm phổi có thể là nguyên nhân gây suy tim mất bù cấp ở người già.",
+        "source": "viêm phổi",
+        "target": "suy tim mất bù cấp"
+      },
+      {
+        "keywords": "hẹp van, suy tim, nguyên nhân",
+        "relation": "Hẹp van động mạch chủ có thể là nguyên nhân gây suy tim ở người già có ĐTĐ và bệnh cơ tim thiếu máu.",
+        "source": "hẹp van động mạch chủ",
+        "target": "suy tim"
+      },
+      {
+        "keywords": "ĐTĐ, suy tim, bệnh cơ tim",
+        "relation": "ĐTĐ kết hợp với bệnh cơ tim thiếu máu là yếu tố nền cho suy tim do hẹp van động mạch chủ ở người già.",
+        "source": "ĐTĐ",
+        "target": "suy tim"
+      },
+      {
+        "keywords": "ho về đêm, mất bù, tiên lượng",
+        "relation": "Ho về đêm (liên quan đến khó thở) thường xuất hiện trước tình trạng mất bù từ 1-2 tuần.",
+        "source": "khó thở",
+        "target": "suy tim"
+      }
+    ]
+  },
+  "result_sha256": "a0c7dd9cdc0cb76c9dbadc984dd78dca51faf2bc1f0f4971a42aecb85c9b5a3a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,73 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 357,
+        "output_tokens": 572,
+        "seconds": 61.68045117300062
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh cần đánh giá kết quả điều trị",
+        "name": "đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số dùng để đánh giá kết quả điều trị",
+        "name": "đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Phương pháp đo đơn giản, rẻ tiền và nhanh",
+        "name": "đo đường huyết mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Phương pháp đo thay thế để đánh giá kết quả",
+        "name": "đo đường huyết tĩnh mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm người bệnh có nhu cầu đo đường huyết khác nhau",
+        "name": "BN",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đánh giá điều trị, bắt buộc",
+        "relation": "Đánh giá kết quả điều trị đái tháo đường bắt buộc phải dựa vào kết quả đo đường huyết",
+        "source": "đái tháo đường",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "phương pháp đo",
+        "relation": "Đường huyết có thể được đo bằng phương pháp mao mạch",
+        "source": "đường huyết",
+        "target": "đo đường huyết mao mạch"
+      },
+      {
+        "keywords": "phương pháp đo",
+        "relation": "Đường huyết có thể được đo bằng phương pháp tĩnh mạch",
+        "source": "đường huyết",
+        "target": "đo đường huyết tĩnh mạch"
+      },
+      {
+        "keywords": "ưu điểm, đơn giản, rẻ tiền, nhanh",
+        "relation": "Đo đường huyết mao mạch có ưu điểm đơn giản, rẻ tiền và cho kết quả nhanh",
+        "source": "đo đường huyết mao mạch",
+        "target": "đo đường huyết mao mạch"
+      },
+      {
+        "keywords": "tần suất đo, khác biệt cá nhân",
+        "relation": "Số lần đo đường huyết cần thiết là khác nhau giữa các BN",
+        "source": "BN",
+        "target": "đường huyết"
+      }
+    ]
+  },
+  "result_sha256": "11723e1986a4849ecdb0e7536f8f9ae342a9f04bf9078b6301bb50bdcfcb62b1",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

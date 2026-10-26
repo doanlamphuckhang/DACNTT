@@ -1,0 +1,1149 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": {
+      "accepted": false,
+      "additions": [],
+      "before": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 0
+      },
+      "dropped_parts": [],
+      "parts": [],
+      "policy": "missing_part_quotes",
+      "reason": "no_missing_parts",
+      "refused_additions": []
+    },
+    "created_utc": "2026-10-25T19:18:07+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1314,
+                  "start": 1255,
+                  "text": "Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ)."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo hướng dẫn Bộ Y tế 2020, mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ)."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                7
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 366,
+                  "start": 187,
+                  "text": "Try to do these kinds of activities two or three times a week.1 Some activities that need balance may be unsafe for people with nerve damage or vision problems caused by diabetes."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Trang NIDDK khuyên cố gắng thực hiện các hoạt động thăng bằng và giãn cơ hai hoặc ba lần một tuần."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            1255,
+            1314
+          ]
+        ],
+        "7": [
+          [
+            187,
+            366
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "dc590909a0994230df6cb1eff900dfc4ad7d671ce0646687f2d1387928b0415c",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          43,
+          44
+        ],
+        "regions": [
+          {
+            "bbox": [
+              90.0,
+              540.9,
+              541.2,
+              570.2
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              173.9,
+              64.2,
+              439.3,
+              78.5
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              90.0,
+              105.7,
+              537.1,
+              135.1
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              90.0,
+              294.5,
+              529.7,
+              323.8
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              90.0,
+              480.4,
+              536.2,
+              509.7
+            ],
+            "page": 44
+          }
+        ],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "3. Giai đoạn làm nguội: Từ 5 – 10 phút. Đây là giai đoạn thư giãn, thả lỏng cơ thể sau giai đoạn tập luyện, các động tác chậm để đưa cơ thể dần dần về trạng thái ban đầu.\nMỘT SỐ VÍ DỤ VỀ HOẠT ĐỘNG THỂ LỰC.\nHoạt động thể lực mức độ vừa: Làm tăng nhịp tim so với bình thường; Thực hiện ít nhất 30 phút/ngày x 5 ngày/tuần.\nHoạt động thể lực mức độ nặng: Làm tăng nhịp tim và nhịp thở; Thực hiện ít nhất 75 phút/tuần Hoạt động ngồi, thói quen tĩnh tại: Nên hạn chế. Nếu do công việc phải ngồi thì cứ sau 1 giờ nên giải lao 5 phút để HĐTL.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 3. Giai đoạn làm nguội: Từ 5 – 10 phút. Đây là giai đoạn thư giãn, thả lỏng cơ thể sau",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              58.2,
+              491.1,
+              72.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              100.1,
+              137.8,
+              114.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              120.7,
+              525.2,
+              164.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              171.5,
+              535.8,
+              200.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              208.0,
+              249.1,
+              222.3
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              228.4,
+              521.5,
+              272.8
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              279.7,
+              241.2,
+              294.1
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              300.2,
+              472.3,
+              314.7
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              321.1,
+              264.4,
+              335.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              342.1,
+              187.9,
+              356.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              363.1,
+              240.5,
+              377.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              384.0,
+              265.5,
+              398.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              405.0,
+              496.2,
+              419.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              425.8,
+              417.0,
+              440.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              447.3,
+              201.2,
+              462.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.03225806451612903,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Phụ lục 3.4: HOẠT ĐỘNG THỂ LỰC ĐỐI VỚI BỆNH NHÂN THA- ĐTĐ Khái niệm:\n• Hoạt động thể lực: Tất cả các hoạt động dùng đến sức cơ dẫn đến tiêu thụ năng lượng, bao gồm các hoạt động sinh hoạt hàng ngày (đi chợ, leo cầu thang…) và những bài tập luyện.\n• Tập luyện thể lực: là một dạng hoạt động thể lực, là hoạt động có kế hoạch, nhằm rèn luyện thân thể Tăng cường hoạt động thể lực:\n• Bảo đảm tối thiểu ở mức độ vừa (có tăng nhịp tim) và ≥ 30 phút/ngày x 5 ngày/tuần; Cần tập luyện đối kháng ít nhất 2 lần/tuần (nếu sức khỏe cho phép). Không ngồi một chỗ quá lâu.\nLợi ích của hoạt động thể lực:\n• Giảm glucose máu do tăng sử dụng glucose và tăng nhạy cảm Insulin • Giảm cân và duy trì cân nặng • Giảm huyết áp • Giảm rối loạn Lipid máu • Cải thiện hoạt động tim mạch • Tập luyện đều đặn là tăng sức mạnh, độ dẻo dai và sự linh hoạt của cơ thể • Giảm stress, giúp duy trì và cải thiện chất lượng cuộc sống Luyện tập đúng cách",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Phụ lục 3.4: HOẠT ĐỘNG THỂ LỰC ĐỐI VỚI BỆNH NHÂN THA- ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "712a3932cee6d5353ef40336d88eb3bf8e4257b37acaa95d77acbbad511969d3",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          259
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              474.4,
+              218.2,
+              486.4
+            ],
+            "page": 259
+          },
+          {
+            "bbox": [
+              56.6,
+              491.3,
+              485.0,
+              580.5
+            ],
+            "page": 259
+          }
+        ],
+        "retrieval_score": 0.030330882352941176,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "2. Tập luyện - vận động thể lực - Giúp giảm cân, duy trì cân nặng lý tưởng. - Giảm TC, TG, LDL-c và Tăng HDL-c - Góp phần kiểm soát tốt đường huyết và huyết áp Thời gian tập luyện - vận động thể lực khoảng 30 đến 45 phút mỗi ngày, 5 ngày mỗi tuần, cường độ và thời gian tập tùy thuộc vào tình trạng sức khỏe nhất là những người có bệnh lý huyết áp, mạch vành, suy tim…",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 2. Tập luyện - vận động thể lực",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              73.2,
+              550.3,
+              567.8,
+              678.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              679.3,
+              571.8,
+              721.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              722.4,
+              569.9,
+              750.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              751.2,
+              549.7,
+              793.7
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.03007688828584351,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Giáo dục, tư vấn cho người bệnh tăng huyết áp 1. Tích cực thay đổi lối sống: a) Chế độ ăn hợp lý: - Giảm ăn mặn, đảm bảo đủ kali và các yếu tố vi lượng; - Tăng cường rau xanh, quả tươi, nhiều mầu sắc, ưu tiên các loại hạt thô, dầu thực vật; - Hạn chế thức ăn nhiều cholesterol và axít béo no; cân đối dầu thực vật và mỡ động vật; - Hạn chế thức ăn chế biến sẵn, đồ uống ngọt có gas. b) Duy trì cân nặng lý tưởng: BMI 18,5 đến 22,9 kg/m2; vòng bụng <90cm (nam) và <80cm (nữ); c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ). Không uống rượu nhiều cùng một lúc; d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc; e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động); f) Tránh lo âu, căng thẳng; cần có thời gian thư giãn, nghỉ ngơi hợp lý, tránh bị lạnh đột ngột. 2. Tuân thủ điều trị, không tự ý bỏ thuốc hoặc giảm liều khi không có chỉ định của Bác sỹ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Giáo dục, tư vấn cho người bệnh tăng huyết áp",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "62094abb4f15382c265da140923b9f2db55bd3c529ce9fdad27ef98920bff958",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              90.0,
+              469.1,
+              541.2,
+              513.3
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              520.0,
+              450.7,
+              534.3
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.029709507042253523,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Giai đoạn khởi động: Từ 5 - 10 phút, giúp làm ấm người, nên thực hiện những động tác đơn giản, dễ, cường độ thấp để cơ ấm lên từ từ và dễ co duỗi khi vào bài tập vận động. Khởi động các khớp từ đầu, cổ, tay, hông, đầu gối, cổ chân.\n2. Giai đoạn tập luyện: Thực hiện các bài tập vận động từ 20 - 30 p.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Giai đoạn khởi động: Từ 5 - 10 phút, giúp làm ấm người, nên thực hiện những",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "12e25beb597f38ea0d2946847681af0f8a858a249a8e58571d2909fc9b3055d5",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "Balance and stretching activities may help you move better and have stronger muscles and bones. You may want to try standing on one leg or stretching your legs when sitting on the floor. Try to do these kinds of activities two or three times a week.1 Some activities that need balance may be unsafe for people with nerve damage or vision problems caused by diabetes. Ask your health care professional or health care team about activities that are safe for you. If you can, try to do different types of physical activities. Start slowly with activities you enjoy.",
+        "title": "Healthy Living with Diabetes / How can physical activity help manage my diabetes? / Do different types of physical activity / Balance and stretching activities",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      },
+      {
+        "chunk_id": "7bcef5e26160660d49e5f89e792c0ff2622b3e69e412ce954ee15e07d6c1ac54",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "Strength training or resistance training may make your muscles and bones stronger. You can try lifting weights or doing other exercises such as wall pushups or arm raises. Try to do this kind of training two times a week.1",
+        "title": "Healthy Living with Diabetes / How can physical activity help manage my diabetes? / Do different types of physical activity / Strength training or resistance training",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "MLT-013",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16432944299958763,
+        "input_tokens": 337,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11739778518677,
+        "reasoning": "off",
+        "seconds": 0.8119054689996119,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.621693371058381
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6496683639998082,
+        "input_tokens": 3173,
+        "output_tokens": 351,
+        "peak_gpu_gib": 56.82375192642212,
+        "reasoning": "low",
+        "seconds": 38.523841232999985,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.111240955362707
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16727955299938913,
+        "input_tokens": 179,
+        "output": "{\"translations\": [\"The NIDDK page advises trying to perform balance and stretching activities two or three times a week.\"]}",
+        "output_tokens": 26,
+        "peak_gpu_gib": 56.077239990234375,
+        "reasoning": "off",
+        "seconds": 2.8385609569995722,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.15957078035859
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1600999309994222,
+        "input_tokens": 198,
+        "output": "{\n  \"translations\": [\n    \"Trang NIDDK khuyên nên cố gắng thực hiện các hoạt động thăng bằng và kéo giãn hai hoặc ba lần một tuần.\"\n  ]\n}",
+        "output_tokens": 42,
+        "peak_gpu_gib": 56.083006858825684,
+        "reasoning": "off",
+        "seconds": 4.549174280000443,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.232444706426131
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16665443599777063,
+        "input_tokens": 276,
+        "output": "{\"verdicts\": [\"same\"]}",
+        "output_tokens": 9,
+        "peak_gpu_gib": 56.10212421417236,
+        "reasoning": "off",
+        "seconds": 1.0377595119971375,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.672529517633393
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1654551529973105,
+        "input_tokens": 324,
+        "output": "{\"missing\": []}",
+        "output_tokens": 6,
+        "peak_gpu_gib": 56.11445379257202,
+        "reasoning": "off",
+        "seconds": 0.7063067079980101,
+        "stage": "cover_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.494893127953846
+      }
+    ],
+    "model_question": "Ngoài đi bộ, hướng dẫn Bộ Y tế 2020 khuyên tập kháng lực mấy lần mỗi tuần, và trang NIDDK khuyên tập các bài thăng bằng, giãn cơ mấy lần mỗi tuần?",
+    "omitted": [],
+    "question": "Ngoài đi bộ, hướng dẫn Bộ Y tế 2020 khuyên tập kháng lực mấy lần mỗi tuần, và trang NIDDK khuyên tập các bài thăng bằng, giãn cơ mấy lần mỗi tuần?",
+    "raw_answer": "Theo hướng dẫn Bộ Y tế 2020, mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ) [1].\nTrang NIDDK khuyên cố gắng thực hiện các hoạt động thăng bằng và giãn cơ hai hoặc ba lần một tuần [7].",
+    "reasoning": "low",
+    "reasoning_text": "The user asks two specific questions:\n1. According to Bộ Y tế 2020 (source [1]), how many times per week is resistance training recommended?\n2. According to NIDDK (source [7]), how many times per week are balance and stretching activities recommended?\n\nLet me find the relevant evidence:\n\nFrom source [1] (Bộ Y tế 2020):\n\"Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ).\"\n\nFrom source [7] (NIDDK):\n\"Try to do these kinds of activities two or three times a week.\"\n\nNow I need to write the answer following the rules:\n- Answer directly\n- Each idea on one line\n- Include citation codes\n- For English sources, translate the supporting sentence faithfully into Vietnamese\n- For Vietnamese sources, quote the sentence directly\n\nLet me construct the answer:\n\nFor source [1]: The sentence is \"Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ).\" - I should quote this directly.\n\nFor source [7]: \"Try to do these kinds of activities two or three times a week.\" - I need to translate this faithfully: \"Cố gắng thực hiện các hoạt động loại này hai hoặc ba lần một tuần.\"\n\nLet me format the answer properly.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "dc590909a0994230df6cb1eff900dfc4ad7d671ce0646687f2d1387928b0415c",
+      "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+      "712a3932cee6d5353ef40336d88eb3bf8e4257b37acaa95d77acbbad511969d3",
+      "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+      "62094abb4f15382c265da140923b9f2db55bd3c529ce9fdad27ef98920bff958",
+      "12e25beb597f38ea0d2946847681af0f8a858a249a8e58571d2909fc9b3055d5",
+      "7bcef5e26160660d49e5f89e792c0ff2622b3e69e412ce954ee15e07d6c1ac54"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 49.711,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "en": 1,
+        "vi": 1
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "cover": 0.709,
+      "generate": 38.539,
+      "retrieve": 0.015,
+      "route": 0.815,
+      "verify": 9.44
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "dc590909a0994230df6cb1eff900dfc4ad7d671ce0646687f2d1387928b0415c",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+            "score": 0.03225806451612903
+          },
+          {
+            "chunk_id": "712a3932cee6d5353ef40336d88eb3bf8e4257b37acaa95d77acbbad511969d3",
+            "score": 0.030330882352941176
+          },
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.03007688828584351
+          },
+          {
+            "chunk_id": "62094abb4f15382c265da140923b9f2db55bd3c529ce9fdad27ef98920bff958",
+            "score": 0.029709507042253523
+          },
+          {
+            "chunk_id": "12e25beb597f38ea0d2946847681af0f8a858a249a8e58571d2909fc9b3055d5",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "7bcef5e26160660d49e5f89e792c0ff2622b3e69e412ce954ee15e07d6c1ac54",
+            "score": 0.03252247488101534
+          }
+        ],
+        "query": "Ngoài đi bộ, hướng dẫn Bộ Y tế 2020 khuyên tập kháng lực mấy lần mỗi tuần, và trang NIDDK khuyên tập các bài thăng bằng, giãn cơ mấy lần mỗi tuần?",
+        "stage": "retrieve"
+      },
+      {
+        "skipped": "nothing_to_revise",
+        "stage": "revise"
+      },
+      {
+        "accepted": false,
+        "reason": "no_missing_parts",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo hướng dẫn Bộ Y tế 2020, mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ).\nTrang NIDDK khuyên cố gắng thực hiện các hoạt động thăng bằng và giãn cơ hai hoặc ba lần một tuần.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo hướng dẫn Bộ Y tế 2020, mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ).",
+          "Trang NIDDK khuyên cố gắng thực hiện các hoạt động thăng bằng và giãn cơ hai hoặc ba lần một tuần."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9939442276954651,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn Bộ Y tế 2020, mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ).",
+          "contradicted_elsewhere": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "flags": [
+            "comparator_mismatch",
+            "copies_unit",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.9939396381378174,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 62,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 807,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 690,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 774,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "copied_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0005278747994452715,
+              0.005532507784664631,
+              0.9939396381378174
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              11
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "copies_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9939442276954651,
+                0.0049093118868768215,
+                0.0011465299176052213
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9789746999740601,
+                0.013923115096986294,
+                0.007102230563759804
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                10,
+                11
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.20035305619239807,
+                0.45086169242858887,
+                0.34878531098365784
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9820855259895325,
+          "binding": "not_table",
+          "claim": "Trang NIDDK khuyên cố gắng thực hiện các hoạt động thăng bằng và giãn cơ hai hoặc ba lần một tuần.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 21,
+            "kept": 21,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            7
+          ],
+          "supporting_units": [
+            [
+              7,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9820855259895325,
+                0.01791447401046753,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9815388321876526,
+                0.018461167812347412,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9802883863449097,
+                0.019711613655090332,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Trang NIDDK khuyên nên cố gắng thực hiện các hoạt động thăng bằng và kéo giãn hai hoặc ba lần một tuần.",
+            "binding": "not_table",
+            "english": "The NIDDK page advises trying to perform balance and stretching activities two or three times a week.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            1255,
+            1314
+          ]
+        ],
+        "7": [
+          [
+            187,
+            366
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "0aac253cf3aca43b50d19455b8e089b3871576c5c98627e747b2ef02bcc3e220",
+  "run_key": "5c651d502c73f46fba97437954bab6cad1636241b94910151b7c61455e480b07"
+}

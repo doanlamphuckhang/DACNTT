@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 566,
+        "output_tokens": 1308,
+        "seconds": 140.56338590800078
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp, còn gọi là hypoglycemia.",
+        "name": "low blood glucose",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc làm giảm đường huyết, có thể gây hạ đường huyết.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thiết bị đo đường huyết phổ biến nhất.",
+        "name": "blood glucose meter",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thiết bị đo đường huyết liên tục, phù hợp cho người không nhận biết hạ đường huyết.",
+        "name": "continuous glucose monitor (CGM)",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tình trạng không nhận biết được các dấu hiệu của hạ đường huyết.",
+        "name": "hypoglycemia unawareness",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Nhóm dinh dưỡng cần thiết trong bữa ăn để duy trì đường huyết.",
+        "name": "carbohydrates",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nguồn carbohydrate tác dụng nhanh như viên glucose hoặc nước ép trái cây.",
+        "name": "fast-acting carbohydrate",
+        "type": "lối sống"
+      },
+      {
+        "description": "Đồ uống có cồn, cần ăn kèm thức ăn để an toàn.",
+        "name": "alcoholic beverages",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động thể chất có thể làm giảm đường huyết trong và sau khi tập.",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các loại thuốc điều trị đái tháo đường có thể gây hạ đường huyết.",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Kế hoạch quản lý đái tháo đường cần được điều chỉnh theo nhu cầu.",
+        "name": "diabetes management plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Đội ngũ y tế hỗ trợ bệnh nhân trong việc phòng ngừa và điều trị.",
+        "name": "doctor or health care team",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "insulin, hạ đường huyết, thuốc",
+        "relation": "Việc sử dụng insulin có thể dẫn đến mức đường huyết thấp.",
+        "source": "insulin",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "đo đường huyết, thiết bị, kiểm tra",
+        "relation": "Blood glucose meter là cách phổ biến nhất để kiểm tra mức đường huyết nhằm phòng ngừa hạ đường huyết.",
+        "source": "blood glucose meter",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "CGM, không nhận biết, giám sát liên tục",
+        "relation": "CGM là lựa chọn tốt cho những người có hypoglycemia unawareness hoặc hạ đường huyết thường xuyên.",
+        "source": "continuous glucose monitor (CGM)",
+        "target": "hypoglycemia unawareness"
+      },
+      {
+        "keywords": "chế độ ăn, carbohydrate, duy trì đường huyết",
+        "relation": "Tiêu thụ đủ carbohydrates trong bữa ăn giúp duy trì đường huyết trong phạm vi mục tiêu và phòng ngừa hạ đường huyết.",
+        "source": "carbohydrates",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "glucose tablets, nước ép, khẩn cấp",
+        "relation": "Mang theo nguồn carbohydrate tác dụng nhanh giúp xử lý hoặc phòng ngừa hạ đường huyết.",
+        "source": "fast-acting carbohydrate",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "rượu, ăn kèm, an toàn",
+        "relation": "Uống đồ uống có cồn an toàn hơn nếu ăn kèm thức ăn để tránh hạ đường huyết.",
+        "source": "alcoholic beverages",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "tập thể dục, giảm đường huyết, tác dụng phụ",
+        "relation": "Hoạt động thể chất có thể làm giảm đường huyết trong và nhiều giờ sau khi tập.",
+        "source": "physical activity",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "kiểm tra, thời điểm, điều chỉnh",
+        "relation": "Cần kiểm tra đường huyết trước, trong và sau hoạt động thể chất để điều chỉnh thuốc hoặc carbohydrate.",
+        "source": "physical activity",
+        "target": "blood glucose meter"
+      },
+      {
+        "keywords": "thuốc đái tháo đường, nguyên nhân, tác dụng phụ",
+        "relation": "Một số thuốc điều trị đái tháo đường có thể gây ra hạ đường huyết.",
+        "source": "diabetes medicines",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "tư vấn, điều chỉnh, kế hoạch điều trị",
+        "relation": "Bệnh nhân cần làm việc với đội ngũ y tế để điều chỉnh kế hoạch quản lý đái tháo đường nhằm phòng ngừa hạ đường huyết.",
+        "source": "doctor or health care team",
+        "target": "diabetes management plan"
+      }
+    ]
+  },
+  "result_sha256": "4e26a75c2994d8bb89c922540b8e6b20c8b535295a41dba0e7054c34ca73d343",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

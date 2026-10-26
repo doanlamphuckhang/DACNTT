@@ -1,0 +1,822 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": {
+      "accepted": false,
+      "additions": [],
+      "before": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 0
+      },
+      "dropped_parts": [],
+      "parts": [],
+      "policy": "missing_part_quotes",
+      "reason": "no_missing_parts",
+      "refused_additions": []
+    },
+    "created_utc": "2026-10-25T17:34:07+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                9
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 9,
+                  "end": 310,
+                  "start": 179,
+                  "text": "High blood pressure is the second leading cause of kidney failure in the United States after diabetes, as illustrated in Figure 1.2"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                6
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 6,
+                  "end": 300,
+                  "start": 99,
+                  "text": "Two types of blood pressure-lowering medications, angiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers (ARBs), may be effective in slowing the progression of kidney disease."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Hai nhóm thuốc hạ áp có thể làm chậm tiến triển bệnh thận là ức chế men chuyển angiotensin (ACE inhibitors) và chất đối kháng thụ thể angiotensin (ARBs)."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "6": [
+          [
+            99,
+            300
+          ]
+        ],
+        "9": [
+          [
+            179,
+            310
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "ca908fcbe8d51fa1ae2a39010978668b5e8f0fdf0235bd97311b003449012640",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "niddk_hbp_kidney",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.013864104323953328,
+        "source_label": "NIDDK, Tăng huyết áp và bệnh thận",
+        "text": "The NIDDK has supported many research projects to learn more about the effects of high blood pressure on kidney disease including identifying genes related to a cholesterol protein that causes African Americans to be at higher risk for kidney disease.",
+        "title": "High Blood Pressure & Kidney Disease / Clinical Trials for Kidney Disease / What have we learned about high blood pressure and kidney disease from NIDDK-funded research?",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/high-blood-pressure"
+      },
+      {
+        "chunk_id": "78e117e77809fbb9539a50db209f330bda151528e38856e07bf41a5c5bdd845f",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "niddk_hbp_kidney",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.007004492536592435,
+        "source_label": "NIDDK, Tăng huyết áp và bệnh thận",
+        "text": "The NIDDK conducts and supports clinical trials in many diseases and conditions, including kidney diseases. The trials look to find new ways to prevent, detect, or treat disease and improve quality of life.",
+        "title": "High Blood Pressure & Kidney Disease / Clinical Trials for Kidney Disease",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/high-blood-pressure"
+      },
+      {
+        "chunk_id": "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005647617164326676,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "The NIDDK conducts and supports clinical trials in many diseases and conditions, including diabetes. The trials look to find new ways to prevent, detect, or treat disease and improve quality of life.",
+        "title": "Diabetes, Heart Disease, & Stroke / Clinical Trials for Diabetes, Heart Disease, & Stroke",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "293be3a73739b643c24311523292b5d7bf9396663b66ce85d99fb04bb2aa279b",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005336565038057576,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "Clinical trials—and other types of clinical studies—are part of medical research and involve people like you. When you volunteer to take part in a clinical study, you help doctors and researchers learn more about disease and improve health care for people in the future.\n\nResearchers are studying many aspects of diabetes, heart disease, and stroke, such as\n\nrisk factors for heart disease and stroke in specific populations, such as Black Americans with diabetes\n\nimproved imaging techniques and tests to help diagnose and treat conditions that lead to heart attacks and stroke\n\nthe role of genetics in diabetes, heart disease, and stroke\n\nFind out if clinical studies are right for you.\n\nWatch a video of NIDDK Director Dr. Griffin P. Rodgers explaining the importance of participating in clinical trials.",
+        "title": "Diabetes, Heart Disease, & Stroke / Clinical Trials for Diabetes, Heart Disease, & Stroke / What are clinical trials for diabetes, heart disease, and stroke?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.004901960784313725,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Blood pressure is the force of your blood against the wall of your blood vessels. High blood pressure makes your heart work too hard. It can cause heart attack, stroke, and kidney disease. Your health care team will also work with you to help you set and reach your blood pressure goal. The blood pressure goal for most people with diabetes is below 140/90 mm Hg. Ask your health care team what your goal should be. Protect your kidneys by keeping your blood pressure under control. Medicines that lower blood pressure can also help slow kidney damage. Two types of blood pressure medicines, ACE inhibitors and ARBs, play a special role in protecting your kidneys. Each has been found to slow kidney damage in people with diabetes who have high blood pressure and DKD. The names of these medicines end in –pril or –sartan. ACE inhibitors and ARBs are not safe for women who are pregnant.",
+        "title": "Diabetic Kidney Disease / How can I keep my kidneys healthy if I have diabetes? / Control your blood pressure",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "chunk_id": "b4d5056d04cea2fb27da912e0a1517a939d4dc9ab529188cb732e4415cd9e870",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_hbp_kidney",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.004694835680751174,
+        "source_label": "NIDDK, Tăng huyết áp và bệnh thận",
+        "text": "Medicines that lower blood pressure can also significantly slow the progression of kidney disease. Two types of blood pressure-lowering medications, angiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers (ARBs), may be effective in slowing the progression of kidney disease.\n\nMany people require two or more medications to control their blood pressure. In addition to an ACE inhibitor or an ARB, a health care professional may prescribe a diuretic—a medication that helps the kidneys remove fluid from the blood—or other blood pressure medications.",
+        "title": "High Blood Pressure & Kidney Disease / How can I prevent or slow the progression of kidney disease from high blood pressure? / Medicines",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/high-blood-pressure"
+      },
+      {
+        "chunk_id": "826fc051ed19af0a2e196338b89620f7cf86c760718cd118307bfed330eac5f5",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_hbp_kidney",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.003968253968253968,
+        "source_label": "NIDDK, Tăng huyết áp và bệnh thận",
+        "text": "In addition to high blood pressure, other factors that increase your risk of kidney disease are\n\ndiabetes\n\na family history of kidney failure\n\nrace or ethnicity—African Americans, Hispanics, and American Indians tend to have a greater risk for CKD\n\nHigh blood pressure can be both a cause and a result of kidney disease.",
+        "title": "High Blood Pressure & Kidney Disease / Who is more likely to have high blood pressure or kidney disease? / Kidney disease",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/high-blood-pressure"
+      },
+      {
+        "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0036231884057971015,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Certain medicines may harm the pancreas or affect the way insulin works in the body. Some of these medicines may include antipsychotics that are used to treat certain mental health problems antiseizure medicines that are used to treat epilepsy beta-blockers and diuretics that are used to treat high blood pressure glucocorticoids that are used to treat certain inflammatory diseases immunosuppressants that are used after an organ transplant niacin, a type of vitamin B that is sometimes used to treat high blood cholesterol Statins, which are medicines to reduce LDL (“bad”) cholesterol levels, can slightly increase the chance that you’ll develop diabetes. However, statins help protect you from heart disease and stroke. For this reason, the strong benefits of taking statins outweigh the small chance that you could develop diabetes. If you take medicines for these conditions, you may want to ask your primary health care professional if your medicines could affect your risk of developing diabetes.",
+        "title": "Symptoms & Causes of Diabetes / What else can cause diabetes? / Taking certain medicines",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      },
+      {
+        "chunk_id": "5d68458108224ad5a3bd4ca3642208214fa6e2ba9fd208dbfc60eb8c3680f308",
+        "citation_id": 9,
+        "currency_status": "unverified",
+        "document_id": "niddk_hbp_kidney",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005917159763313609,
+        "source_label": "NIDDK, Tăng huyết áp và bệnh thận",
+        "text": "Almost 1 in 2 U.S. adults—or about 108 million people—have high blood pressure.1\n\nMore than 1 in 7 U.S. adults—or about 37 million people—may have chronic kidney disease (CKD).2\n\nHigh blood pressure is the second leading cause of kidney failure in the United States after diabetes, as illustrated in Figure 1.2\n\nAlmost 1 in 2 U.S. adults—or about 108 million people—have high blood pressure.\n\nFigure 1. Causes of kidney failure in the United States2",
+        "title": "High Blood Pressure & Kidney Disease / How common are high blood pressure and kidney disease?",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/high-blood-pressure"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-039",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16488720699999249,
+        "input_tokens": 332,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11626482009888,
+        "reasoning": "off",
+        "seconds": 0.8112278020016674,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.628895586082997
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.47919993699906627,
+        "input_tokens": 2215,
+        "output_tokens": 459,
+        "peak_gpu_gib": 56.58494520187378,
+        "reasoning": "low",
+        "seconds": 50.0027399540013,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.179496972010833
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16393736499958322,
+        "input_tokens": 194,
+        "output": "{\"translations\": [\"Two groups of antihypertensive drugs that can slow the progression of kidney disease are angiotensin-converting enzyme inhibitors (ACE inhibitors) and angiotensin receptor blockers (ARBs).\"]}",
+        "output_tokens": 47,
+        "peak_gpu_gib": 56.08210039138794,
+        "reasoning": "off",
+        "seconds": 5.063882471000397,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.281416041773753
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.15980077399945003,
+        "input_tokens": 219,
+        "output": "{\n  \"translations\": [\n    \"Hai nhóm thuốc hạ huyết áp có thể làm chậm sự tiến triển của bệnh thận là các chất ức chế men chuyển angiotensin (chất ức chế ACE) và các chất chẹn thụ thể angiotensin (ARB).\"\n  ]\n}",
+        "output_tokens": 64,
+        "peak_gpu_gib": 56.087759494781494,
+        "reasoning": "off",
+        "seconds": 6.871855434997997,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.313350754448555
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16469776600206387,
+        "input_tokens": 314,
+        "output": "{\"verdicts\": [\"same\"]}",
+        "output_tokens": 9,
+        "peak_gpu_gib": 56.11072397232056,
+        "reasoning": "off",
+        "seconds": 1.0217068560014013,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.808788888060135
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.19590105400129687,
+        "input_tokens": 830,
+        "output": "{\n  \"edits\": [\n    {\n      \"claim\": \"Y1\",\n      \"action\": \"quote\",\n      \"source\": \"S2\",\n      \"text\": \"Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2.\"\n    }\n  ]\n}",
+        "output_tokens": 85,
+        "peak_gpu_gib": 56.23923587799072,
+        "reasoning": "off",
+        "seconds": 9.251079060999473,
+        "stage": "revise",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.188117347125637
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16270498800076894,
+        "input_tokens": 187,
+        "output": "{\"translations\": [\"Hypertension is the second leading cause of kidney failure in the United States after diabetes, as illustrated in Figure 1.2.\"]}",
+        "output_tokens": 34,
+        "peak_gpu_gib": 56.07905101776123,
+        "reasoning": "off",
+        "seconds": 3.689554914999462,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.215203671797077
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16350457099906635,
+        "input_tokens": 206,
+        "output": "{\n  \"translations\": [\n    \"Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau đái tháo đường, như được minh họa trong Hình 1.2.\"\n  ]\n}",
+        "output_tokens": 50,
+        "peak_gpu_gib": 56.084816455841064,
+        "reasoning": "off",
+        "seconds": 5.443363850998139,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.185496573195561
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1664014420020976,
+        "input_tokens": 292,
+        "output": "{\"verdicts\": [\"same\"]}",
+        "output_tokens": 9,
+        "peak_gpu_gib": 56.10574531555176,
+        "reasoning": "off",
+        "seconds": 1.0338981019995117,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.70491974266556
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16447089399662218,
+        "input_tokens": 335,
+        "output": "{\"missing\": []}",
+        "output_tokens": 6,
+        "peak_gpu_gib": 56.11694288253784,
+        "reasoning": "off",
+        "seconds": 0.7067993219970958,
+        "stage": "cover_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.488972489456708
+      }
+    ],
+    "model_question": "Theo NIDDK, tăng huyết áp đứng thứ mấy trong các nguyên nhân gây suy thận ở Mỹ, và hai nhóm thuốc hạ áp nào có thể làm chậm tiến triển bệnh thận?",
+    "omitted": [],
+    "question": "Theo NIDDK, tăng huyết áp đứng thứ mấy trong các nguyên nhân gây suy thận ở Mỹ, và hai nhóm thuốc hạ áp nào có thể làm chậm tiến triển bệnh thận?",
+    "raw_answer": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2 [9].\nHai nhóm thuốc hạ áp có thể làm chậm tiến triển bệnh thận là ức chế men chuyển angiotensin (ACE inhibitors) và chất đối kháng thụ thể angiotensin (ARBs) [6].",
+    "reasoning": "low",
+    "reasoning_text": "The user asks two things:\n1. According to NIDDK, what rank does high blood pressure hold among causes of kidney failure in the US?\n2. What two types of blood pressure-lowering medications can slow the progression of kidney disease?\n\nLet me check the documents for each part.\n\nFor part 1: I need to find where NIDDK states the rank of high blood pressure among causes of kidney failure in the US. Looking through all documents:\n- [1] talks about NIDDK research on high blood pressure and kidney disease, genes related to cholesterol protein in African Americans\n- [2] talks about clinical trials\n- [3] talks about clinical trials for diabetes\n- [4] talks about what clinical trials are\n- [5] talks about blood pressure goals for diabetes patients, ACE inhibitors and ARBs\n- [6] talks about medicines that lower blood pressure slowing progression of kidney disease, mentions ACE inhibitors and ARBs\n- [7] talks about who is more likely to have high blood pressure or kidney disease\n- [8] talks about medicines that can cause diabetes\n\nNone of the documents state that high blood pressure is the \"second leading cause\" or any specific rank among causes of kidney failure in the US. So I cannot answer part 1.\n\nFor part 2: Document [6] clearly states: \"Two types of blood pressure-lowering medications, angiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers (ARBs), may be effective in slowing the progression of kidney disease.\"\n\nDocument [5] also mentions: \"Two types of blood pressure medicines, ACE inhibitors and ARBs, play a special role in protecting your kidneys.\"\n\nSo I can answer part 2 but not part 1. Following the instructions, I should only answer the part that has evidence and not write anything about the missing part.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "ca908fcbe8d51fa1ae2a39010978668b5e8f0fdf0235bd97311b003449012640",
+      "78e117e77809fbb9539a50db209f330bda151528e38856e07bf41a5c5bdd845f",
+      "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+      "293be3a73739b643c24311523292b5d7bf9396663b66ce85d99fb04bb2aa279b",
+      "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+      "b4d5056d04cea2fb27da912e0a1517a939d4dc9ab529188cb732e4415cd9e870",
+      "826fc051ed19af0a2e196338b89620f7cf86c760718cd118307bfed330eac5f5",
+      "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+      "5d68458108224ad5a3bd4ca3642208214fa6e2ba9fd208dbfc60eb8c3680f308"
+    ],
+    "review_state": "verified_answer",
+    "revision": {
+      "accepted": true,
+      "added_documents": [
+        "5d68458108224ad5a3bd4ca3642208214fa6e2ba9fd208dbfc60eb8c3680f308"
+      ],
+      "after": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 1,
+        "unconfirmed": 1
+      },
+      "edits": [
+        {
+          "action": "quote",
+          "citations": [
+            9
+          ],
+          "claim": 0,
+          "label": "Y1",
+          "quoted": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2.",
+          "sources": [
+            "S2"
+          ],
+          "text": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2."
+        }
+      ],
+      "initial_answer": "Tài liệu không đề cập tăng huyết áp đứng thứ mấy trong các nguyên nhân gây suy thận ở Mỹ.\nHai nhóm thuốc hạ áp có thể làm chậm tiến triển bệnh thận là ức chế men chuyển angiotensin (ACE inhibitors) và chất đối kháng thụ thể angiotensin (ARBs) [6].",
+      "policy": "claim_quote_revision",
+      "reason": "improved",
+      "refused_edits": [],
+      "revised_answer": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2 [9].\nHai nhóm thuốc hạ áp có thể làm chậm tiến triển bệnh thận là ức chế men chuyển angiotensin (ACE inhibitors) và chất đối kháng thụ thể angiotensin (ARBs) [6].",
+      "targets": [
+        0
+      ],
+      "trigger": "failed_claims"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 85.099,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 9
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "en": 2
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "cover": 0.71,
+      "generate": 50.013,
+      "retrieve": 0.018,
+      "revise": 9.334,
+      "route": 0.814,
+      "verify": 13.258,
+      "verify_revision": 10.78
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "ca908fcbe8d51fa1ae2a39010978668b5e8f0fdf0235bd97311b003449012640",
+            "score": 0.013864104323953328
+          },
+          {
+            "chunk_id": "78e117e77809fbb9539a50db209f330bda151528e38856e07bf41a5c5bdd845f",
+            "score": 0.007004492536592435
+          },
+          {
+            "chunk_id": "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+            "score": 0.005647617164326676
+          },
+          {
+            "chunk_id": "293be3a73739b643c24311523292b5d7bf9396663b66ce85d99fb04bb2aa279b",
+            "score": 0.005336565038057576
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.004901960784313725
+          },
+          {
+            "chunk_id": "b4d5056d04cea2fb27da912e0a1517a939d4dc9ab529188cb732e4415cd9e870",
+            "score": 0.004694835680751174
+          },
+          {
+            "chunk_id": "826fc051ed19af0a2e196338b89620f7cf86c760718cd118307bfed330eac5f5",
+            "score": 0.003968253968253968
+          },
+          {
+            "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+            "score": 0.0036231884057971015
+          }
+        ],
+        "query": "Theo NIDDK, tăng huyết áp đứng thứ mấy trong các nguyên nhân gây suy thận ở Mỹ, và hai nhóm thuốc hạ áp nào có thể làm chậm tiến triển bệnh thận?",
+        "stage": "retrieve"
+      },
+      {
+        "claim": 0,
+        "hits": [
+          {
+            "chunk_id": "5d68458108224ad5a3bd4ca3642208214fa6e2ba9fd208dbfc60eb8c3680f308",
+            "score": 0.005917159763313609
+          },
+          {
+            "chunk_id": "ca908fcbe8d51fa1ae2a39010978668b5e8f0fdf0235bd97311b003449012640",
+            "score": 0.0056179775280898875
+          },
+          {
+            "chunk_id": "826fc051ed19af0a2e196338b89620f7cf86c760718cd118307bfed330eac5f5",
+            "score": 0.005025125628140704
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.004405286343612335
+          }
+        ],
+        "query": "Tài liệu không đề cập tăng huyết áp đứng thứ mấy trong các nguyên nhân gây suy thận ở Mỹ.",
+        "stage": "claim_search"
+      },
+      {
+        "accepted": true,
+        "edits": 1,
+        "reason": "improved",
+        "refused": 0,
+        "stage": "revise"
+      },
+      {
+        "accepted": false,
+        "reason": "no_missing_parts",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2.\nHai nhóm thuốc hạ áp có thể làm chậm tiến triển bệnh thận là ức chế men chuyển angiotensin (ACE inhibitors) và chất đối kháng thụ thể angiotensin (ARBs).",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2.",
+          "Hai nhóm thuốc hạ áp có thể làm chậm tiến triển bệnh thận là ức chế men chuyển angiotensin (ACE inhibitors) và chất đối kháng thụ thể angiotensin (ARBs)."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9444699287414551,
+          "binding": "not_table",
+          "claim": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau bệnh tiểu đường, như được minh họa trong Hình 1.2.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "no_same_language_evidence",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 97,
+            "kept": 97,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            9
+          ],
+          "supporting_units": [
+            [
+              9,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9444699287414551,
+                0.05553007125854492,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9394015669822693,
+                0.06059843301773071,
+                0.0
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9378975033760071,
+                0.06210249662399292,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Tăng huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận ở Hoa Kỳ sau đái tháo đường, như được minh họa trong Hình 1.2.",
+            "binding": "not_table",
+            "english": "Hypertension is the second leading cause of kidney failure in the United States after diabetes, as illustrated in Figure 1.2.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9743683338165283,
+          "binding": "not_table",
+          "claim": "Hai nhóm thuốc hạ áp có thể làm chậm tiến triển bệnh thận là ức chế men chuyển angiotensin (ACE inhibitors) và chất đối kháng thụ thể angiotensin (ARBs).",
+          "direct": {
+            "label": "not_supported",
+            "reason": "no_same_language_evidence",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 97,
+            "kept": 97,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            6
+          ],
+          "supporting_units": [
+            [
+              6,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9743683338165283,
+                0.02563166618347168,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 6,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9741786122322083,
+                0.025821387767791748,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "citation_id": 6,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9713706374168396,
+                0.0286293625831604,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Hai nhóm thuốc hạ huyết áp có thể làm chậm sự tiến triển của bệnh thận là các chất ức chế men chuyển angiotensin (chất ức chế ACE) và các chất chẹn thụ thể angiotensin (ARB).",
+            "binding": "not_table",
+            "english": "Two groups of antihypertensive drugs that can slow the progression of kidney disease are angiotensin-converting enzyme inhibitors (ACE inhibitors) and angiotensin receptor blockers (ARBs).",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "6": [
+          [
+            99,
+            300
+          ]
+        ],
+        "9": [
+          [
+            179,
+            310
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "b3d3f1d8589dd59d03fcc08154a9a7e0c00ca8f13373e320347e517bd1c4b0c7",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

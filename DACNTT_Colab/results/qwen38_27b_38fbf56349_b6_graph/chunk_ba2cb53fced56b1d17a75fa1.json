@@ -1,0 +1,128 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 507,
+        "output_tokens": 1353,
+        "seconds": 146.1120572159998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh được chẩn đoán dựa trên các ngưỡng xét nghiệm cụ thể.",
+        "name": "Diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng tiền tiểu đường với các chỉ số trung gian.",
+        "name": "Prediabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Xét nghiệm đo lượng đường trong máu trung bình, ngưỡng chẩn đoán từ 5.7% trở lên cho prediabetes và 6.5% trở lên cho diabetes.",
+        "name": "A1C",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm đường huyết lúc đói, ngưỡng chẩn đoán từ 100 mg/dL cho prediabetes và 126 mg/dL cho diabetes.",
+        "name": "Fasting Plasma Glucose",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm dung nạp glucose đường uống sau 2 giờ, ngưỡng chẩn đoán từ 140 mg/dL cho prediabetes và 200 mg/dL cho diabetes.",
+        "name": "Oral Glucose Tolerance Test",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm đường huyết ngẫu nhiên, dùng khi có triệu chứng, ngưỡng chẩn đoán 200 mg/dL trở lên cho diabetes.",
+        "name": "Random Plasma Glucose Test",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Trạng thái bình thường với A1C dưới 5.7%, FPG dưới 99 mg/dL, OGTT dưới 139 mg/dL.",
+        "name": "Normal",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm phụ nữ mang thai có thể sử dụng các ngưỡng cắt khác cho một số xét nghiệm.",
+        "name": "pregnant",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các dấu hiệu lâm sàng là điều kiện để sử dụng Random Plasma Glucose Test.",
+        "name": "symptoms",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Xét nghiệm thứ hai thường được bác sĩ sử dụng để xác nhận chẩn đoán diabetes.",
+        "name": "second test",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "A1C, prediabetes, ngưỡng, 5.7%, 6.4%",
+        "relation": "A1C từ 5.7% đến 6.4% cho thấy chẩn đoán Prediabetes",
+        "source": "A1C",
+        "target": "Prediabetes"
+      },
+      {
+        "keywords": "A1C, diabetes, ngưỡng, 6.5%",
+        "relation": "A1C từ 6.5% trở lên cho thấy chẩn đoán Diabetes",
+        "source": "A1C",
+        "target": "Diabetes"
+      },
+      {
+        "keywords": "FPG, prediabetes, ngưỡng, 100 mg/dL, 125 mg/dL",
+        "relation": "Fasting Plasma Glucose từ 100 đến 125 mg/dL cho thấy chẩn đoán Prediabetes",
+        "source": "Fasting Plasma Glucose",
+        "target": "Prediabetes"
+      },
+      {
+        "keywords": "FPG, diabetes, ngưỡng, 126 mg/dL",
+        "relation": "Fasting Plasma Glucose từ 126 mg/dL trở lên cho thấy chẩn đoán Diabetes",
+        "source": "Fasting Plasma Glucose",
+        "target": "Diabetes"
+      },
+      {
+        "keywords": "OGTT, prediabetes, ngưỡng, 140 mg/dL, 199 mg/dL",
+        "relation": "Oral Glucose Tolerance Test từ 140 đến 199 mg/dL cho thấy chẩn đoán Prediabetes",
+        "source": "Oral Glucose Tolerance Test",
+        "target": "Prediabetes"
+      },
+      {
+        "keywords": "OGTT, diabetes, ngưỡng, 200 mg/dL",
+        "relation": "Oral Glucose Tolerance Test từ 200 mg/dL trở lên cho thấy chẩn đoán Diabetes",
+        "source": "Oral Glucose Tolerance Test",
+        "target": "Diabetes"
+      },
+      {
+        "keywords": "Random Plasma Glucose, diabetes, ngưỡng, 200 mg/dL",
+        "relation": "Random Plasma Glucose Test từ 200 mg/dL trở lên cho thấy chẩn đoán Diabetes",
+        "source": "Random Plasma Glucose Test",
+        "target": "Diabetes"
+      },
+      {
+        "keywords": "Random Plasma Glucose, symptoms, điều kiện",
+        "relation": "Random Plasma Glucose Test được sử dụng khi có symptoms",
+        "source": "Random Plasma Glucose Test",
+        "target": "symptoms"
+      },
+      {
+        "keywords": "diabetes, xác nhận, second test",
+        "relation": "Bác sĩ thường dùng second test để xác nhận chẩn đoán Diabetes",
+        "source": "Diabetes",
+        "target": "second test"
+      },
+      {
+        "keywords": "pregnant, ngưỡng cắt, khác biệt",
+        "relation": "Nhóm pregnant có thể sử dụng các ngưỡng cắt khác cho một số xét nghiệm như A1C",
+        "source": "pregnant",
+        "target": "A1C"
+      }
+    ]
+  },
+  "result_sha256": "7ec93bd8af99d093fb096c67155b068db367c2db4453cd5c677fb9d33f6cc556",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

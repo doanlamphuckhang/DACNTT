@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 347,
+        "output_tokens": 871,
+        "seconds": 94.16477600600047
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý không được điều trị và kiểm soát tốt",
+        "name": "Tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hậu quả do tăng huyết áp không kiểm soát",
+        "name": "tổn thương nặng các cơ quan đích",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng nguy hiểm của tăng huyết áp",
+        "name": "tai biến mạch não",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng nguy hiểm của tăng huyết áp",
+        "name": "nhồi máu cơ tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng nguy hiểm của tăng huyết áp",
+        "name": "phình tách thành động mạch chủ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng nguy hiểm của tăng huyết áp",
+        "name": "suy tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng nguy hiểm của tăng huyết áp",
+        "name": "suy thận",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Hậu quả cuối cùng có thể xảy ra",
+        "name": "tử vong",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tăng huyết áp, điều trị, kiểm soát, cơ quan đích",
+        "relation": "Tăng huyết áp không được điều trị và kiểm soát tốt sẽ dẫn đến tổn thương nặng các cơ quan đích",
+        "source": "Tăng huyết áp",
+        "target": "tổn thương nặng các cơ quan đích"
+      },
+      {
+        "keywords": "tăng huyết áp, biến chứng, tai biến",
+        "relation": "Tăng huyết áp không được điều trị và kiểm soát tốt gây tai biến mạch não",
+        "source": "Tăng huyết áp",
+        "target": "tai biến mạch não"
+      },
+      {
+        "keywords": "tăng huyết áp, biến chứng, tim",
+        "relation": "Tăng huyết áp không được điều trị và kiểm soát tốt gây nhồi máu cơ tim",
+        "source": "Tăng huyết áp",
+        "target": "nhồi máu cơ tim"
+      },
+      {
+        "keywords": "tăng huyết áp, biến chứng, mạch máu",
+        "relation": "Tăng huyết áp không được điều trị và kiểm soát tốt gây phình tách thành động mạch chủ",
+        "source": "Tăng huyết áp",
+        "target": "phình tách thành động mạch chủ"
+      },
+      {
+        "keywords": "tăng huyết áp, biến chứng, tim",
+        "relation": "Tăng huyết áp không được điều trị và kiểm soát tốt gây suy tim",
+        "source": "Tăng huyết áp",
+        "target": "suy tim"
+      },
+      {
+        "keywords": "tăng huyết áp, biến chứng, thận",
+        "relation": "Tăng huyết áp không được điều trị và kiểm soát tốt gây suy thận",
+        "source": "Tăng huyết áp",
+        "target": "suy thận"
+      },
+      {
+        "keywords": "tăng huyết áp, hậu quả, tử vong",
+        "relation": "Tăng huyết áp không được điều trị và kiểm soát tốt thậm chí dẫn đến tử vong",
+        "source": "Tăng huyết áp",
+        "target": "tử vong"
+      }
+    ]
+  },
+  "result_sha256": "52189b4fd7a89dbe5bc58b3cd71a4d4d8a275adfae7f72f5c1df7dce02d2dc32",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

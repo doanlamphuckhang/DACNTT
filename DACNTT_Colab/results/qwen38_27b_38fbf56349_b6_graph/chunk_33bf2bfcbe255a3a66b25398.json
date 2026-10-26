@@ -1,0 +1,115 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 429,
+        "output_tokens": 945,
+        "seconds": 102.23149034700327
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng cholesterol máu cao",
+        "name": "high blood cholesterol",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm người da trắng không phải gốc Hispanic",
+        "name": "non-Hispanic White people",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số cholesterol toàn phần",
+        "name": "total cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm người Mỹ gốc Á",
+        "name": "Asian Americans",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Cholesterol LDL (xấu)",
+        "name": "LDL cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm người Mỹ gốc Hispanic",
+        "name": "Hispanic Americans",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Cholesterol HDL (tốt)",
+        "name": "HDL cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm người Mỹ gốc Phi",
+        "name": "African Americans",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tăng huyết áp",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Béo phì",
+        "name": "obesity",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "race, ethnicity, risk, total cholesterol",
+        "relation": "non-Hispanic White people có khả năng cao hơn các nhóm khác trong việc có mức total cholesterol cao",
+        "source": "non-Hispanic White people",
+        "target": "total cholesterol"
+      },
+      {
+        "keywords": "race, ethnicity, risk, LDL cholesterol",
+        "relation": "Asian Americans có khả năng cao hơn các nhóm khác trong việc có mức LDL cholesterol cao",
+        "source": "Asian Americans",
+        "target": "LDL cholesterol"
+      },
+      {
+        "keywords": "race, ethnicity, risk, HDL cholesterol",
+        "relation": "Hispanic Americans có khả năng cao hơn các nhóm khác trong việc có mức HDL cholesterol thấp",
+        "source": "Hispanic Americans",
+        "target": "HDL cholesterol"
+      },
+      {
+        "keywords": "race, ethnicity, risk, HDL cholesterol",
+        "relation": "African Americans có khả năng cao hơn các nhóm khác trong việc có mức HDL cholesterol cao",
+        "source": "African Americans",
+        "target": "HDL cholesterol"
+      },
+      {
+        "keywords": "risk factors, HDL benefits, comorbidity",
+        "relation": "high blood pressure là một yếu tố nguy cơ có thể làm lu mờ lợi ích sức khỏe của mức HDL cholesterol cao",
+        "source": "high blood pressure",
+        "target": "HDL cholesterol"
+      },
+      {
+        "keywords": "risk factors, HDL benefits, comorbidity",
+        "relation": "obesity là một yếu tố nguy cơ có thể làm lu mờ lợi ích sức khỏe của mức HDL cholesterol cao",
+        "source": "obesity",
+        "target": "HDL cholesterol"
+      },
+      {
+        "keywords": "risk factors, HDL benefits, comorbidity",
+        "relation": "diabetes là một yếu tố nguy cơ có thể làm lu mờ lợi ích sức khỏe của mức HDL cholesterol cao",
+        "source": "diabetes",
+        "target": "HDL cholesterol"
+      }
+    ]
+  },
+  "result_sha256": "e75a7173fe7cd2da384f23cec735a08d739f1ee097b6e749925a8d44f17aa04b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

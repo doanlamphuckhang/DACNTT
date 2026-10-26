@@ -1,0 +1,2293 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T07:18:32+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                4
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 155,
+                  "start": 0,
+                  "text": "Quitting smoking is especially important for people with diabetes because both smoking and diabetes narrow blood vessels, so your heart has to work harder."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Thu hẹp mạch máu: Cả đái tháo đường và hút thuốc lá đều làm thu hẹp mạch máu, khiến tim phải hoạt động mạnh hơn."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nhồi máu cơ tim"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                7
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 250,
+                  "start": 112,
+                  "text": "Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Đột quỵ"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                7
+              ],
+              "claim": 3,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 250,
+                  "start": 112,
+                  "text": "Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Tổn thương thần kinh"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 4,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Bệnh thận"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                4,
+                7
+              ],
+              "claim": 5,
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 155,
+                  "start": 0,
+                  "text": "Quitting smoking is especially important for people with diabetes because both smoking and diabetes narrow blood vessels, so your heart has to work harder."
+                },
+                {
+                  "citation_id": 4,
+                  "end": 197,
+                  "start": 156,
+                  "text": "E-cigarettes aren’t a safe option either."
+                },
+                {
+                  "citation_id": 4,
+                  "end": 479,
+                  "start": 199,
+                  "text": "If you quit smoking\n\nyou will lower your risk for heart attack; stroke; nerve, kidney, and eye disease; and amputation\n\nyour blood glucose, blood pressure, and cholesterol levels may improve\n\nyour blood circulation will improve\n\nyou may have an easier time being physically active"
+                },
+                {
+                  "citation_id": 7,
+                  "end": 250,
+                  "start": 112,
+                  "text": "Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Bệnh mắt"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                7
+              ],
+              "claim": 6,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 250,
+                  "start": 112,
+                  "text": "Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Cắt cụt chi"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                7
+              ],
+              "claim": 7,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 250,
+                  "start": 112,
+                  "text": "Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation."
+                },
+                {
+                  "citation_id": 7,
+                  "end": 338,
+                  "start": 251,
+                  "text": "Secondhand smoke can also affect the health of your family or others who live with you."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Khói thuốc thụ động cũng có thể ảnh hưởng đến sức khỏe của gia đình hoặc những người sống cùng."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Lợi ích khi bỏ thuốc lá:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                4
+              ],
+              "claim": 8,
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 197,
+                  "start": 156,
+                  "text": "E-cigarettes aren’t a safe option either."
+                },
+                {
+                  "citation_id": 4,
+                  "end": 479,
+                  "start": 199,
+                  "text": "If you quit smoking\n\nyou will lower your risk for heart attack; stroke; nerve, kidney, and eye disease; and amputation\n\nyour blood glucose, blood pressure, and cholesterol levels may improve\n\nyour blood circulation will improve\n\nyou may have an easier time being physically active"
+                },
+                {
+                  "citation_id": 4,
+                  "end": 530,
+                  "start": 481,
+                  "text": "If you smoke or use other tobacco products, stop."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Giảm nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "citations": [
+                4
+              ],
+              "claim": 9,
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 479,
+                  "start": 199,
+                  "text": "If you quit smoking\n\nyou will lower your risk for heart attack; stroke; nerve, kidney, and eye disease; and amputation\n\nyour blood glucose, blood pressure, and cholesterol levels may improve\n\nyour blood circulation will improve\n\nyou may have an easier time being physically active"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Đường huyết, huyết áp và cholesterol có thể cải thiện"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 10,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Tuần hoàn máu cải thiện"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 11,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 371,
+                  "start": 348,
+                  "text": "- Ít hoạt động thể lực."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Dễ dàng hoạt động thể lực hơn"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 2,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 12,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "E-cigaret (thuốc lá điện tử) cũng không phải lựa chọn an toàn."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 10,
+      "claims_total": 13,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            348,
+            371
+          ]
+        ],
+        "4": [
+          [
+            0,
+            155
+          ],
+          [
+            156,
+            197
+          ],
+          [
+            199,
+            479
+          ],
+          [
+            481,
+            530
+          ]
+        ],
+        "7": [
+          [
+            112,
+            250
+          ],
+          [
+            251,
+            338
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "9eb0245ad1c5ae8cb724beebd959d9d29705e9ff3d190cf62badd6892f16073b",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          7,
+          8
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              554.9,
+              245.0,
+              570.5
+            ],
+            "page": 7
+          },
+          {
+            "bbox": [
+              54.0,
+              576.8,
+              149.3,
+              592.3
+            ],
+            "page": 7
+          },
+          {
+            "bbox": [
+              54.0,
+              598.9,
+              173.8,
+              614.4
+            ],
+            "page": 7
+          },
+          {
+            "bbox": [
+              54.0,
+              621.0,
+              156.6,
+              636.5
+            ],
+            "page": 7
+          },
+          {
+            "bbox": [
+              54.0,
+              643.0,
+              439.7,
+              658.6
+            ],
+            "page": 7
+          },
+          {
+            "bbox": [
+              54.0,
+              665.2,
+              262.5,
+              680.8
+            ],
+            "page": 7
+          },
+          {
+            "bbox": [
+              54.0,
+              687.3,
+              486.5,
+              702.8
+            ],
+            "page": 7
+          },
+          {
+            "bbox": [
+              54.0,
+              72.2,
+              226.2,
+              87.8
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              94.3,
+              197.2,
+              109.9
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              116.4,
+              189.2,
+              131.9
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              138.5,
+              178.6,
+              154.0
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              160.7,
+              222.9,
+              176.2
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              182.8,
+              462.0,
+              198.3
+            ],
+            "page": 8
+          }
+        ],
+        "retrieval_score": 1.5708333333333333,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "2. Các yếu tố nguy cơ tim mạch - Tăng huyết áp.\n- Rối loạn lipid máu.\n- Đái tháo đường.\n- Có microalbumin niệu hoặc mức lọc cầu thận ước tính < 60 ml/ph.\n- Tuổi (nam > 55 tuổi, nữ > 65 tuổi).\n- Tiền sử gia đình mắc bệnh tim mạch sớm (nam trước 55, nữ trước 65 tuổi).\n- Thừa cân/béo phì; béo bụng.\n- Hút thuốc lá, thuốc lào.\n- Uống nhiều rượu, bia.\n- Ít hoạt động thể lực.\n- Stress và căng thẳng tâm lý.\n- Chế độ ăn quá nhiều muối (yếu tố nguy cơ đối với THA), ít rau quả …",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 2. Các yếu tố nguy cơ tim mạch",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "e2bb0836716a6a039f812fe120b80c3b2a4ee7644e8e06a60a79050f0859a866",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.2435897435897436,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "Your risk for heart disease is greater if you are male rather than female, whether you have diabetes or not.2 If you do have diabetes, other factors add to your chances of developing heart disease or having a stroke.",
+        "title": "Diabetes, Heart Disease, & Stroke / What else increases my chances of heart disease or stroke if I have diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "cbc2f0b785684dab0fdef976ea46649f7d19e487e71adb42c79f96754edd77e8",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_foot_care",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0,
+        "source_label": "NIDDK, Chăm sóc bàn chân",
+        "text": "If you have nerve damage from diabetes, you may burn your feet and not know you did. Take the following steps to protect your feet from heat: Wear shoes at the beach and on hot pavement. Put sunscreen on the tops of your feet to prevent sunburn. Keep your feet away from heaters and open fires. Do not put a hot water bottle or heating pad on your feet. Wear socks in bed if your feet get cold. In the winter, wear lined, waterproof boots to keep your feet warm and dry.",
+        "title": "Diabetes & Foot Problems / What can I do to keep my feet healthy? / Protect your feet from hot and cold",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+      },
+      {
+        "chunk_id": "5939170b62dd73da18fd97dbbb7ba13bafc1ecca4d7cd48bd55509ba73f1966f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.7435897435897436,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "Quitting smoking is especially important for people with diabetes because both smoking and diabetes narrow blood vessels, so your heart has to work harder. E-cigarettes aren’t a safe option either.\n\nIf you quit smoking\n\nyou will lower your risk for heart attack; stroke; nerve, kidney, and eye disease; and amputation\n\nyour blood glucose, blood pressure, and cholesterol levels may improve\n\nyour blood circulation will improve\n\nyou may have an easier time being physically active\n\nIf you smoke or use other tobacco products, stop. Ask for help so you don’t have to do it alone. You can start by calling the National Quitline at 1-800-QUITNOW or 1-800-784-8669. For tips on quitting, go to Smokefree.gov.\n\nAsk your health care team about your goals for A1C, blood pressure, and cholesterol, and what you can do to reach these goals. To improve your diabetes self-management skills, you may want a referral to a diabetes educator or a registered dietitian. Medicare, some private insurers, and other organizations will provide financial assistance for some of these services.\n\nYou can keep track of your ABCs with a diabetes record form. You can use it when you meet with your health care team in person or remotely. Talk with your team about your goals and how you are doing, and whether you need to make any changes to your diabetes care plan.",
+        "title": "Diabetes, Heart Disease, & Stroke / How can I lower my chances of a heart attack or stroke if I have diabetes? / Manage your diabetes ABCs / S is for stop smoking",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "cc6dfed947b257d5d04544378b587b15dde4428840e01adfb66dcd080a135f8d",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.34285714285714286,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Diabetic kidney disease is a type of kidney disease caused by diabetes. Diabetes is the leading cause of kidney disease. About 1 out of 3 adults with diabetes has kidney disease.1 The main job of the kidneys is to filter wastes and extra water out of your blood to make urine. Your kidneys also help control blood pressure and make hormones that your body needs to stay healthy. Your kidneys are located in the middle of your back, just below your rib cage. When your kidneys are damaged, they can’t filter blood like they should, which can cause wastes to build up in your body. Kidney damage can also cause other health problems. Kidney damage caused by diabetes usually occurs slowly, over many years. You can take steps to protect your kidneys and to prevent or delay kidney damage. Watch a video about diabetes and kidney disease.",
+        "title": "Diabetic Kidney Disease / What is diabetic kidney disease?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "chunk_id": "5e9051e1d04e4334af96ecf8ca8a1b5df166757fb6e246c7474a14222cc12d2e",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.3333333333333333,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Symptoms of diabetes include increased thirst and urination increased hunger feeling tired blurred vision numbness or tingling in the feet or hands sores that do not heal unexplained weight loss Symptoms of type 2 diabetes often develop slowly—over the course of several years—and can be so mild that you might not even notice them. Many people have no symptoms. Some people do not find out they have the disease until they have diabetes-related health problems, such as blurred vision or heart disease.",
+        "title": "Type 2 Diabetes / What are the symptoms of diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      },
+      {
+        "chunk_id": "fd22179372a1ec7c743f4fb725e9f37573bcb0b7b4e0b90c239ee539274593fc",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.31025641025641026,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "Both diabetes and smoking—including using tobacco products and e-cigarettes—cause your blood vessels to narrow. Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation. Secondhand smoke can also affect the health of your family or others who live with you. If you smoke or use other tobacco products, stop. Ask for help. You don’t have to do it alone.",
+        "title": "Healthy Living with Diabetes / Should I quit smoking?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      },
+      {
+        "chunk_id": "bd8c49a61a069870bc441266f93f0fafa6b1cffdd289e49cea055998cc9fd8c1",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.2731443994601889,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Following a good diabetes care plan can help protect against many diabetes-related health problems. However, if not managed, diabetes can lead to problems such as heart disease and stroke nerve damage kidney disease foot problems eye disease gum disease and other dental problems sexual and bladder problems Many people with type 2 diabetes also have nonalcoholic fatty liver disease (NAFLD). Losing weight if you are overweight or have obesity can improve NAFLD. Diabetes is also linked to other health problems such as sleep apnea, depression, some types of cancer, and dementia. You can take steps to lower your chances of developing these diabetes-related health problems.",
+        "title": "Type 2 Diabetes / What health problems can people with diabetes develop?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-039",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.165054903991404,
+        "input_tokens": 147,
+        "output": "{\"high_level\": [\"tác động của lối sống\", \"biến chứng đái tháo đường\", \"yếu tố nguy cơ tim mạch\"], \"low_level\": [\"hút thuốc lá (smoking)\", \"đái tháo đường (diabetes)\", \"NIDDK (National Institute of Diabetes and Digestive and Kidney Diseases)\"]}",
+        "output_tokens": 71,
+        "peak_gpu_gib": 57.13558340072632,
+        "reasoning": "off",
+        "seconds": 7.680599686995265,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.244069850459292
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.48460817799787037,
+        "input_tokens": 2228,
+        "output_tokens": 493,
+        "peak_gpu_gib": 57.65347242355347,
+        "reasoning": "low",
+        "seconds": 53.92634626700601,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.14209906895981
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.166170841010171,
+        "input_tokens": 341,
+        "output": "{\n  \"translations\": [\n    \"According to NIDDK, smoking affects people with diabetes as follows: Narrowing of blood vessels: Both diabetes and smoking narrow blood vessels, causing the heart to work harder.\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk of: Stroke\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk of: Nerve damage\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk of: Eye disease\"\n  ]\n}",
+        "output_tokens": 156,
+        "peak_gpu_gib": 57.18388652801514,
+        "reasoning": "off",
+        "seconds": 16.828619564999826,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.269922550536997
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16329060500720516,
+        "input_tokens": 311,
+        "output": "{\n  \"translations\": [\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Hẹp mạch máu: Cả đái tháo đường và hút thuốc đều làm hẹp mạch máu, khiến tim phải làm việc vất vả hơn.\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Đột quỵ\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Tổn thương thần kinh\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Bệnh mắt\"\n  ]\n}",
+        "output_tokens": 206,
+        "peak_gpu_gib": 57.175631523132324,
+        "reasoning": "off",
+        "seconds": 22.660077771011856,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.090877890257184
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16661947200191207,
+        "input_tokens": 615,
+        "output": "{\"verdicts\": [\"same\", \"same\", \"same\", \"same\"]}",
+        "output_tokens": 18,
+        "peak_gpu_gib": 57.25176382064819,
+        "reasoning": "off",
+        "seconds": 2.0658075620012823,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.713299501412527
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16843022799002938,
+        "input_tokens": 359,
+        "output": "{\n  \"translations\": [\n    \"According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk: Limb amputation\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk: Secondhand smoke can also affect the health of family members or those living together.\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Reduced risk of myocardial infarction, stroke, nerve damage, kidney disease, eye disease and limb amputation\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Blood glucose, blood pressure and cholesterol may improve\"\n  ]\n}",
+        "output_tokens": 174,
+        "peak_gpu_gib": 57.18796110153198,
+        "reasoning": "off",
+        "seconds": 18.925413770994055,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.193986567769539
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16722482799377758,
+        "input_tokens": 329,
+        "output": "{\n  \"translations\": [\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Cắt cụt chi\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Khói thuốc thụ động cũng có thể ảnh hưởng đến sức khỏe của các thành viên gia đình hoặc những người sống chung.\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ thuốc lá: Giảm nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ thuốc lá: Đường huyết, huyết áp và cholesterol có thể cải thiện\"\n  ]\n}",
+        "output_tokens": 231,
+        "peak_gpu_gib": 57.181171894073486,
+        "reasoning": "off",
+        "seconds": 24.98400631498953,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.245915050117807
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16799301300488878,
+        "input_tokens": 658,
+        "output": "{\"verdicts\": [\"same\", \"same\", \"same\", \"same\"]}",
+        "output_tokens": 18,
+        "peak_gpu_gib": 57.262961864471436,
+        "reasoning": "off",
+        "seconds": 2.073808141009067,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.67968431797245
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16480658200453036,
+        "input_tokens": 265,
+        "output": "{\n  \"translations\": [\n    \"According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Blood circulation improves\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Easier to engage in physical activity\",\n    \"According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: E-cigaret (electronic cigarette) is also not a safe choice.\"\n  ]\n}",
+        "output_tokens": 105,
+        "peak_gpu_gib": 57.165221214294434,
+        "reasoning": "off",
+        "seconds": 11.356687884996063,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.2456534038169
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16451128300104756,
+        "input_tokens": 263,
+        "output": "{\n  \"translations\": [\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ hút thuốc: Lưu thông máu được cải thiện\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ hút thuốc: Dễ dàng tham gia hoạt động thể chất hơn\",\n    \"Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ hút thuốc: Thuốc lá điện tử (E-cigaret) cũng không phải là lựa chọn an toàn.\"\n  ]\n}",
+        "output_tokens": 137,
+        "peak_gpu_gib": 57.16476821899414,
+        "reasoning": "off",
+        "seconds": 14.79989227099577,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.256824137057205
+      }
+    ],
+    "model_question": "Theo NIDDK, hút thuốc lá ảnh hưởng thế nào đến người đái tháo đường?",
+    "omitted": [],
+    "question": "Theo NIDDK, hút thuốc lá ảnh hưởng thế nào đến người đái tháo đường?",
+    "raw_answer": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:\n\n- **Thu hẹp mạch máu:** Cả đái tháo đường và hút thuốc lá đều làm thu hẹp mạch máu, khiến tim phải hoạt động mạnh hơn. [4, 7]\n\n- **Tăng nguy cơ nhiều biến chứng:** Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ:\n  - Nhồi máu cơ tim\n  - Đột quỵ\n  - Tổn thương thần kinh\n  - Bệnh thận\n  - Bệnh mắt\n  - Cắt cụt chi [4, 7]\n\n- **Khói thuốc thụ động** cũng có thể ảnh hưởng đến sức khỏe của gia đình hoặc những người sống cùng. [7]\n\n- **Lợi ích khi bỏ thuốc lá:**\n  - Giảm nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi\n  - Đường huyết, huyết áp và cholesterol có thể cải thiện\n  - Tuần hoàn máu cải thiện\n  - Dễ dàng hoạt động thể lực hơn [4]\n\n- E-cigaret (thuốc lá điện tử) cũng không phải lựa chọn an toàn. [4, 7]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about how smoking affects people with diabetes according to NIDDK. Let me look through the provided documents for relevant information from NIDDK sources.\n\nFrom document [4] (NIDDK):\n- Quitting smoking is especially important for people with diabetes because both smoking and diabetes narrow blood vessels, so your heart has to work harder.\n- If you quit smoking: you will lower your risk for heart attack; stroke; nerve, kidney, and eye disease; and amputation; your blood glucose, blood pressure, and cholesterol levels may improve; your blood circulation will improve; you may have an easier time being physically active.\n\nFrom document [7] (NIDDK):\n- Both diabetes and smoking—including using tobacco products and e-cigarettes—cause your blood vessels to narrow.\n- Both diabetes and smoking increase your risk of having a heart attack or stroke, nerve damage, kidney disease, eye disease, or amputation.\n- Secondhand smoke can also affect the health of your family or others who live with you.\n\nSo I can compile the answer from these NIDDK sources.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "9eb0245ad1c5ae8cb724beebd959d9d29705e9ff3d190cf62badd6892f16073b",
+      "e2bb0836716a6a039f812fe120b80c3b2a4ee7644e8e06a60a79050f0859a866",
+      "cbc2f0b785684dab0fdef976ea46649f7d19e487e71adb42c79f96754edd77e8",
+      "5939170b62dd73da18fd97dbbb7ba13bafc1ecca4d7cd48bd55509ba73f1966f",
+      "cc6dfed947b257d5d04544378b587b15dde4428840e01adfb66dcd080a135f8d",
+      "5e9051e1d04e4334af96ecf8ca8a1b5df166757fb6e246c7474a14222cc12d2e",
+      "fd22179372a1ec7c743f4fb725e9f37573bcb0b7b4e0b90c239ee539274593fc",
+      "bd8c49a61a069870bc441266f93f0fafa6b1cffdd289e49cea055998cc9fd8c1"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 180.046,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 53.942,
+      "lightrag_keywords": 7.682,
+      "verify": 118.253
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "9eb0245ad1c5ae8cb724beebd959d9d29705e9ff3d190cf62badd6892f16073b",
+            "score": 1.5708333333333333
+          },
+          {
+            "chunk_id": "e2bb0836716a6a039f812fe120b80c3b2a4ee7644e8e06a60a79050f0859a866",
+            "score": 1.2435897435897436
+          },
+          {
+            "chunk_id": "cbc2f0b785684dab0fdef976ea46649f7d19e487e71adb42c79f96754edd77e8",
+            "score": 1.0
+          },
+          {
+            "chunk_id": "5939170b62dd73da18fd97dbbb7ba13bafc1ecca4d7cd48bd55509ba73f1966f",
+            "score": 0.7435897435897436
+          },
+          {
+            "chunk_id": "cc6dfed947b257d5d04544378b587b15dde4428840e01adfb66dcd080a135f8d",
+            "score": 0.34285714285714286
+          },
+          {
+            "chunk_id": "5e9051e1d04e4334af96ecf8ca8a1b5df166757fb6e246c7474a14222cc12d2e",
+            "score": 0.3333333333333333
+          },
+          {
+            "chunk_id": "fd22179372a1ec7c743f4fb725e9f37573bcb0b7b4e0b90c239ee539274593fc",
+            "score": 0.31025641025641026
+          },
+          {
+            "chunk_id": "bd8c49a61a069870bc441266f93f0fafa6b1cffdd289e49cea055998cc9fd8c1",
+            "score": 0.2731443994601889
+          }
+        ],
+        "query": "Theo NIDDK, hút thuốc lá ảnh hưởng thế nào đến người đái tháo đường?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "tác động của lối sống",
+          "biến chứng đái tháo đường",
+          "yếu tố nguy cơ tim mạch"
+        ],
+        "low_level": [
+          "hút thuốc lá (smoking)",
+          "đái tháo đường (diabetes)",
+          "NIDDK (National Institute of Diabetes and Digestive and Kidney Diseases)"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:\n\n- **Thu hẹp mạch máu:** Cả đái tháo đường và hút thuốc lá đều làm thu hẹp mạch máu, khiến tim phải hoạt động mạnh hơn.\n\n- **Tăng nguy cơ nhiều biến chứng:** Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ:\n  - Nhồi máu cơ tim\n  - Đột quỵ\n  - Tổn thương thần kinh\n  - Bệnh thận\n  - Bệnh mắt\n  - Cắt cụt chi\n\n- **Khói thuốc thụ động** cũng có thể ảnh hưởng đến sức khỏe của gia đình hoặc những người sống cùng.\n\n- **Lợi ích khi bỏ thuốc lá:**\n  - Giảm nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi\n  - Đường huyết, huyết áp và cholesterol có thể cải thiện\n  - Tuần hoàn máu cải thiện\n  - Dễ dàng hoạt động thể lực hơn\n\n- E-cigaret (thuốc lá điện tử) cũng không phải lựa chọn an toàn.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau:",
+          "- **Thu hẹp mạch máu:** Cả đái tháo đường và hút thuốc lá đều làm thu hẹp mạch máu, khiến tim phải hoạt động mạnh hơn.",
+          "- **Tăng nguy cơ nhiều biến chứng:** Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ:",
+          "- Nhồi máu cơ tim - Đột quỵ",
+          "- Tổn thương thần kinh - Bệnh thận - Bệnh mắt - Cắt cụt chi",
+          "- **Khói thuốc thụ động** cũng có thể ảnh hưởng đến sức khỏe của gia đình hoặc những người sống cùng.",
+          "- **Lợi ích khi bỏ thuốc lá:**",
+          "- Giảm nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi",
+          "- Đường huyết, huyết áp và cholesterol có thể cải thiện",
+          "- Tuần hoàn máu cải thiện",
+          "- Dễ dàng hoạt động thể lực hơn",
+          "- E-cigaret (thuốc lá điện tử) cũng không phải lựa chọn an toàn."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9762266278266907,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Thu hẹp mạch máu: Cả đái tháo đường và hút thuốc lá đều làm thu hẹp mạch máu, khiến tim phải hoạt động mạnh hơn.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            4
+          ],
+          "supporting_units": [
+            [
+              4,
+              0
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9762266278266907,
+                0.023773372173309326,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9700572490692139,
+                0.029942750930786133,
+                0.0
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9682109951972961,
+                0.03178900480270386,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Hẹp mạch máu: Cả đái tháo đường và hút thuốc đều làm hẹp mạch máu, khiến tim phải làm việc vất vả hơn.",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Narrowing of blood vessels: Both diabetes and smoking narrow blood vessels, causing the heart to work harder.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9061098098754883,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ: Nhồi máu cơ tim",
+          "flags": [],
+          "label": "supported",
+          "max_contradiction": 0.046022333204746246,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 14,
+            "kept": 14,
+            "limit": 512,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.7051882743835449,
+              0.24878938496112823,
+              0.046022333204746246
+            ],
+            "unit_index": 12,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.9061098098754883,
+                0.07766367495059967,
+                0.016226468607783318
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8137784600257874,
+                0.15342256426811218,
+                0.03279899060726166
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8126671314239502,
+                0.16677173972129822,
+                0.02056109718978405
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9666961431503296,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ: Đột quỵ",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            7
+          ],
+          "supporting_units": [
+            [
+              7,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9666961431503296,
+                0.03330385684967041,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9608865976333618,
+                0.039113402366638184,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9569902420043945,
+                0.04300975799560547,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Đột quỵ",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk of: Stroke",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9645848870277405,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ: Tổn thương thần kinh",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            7
+          ],
+          "supporting_units": [
+            [
+              7,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9645848870277405,
+                0.03541511297225952,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9594268798828125,
+                0.0405731201171875,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9588068723678589,
+                0.04119312763214111,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Tổn thương thần kinh",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk of: Nerve damage",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.8801381587982178,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ: Bệnh thận",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.05082952231168747,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 14,
+            "kept": 14,
+            "limit": 512,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.6879210472106934,
+              0.26124945282936096,
+              0.05082952231168747
+            ],
+            "unit_index": 0,
+            "unit_kind": "heading"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.8801381587982178,
+                0.10422025620937347,
+                0.01564161665737629
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7762974500656128,
+                0.199314147233963,
+                0.024388372898101807
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7687954306602478,
+                0.18979118764400482,
+                0.04141345992684364
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9669797420501709,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ: Bệnh mắt",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            4,
+            7
+          ],
+          "supporting_units": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9669797420501709,
+                0.0330202579498291,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9628996849060059,
+                0.03710031509399414,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9626196026802063,
+                0.0373803973197937,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Bệnh mắt",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk of: Eye disease",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.6385454535484314,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ: Cắt cụt chi",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            7
+          ],
+          "supporting_units": [
+            [
+              7,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.6385454535484314,
+                0.3614545464515686,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.6178474426269531,
+                0.3821525573730469,
+                0.0
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.604693591594696,
+                0.39530640840530396,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Cắt cụt chi",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk: Limb amputation",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9287880063056946,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc lá đều làm tăng nguy cơ: Khói thuốc thụ động cũng có thể ảnh hưởng đến sức khỏe của gia đình hoặc những người sống cùng.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            7
+          ],
+          "supporting_units": [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9287880063056946,
+                0.07121199369430542,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9233825206756592,
+                0.07661747932434082,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9181761741638184,
+                0.08182382583618164,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Tăng nguy cơ nhiều biến chứng: Cả đái tháo đường và hút thuốc đều làm tăng nguy cơ: Khói thuốc thụ động cũng có thể ảnh hưởng đến sức khỏe của các thành viên gia đình hoặc những người sống chung.",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Increased risk of many complications: Both diabetes and smoking increase the risk: Secondhand smoke can also affect the health of family members or those living together.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.5208066701889038,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Lợi ích khi bỏ thuốc lá: Giảm nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            4
+          ],
+          "supporting_units": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.5208066701889038,
+                0.4791933298110962,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.4712580442428589,
+                0.5287419557571411,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.4459182918071747,
+                0.5540817081928253,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ thuốc lá: Giảm nguy cơ nhồi máu cơ tim, đột quỵ, tổn thương thần kinh, bệnh thận, bệnh mắt và cắt cụt chi",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Reduced risk of myocardial infarction, stroke, nerve damage, kidney disease, eye disease and limb amputation",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9506803750991821,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Lợi ích khi bỏ thuốc lá: Đường huyết, huyết áp và cholesterol có thể cải thiện",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 115,
+            "kept": 115,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            4
+          ],
+          "supporting_units": [
+            [
+              4,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9506803750991821,
+                0.04931962490081787,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9456738233566284,
+                0.05432617664337158,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9281050562858582,
+                0.07189494371414185,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                2,
+                3,
+                4
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ thuốc lá: Đường huyết, huyết áp và cholesterol có thể cải thiện",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Blood glucose, blood pressure and cholesterol may improve",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.46186962723731995,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Lợi ích khi bỏ thuốc lá: Tuần hoàn máu cải thiện",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.34860938787460327,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 14,
+            "kept": 14,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.34630343317985535,
+              0.305087149143219,
+              0.34860938787460327
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.46186962723731995,
+                0.5096701383590698,
+                0.02846021205186844
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4472941756248474,
+                0.5148832201957703,
+                0.037822648882865906
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.37380918860435486,
+                0.595396101474762,
+                0.030794695019721985
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ hút thuốc: Lưu thông máu được cải thiện",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Blood circulation improves",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.46101105213165283,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Lợi ích khi bỏ thuốc lá: Dễ dàng hoạt động thể lực hơn",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4506671130657196,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.46101105213165283,
+              0.21207459270954132,
+              0.32691431045532227
+            ],
+            "relation": "closest",
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 14,
+            "kept": 14,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [],
+            "kind": "document",
+            "probs": [
+              0.03662107139825821,
+              0.5127118825912476,
+              0.4506671130657196
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.46101105213165283,
+                0.21207459270954132,
+                0.32691431045532227
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.11763915419578552,
+                0.7843860983848572,
+                0.0979747548699379
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.11268933117389679,
+                0.8206678032875061,
+                0.06664280593395233
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ hút thuốc: Dễ dàng tham gia hoạt động thể chất hơn",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: Easier to engage in physical activity",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.18464291095733643,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, hút thuốc lá ảnh hưởng đến người đái tháo đường như sau: Lợi ích khi bỏ thuốc lá: E-cigaret (thuốc lá điện tử) cũng không phải lựa chọn an toàn.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.5522212982177734,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 14,
+            "kept": 14,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.07310839742422104,
+              0.3746702969074249,
+              0.5522212982177734
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.18464291095733643,
+                0.385135680437088,
+                0.43022143840789795
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.1629670411348343,
+                0.3922313153743744,
+                0.4448017179965973
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1443573236465454,
+                0.4160349667072296,
+                0.4396076500415802
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo NIDDK, hút thuốc ảnh hưởng đến người mắc đái tháo đường như sau: Lợi ích của việc bỏ hút thuốc: Thuốc lá điện tử (E-cigaret) cũng không phải là lựa chọn an toàn.",
+            "binding": "not_table",
+            "english": "According to NIDDK, smoking affects people with diabetes as follows: Benefits of quitting smoking: E-cigaret (electronic cigarette) is also not a safe choice.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 3
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 3,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "spans": {
+        "4": [
+          [
+            0,
+            155
+          ],
+          [
+            156,
+            197
+          ],
+          [
+            199,
+            479
+          ],
+          [
+            481,
+            530
+          ]
+        ],
+        "7": [
+          [
+            112,
+            250
+          ],
+          [
+            251,
+            338
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "549454cd07d27f9d62229e5af96caadb0690fc58fd917368089c714c4ed09c21",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

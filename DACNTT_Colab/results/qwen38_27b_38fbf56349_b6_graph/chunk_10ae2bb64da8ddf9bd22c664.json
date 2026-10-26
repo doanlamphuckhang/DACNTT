@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 647,
+        "output_tokens": 1187,
+        "seconds": 128.83313591800106
+      }
+    ],
+    "entities": [
+      {
+        "description": "Cholesterol xấu cần được hạ thấp",
+        "name": "LDL cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol tốt cần được tăng cao",
+        "name": "HDL cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Kế hoạch ăn uống giúp hạ LDL",
+        "name": "Therapeutic Lifestyle Changes",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Kế hoạch ăn uống giúp hạ LDL",
+        "name": "DASH eating plans",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hoạt động thể chất thường xuyên",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chỉ số mỡ máu bị ảnh hưởng bởi hoạt động thể chất",
+        "name": "triglycerides",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức cân nặng khỏe mạnh",
+        "name": "healthy weight",
+        "type": "lối sống"
+      },
+      {
+        "description": "Căng thẳng mãn tính",
+        "name": "chronic stress",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Thói quen hút thuốc lá",
+        "name": "smoking",
+        "type": "lối sống"
+      },
+      {
+        "description": "Giấc ngủ chất lượng tốt",
+        "name": "sleep",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tiêu thụ rượu bia",
+        "name": "alcohol",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tổng cholesterol trong máu",
+        "name": "total cholesterol",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ăn uống, cholesterol xấu",
+        "relation": "Therapeutic Lifestyle Changes giúp hạ LDL cholesterol",
+        "source": "Therapeutic Lifestyle Changes",
+        "target": "LDL cholesterol"
+      },
+      {
+        "keywords": "ăn uống, cholesterol xấu",
+        "relation": "DASH eating plans giúp hạ LDL cholesterol",
+        "source": "DASH eating plans",
+        "target": "LDL cholesterol"
+      },
+      {
+        "keywords": "vận động, cholesterol xấu",
+        "relation": "physical activity có thể hạ LDL cholesterol",
+        "source": "physical activity",
+        "target": "LDL cholesterol"
+      },
+      {
+        "keywords": "vận động, mỡ máu",
+        "relation": "physical activity có thể hạ triglycerides",
+        "source": "physical activity",
+        "target": "triglycerides"
+      },
+      {
+        "keywords": "vận động, cholesterol tốt",
+        "relation": "physical activity có thể tăng HDL cholesterol",
+        "source": "physical activity",
+        "target": "HDL cholesterol"
+      },
+      {
+        "keywords": "cân nặng, cholesterol xấu",
+        "relation": "Giảm cân 3% đến 5% giúp hạ LDL cholesterol",
+        "source": "healthy weight",
+        "target": "LDL cholesterol"
+      },
+      {
+        "keywords": "cân nặng, cholesterol tốt",
+        "relation": "Giảm cân 3% đến 5% giúp tăng HDL cholesterol",
+        "source": "healthy weight",
+        "target": "HDL cholesterol"
+      },
+      {
+        "keywords": "căng thẳng, cholesterol xấu",
+        "relation": "chronic stress đôi khi làm tăng LDL cholesterol",
+        "source": "chronic stress",
+        "target": "LDL cholesterol"
+      },
+      {
+        "keywords": "căng thẳng, cholesterol tốt",
+        "relation": "chronic stress đôi khi làm giảm HDL cholesterol",
+        "source": "chronic stress",
+        "target": "HDL cholesterol"
+      },
+      {
+        "keywords": "giấc ngủ, cholesterol xấu",
+        "relation": "Ngủ 7 đến 9 giờ mỗi ngày làm giảm nguy cơ LDL cholesterol cao",
+        "source": "sleep",
+        "target": "LDL cholesterol"
+      },
+      {
+        "keywords": "giấc ngủ, tổng cholesterol",
+        "relation": "Ngủ 7 đến 9 giờ mỗi ngày làm giảm nguy cơ total cholesterol cao",
+        "source": "sleep",
+        "target": "total cholesterol"
+      },
+      {
+        "keywords": "hút thuốc, tim mạch",
+        "relation": "Bỏ hút thuốc là biện pháp hỗ trợ sức khỏe tim mạch liên quan đến kiểm soát cholesterol",
+        "source": "smoking",
+        "target": "LDL cholesterol"
+      }
+    ]
+  },
+  "result_sha256": "d7a5a1e42202f2c030aee8d61c9f3a6724eacf6a616bc514f1bac5597f0978b9",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

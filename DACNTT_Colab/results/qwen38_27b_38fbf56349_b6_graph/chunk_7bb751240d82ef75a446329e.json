@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 333,
+        "output_tokens": 921,
+        "seconds": 99.15673097000035
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc uống điều trị ĐTĐ",
+        "name": "Metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc uống điều trị ĐTĐ",
+        "name": "Sulfonylurea",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc uống điều trị ĐTĐ",
+        "name": "ức chế enzym alpha glucosidase",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc uống điều trị ĐTĐ",
+        "name": "ức chế kênh SGLT2",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc uống điều trị ĐTĐ",
+        "name": "ức chế enzym DPP- 4",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc uống điều trị ĐTĐ",
+        "name": "TZD (Pioglitazon)",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc tiêm điều trị ĐTĐ",
+        "name": "Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc tiêm điều trị ĐTĐ",
+        "name": "đồng vận thụ thể GLP-1",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, thuốc uống, ĐTĐ",
+        "relation": "Metformin là thuốc uống điều trị ĐTĐ",
+        "source": "Metformin",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, thuốc uống, ĐTĐ",
+        "relation": "Sulfonylurea là thuốc uống điều trị ĐTĐ",
+        "source": "Sulfonylurea",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, thuốc uống, ĐTĐ",
+        "relation": "ức chế enzym alpha glucosidase là thuốc uống điều trị ĐTĐ",
+        "source": "ức chế enzym alpha glucosidase",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, thuốc uống, ĐTĐ",
+        "relation": "ức chế kênh SGLT2 là thuốc uống điều trị ĐTĐ",
+        "source": "ức chế kênh SGLT2",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, thuốc uống, ĐTĐ",
+        "relation": "ức chế enzym DPP- 4 là thuốc uống điều trị ĐTĐ",
+        "source": "ức chế enzym DPP- 4",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, thuốc uống, ĐTĐ",
+        "relation": "TZD (Pioglitazon) là thuốc uống điều trị ĐTĐ",
+        "source": "TZD (Pioglitazon)",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, thuốc tiêm, ĐTĐ",
+        "relation": "Insulin là thuốc tiêm điều trị ĐTĐ",
+        "source": "Insulin",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, thuốc tiêm, ĐTĐ",
+        "relation": "đồng vận thụ thể GLP-1 là thuốc tiêm điều trị ĐTĐ",
+        "source": "đồng vận thụ thể GLP-1",
+        "target": "ĐTĐ"
+      }
+    ]
+  },
+  "result_sha256": "fb16f60596700deb0ada594adfe9f522afc8c739201c16b61c3c1f9cedc73e0d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

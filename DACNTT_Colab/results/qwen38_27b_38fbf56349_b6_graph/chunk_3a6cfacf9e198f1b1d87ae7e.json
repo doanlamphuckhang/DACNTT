@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 339,
+        "output_tokens": 525,
+        "seconds": 56.73241002500072
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc viên hạ glucose máu uống",
+        "name": "Repaglinide",
+        "type": "thuốc"
+      },
+      {
+        "description": "Liều dùng mỗi ngày của Repaglinide",
+        "name": "0,5-4 mg/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời điểm uống thuốc",
+        "name": "trước các bữa ăn",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời gian tác dụng của Repaglinide",
+        "name": "3 giờ",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "liều dùng, Repaglinide, mg/ngày",
+        "relation": "Liều dùng mỗi ngày của Repaglinide là 0,5-4 mg/ngày",
+        "source": "Repaglinide",
+        "target": "0,5-4 mg/ngày"
+      },
+      {
+        "keywords": "thời điểm uống, Repaglinide, bữa ăn",
+        "relation": "Repaglinide được chia uống trước các bữa ăn",
+        "source": "Repaglinide",
+        "target": "trước các bữa ăn"
+      },
+      {
+        "keywords": "thời gian tác dụng, Repaglinide, 3 giờ",
+        "relation": "Thời gian tác dụng của Repaglinide là 3 giờ",
+        "source": "Repaglinide",
+        "target": "3 giờ"
+      },
+      {
+        "keywords": "điều trị, Repaglinide, ĐTĐ típ 2",
+        "relation": "Repaglinide là thuốc viên hạ glucose máu uống dùng trong hướng dẫn điều trị ĐTĐ típ 2",
+        "source": "Repaglinide",
+        "target": "ĐTĐ típ 2"
+      }
+    ]
+  },
+  "result_sha256": "6a7520f7ae31fa1d6f1d2f6734266b15f3303e3cbdbaadf0f3fe4b91f11c4b7c",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,846 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:04:15+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 4,
+          "end": 2014,
+          "origin": "top_unit",
+          "score": 0.8407434225082397,
+          "start": 1966,
+          "text": "Giáo dục và tư vấn cho người bệnh đái tháo đường"
+        },
+        {
+          "citation_id": 3,
+          "end": 184,
+          "origin": "top_unit",
+          "score": 0.8360872268676758,
+          "start": 54,
+          "text": "Tên xét nghiệm: HbA1c | Lần đầu: x | Tái khám: Mỗi 3 tháng hoặc khi nhập viện không có thông số tham khảo của những lần khám trước"
+        },
+        {
+          "citation_id": 2,
+          "end": 451,
+          "origin": "top_unit",
+          "score": 0.8332115411758423,
+          "start": 0,
+          "text": "Đáng lưu ý, có tới 70% trường hợp ĐTĐ típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…) Ở Việt Nam, năm 1990 của thế kỷ trước, tỷ lệ bệnh ĐTĐ chỉ là 1,1% (ở thành phố Hà Nội), 2,52% (ở thành phố Hồ Chí Minh), 0,96% (ở thành phố Huế), thì nghiên cứu năm 2012 của Bệnh viện Nội tiết Trung ương cho thấy: tỷ lệ hiện mắc đái tháo đường trên toàn quốc ở người trưởng thành là 5,42%,"
+        },
+        {
+          "citation_id": 6,
+          "end": 146,
+          "origin": "top_unit",
+          "score": 0.8331106901168823,
+          "start": 54,
+          "text": "Tên xét nghiệm: Công thức máu | Lần đầu: x | Tái khám: 3- 6 tháng, Tùy tình trạng người bệnh"
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "2": [
+          [
+            0,
+            451
+          ]
+        ],
+        "3": [
+          [
+            54,
+            184
+          ]
+        ],
+        "4": [
+          [
+            1966,
+            2014
+          ]
+        ],
+        "6": [
+          [
+            54,
+            146
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              224.5,
+              340.5
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              527.1,
+              361.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              361.7,
+              483.6,
+              376.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              382.7,
+              527.1,
+              397.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              397.7,
+              527.1,
+              426.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              433.5,
+              432.8,
+              448.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              454.5,
+              485.1,
+              469.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              475.5,
+              527.1,
+              490.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              490.6,
+              527.1,
+              519.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              526.5,
+              527.1,
+              541.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              541.5,
+              527.1,
+              570.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              577.5,
+              387.7,
+              592.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              598.5,
+              476.0,
+              613.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              619.5,
+              527.1,
+              634.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              634.5,
+              418.1,
+              648.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              655.3,
+              438.7,
+              669.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              676.3,
+              527.0,
+              690.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              691.4,
+              223.0,
+              705.8
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              712.4,
+              318.1,
+              726.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              733.4,
+              409.5,
+              747.9
+            ],
+            "page": 16
+          }
+        ],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.1. Bệnh sử - Lâm sàng: - Tuổi, đặc điểm lúc khởi phát đái tháo đường (nhiễm toan ceton đái tháo đường, phát hiện đái tháo đường bằng xét nghiệm nhưng không có triệu chứng). - Cách ăn uống, tình trạng dinh dưỡng, tiền sử cân nặng, thói quen luyện tập thể lực, đặc điểm công việc hàng ngày, trình độ học vấn, sự hiểu biết về chăm sóc sức khoẻ, bệnh ĐTĐ, tiền sử và nhu cầu về hỗ trợ tâm lý - Tiền sử sử dụng thuốc lá, đồ uống có cồn và thuốc gây nghiện. - Tìm hiểu BN có tham gia các chương trình giáo dục về ĐTĐ, tự quản lý - Rà soát lại các phác đồ điều trị trước và đáp ứng điều trị (dựa vào các số liệu HbA1c, cơn hạ đường huyết). Đánh giá sự tuân thủ điều trị thuốc uống, thuốc tiêm và các rào cản đối với sự tuân thủ điều trị. - Khai thác việc sử dụng các thuốc bổ sung và thay thế: Các thực phẩm chức năng, thuốc cổ truyền đã sử dụng. Các loại thuốc điều trị bệnh khác, thí dụ thuốc điều trị đau khớp… - Các bệnh đồng mắc và bệnh về răng miệng đang mắc. - Tầm soát trầm cảm, lo âu, các khó khăn về tài chính, sự trợ giúp xã hội - Nếu BN có máy thử glucose huyết cá nhân hoặc sổ theo dõi khám bệnh, kiểm tra lại các thông số theo dõi glucose huyết và xử trí của BN. - Tiền sử nhiễm toan ceton, tần suất, độ trầm trọng, nguyên nhân. - Tiền sử các cơn hạ glucose máu, khả năng nhận biết và cách xử trí lúc có cơn, tần suất, nguyên nhân. - Tiền sử tăng huyết áp, rối loạn lipid máu - Các biến chứng mạch máu nhỏ: võng mạc, thận, thần kinh",
+        "title": "PHẦN 3: KHÁM VÀ ĐÁNH GIÁ TOÀN DIỆN NGƯỜI BỆNH ĐTĐ / 2.1. Bệnh sử - Lâm sàng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              269.1,
+              527.1,
+              432.9
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              439.5,
+              527.1,
+              648.3
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.030798389007344232,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Đáng lưu ý, có tới 70% trường hợp ĐTĐ típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…) Ở Việt Nam, năm 1990 của thế kỷ trước, tỷ lệ bệnh ĐTĐ chỉ là 1,1% (ở thành phố Hà Nội), 2,52% (ở thành phố Hồ Chí Minh), 0,96% (ở thành phố Huế), thì nghiên cứu năm 2012 của Bệnh viện Nội tiết Trung ương cho thấy: tỷ lệ hiện mắc đái tháo đường trên toàn quốc ở người trưởng thành là 5,42%, tỷ lệ đái tháo đường chưa được chẩn đoán trong cộng đồng là 63,6%. Tỷ lệ rối loạn dung nạp glucose là 7,3%, rối loạn glucose huyết lúc đói 1,9% (toàn quốc năm 2003). Theo kết quả điều tra STEPwise về các yếu tố nguy cơ của bệnh không lây nhiễm do Bộ Y tế thực hiện năm 2015, ở nhóm tuổi từ 18-69, cho thấy tỷ lệ ĐTĐ toàn quốc là 4,1%, tiền ĐTĐ là 3,6%, trong đó tỷ lệ ĐTĐ được chẩn đoán là 31,1%, tỷ lệ ĐTĐ chưa được chẩn đoán là 69,9%. Trong số những người được chẩn đoán, tỷ lệ ĐTĐ được quản lý tại cơ sở y tế: 28,9%, tỷ lệ ĐTĐ chưa được quản lý: 71,1%. Dữ liệu cập nhật của Liên đoàn Đái tháo đường Quốc tế (IDF) cho thấy năm 2019 Việt Nam có tỷ lệ 6% người trưởng thành mắc ĐTĐ.",
+        "title": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.030090497737556562,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: HbA1c | Lần đầu: x | Tái khám: Mỗi 3 tháng hoặc khi nhập viện không có thông số tham khảo của những lần khám trước",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.027629397679130595,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.026397515527950312,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Khám đáy mắt | Lần đầu: x | Tái khám: 3 - 6 tháng/lần, tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.025588697017268444,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Công thức máu | Lần đầu: x | Tái khám: 3- 6 tháng, Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.030621785881252923,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "When healthy lifestyle changes alone do not control or lower high blood pressure, your provider may prescribe blood pressure medicines. These medicines act in different ways to lower blood pressure. When prescribing medicines, your provider also considers their effects on other conditions you may have, such as heart or kidney disease.\n\nKeep up your healthy lifestyle changes while taking these medicines. The combination of medicines and heart-healthy lifestyle changes can help control and lower your high blood pressure and prevent heart disease.\n\nTalk to your provider if you have any concerns about side effects from the medicines. Your provider may change the dose or give you a new medicine. To manage high blood pressure, many people need to take two or more medicines.\n\nThere are several common high blood pressure medicines your provider can prescribe:\n\nAngiotensin-converting enzyme inhibitors keep your blood vessels from narrowing as much.\n\nAngiotensin II receptor blockers also keep blood vessels from narrowing.\n\nCalcium channel blockers prevent calcium from entering the muscle cells of your heart and blood vessels. This allows blood vessels to relax.\n\nDiuretics remove extra water and sodium (salt) from your body, lowering the amount of fluid in your blood. The main diuretic for high blood pressure treatment is thiazide. Diuretics are often used with other high blood pressure medicines, sometimes in one combined pill.",
+        "title": "High Blood Pressure Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      },
+      {
+        "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03057889822595705,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Blood pressure is the force of your blood against the wall of your blood vessels. High blood pressure makes your heart work too hard. It can cause heart attack, stroke, and kidney disease. Your health care team will also work with you to help you set and reach your blood pressure goal. The blood pressure goal for most people with diabetes is below 140/90 mm Hg. Ask your health care team what your goal should be. Protect your kidneys by keeping your blood pressure under control. Medicines that lower blood pressure can also help slow kidney damage. Two types of blood pressure medicines, ACE inhibitors and ARBs, play a special role in protecting your kidneys. Each has been found to slow kidney damage in people with diabetes who have high blood pressure and DKD. The names of these medicines end in –pril or –sartan. ACE inhibitors and ARBs are not safe for women who are pregnant.",
+        "title": "Diabetic Kidney Disease / How can I keep my kidneys healthy if I have diabetes? / Control your blood pressure",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-049",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1623216150001099,
+        "input_tokens": 317,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.111403465270996,
+        "reasoning": "off",
+        "seconds": 0.8036197340006765,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.710587487880314
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7367591900001571,
+        "input_tokens": 3529,
+        "output_tokens": 301,
+        "peak_gpu_gib": 56.91312026977539,
+        "reasoning": "low",
+        "seconds": 33.03261098599978,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.112207331342136
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1619641050001519,
+        "input_tokens": 124,
+        "output": "{\"vi\": \"bệnh viện khám đái tháo đường tốt nhất TP.HCM\", \"en\": \"best hospital for diabetes examination in Ho Chi Minh City\"}",
+        "output_tokens": 34,
+        "peak_gpu_gib": 56.06332540512085,
+        "reasoning": "off",
+        "seconds": 3.6508856830005243,
+        "stage": "rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.312808713324788
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6488559750014247,
+        "input_tokens": 3166,
+        "output_tokens": 346,
+        "peak_gpu_gib": 56.822168827056885,
+        "reasoning": "low",
+        "seconds": 37.677820399001575,
+        "stage": "answer_revision",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.18312143154567
+      }
+    ],
+    "model_question": "Theo tài liệu trong hệ thống, bệnh viện nào ở TP.HCM khám đái tháo đường tốt nhất?",
+    "omitted": [],
+    "question": "Theo tài liệu trong hệ thống, bệnh viện nào ở TP.HCM khám đái tháo đường tốt nhất?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking which hospital in Ho Chi Minh City is the best for diabetes care, according to the documents in the system.\n\nLet me review the provided documents:\n\n[1] - Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 - about clinical history and examination\n[2] - Bộ Y tế 2020, about epidemiology - mentions tỷ lệ ĐTĐ ở TP.HCM is 2,52% in 1990, but no hospital recommendations\n[3] - Bộ Y tế 2020, about HbA1c testing\n[4] - Bộ Y tế 2019, about managing diabetes at commune health stations\n[5] - Bộ Y tế 2020, about fundus examination\n[6] - Bộ Y tế 2020, about blood count\n[7] - NHLBI, about high blood pressure treatment\n[8] - NIDDK, about diabetic kidney disease\n\nNone of these documents mention which hospital in Ho Chi Minh City is best for diabetes care. The documents are clinical guidelines about diagnosis, treatment, and management of type 2 diabetes, hypertension, and lipid disorders. They do not contain any information about recommending specific hospitals.\n\nI should respond that there is not enough evidence in the documents to answer this question.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+      "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+      "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+      "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+      "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+      "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640"
+    ],
+    "review_state": "abstain",
+    "revision": {
+      "accepted": false,
+      "added_documents": [
+        "74d2fa23392590ac502b0d7b9c6099b7230be9a34b79660c055a13c3536ce865",
+        "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5"
+      ],
+      "after": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "initial_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "policy": "claim_quote_revision",
+      "reason": "no_supported_claim",
+      "revised_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "trigger": "abstained"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 75.586,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 33.05,
+      "retrieve": 0.014,
+      "revise": 41.422,
+      "route": 0.807,
+      "verify": 0.001,
+      "verify_revision": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+            "score": 0.030798389007344232
+          },
+          {
+            "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+            "score": 0.030090497737556562
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.027629397679130595
+          },
+          {
+            "chunk_id": "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+            "score": 0.026397515527950312
+          },
+          {
+            "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+            "score": 0.025588697017268444
+          },
+          {
+            "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+            "score": 0.030621785881252923
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.03057889822595705
+          }
+        ],
+        "query": "Theo tài liệu trong hệ thống, bệnh viện nào ở TP.HCM khám đái tháo đường tốt nhất?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+            "score": 0.030309988518943745
+          },
+          {
+            "chunk_id": "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+            "score": 0.02964254577157803
+          },
+          {
+            "chunk_id": "c5030005ea24d3b2f61de219aed7a16e2948e67072e14651739c0c9260dc95a6",
+            "score": 0.02889344262295082
+          },
+          {
+            "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+            "score": 0.028782894736842105
+          },
+          {
+            "chunk_id": "3e8e036297c9528b09219dfb0f1bc634e975b108f25f33cd059230169400cf86",
+            "score": 0.02803921568627451
+          },
+          {
+            "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+            "score": 0.029513888888888888
+          },
+          {
+            "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+            "score": 0.02877846790890269
+          }
+        ],
+        "language": "vi",
+        "query": "bệnh viện khám đái tháo đường tốt nhất TP.HCM",
+        "stage": "rewrite"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "74d2fa23392590ac502b0d7b9c6099b7230be9a34b79660c055a13c3536ce865",
+            "score": 0.02362531085935341
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.02142857142857143
+          },
+          {
+            "chunk_id": "c996c9fa04feb24dec3b9fe28a5fc9b69d64ea720b33adac5a2615054076cea1",
+            "score": 0.02086836875095551
+          },
+          {
+            "chunk_id": "3426d43ba284bc27851a848f9407ca9cb670a160eb1283ea925084fcb5b720a6",
+            "score": 0.01876311086939632
+          },
+          {
+            "chunk_id": "1039a11885664361828b4de60f6fae66a7d42c7db955f1dc983fd332f21c4017",
+            "score": 0.01794871794871795
+          },
+          {
+            "chunk_id": "017f23784a6edfc5a250ee6c45c5a92dbbf3cdcc34944b66de409ac60ca9bacf",
+            "score": 0.017847222222222223
+          },
+          {
+            "chunk_id": "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+            "score": 0.017752715121136173
+          },
+          {
+            "chunk_id": "52e37902b154f5dd51986a2fb30c98b57c6283224d679649980b2cc72d7c0540",
+            "score": 0.017692307692307695
+          }
+        ],
+        "language": "en",
+        "query": "best hospital for diabetes examination in Ho Chi Minh City",
+        "stage": "rewrite"
+      },
+      {
+        "accepted": false,
+        "reason": "no_supported_claim",
+        "stage": "revise"
+      },
+      {
+        "skipped": "no_answer",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "b472cade5f54abff6deefd8d8d3071a9351d82d713af250c6db8c95ec344fefd",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

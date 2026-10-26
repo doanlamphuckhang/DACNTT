@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 337,
+        "output_tokens": 674,
+        "seconds": 73.54662963199371
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý khẩn cấp cần nhập viện",
+        "name": "Suy tim mất bù cấp tính",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm thuốc được sử dụng trong điều trị",
+        "name": "lợi tiểu",
+        "type": "thuốc"
+      },
+      {
+        "description": "Biện pháp hỗ trợ hô hấp",
+        "name": "oxy",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tư thế đặt người bệnh trong điều trị",
+        "name": "tư thế ngồi",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thuốc giảm đau/giảm lo âu dùng khi kích động",
+        "name": "morphine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Triệu chứng gây kích động ở người bệnh",
+        "name": "khó thở",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Yêu cầu bắt buộc do tính chất khẩn cấp",
+        "name": "nhập viện",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "khẩn cấp, nhập viện",
+        "relation": "Cần nhập viện vì là trường hợp khẩn",
+        "source": "Suy tim mất bù cấp tính",
+        "target": "nhập viện"
+      },
+      {
+        "keywords": "điều trị, lợi tiểu",
+        "relation": "Thường điều trị với lợi tiểu",
+        "source": "Suy tim mất bù cấp tính",
+        "target": "lợi tiểu"
+      },
+      {
+        "keywords": "điều trị, oxy",
+        "relation": "Thường điều trị với oxy",
+        "source": "Suy tim mất bù cấp tính",
+        "target": "oxy"
+      },
+      {
+        "keywords": "tư thế, điều trị",
+        "relation": "Người bệnh được đặt ở tư thế ngồi",
+        "source": "Suy tim mất bù cấp tính",
+        "target": "tư thế ngồi"
+      },
+      {
+        "keywords": "morphine, tiêm tĩnh mạch, kích động",
+        "relation": "Dùng morphine tiêm tĩnh mạch nếu người bệnh kích động do khó thở",
+        "source": "Suy tim mất bù cấp tính",
+        "target": "morphine"
+      },
+      {
+        "keywords": "triệu chứng, nguyên nhân",
+        "relation": "Khó thở gây ra tình trạng kích động",
+        "source": "khó thở",
+        "target": "kích động"
+      }
+    ]
+  },
+  "result_sha256": "842faf2222ae1d84d008b91698fc531ab544402269d79bf7df49ff3cca00b191",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 528,
+        "output_tokens": 1172,
+        "seconds": 126.79480702999717
+      }
+    ],
+    "entities": [
+      {
+        "description": "Rối loạn lipid máu, được chẩn đoán dựa trên lâm sàng và xét nghiệm lipid.",
+        "name": "RLLPM",
+        "type": "bệnh"
+      },
+      {
+        "description": "Dấu chứng lâm sàng gợi ý chẩn đoán RLLPM.",
+        "name": "béo phì",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu chứng lâm sàng gợi ý chẩn đoán RLLPM.",
+        "name": "ban vàng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Biến chứng ở cơ quan do RLLPM.",
+        "name": "TBMMN",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng ở cơ quan do RLLPM.",
+        "name": "bệnh mạch vành",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thông số lipid được khảo sát, cần lấy máu khi đói.",
+        "name": "Cholesterol (TC) máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thông số lipid được khảo sát, cần lấy máu khi đói.",
+        "name": "Triglycerid (TG)",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thông số lipid được khảo sát, cần lấy máu khi đói.",
+        "name": "LDL-Cholesterol (LDL-c)",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thông số lipid được khảo sát, cần lấy máu khi đói.",
+        "name": "HDL-Cholesterol (HDL-c)",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Điều kiện lấy mẫu máu để chẩn đoán chính xác RLLPM.",
+        "name": "lấy máu vào buổi sáng khi chưa ăn",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, lấy máu, đói",
+        "relation": "Để chẩn đoán chính xác RLLPM, cần lấy máu vào buổi sáng khi chưa ăn (khi đói).",
+        "source": "RLLPM",
+        "target": "lấy máu vào buổi sáng khi chưa ăn"
+      },
+      {
+        "keywords": "gợi ý, lâm sàng, béo phì",
+        "relation": "Chẩn đoán RLLPM được gợi ý khi có dấu chứng béo phì trên lâm sàng.",
+        "source": "RLLPM",
+        "target": "béo phì"
+      },
+      {
+        "keywords": "gợi ý, lâm sàng, ban vàng",
+        "relation": "Chẩn đoán RLLPM được gợi ý khi có dấu chứng ban vàng trên lâm sàng.",
+        "source": "RLLPM",
+        "target": "ban vàng"
+      },
+      {
+        "keywords": "biến chứng, cơ quan, TBMMN",
+        "relation": "RLLPM có thể gây biến chứng TBMMN ở một số cơ quan.",
+        "source": "RLLPM",
+        "target": "TBMMN"
+      },
+      {
+        "keywords": "biến chứng, cơ quan, mạch vành",
+        "relation": "RLLPM có thể gây biến chứng bệnh mạch vành ở một số cơ quan.",
+        "source": "RLLPM",
+        "target": "bệnh mạch vành"
+      },
+      {
+        "keywords": "chẩn đoán xác định, ngưỡng, cholesterol",
+        "relation": "Chẩn đoán xác định RLLPM khi Cholesterol máu > 5,2 mmol/L (200mg/dL).",
+        "source": "RLLPM",
+        "target": "Cholesterol (TC) máu"
+      },
+      {
+        "keywords": "chẩn đoán xác định, ngưỡng, triglycerid",
+        "relation": "Chẩn đoán xác định RLLPM khi Triglycerid > 1,7 mmol/L (150mg/dL).",
+        "source": "RLLPM",
+        "target": "Triglycerid (TG)"
+      },
+      {
+        "keywords": "chẩn đoán xác định, ngưỡng, LDL",
+        "relation": "Chẩn đoán xác định RLLPM khi LDL-cholesterol > 2,58mmol/L (100mg/dL).",
+        "source": "RLLPM",
+        "target": "LDL-Cholesterol (LDL-c)"
+      },
+      {
+        "keywords": "chẩn đoán xác định, ngưỡng, HDL",
+        "relation": "Chẩn đoán xác định RLLPM khi HDL-cholesterol < 1,03mmol/L (40 mmol/L).",
+        "source": "RLLPM",
+        "target": "HDL-Cholesterol (HDL-c)"
+      }
+    ]
+  },
+  "result_sha256": "bf76b8f1901618ba7ab066725d7aae6bc77749ec7fad61f9d10f130b17c8dfc8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

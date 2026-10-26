@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 284,
+        "output_tokens": 385,
+        "seconds": 41.379518075000306
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm đối tượng bệnh nhân ở độ tuổi trưởng thành",
+        "name": "người trưởng thành",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Điều kiện loại trừ tình trạng mang thai",
+        "name": "không có thai",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các chỉ tiêu cần đạt được trong quá trình điều trị",
+        "name": "Mục tiêu điều trị",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, đái tháo đường, mục tiêu",
+        "relation": "Mục tiêu điều trị được áp dụng cho bệnh ĐTĐ",
+        "source": "Mục tiêu điều trị",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "điều trị, đối tượng, trưởng thành",
+        "relation": "Mục tiêu điều trị dành cho nhóm người trưởng thành",
+        "source": "Mục tiêu điều trị",
+        "target": "người trưởng thành"
+      },
+      {
+        "keywords": "điều trị, điều kiện, không mang thai",
+        "relation": "Mục tiêu điều trị áp dụng cho trường hợp không có thai",
+        "source": "Mục tiêu điều trị",
+        "target": "không có thai"
+      }
+    ]
+  },
+  "result_sha256": "6e02841f8929d5a2be7b97c6a75539fbf47656036d52adb8ee9c5aa084a96548",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

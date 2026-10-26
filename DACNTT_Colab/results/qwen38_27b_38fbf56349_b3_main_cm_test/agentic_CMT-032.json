@@ -1,0 +1,1424 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": {
+      "accepted": false,
+      "additions": [],
+      "before": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 0
+      },
+      "dropped_parts": [],
+      "parts": [],
+      "policy": "missing_part_quotes",
+      "reason": "no_missing_parts",
+      "refused_additions": []
+    },
+    "created_utc": "2026-10-25T17:03:43+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                7,
+                8
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 426,
+                  "start": 344,
+                  "text": "Statins usually don't cause side effects, but they may raise the risk of diabetes."
+                },
+                {
+                  "citation_id": 7,
+                  "end": 581,
+                  "start": 427,
+                  "text": "However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome."
+                },
+                {
+                  "citation_id": 7,
+                  "end": 688,
+                  "start": 582,
+                  "text": "Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare."
+                },
+                {
+                  "citation_id": 8,
+                  "end": 534,
+                  "start": 85,
+                  "text": "Some of these medicines may include antipsychotics that are used to treat certain mental health problems antiseizure medicines that are used to treat epilepsy beta-blockers and diuretics that are used to treat high blood pressure glucocorticoids that are used to treat certain inflammatory diseases immunosuppressants that are used after an organ transplant niacin, a type of vitamin B that is sometimes used to treat high blood cholesterol Statins,"
+                },
+                {
+                  "citation_id": 8,
+                  "end": 659,
+                  "start": 535,
+                  "text": "which are medicines to reduce LDL (“bad”) cholesterol levels, can slightly increase the chance that you’ll develop diabetes."
+                },
+                {
+                  "citation_id": 8,
+                  "end": 724,
+                  "start": 660,
+                  "text": "However, statins help protect you from heart disease and stroke."
+                },
+                {
+                  "citation_id": 8,
+                  "end": 838,
+                  "start": 725,
+                  "text": "For this reason, the strong benefits of taking statins outweigh the small chance that you could develop diabetes."
+                },
+                {
+                  "citation_id": 8,
+                  "end": 1005,
+                  "start": 839,
+                  "text": "If you take medicines for these conditions, you may want to ask your primary health care professional if your medicines could affect your risk of developing diabetes."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Statin có thể làm tăng nguy cơ đái tháo đường."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                5
+              ],
+              "claim": 1,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo NHLBI, nguy cơ này chủ yếu xảy ra ở những người đã có nguy cơ cao bị đái tháo đường, ví dụ những người có tiền đái tháo đường, thừa cân hoặc béo phì, hoặc hội chứng chuyển hóa."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "7": [
+          [
+            344,
+            426
+          ],
+          [
+            427,
+            581
+          ],
+          [
+            582,
+            688
+          ]
+        ],
+        "8": [
+          [
+            85,
+            534
+          ],
+          [
+            535,
+            659
+          ],
+          [
+            660,
+            724
+          ],
+          [
+            725,
+            838
+          ],
+          [
+            839,
+            1005
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.04500226142017187,
+        "source_label": "NHLBI, Sống chung với cholesterol cao",
+        "text": "Statins are the most common medicine used to treat high blood cholesterol. Learn some tips to stay safe if your healthcare provider gives you statins:\n\nTake your statin medicine as prescribed. You should not stop taking this medicine on your own since that can lead to a serious problem or even cause death. Ask your provider if you have any concerns about your medicine or if you would like to stop or change to a different treatment.\n\nAsk your provider what medicines, nutritional supplements, or foods you should avoid. Some of these can interact with statins and cause serious side effects or make statins less effective. For example, grapefruit (fresh or as juice) affects how your liver breaks down some statins.\n\nTell your provider about any symptoms or side effects. Sometimes, people report muscle problems while taking statins. If you start having muscle pain, your provider may order a blood test to look for muscle damage. The pain may go away if you switch to a different statin. Muscle damage with statins is rare, and your muscles may heal when you switch to a different medicine.\n\nAdults living with HIV may benefit from daily statin use. If you have high cholesterol and live with HIV, ask your provider whether you would benefit from taking statins.",
+        "title": "Blood Cholesterol Living With High Cholesterol / Learn how to stay safe while taking statins",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/living-with"
+      },
+      {
+        "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              527.1,
+              334.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              334.6,
+              527.1,
+              393.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              400.4,
+              527.1,
+              414.9
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              415.5,
+              527.1,
+              444.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              451.3,
+              527.1,
+              465.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              466.4,
+              352.4,
+              480.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              487.2,
+              290.9,
+              501.7
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ưu tiên sử dụng statin cường độ cao đến liều tối đa dung nạp được để đạt được mục tiêu điều trị. - Liệu pháp Statin được khuyến cáo là lựa chọn đầu tay cho BN có triglyceride > 2.3mmol/L (>200mg/dL) (nguy cơ cao) để giảm nguy cơ biến cố tim mạch. Nếu vẫn không đạt được mục tiêu với statin ở liều tối đa có thể dung nạp được, có thể phối hợp statin và thuốc hạ lipid máu khác, tuy nhiên các phối hợp này chưa được đánh giá trong các nghiên cứu về hiệu quả lên tim mạch hay tính an toàn. - BN đái tháo đường có nguy cơ tim mạch xơ vữa 10 năm ≥20%, đang điều trị statin với liều tối đa có thể dung nạp được có thể thêm ezetimibe để hạ LDL-C ≥50%. - BN đái tháo đường >75 tuổi đang sử dụng statin thì nên tiếp tục điều trị, nếu chưa dùng statin vẫn nên bắt đầu điều trị statin. - Chống chỉ định statin trong thai kỳ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35,
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              579.7,
+              167.8,
+              594.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              600.5,
+              527.1,
+              615.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              615.6,
+              527.1,
+              659.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              666.3,
+              214.0,
+              680.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              687.3,
+              527.0,
+              701.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              702.5,
+              373.6,
+              716.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              723.3,
+              527.1,
+              737.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              219.4,
+              752.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              71.1,
+              527.1,
+              85.6
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              86.2,
+              527.1,
+              130.4
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              137.0,
+              527.1,
+              151.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              152.0,
+              527.1,
+              196.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              202.7,
+              527.1,
+              217.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              217.8,
+              350.0,
+              232.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              238.8,
+              527.1,
+              253.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.2.2. Điều trị: a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa. b) Điều trị bằng thuốc: - BN đái tháo đường 40-75 tuổi bất kể nguy cơ tim mạch xơ vữa 10 năm là bao nhiêu, cần được điều trị statin cường độ trung bình. - BN đái tháo đường 20-39 tuổi có yếu tố nguy cơ bệnh tim mạch xơ vữa, có thể bắt đầu điều trị statin. - BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL). - BN đái tháo đường nguy cơ rất cao (có bệnh tim mạch xơ vữa, có tổn thương cơ quan đích, có ≥3 yếu tố nguy cơ chính) cần hạ LDL-C ≥50% hoặc dưới 1.4 mmol/L (55 mg/dL). Nếu chưa đạt mục tiêu khi đã dùng statin liều tối đa có thể dung nạp, cân nhắc phối hợp ezetimibe hoặc PCSK9i. - LDL-C được khuyến cáo là chỉ số chính trong sàng lọc, chẩn đoán và quản lý BN trong tiên lượng nguy cơ biến cố tim mạch - Các mục tiêu lipid máu khác bao gồm nồng độ triglycerides <150 mg/dL (1,7 mmol/L) và HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ. Cần chú ý ưu tiên mục tiêu điều trị LDL cholesterol với statin trước.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          44
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              122.4,
+              158.5,
+              136.7
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              142.9,
+              527.1,
+              157.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              157.9,
+              469.2,
+              172.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              178.9,
+              527.1,
+              193.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              193.9,
+              485.0,
+              208.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              229.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              229.8,
+              527.1,
+              318.9
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              325.5,
+              527.1,
+              340.0
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              340.6,
+              527.1,
+              384.8
+            ],
+            "page": 44
+          }
+        ],
+        "retrieval_score": 0.031746031746031744,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Đại cương - Đái tháo đường có nhiễm toan ketone, toan lactic và tăng đường huyết có tăng áp lực thẩm thấu là những biến chứng cấp tính đe dọa tính mạng BN. - Tỷ lệ BN đái tháo đường nhập viện vì nhiễm toan ketone cao hơn nhưng tỷ lệ tử vong lại thấp hơn (bằng 1/10) so với BN ĐTĐ có tăng áp lực thẩm thấu. - Cơ chế bệnh sinh của đái tháo đường nhiễm toan ketone và đái tháo đường có tăng áp lực thẩm thấu đều do hậu quả của thiếu insulin (tuyệt đối hoặc tương đối) và tăng các hormone đối nghịch (như glucagon, cortisol, GH, catecholamine…). Các yếu tố thúc đẩy sự xuất hiện đái tháo đường có nhiễm toan ketone và/hoặc có tăng áp lực thẩm thấu phổ biến là không tuân thủ điều trị insulin, nhiễm trùng, nhồi máu cơ tim, tai biến mạch não hoặc do dùng các thuốc như corticoid, lợi tiểu… - Nhiễm toan lactic là tình trạng toan chuyển hóa với tăng khoảng trống anion do tăng lactate máu > 5 mmol/L. Nhiễm toan lactic ở BN đái tháo đường chủ yếu có liên quan với điều trị thuốc biaguanide. Tuy hiếm gặp nhưng toan lactic do metformin có tỷ lệ tử vong rất cao, có thể đến 45-50%.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 1. Đại cương",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.03125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.03076923076923077,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.01639344262295082,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.016129032258064516,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Certain medicines may harm the pancreas or affect the way insulin works in the body. Some of these medicines may include antipsychotics that are used to treat certain mental health problems antiseizure medicines that are used to treat epilepsy beta-blockers and diuretics that are used to treat high blood pressure glucocorticoids that are used to treat certain inflammatory diseases immunosuppressants that are used after an organ transplant niacin, a type of vitamin B that is sometimes used to treat high blood cholesterol Statins, which are medicines to reduce LDL (“bad”) cholesterol levels, can slightly increase the chance that you’ll develop diabetes. However, statins help protect you from heart disease and stroke. For this reason, the strong benefits of taking statins outweigh the small chance that you could develop diabetes. If you take medicines for these conditions, you may want to ask your primary health care professional if your medicines could affect your risk of developing diabetes.",
+        "title": "Symptoms & Causes of Diabetes / What else can cause diabetes? / Taking certain medicines",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-032",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16565249799896264,
+        "input_tokens": 322,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.114001750946045,
+        "reasoning": "off",
+        "seconds": 0.8183853169975919,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.553428140281014
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7787171519994445,
+        "input_tokens": 3804,
+        "output_tokens": 371,
+        "peak_gpu_gib": 56.98122262954712,
+        "reasoning": "low",
+        "seconds": 40.60388260599939,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.137057251396527
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16469368399702944,
+        "input_tokens": 129,
+        "output": "{\"vi\": \"Statin làm tăng nguy cơ đái tháo đường không NHLBI nguy cơ chủ yếu gặp ở ai\", \"en\": \"Do statins increase the risk of diabetes and according to NHLBI who is primarily at risk\"}",
+        "output_tokens": 49,
+        "peak_gpu_gib": 56.065924644470215,
+        "reasoning": "off",
+        "seconds": 5.253801426999416,
+        "stage": "rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.32658013075785
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7707892719990923,
+        "input_tokens": 3718,
+        "output_tokens": 439,
+        "peak_gpu_gib": 56.960294246673584,
+        "reasoning": "low",
+        "seconds": 48.12959921299989,
+        "stage": "answer_revision",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.121206226072735
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17453470299733453,
+        "input_tokens": 167,
+        "output": "{\"translations\": [\"Statins may increase the risk of diabetes.\"]}",
+        "output_tokens": 15,
+        "peak_gpu_gib": 56.07452344894409,
+        "reasoning": "off",
+        "seconds": 1.664965354000742,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.009196476044698
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.15977553900302155,
+        "input_tokens": 187,
+        "output": "{\n  \"translations\": [\n    \"Statins có thể làm tăng nguy cơ mắc đái tháo đường.\"\n  ]\n}",
+        "output_tokens": 30,
+        "peak_gpu_gib": 56.07905101776123,
+        "reasoning": "off",
+        "seconds": 3.225088211002003,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.302071148832018
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16838624700176297,
+        "input_tokens": 252,
+        "output": "{\"verdicts\": [\"same\"]}",
+        "output_tokens": 9,
+        "peak_gpu_gib": 56.095226764678955,
+        "reasoning": "off",
+        "seconds": 1.0278234770012205,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.756367412679086
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16407191599864746,
+        "input_tokens": 318,
+        "output": "{\"missing\": []}",
+        "output_tokens": 6,
+        "peak_gpu_gib": 56.1116304397583,
+        "reasoning": "off",
+        "seconds": 0.703104827000061,
+        "stage": "cover_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.533578165862142
+      }
+    ],
+    "model_question": "Statin có làm tăng nguy cơ đái tháo đường không, và theo NHLBI thì nguy cơ này chủ yếu gặp ở ai?",
+    "omitted": [],
+    "question": "Statin có làm tăng nguy cơ đái tháo đường không, và theo NHLBI thì nguy cơ này chủ yếu gặp ở ai?",
+    "raw_answer": "Statin có thể làm tăng nguy cơ đái tháo đường. [7, 8]\nTheo NHLBI, nguy cơ này chủ yếu xảy ra ở những người đã có nguy cơ cao bị đái tháo đường, ví dụ những người có tiền đái tháo đường, thừa cân hoặc béo phì, hoặc hội chứng chuyển hóa. [7]",
+    "reasoning": "low",
+    "reasoning_text": "The user asks two things:\n1. Does statin increase the risk of diabetes?\n2. According to NHLBI, who is this risk mainly seen in?\n\nLet me look at the sources:\n\nSource [7] (NHLBI, Blood Cholesterol Treatment / Medicines):\n\"Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome.\"\n\nSource [8] (NIDDK):\n\"Statins, which are medicines to reduce LDL (\"bad\") cholesterol levels, can slightly increase the chance that you'll develop diabetes. However, statins help protect you from heart disease and stroke. For this reason, the strong benefits of taking statins outweigh the small chance that you could develop diabetes.\"\n\nSo the answer:\n1. Yes, statins can increase the risk of diabetes. Source [7] says \"they may raise the risk of diabetes\" and source [8] says \"can slightly increase the chance that you'll develop diabetes.\"\n2. According to NHLBI (source [7]), this risk mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome.\n\nThe question specifically asks \"theo NHLBI\" for the second part, so I should use source [7] for that. For the first part, both sources support it.\n\nLet me write the answer following the formatting rules:\n- Answer directly first\n- Each point on one line\n- Short independent sentences\n- Cite sources\n- For English sources, translate faithfully\n- No bold, no headers, no tables",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+      "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+      "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+      "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+      "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5"
+    ],
+    "review_state": "verified_answer",
+    "revision": {
+      "accepted": true,
+      "added_documents": [
+        "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5"
+      ],
+      "after": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "initial_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "policy": "claim_quote_revision",
+      "reason": "all_claims_supported",
+      "revised_answer": "Statin có thể làm tăng nguy cơ đái tháo đường. [7, 8]\nTheo NHLBI, nguy cơ này chủ yếu xảy ra ở những người đã có nguy cơ cao bị đái tháo đường, ví dụ những người có tiền đái tháo đường, thừa cân hoặc béo phì, hoặc hội chứng chuyển hóa. [7]",
+      "trigger": "abstained"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 102.868,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 3,
+        "vi": 5
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "en": 2,
+        "vi": 1
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "cover": 0.706,
+      "generate": 40.62,
+      "retrieve": 0.015,
+      "revise": 53.495,
+      "route": 0.821,
+      "verify": 0.001,
+      "verify_revision": 6.909
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.03125
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.031024531024531024
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.028790389395194696
+          },
+          {
+            "chunk_id": "aa78486a33da6afed30529bd11a0f829a403f445f57b346e6a39558d72cfdfde",
+            "score": 0.02832415420928403
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "c9751c2f598bceb2df885482c895639472961279c3825f2cc06a5bcfe5c7ed76",
+            "score": 0.029411764705882353
+          }
+        ],
+        "query": "Statin có làm tăng nguy cơ đái tháo đường không, và theo NHLBI thì nguy cơ này chủ yếu gặp ở ai?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.030798389007344232
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.027272727272727275
+          },
+          {
+            "chunk_id": "0fc21133c5bcf3b8941698a4482d05bcde9998097c25ddf8dd8261e8a1913050",
+            "score": 0.027212143650499815
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "4289f000c75d63e56d46a1beec9af1ffc72cd36c97217de2d75120fd75f63574",
+            "score": 0.02919863597612958
+          }
+        ],
+        "language": "vi",
+        "query": "Statin làm tăng nguy cơ đái tháo đường không NHLBI nguy cơ chủ yếu gặp ở ai",
+        "stage": "rewrite"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "fd22179372a1ec7c743f4fb725e9f37573bcb0b7b4e0b90c239ee539274593fc",
+            "score": 0.03036576949620428
+          },
+          {
+            "chunk_id": "fe3d5586f3861892276410ddfe67d3f051d233c115e4700a0c77ac6cb0ada477",
+            "score": 0.030309988518943745
+          },
+          {
+            "chunk_id": "5fe1fb8ddd9f43d0763bc70347e605e909816d442927dd80e203427cd805ffea",
+            "score": 0.028850145288501453
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.027673192771084338
+          },
+          {
+            "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+            "score": 0.02651914295749912
+          },
+          {
+            "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+            "score": 0.025989268947015427
+          }
+        ],
+        "language": "en",
+        "query": "Do statins increase the risk of diabetes and according to NHLBI who is primarily at risk",
+        "stage": "rewrite"
+      },
+      {
+        "accepted": true,
+        "reason": "all_claims_supported",
+        "stage": "revise"
+      },
+      {
+        "accepted": false,
+        "reason": "no_missing_parts",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Statin có thể làm tăng nguy cơ đái tháo đường.\nTheo NHLBI, nguy cơ này chủ yếu xảy ra ở những người đã có nguy cơ cao bị đái tháo đường, ví dụ những người có tiền đái tháo đường, thừa cân hoặc béo phì, hoặc hội chứng chuyển hóa.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Statin có thể làm tăng nguy cơ đái tháo đường.",
+          "Theo NHLBI, nguy cơ này chủ yếu xảy ra ở những người đã có nguy cơ cao bị đái tháo đường, ví dụ những người có tiền đái tháo đường, thừa cân hoặc béo phì, hoặc hội chứng chuyển hóa."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9816513061523438,
+          "binding": "not_table",
+          "claim": "Statin có thể làm tăng nguy cơ đái tháo đường.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 108,
+            "kept": 108,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            7,
+            8
+          ],
+          "supporting_units": [
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9816513061523438,
+                0.01834869384765625,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9801942110061646,
+                0.01980578899383545,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9782644510269165,
+                0.021735548973083496,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                4,
+                5
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Statins có thể làm tăng nguy cơ mắc đái tháo đường.",
+            "binding": "not_table",
+            "english": "Statins may increase the risk of diabetes.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.8908865451812744,
+          "binding": "not_table",
+          "claim": "Theo NHLBI, nguy cơ này chủ yếu xảy ra ở những người đã có nguy cơ cao bị đái tháo đường, ví dụ những người có tiền đái tháo đường, thừa cân hoặc béo phì, hoặc hội chứng chuyển hóa.",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.10517499595880508,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 42,
+            "kept": 38,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 549,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 872,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 712,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.14930225908756256,
+              0.745522677898407,
+              0.10517499595880508
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            5
+          ],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8908865451812744,
+                0.09578351676464081,
+                0.013329911045730114
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.8642292022705078,
+                0.11310430616140366,
+                0.02266639843583107
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.578781008720398,
+                0.3711336553096771,
+                0.05008532106876373
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "7": [
+          [
+            344,
+            426
+          ],
+          [
+            427,
+            581
+          ],
+          [
+            582,
+            688
+          ]
+        ],
+        "8": [
+          [
+            85,
+            534
+          ],
+          [
+            535,
+            659
+          ],
+          [
+            660,
+            724
+          ],
+          [
+            725,
+            838
+          ],
+          [
+            839,
+            1005
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "8a992cd4cd9eff93325173d0406c5c82d1b9693940b84d011ec6c4401f213db6",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

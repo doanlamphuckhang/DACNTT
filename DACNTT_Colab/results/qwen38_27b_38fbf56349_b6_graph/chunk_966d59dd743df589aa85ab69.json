@@ -1,0 +1,116 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 626,
+        "output_tokens": 1169,
+        "seconds": 126.22949924100249
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng nồng độ glucose máu thấp cần xử trí cấp cứu.",
+        "name": "hạ đường máu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Dung dịch glucose nồng độ cao dùng tiêm tĩnh mạch.",
+        "name": "glucose 50%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Dung dịch glucose nồng độ thấp dùng truyền tĩnh mạch để duy trì đường huyết.",
+        "name": "glucose 5 – 10%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số kiểm tra nhanh để theo dõi nồng độ glucose sau điều trị.",
+        "name": "đường máu mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Biểu hiện của thiếu glucose não, có thể mất thời gian hồi phục.",
+        "name": "rối loạn ý thức",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Xét nghiệm hình ảnh học để tìm nguyên nhân khác khi triệu chứng thần kinh kéo dài.",
+        "name": "chụp CT sọ não",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nguồn đường miệng (nước táo, nước nho) dùng khi bệnh nhân tỉnh.",
+        "name": "nước hoa quả",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thuốc tiêm bắp dùng khi chưa có đường truyền tĩnh mạch.",
+        "name": "glucagon",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tác dụng phụ phổ biến do quá liều glucagon hoặc điều chỉnh glucose quá mức.",
+        "name": "buồn nôn và nôn",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Đối tượng được thực hiện các biện pháp cấp cứu hạ đường máu.",
+        "name": "bệnh nhân",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cấp cứu, tĩnh mạch, 50 ml, 25g glucose",
+        "relation": "Tiêm 50 ml dung dịch glucose 50% tĩnh mạch nếu đã có đường truyền để xử trí hạ đường máu.",
+        "source": "bệnh nhân",
+        "target": "glucose 50%"
+      },
+      {
+        "keywords": "theo dõi, 15-30 phút, ý thức",
+        "relation": "Kiểm tra lại đường máu mao mạch 15 – 30 phút sau khi tiêm glucose 50%.",
+        "source": "bệnh nhân",
+        "target": "đường máu mao mạch"
+      },
+      {
+        "keywords": "duy trì, truyền tĩnh mạch, nồng độ phù hợp",
+        "relation": "Truyền tĩnh mạch dung dịch glucose 5 – 10% có thể cần thiết để duy trì nồng độ glucose máu phù hợp.",
+        "source": "bệnh nhân",
+        "target": "glucose 5 – 10%"
+      },
+      {
+        "keywords": "thiếu glucose não, hồi phục, thời gian",
+        "relation": "Rối loạn ý thức do thiếu glucose não có thể mất một thời gian mới hồi phục hoàn toàn sau khi hạ đường máu được xử trí.",
+        "source": "rối loạn ý thức",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "nguyên nhân khác, >30 phút, chẩn đoán",
+        "relation": "Phải tìm kiếm nguyên nhân khác bằng chụp CT sọ não nếu bất thường thần kinh tồn tại trên 30 phút sau truyền glucose và không còn hạ đường máu.",
+        "source": "bệnh nhân",
+        "target": "chụp CT sọ não"
+      },
+      {
+        "keywords": "đường miệng, 300 ml, 15g glucose, tỉnh lại",
+        "relation": "Uống nước hoa quả (300 ml chứa khoảng 15g glucose) ngay khi tỉnh lại để duy trì nồng độ glucose máu.",
+        "source": "bệnh nhân",
+        "target": "nước hoa quả"
+      },
+      {
+        "keywords": "tiêm bắp, 1mg, không có đường truyền",
+        "relation": "Tiêm bắp 1mg glucagon nếu chưa có đường truyền tĩnh mạch.",
+        "source": "bệnh nhân",
+        "target": "glucagon"
+      },
+      {
+        "keywords": "tác dụng phụ, quá liều, 10-15 phút",
+        "relation": "Buồn nôn và nôn khá phổ biến do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon).",
+        "source": "glucagon",
+        "target": "buồn nôn và nôn"
+      }
+    ]
+  },
+  "result_sha256": "dab5ca3f08b720a909ad2f7bf29e849354c41e6cc5b862743b463adecc5ca623",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,29 @@
+{
+  "result": {
+    "failed": false,
+    "grades": {
+      "Y1": {
+        "grade": "mot_phan",
+        "sentences": [
+          1,
+          4
+        ]
+      },
+      "Y2": {
+        "grade": "mau_thuan",
+        "sentences": [
+          2
+        ]
+      }
+    },
+    "parts": [
+      0,
+      1
+    ],
+    "retries": 0,
+    "sentences": 6,
+    "violations": []
+  },
+  "result_sha256": "a0c1e4203f5ee7f6a57823e51541180307eb52d11c524ae81e94ce8c5f5dccc7",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

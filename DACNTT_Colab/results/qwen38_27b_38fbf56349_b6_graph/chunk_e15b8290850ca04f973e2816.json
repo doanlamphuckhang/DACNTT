@@ -1,0 +1,95 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 373,
+        "output_tokens": 787,
+        "seconds": 85.60907364299783
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao được nghiên cứu trong các thử nghiệm lâm sàng.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh thận là đối tượng chính của các nghiên cứu y khoa.",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các thử nghiệm lâm sàng là một phần của nghiên cứu y khoa.",
+        "name": "clinical trials",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chế độ ăn uống được sử dụng để quản lý huyết áp.",
+        "name": "diet",
+        "type": "lối sống"
+      },
+      {
+        "description": "Giáo dục sức khỏe là một phương pháp can thiệp.",
+        "name": "education",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tư vấn là một phương pháp can thiệp để quản lý bệnh.",
+        "name": "counseling",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các loại thuốc mới đang được thử nghiệm.",
+        "name": "new medications",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nghiên cứu, thử nghiệm lâm sàng, huyết áp",
+        "relation": "Clinical trials nghiên cứu nhiều khía cạnh của high blood pressure.",
+        "source": "clinical trials",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "nghiên cứu, thử nghiệm lâm sàng, bệnh thận",
+        "relation": "Clinical trials nghiên cứu nhiều khía cạnh của kidney disease.",
+        "source": "clinical trials",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "quản lý, chế độ ăn, huyết áp, bệnh thận",
+        "relation": "Diet được sử dụng để quản lý high blood pressure ở bệnh nhân kidney disease.",
+        "source": "diet",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "quản lý, giáo dục, huyết áp, bệnh thận",
+        "relation": "Education được sử dụng để quản lý high blood pressure ở bệnh nhân kidney disease.",
+        "source": "education",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "quản lý, tư vấn, huyết áp, bệnh thận",
+        "relation": "Counseling được sử dụng để quản lý high blood pressure ở bệnh nhân kidney disease.",
+        "source": "counseling",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "thử nghiệm, thuốc mới, điều trị, huyết áp",
+        "relation": "New medications đang được thử nghiệm để điều trị high blood pressure.",
+        "source": "new medications",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "thử nghiệm, thuốc mới, điều trị, bệnh thận",
+        "relation": "New medications đang được thử nghiệm để điều trị kidney disease.",
+        "source": "new medications",
+        "target": "kidney disease"
+      }
+    ]
+  },
+  "result_sha256": "0893a655aa992eeac05916ed0f5585ca030a6d904570f0ca1b353392127ef142",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

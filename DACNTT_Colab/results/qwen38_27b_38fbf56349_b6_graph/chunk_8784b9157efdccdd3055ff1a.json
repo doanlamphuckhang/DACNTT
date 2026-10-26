@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 432,
+        "output_tokens": 786,
+        "seconds": 85.30572724699596
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý cần được phòng ngừa theo hướng dẫn.",
+        "name": "đột quị",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp phòng ngừa bao gồm giảm cân, hạn chế muối, giảm mỡ, luyện tập và ngừng hút thuốc.",
+        "name": "thay đổi cách sống",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chỉ số đường huyết cần được kiểm soát chặt chẽ.",
+        "name": "glucose huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số hemoglobin A1c với mục tiêu <7%.",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm người bệnh không thể tự chăm sóc bản thân, có nhiều bệnh lý đi kèm.",
+        "name": "người bệnh yếu",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số huyết áp cần kiểm soát với mục tiêu <140-130/80 mmHg.",
+        "name": "huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nguy cơ xảy ra đột quị, có thể giảm 30-40% khi kiểm soát tốt huyết áp.",
+        "name": "nguy cơ đột quị",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phòng ngừa, lối sống, giảm cân, ngừng hút thuốc",
+        "relation": "Thay đổi cách sống giúp phòng ngừa đột quị.",
+        "source": "thay đổi cách sống",
+        "target": "đột quị"
+      },
+      {
+        "keywords": "kiểm soát, đường huyết, phòng ngừa",
+        "relation": "Kiểm soát chặt chẽ glucose huyết giúp phòng ngừa đột quị.",
+        "source": "glucose huyết",
+        "target": "đột quị"
+      },
+      {
+        "keywords": "mục tiêu, ngưỡng, <7%",
+        "relation": "Mục tiêu HbA1c <7% để kiểm soát glucose huyết.",
+        "source": "HbA1c",
+        "target": "glucose huyết"
+      },
+      {
+        "keywords": "ngoại lệ, bệnh lý đi kèm, mức cao hơn",
+        "relation": "Người bệnh yếu có thể chấp nhận mức glucose huyết cao hơn.",
+        "source": "người bệnh yếu",
+        "target": "glucose huyết"
+      },
+      {
+        "keywords": "kiểm soát, huyết áp, phòng ngừa",
+        "relation": "Kiểm soát tốt huyết áp giúp phòng ngừa đột quị.",
+        "source": "huyết áp",
+        "target": "đột quị"
+      },
+      {
+        "keywords": "giảm nguy cơ, 30-40%, hiệu quả",
+        "relation": "Kiểm soát tốt huyết áp giảm được khoảng 30-40% nguy cơ đột quị.",
+        "source": "huyết áp",
+        "target": "nguy cơ đột quị"
+      }
+    ]
+  },
+  "result_sha256": "082db565c371ee7dc725d5f5912fe09bb4616edb923f946c959f8bbc5242ecc7",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

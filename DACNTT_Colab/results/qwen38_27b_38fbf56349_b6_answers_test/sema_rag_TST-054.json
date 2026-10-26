@@ -1,0 +1,2024 @@
+{
+  "result": {
+    "baseline": {
+      "label": "SEMA-RAG",
+      "name": "sema_rag",
+      "paper": "Huang et al., Findings of ACL 2026, arXiv:2605.17101",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T09:59:12+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_about_sources",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Không có bằng chứng nào trong các tài liệu cung cấp xác nhận liệu pháp tế bào gốc có khả năng chữa khỏi đái tháo đường típ 2."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Cụ thể:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Không có tài liệu nào trong danh sách – đề cập đến \"liệu pháp tế bào gốc\" như một phương pháp điều trị, thử nghiệm hay có tiềm năng chữa khỏi bệnh."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các phương pháp điều trị chuẩn hiện hành được ghi nhận gồm: thay đổi lối sống, thuốc uống (metformin, sulfonylurea, GLP-1 RA, SGLT2i) và insulin."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 9,
+                  "end": 804,
+                  "start": 355,
+                  "text": "b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Đái tháo đường típ 2 là bệnh mạn tính;"
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 8,
+                  "end": 1172,
+                  "start": 1040,
+                  "text": "Tình trạng đề kháng insulin có thể cải thiện khi giảm cân, hoặc dùng một số thuốc nhưng không bao giờ hoàn toàn trở lại bình thường."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "tình trạng đề kháng insulin có thể cải thiện khi giảm cân hoặc dùng một số thuốc nhưng không bao giờ hoàn toàn trở lại bình thường."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 383,
+                  "start": 116,
+                  "text": "b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Mục tiêu điều trị là kiểm soát đường huyết (HbA1C < 7%, glucose máu đói 4.4–7.2 mmol/L) và quản lý biến chứng, chứ không phải \"chữa khỏi\" bệnh."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 6,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 6,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            116,
+            383
+          ]
+        ],
+        "8": [
+          [
+            1040,
+            1172
+          ]
+        ],
+        "9": [
+          [
+            355,
+            804
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              203.2,
+              161.3,
+              409.0,
+              175.6
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              79.4,
+              193.8,
+              567.1,
+              719.0
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              85.1,
+              725.4,
+              527.1,
+              784.6
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2\n\nĐặc điểm: Biểu hiện lâm sàng | Đái tháo đường típ 1: - Sút cân nhanh chóng. - Đái nhiều. - Uống nhiều | Đái tháo đường típ 2: - Bệnh diễn tiến âm ỉ, ít triệu chứng - Thể trạng béo, thừa cân - Tiền sử gia đình có người mắc bệnh đái tháo đường típ 2. - Đặc tính dân tộc có tỷ lệ mắc bệnh cao. - Dấu gai đen (Acanthosis nigricans) - Hội chứng buồng trứng đa nang\n\nChú thích: bảng trên chỉ có tính tham khảo, có nhiều thể bệnh trùng lấp giữa các đặc điểm. Khi biểu hiện bệnh lý không rõ ràng, cần theo dõi một thời gian để phân loại đúng bệnh. Điều trị chủ yếu dựa trên bệnh cảnh lâm sàng của BN để quyết định có cần dùng ngay insulin hay không.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              133.1,
+              71.5,
+              482.4,
+              85.9
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              228.2,
+              92.4,
+              384.1,
+              106.7
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              134.0,
+              527.1,
+              223.0
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định); và insulin là điều trị hàng thứ ba. Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "title": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          13
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              486.8,
+              560.9,
+              519.3
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              525.6,
+              352.1,
+              539.9
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              546.4,
+              526.5,
+              560.9
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              561.6,
+              130.5,
+              575.9
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              582.3,
+              526.6,
+              596.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              597.4,
+              225.4,
+              611.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              618.1,
+              526.9,
+              632.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              633.3,
+              508.9,
+              647.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              654.0,
+              526.8,
+              668.5
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              669.2,
+              527.1,
+              698.6
+            ],
+            "page": 13
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2. Phân loại đái tháo đường Bệnh đái tháo đường được phân thành 4 loại chính a) Đái tháo đường típ 1 (do phá hủy tế bào beta tụy, dẫn đến thiếu insulin tuyệt đối). b) Đái tháo đường típ 2 (do giảm chức năng của tế bào beta tụy tiến triển trên nền tảng đề kháng insulin). c) Đái tháo đường thai kỳ (là ĐTĐ được chẩn đoán trong 3 tháng giữa hoặc 3 tháng cuối của thai kỳ và không có bằng chứng về ĐTĐ típ 1, típ 2 trước đó). d) Các loại ĐTĐ đặc biệt do các nguyên nhân khác, như ĐTĐ sơ sinh hoặc đái tháo đường do sử dụng thuốc và hoá chất như sử dụng glucocorticoid, điều trị HIV/AIDS hoặc sau cấy ghép mô…",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 2. Phân loại đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "2238cff9ca4f74378fcb7d969d1fd123ba6b236e745bf7972e332b66c569aabf",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              203.2,
+              161.3,
+              409.0,
+              175.6
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              79.4,
+              193.8,
+              567.1,
+              719.0
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              85.1,
+              725.4,
+              527.1,
+              784.6
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2\n\nĐặc điểm: Điều trị | Đái tháo đường típ 1: Bắt buộc dùng insulin | Đái tháo đường típ 2: Thay đổi lối sống, thuốc viên và/ hoặc insulin\n\nChú thích: bảng trên chỉ có tính tham khảo, có nhiều thể bệnh trùng lấp giữa các đặc điểm. Khi biểu hiện bệnh lý không rõ ràng, cần theo dõi một thời gian để phân loại đúng bệnh. Điều trị chủ yếu dựa trên bệnh cảnh lâm sàng của BN để quyết định có cần dùng ngay insulin hay không.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e74c7c8d60e85e05cf7dcecbd93ccac82982418f81b0686518d064c2aa679bf0",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              203.2,
+              161.3,
+              409.0,
+              175.6
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              79.4,
+              193.8,
+              567.1,
+              719.0
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              85.1,
+              725.4,
+              527.1,
+              784.6
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2\n\nĐặc điểm: Cùng hiện diện với bệnh tự miễn khác | Đái tháo đường típ 1: Có thể có | Đái tháo đường típ 2: Hiếm\n\nChú thích: bảng trên chỉ có tính tham khảo, có nhiều thể bệnh trùng lấp giữa các đặc điểm. Khi biểu hiện bệnh lý không rõ ràng, cần theo dõi một thời gian để phân loại đúng bệnh. Điều trị chủ yếu dựa trên bệnh cảnh lâm sàng của BN để quyết định có cần dùng ngay insulin hay không.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              152.1,
+              236.0,
+              166.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              85.1,
+              172.8,
+              527.1,
+              396.5
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.2. Đái tháo đường típ 2 Đái tháo đường típ 2 trước kia được gọi là ĐTĐ của người lớn tuổi hay ĐTĐ không phụ thuộc insulin, chiếm 90-95% các trường hợp ĐTĐ. Thể bệnh này bao gồm những người có thiếu insulin tương đối cùng với đề kháng insulin. Ít nhất ở giai đoạn đầu hoặc có khi suốt cuộc sống BN ĐTĐ típ 2 không cần insulin để sống sót. Có nhiều nguyên nhân của ĐTĐ típ 2 nhưng không có một nguyên nhân chuyên biệt nào. BN không có sự phá hủy tế bào beta do tự miễn, không có kháng thể tự miễn trong máu. Đa số BN có béo phì hoặc thừa cân và/hoặc béo phì vùng bụng với vòng eo to. Béo phì nhất là béo phì vùng bụng có liên quan với tăng acid béo trong máu, mô mỡ cũng tiết ra một số hormon làm giảm tác dụng của insulin ở các cơ quan đích như gan, tế bào mỡ, tế bào cơ (đề kháng insulin tại các cơ quan đích). Do tình trạng đề kháng insulin, ở giai đoạn đầu tế bào beta bù trừ và tăng tiết insulin trong máu, nếu tình trạng đề kháng insulin kéo dài hoặc nặng dần, tế bào beta sẽ không tiết đủ insulin và ĐTĐ típ 2 lâm sàng sẽ xuất hiện. Tình trạng đề kháng insulin có thể cải thiện khi giảm cân, hoặc dùng một số thuốc nhưng không bao giờ hoàn toàn trở lại bình thường.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 2.2. Đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+        "citation_id": 9,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          24,
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              199.5,
+              681.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              687.9,
+              527.1,
+              702.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              703.1,
+              527.1,
+              762.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              527.1,
+              136.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              137.0,
+              527.1,
+              226.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              232.6,
+              530.4,
+              247.2
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              527.1,
+              291.9
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.2. Lựa chọn cụ thể a) Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2 cùng với thay đổi lối sống (bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực). Có thể kết hợp thay đổi lối sống và metformin ngay từ đầu. Thay đổi lối sống đơn thuần chỉ thực hiện ở những BN mới chẩn đoán, chưa có biến chứng mạn và mức đường huyết gần bình thường. b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). - Đối tượng mắc kèm suy tim hoặc bệnh thận mạn: cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim và/hoặc tiến triển bệnh thận mạn. Nếu SGLT-2i không dung nạp hoặc chống chỉ định hoặc eGFR không phù hợp thì bổ sung GLP-1 RA đã được chứng minh lợi ích trên tim mạch.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "0dccc2ebe2e77d37d5e05c5b22547f4a125b0e65a180279c882916e9fbff0754",
+        "citation_id": 10,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Type 2 diabetes, the most common type of diabetes, is a disease that occurs when your blood glucose, also called blood sugar, is too high. Blood glucose is your main source of energy and comes mainly from the food you eat. Insulin, a hormone made by the pancreas, helps glucose get into your cells to be used for energy. In type 2 diabetes, your body doesn’t make enough insulin or doesn’t use insulin well. Too much glucose then stays in your blood, and not enough reaches your cells. The good news is that you can take steps to prevent or delay the development of type 2 diabetes.",
+        "title": "Type 2 Diabetes / What is type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      },
+      {
+        "chunk_id": "1039a11885664361828b4de60f6fae66a7d42c7db955f1dc983fd332f21c4017",
+        "citation_id": 11,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Research such as the Diabetes Prevention Program, sponsored by the National Institutes of Health, has shown that you can take steps to reduce your chances of developing type 2 diabetes if you have risk factors for the disease. Here are some things you can do to lower your risk: Lose weight if you are overweight, and keep it off. You may be able to prevent or delay diabetes by losing 5 to 7 percent of your current weight.1 For instance, if you weigh 200 pounds, your goal would be to lose about 10 to 14 pounds. Move more. Get at least 30 minutes of physical activity, such as walking, at least 5 days a week. If you have not been active, talk with your health care professional about which activities are best. Start slowly and build up to your goal. Eat healthy foods. Eat smaller portions to reduce the amount of calories you eat each day and help you lose weight. Choosing foods with less fat is another way to reduce calories. Drink water instead of sweetened beverages. Ask your health care team what other changes you can make to prevent or delay type 2 diabetes. Most often, your best chance for preventing type 2 diabetes is to make lifestyle changes that work for you long term. Get started with Your Game Plan to Prevent Type 2 Diabetes.",
+        "title": "Type 2 Diabetes / How can I lower my chances of developing type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      },
+      {
+        "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+        "citation_id": 12,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Type 2 diabetes is the most common form of diabetes. Type 2 diabetes develops when your pancreas doesn’t produce enough insulin, and your body has trouble using insulin, a condition called insulin resistance. Insulin resistance is when the cells in your muscles, fat, and liver don’t respond well to insulin. When there isn’t enough insulin to balance blood glucose levels, they begin to rise. When blood glucose levels are higher than normal but not high enough to be diagnosed as type 2 diabetes, you have a condition called prediabetes. You have type 2 diabetes when health care professionals diagnose your blood glucose level as being too high. Researchers don’t fully know what causes problems with insulin production and insulin resistance in type 2 diabetes. However, people are more likely to develop type 2 diabetes if they have overweight, obesity, or a large waist size. are age 35 or older. Children and teens can also develop type 2 diabetes, but the risk increases as a person gets older. have a family history of type 2 diabetes. are African American, American Indian, Asian American, Hispanic, Latino, or Pacific Islander. are not physically active, because of a job that requires sitting for long periods of time or because of difficulty moving their body. smoke, including tobacco products and e-cigarettes, or are exposed to secondhand smoke. have prediabetes. have a history of gestational diabetes, a type of diabetes that develops during pregnancy, or gave birth to a baby weighing 9 pounds or more. You can’t change some of these risk factors, such as your age, family history, or race. However, you may be able to change some risk factors and prevent or delay type 2 diabetes by maintaining a healthy weight, being physically active, and stopping smoking. You may be able to prevent type 2 diabetes by maintaining a healthy weight and being physically active.",
+        "title": "Symptoms & Causes of Diabetes / What causes type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      },
+      {
+        "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+        "citation_id": 13,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "You may need to take medicines to manage your type 2 diabetes, in addition to consuming healthy foods and beverages and being physically active. You can take many diabetes medicines by mouth. These medicines are called oral medicines. Most people with type 2 diabetes start with metformin pills. Metformin also comes as a liquid. Metformin helps your liver make less glucose and helps your body use insulin better. This drug may help you lose a small amount of weight. Other oral medicines act in different ways to lower blood glucose levels. Combining two or three kinds of diabetes medicines can lower blood glucose levels better than taking just one medicine. Read about different kinds of diabetes medicines (PDF, 2.8 MB) from the FDA.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What oral medicines treat type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+        "citation_id": 14,
+        "currency_status": "unverified",
+        "document_id": "niddk_low_blood_glucose",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Hạ đường huyết",
+        "text": "If you begin to feel one or more symptoms of low blood glucose, check your blood glucose level. If your blood glucose level is below your target or less than 70 mg/dL, follow these steps Eat or drink 15 to 20 grams of glucose or carbohydrates right away. Examples include four glucose tablets or one tube of glucose gel. 1/2 cup (4 ounces) of fruit juice—not low-calorie or reduced-sugar juice. If you have kidney disease, don’t drink orange juice because it has a lot of potassium. Apple, grape, or cranberry juice are good options. 1/2 can (4 to 6 ounces) of soda—not low-calorie or reduced-sugar soda. 1 tablespoon of sugar, honey, or corn syrup. Wait 15 minutes and check your blood glucose level again. If your glucose level is still low, eat or drink another 15 to 20 grams of glucose or carbohydrates. Check your blood glucose level again after another 15 minutes. Repeat these steps until your glucose level is back to your target range. If your next meal is more than 1 hour away, have a snack to keep your blood glucose level within a range that is healthy for you. Try crackers or a piece of fruit.",
+        "title": "Low Blood Glucose (Hypoglycemia) / How do I treat low blood glucose?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      },
+      {
+        "chunk_id": "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+        "citation_id": 15,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Some people with type 2 diabetes can control their blood glucose level by making lifestyle changes. These lifestyle changes include consuming healthy meals and beverages, limiting calories if they have overweight or obesity, and getting physical activity. Many people with type 2 diabetes need to take diabetes medicines as well. These medicines may include diabetes pills or medicines you inject, such as insulin. Over time, you may need more than one diabetes medicine to control your blood glucose level. Even if you do not take insulin, you may need it at special times, such as if you are pregnant or if you are in the hospital for treatment.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What type of diabetes do I have? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "e622582231c45b537624b08bb68f59f26be45db5c5ffb47d0c9c8dd47aa09f72",
+        "citation_id": 16,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_foot_care",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Chăm sóc bàn chân",
+        "text": "Over time, diabetes may cause nerve damage, also called diabetic neuropathy, that can cause tingling and pain, and can make you lose feeling in your feet. When you lose feeling in your feet, you may not feel a pebble inside your sock or a blister on your foot, which can lead to cuts and sores. Cuts and sores can become infected. Diabetes also can lower the amount of blood flow in your feet. Not having enough blood flowing to your legs and feet can make it hard for a sore or an infection to heal. Sometimes, a bad infection never heals. The infection might lead to gangrene. Gangrene and foot ulcers that do not get better with treatment can lead to an amputation of your toe, foot, or part of your leg. A surgeon may perform an amputation to prevent a bad infection from spreading to the rest of your body, and to save your life. Good foot care is very important to prevent serious infections and gangrene. Although rare, nerve damage from diabetes can lead to changes in the shape of your feet, such as Charcot’s foot. Charcot’s foot may start with redness, warmth, and swelling. Later, bones in your feet and toes can shift or break, which can cause your feet to have an odd shape, such as a “rocker bottom.” Charcot’s foot can cause your feet to have an odd shape, such as a “rocker bottom.”",
+        "title": "Diabetes & Foot Problems / How can diabetes affect my feet?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-054",
+    "method": "dense",
+    "mode": "sema_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1639646969997557,
+        "input_tokens": 193,
+        "output": "{\n  \"intent\": \"điều trị\",\n  \"entities\": [\n    \"liệu pháp tế bào gốc\",\n    \"đái tháo đường típ 2\"\n  ],\n  \"constraints\": [\n    \"khả năng chữa khỏi\"\n  ],\n  \"query\": \"hiệu quả liệu pháp tế bào gốc trong điều trị đái tháo đường típ 2\"\n}",
+        "output_tokens": 87,
+        "peak_gpu_gib": 57.1474609375,
+        "reasoning": "off",
+        "seconds": 9.417769955995027,
+        "stage": "sema_interpret",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.23785571388042
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.620030381003744,
+        "input_tokens": 3018,
+        "output": "{\"sufficient\": false, \"gap\": \"Các tài liệu hiện tại chỉ mô tả các phương pháp điều trị chuẩn (thuốc, lối sống) và phân loại bệnh, hoàn toàn không đề cập đến liệu pháp tế bào gốc (stem cell therapy) hay khả năng chữa khỏi bệnh bằng phương pháp này. Cần tìm kiếm thông tin cụ thể về hiệu quả, bằng chứng lâm sàng hoặc tình trạng nghiên cứu của liệu pháp tế bào gốc đối với đái tháo đường típ 2.\", \"queries\": [\"liệu pháp tế bào gốc điều trị đái tháo đường típ 2\", \"stem cell therapy type 2 diabetes cure\", \"nghiên cứu tế bào gốc chữa khỏi đái tháo đường\"]}",
+        "output_tokens": 145,
+        "peak_gpu_gib": 57.85132551193237,
+        "reasoning": "off",
+        "seconds": 16.25189847400179,
+        "stage": "sema_explore",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.922034569189373
+      },
+      {
+        "complete": false,
+        "first_token_seconds": 1.0657656830007909,
+        "input_tokens": 5352,
+        "output_tokens": 1024,
+        "peak_gpu_gib": 58.43233919143677,
+        "reasoning": "off",
+        "seconds": 111.40231502399547,
+        "stage": "sema_arbiter",
+        "stop_reason": "output_token_limit",
+        "tokens_per_second": 9.191909519828522
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.27646118399570696,
+        "input_tokens": 1235,
+        "output_tokens": 485,
+        "peak_gpu_gib": 57.406744956970215,
+        "reasoning": "low",
+        "seconds": 53.46181554799841,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.071895427205673
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16666098199493717,
+        "input_tokens": 296,
+        "output": "{\n  \"translations\": [\n    \"Specifically: No document in the list – mentions \\\"stem cell therapy\\\" as a treatment, trial, or having the potential to cure the disease.\",\n    \"Specifically: The currently recorded standard treatments include: lifestyle changes, oral medications (metformin, sulfonylurea, GLP-1 RA, SGLT2i) and insulin.\",\n    \"Specifically: Type 2 diabetes is a chronic disease;\",\n    \"Specifically: the state of insulin resistance can improve with weight loss or the use of some medications but never completely returns to normal.\"\n  ]\n}",
+        "output_tokens": 134,
+        "peak_gpu_gib": 57.1722354888916,
+        "reasoning": "off",
+        "seconds": 14.549231370998314,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.210108533094655
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16419722700084094,
+        "input_tokens": 290,
+        "output": "{\n  \"translations\": [\n    \"Cụ thể: Không có tài liệu nào trong danh sách – đề cập đến \\\"liệu pháp tế bào gốc\\\" như một phương pháp điều trị, thử nghiệm, hoặc có tiềm năng chữa khỏi bệnh.\",\n    \"Cụ thể: Các phương pháp điều trị chuẩn được ghi nhận hiện tại bao gồm: thay đổi lối sống, thuốc uống (metformin, sulfonylurea, GLP-1 RA, SGLT2i) và insulin.\",\n    \"Cụ thể: Đái tháo đường type 2 là một bệnh mạn tính;\",\n    \"Cụ thể: tình trạng kháng insulin có thể cải thiện với việc giảm cân hoặc sử dụng một số loại thuốc nhưng không bao giờ trở lại bình thường hoàn toàn.\"\n  ]\n}",
+        "output_tokens": 169,
+        "peak_gpu_gib": 57.170878887176514,
+        "reasoning": "off",
+        "seconds": 18.2880086350051,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.241028007637578
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16465290800260846,
+        "input_tokens": 208,
+        "output": "{\"translations\": [\"Specifically: The treatment goal is to control blood glucose (HbA1C < 7%, fasting blood glucose 4.4–7.2 mmol/L) and manage complications, not to \\\"cure\\\" the disease.\"]}",
+        "output_tokens": 55,
+        "peak_gpu_gib": 57.15085220336914,
+        "reasoning": "off",
+        "seconds": 5.969979333007359,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.212762211070155
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16327907198865432,
+        "input_tokens": 227,
+        "output": "{\n  \"translations\": [\n    \"Cụ thể: Mục tiêu điều trị là kiểm soát đường huyết (HbA1C < 7%, đường huyết lúc đói 4,4–7,2 mmol/L) và quản lý các biến chứng, chứ không phải để \\\"chữa khỏi\\\" bệnh.\"\n  ]\n}",
+        "output_tokens": 73,
+        "peak_gpu_gib": 57.155155181884766,
+        "reasoning": "off",
+        "seconds": 7.924279197992291,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.212194342987738
+      }
+    ],
+    "model_question": "Liệu pháp tế bào gốc có chữa khỏi đái tháo đường típ 2 không?",
+    "omitted": [],
+    "question": "Liệu pháp tế bào gốc có chữa khỏi đái tháo đường típ 2 không?",
+    "raw_answer": "**Không có bằng chứng nào trong các tài liệu cung cấp xác nhận liệu pháp tế bào gốc có khả năng chữa khỏi đái tháo đường típ 2.**\n\nCụ thể:\n\n- Không có tài liệu nào trong danh sách [1]–[16] đề cập đến \"liệu pháp tế bào gốc\" như một phương pháp điều trị, thử nghiệm hay có tiềm năng chữa khỏi bệnh.\n- Các phương pháp điều trị chuẩn hiện hành được ghi nhận gồm: thay đổi lối sống, thuốc uống (metformin, sulfonylurea, GLP-1 RA, SGLT2i) và insulin [1, 3, 9, 13, 15].\n- Đái tháo đường típ 2 là bệnh mạn tính; tình trạng đề kháng insulin có thể cải thiện khi giảm cân hoặc dùng một số thuốc nhưng **không bao giờ hoàn toàn trở lại bình thường** [8].\n- Mục tiêu điều trị là **kiểm soát đường huyết** (HbA1C < 7%, glucose máu đói 4.4–7.2 mmol/L) và quản lý biến chứng, chứ không phải \"chữa khỏi\" bệnh [1, 5, 9].",
+    "reasoning": "low",
+    "reasoning_text": "The user asks whether stem cell therapy can cure type 2 diabetes. I need to answer based solely on the provided evidence report.\n\nLooking at the evidence report:\n1. No evidence in the provided documents confirms that stem cell therapy can cure type 2 diabetes.\n2. The documents only mention standard treatments: lifestyle changes, oral medications (metformin, sulfonylurea, GLP-1 RA, SGLT2i), and insulin [1], [3], [9], [13], [15].\n3. Type 2 diabetes is a chronic disease where insulin resistance never fully returns to normal [8].\n4. The treatment goal is to control blood glucose, not to cure the disease [1], [5], [9].\n5. None of the documents [1]-[16] mention stem cell therapy as a treatment method, experiment, or potential cure.\n\nSo the answer is clear: based on the evidence provided, there is no evidence that stem cell therapy can cure type 2 diabetes. I should state this clearly with appropriate citations.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+      "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+      "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "2238cff9ca4f74378fcb7d969d1fd123ba6b236e745bf7972e332b66c569aabf",
+      "e74c7c8d60e85e05cf7dcecbd93ccac82982418f81b0686518d064c2aa679bf0",
+      "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+      "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+      "0dccc2ebe2e77d37d5e05c5b22547f4a125b0e65a180279c882916e9fbff0754",
+      "1039a11885664361828b4de60f6fae66a7d42c7db955f1dc983fd332f21c4017",
+      "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+      "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+      "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+      "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+      "e622582231c45b537624b08bb68f59f26be45db5c5ffb47d0c9c8dd47aa09f72"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 243.075,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 53.468,
+      "retrieve": 0.011,
+      "sema_arbiter": 111.42,
+      "sema_explore": 16.262,
+      "sema_interpret": 9.42,
+      "sema_search": 0.029,
+      "verify": 52.007
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8760680556297302
+          },
+          {
+            "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+            "score": 0.8754237294197083
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8748201131820679
+          },
+          {
+            "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+            "score": 0.8742129802703857
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.8739877939224243
+          },
+          {
+            "chunk_id": "2238cff9ca4f74378fcb7d969d1fd123ba6b236e745bf7972e332b66c569aabf",
+            "score": 0.8739633560180664
+          },
+          {
+            "chunk_id": "e74c7c8d60e85e05cf7dcecbd93ccac82982418f81b0686518d064c2aa679bf0",
+            "score": 0.8722464442253113
+          },
+          {
+            "chunk_id": "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+            "score": 0.8708822727203369
+          }
+        ],
+        "query": "hiệu quả liệu pháp tế bào gốc trong điều trị đái tháo đường típ 2; điều trị; liệu pháp tế bào gốc, đái tháo đường típ 2; khả năng chữa khỏi",
+        "stage": "retrieve"
+      },
+      {
+        "gap": "Các tài liệu hiện tại chỉ mô tả các phương pháp điều trị chuẩn (thuốc, lối sống) và phân loại bệnh, hoàn toàn không đề cập đến liệu pháp tế bào gốc (stem cell therapy) hay khả năng chữa khỏi bệnh bằng phương pháp này. Cần tìm kiếm thông tin cụ thể về hiệu quả, bằng chứng lâm sàng hoặc tình trạng ngh",
+        "next_queries": 3,
+        "round": 1,
+        "stage": "sema",
+        "sufficient": false
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8910509347915649
+          },
+          {
+            "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+            "score": 0.8839107751846313
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8837151527404785
+          },
+          {
+            "chunk_id": "2238cff9ca4f74378fcb7d969d1fd123ba6b236e745bf7972e332b66c569aabf",
+            "score": 0.8776673078536987
+          },
+          {
+            "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+            "score": 0.8759588003158569
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.8738622665405273
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.8738505840301514
+          },
+          {
+            "chunk_id": "e74c7c8d60e85e05cf7dcecbd93ccac82982418f81b0686518d064c2aa679bf0",
+            "score": 0.8714399337768555
+          }
+        ],
+        "query": "liệu pháp tế bào gốc điều trị đái tháo đường típ 2",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "0dccc2ebe2e77d37d5e05c5b22547f4a125b0e65a180279c882916e9fbff0754",
+            "score": 0.8385550379753113
+          },
+          {
+            "chunk_id": "1039a11885664361828b4de60f6fae66a7d42c7db955f1dc983fd332f21c4017",
+            "score": 0.8363382816314697
+          },
+          {
+            "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+            "score": 0.8357722759246826
+          },
+          {
+            "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+            "score": 0.8330769538879395
+          },
+          {
+            "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+            "score": 0.8313785791397095
+          },
+          {
+            "chunk_id": "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+            "score": 0.8310645222663879
+          },
+          {
+            "chunk_id": "e622582231c45b537624b08bb68f59f26be45db5c5ffb47d0c9c8dd47aa09f72",
+            "score": 0.8305910229682922
+          },
+          {
+            "chunk_id": "bd8c49a61a069870bc441266f93f0fafa6b1cffdd289e49cea055998cc9fd8c1",
+            "score": 0.828773021697998
+          }
+        ],
+        "query": "stem cell therapy type 2 diabetes cure",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+            "score": 0.8753453493118286
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.864517867565155
+          },
+          {
+            "chunk_id": "c5030005ea24d3b2f61de219aed7a16e2948e67072e14651739c0c9260dc95a6",
+            "score": 0.8617477416992188
+          },
+          {
+            "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+            "score": 0.8608839511871338
+          },
+          {
+            "chunk_id": "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+            "score": 0.8586809635162354
+          },
+          {
+            "chunk_id": "474c0feab08721ada427a97cb6d3feaec34694adf5eb071eee245b80d07c1b2f",
+            "score": 0.8583623766899109
+          },
+          {
+            "chunk_id": "b8d54632917af26a8ab781228c875e47350bc73d7b12c71fb9c47ec2dce03824",
+            "score": 0.8581711053848267
+          },
+          {
+            "chunk_id": "f90dc41146d8bcc3b6c19cb5278ac337fc5efba78d02fb37959ae1c4b76e99b4",
+            "score": 0.8578819036483765
+          }
+        ],
+        "query": "nghiên cứu tế bào gốc chữa khỏi đái tháo đường",
+        "stage": "sema_search"
+      },
+      {
+        "cut": "output_token_limit",
+        "stage": "sema_arbiter"
+      }
+    ],
+    "variant": "sema_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "**Không có bằng chứng nào trong các tài liệu cung cấp xác nhận liệu pháp tế bào gốc có khả năng chữa khỏi đái tháo đường típ 2.**\n\nCụ thể:\n\n- Không có tài liệu nào trong danh sách – đề cập đến \"liệu pháp tế bào gốc\" như một phương pháp điều trị, thử nghiệm hay có tiềm năng chữa khỏi bệnh.\n- Các phương pháp điều trị chuẩn hiện hành được ghi nhận gồm: thay đổi lối sống, thuốc uống (metformin, sulfonylurea, GLP-1 RA, SGLT2i) và insulin.\n- Đái tháo đường típ 2 là bệnh mạn tính; tình trạng đề kháng insulin có thể cải thiện khi giảm cân hoặc dùng một số thuốc nhưng **không bao giờ hoàn toàn trở lại bình thường**.\n- Mục tiêu điều trị là **kiểm soát đường huyết** (HbA1C < 7%, glucose máu đói 4.4–7.2 mmol/L) và quản lý biến chứng, chứ không phải \"chữa khỏi\" bệnh.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "**Không có bằng chứng nào trong các tài liệu cung cấp xác nhận liệu pháp tế bào gốc có khả năng chữa khỏi đái tháo đường típ 2.** Cụ thể:",
+          "- Không có tài liệu nào trong danh sách – đề cập đến \"liệu pháp tế bào gốc\" như một phương pháp điều trị, thử nghiệm hay có tiềm năng chữa khỏi bệnh.",
+          "- Các phương pháp điều trị chuẩn hiện hành được ghi nhận gồm: thay đổi lối sống, thuốc uống (metformin, sulfonylurea, GLP-1 RA, SGLT2i) và insulin.",
+          "- Đái tháo đường típ 2 là bệnh mạn tính;",
+          "tình trạng đề kháng insulin có thể cải thiện khi giảm cân hoặc dùng một số thuốc nhưng **không bao giờ hoàn toàn trở lại bình thường**.",
+          "- Mục tiêu điều trị là **kiểm soát đường huyết** (HbA1C < 7%, glucose máu đói 4.4–7.2 mmol/L) và quản lý biến chứng, chứ không phải \"chữa khỏi\" bệnh."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "about_sources",
+          "claim": "Không có bằng chứng nào trong các tài liệu cung cấp xác nhận liệu pháp tế bào gốc có khả năng chữa khỏi đái tháo đường típ 2.",
+          "failure": "claim_about_sources",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_about_sources",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.8299310803413391,
+          "binding": "not_table",
+          "claim": "Cụ thể: Không có tài liệu nào trong danh sách – đề cập đến \"liệu pháp tế bào gốc\" như một phương pháp điều trị, thử nghiệm hay có tiềm năng chữa khỏi bệnh.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9951122403144836,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 96,
+            "kept": 92,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1371,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 838,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 734,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 836,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0017716723959892988,
+              0.0031160847283899784,
+              0.9951122403144836
+            ],
+            "unit_index": 11,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 8,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8299310803413391,
+                0.13501177728176117,
+                0.03505723178386688
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.13317161798477173,
+                0.06192613020539284,
+                0.804902195930481
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.11059195548295975,
+                0.26004183292388916,
+                0.6293662786483765
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Cụ thể: Không có tài liệu nào trong danh sách – đề cập đến \"liệu pháp tế bào gốc\" như một phương pháp điều trị, thử nghiệm, hoặc có tiềm năng chữa khỏi bệnh.",
+            "binding": "not_table",
+            "english": "Specifically: No document in the list – mentions \"stem cell therapy\" as a treatment, trial, or having the potential to cure the disease.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise"
+          ],
+          "claim": "Cụ thể: Các phương pháp điều trị chuẩn hiện hành được ghi nhận gồm: thay đổi lối sống, thuốc uống (metformin, sulfonylurea, GLP-1 RA, SGLT2i) và insulin.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.3956831097602844,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 96,
+            "kept": 92,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1364,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 831,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 727,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 829,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 8,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.2872854173183441,
+              0.31703150272369385,
+              0.3956831097602844
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8605372905731201,
+                0.12759844958782196,
+                0.011864285916090012
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.8374229669570923,
+                0.08697222173213959,
+                0.07560484856367111
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.83144611120224,
+                0.1545138955116272,
+                0.014040036126971245
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Cụ thể: Các phương pháp điều trị chuẩn được ghi nhận hiện tại bao gồm: thay đổi lối sống, thuốc uống (metformin, sulfonylurea, GLP-1 RA, SGLT2i) và insulin.",
+            "binding": "not_table",
+            "english": "Specifically: The currently recorded standard treatments include: lifestyle changes, oral medications (metformin, sulfonylurea, GLP-1 RA, SGLT2i) and insulin.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.5786083936691284,
+          "binding": "not_table",
+          "claim": "Cụ thể: Đái tháo đường típ 2 là bệnh mạn tính;",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8852885365486145,
+          "nearest": {
+            "citation_id": 9,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.5786083936691284,
+              0.30716192722320557,
+              0.11422967165708542
+            ],
+            "relation": "closest",
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.8852885365486145,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 96,
+            "kept": 92,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1317,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 784,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 680,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 782,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [],
+            "kind": "document",
+            "probs": [
+              0.07432527840137482,
+              0.04038621857762337,
+              0.8852885365486145
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.5786083936691284,
+                0.30716192722320557,
+                0.11422967165708542
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.5434479117393494,
+                0.2553766965866089,
+                0.20117537677288055
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4758836030960083,
+                0.1471850872039795,
+                0.3769313097000122
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Cụ thể: Đái tháo đường type 2 là một bệnh mạn tính;",
+            "binding": "not_table",
+            "english": "Specifically: Type 2 diabetes is a chronic disease;",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.6702637672424316,
+          "binding": "not_table",
+          "claim": "Cụ thể: tình trạng đề kháng insulin có thể cải thiện khi giảm cân hoặc dùng một số thuốc nhưng không bao giờ hoàn toàn trở lại bình thường.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.1599368005990982,
+          "nearest": {
+            "citation_id": 8,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.6702637672424316,
+              0.16979946196079254,
+              0.1599368005990982
+            ],
+            "relation": "closest",
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 96,
+            "kept": 92,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1353,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 820,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 716,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 818,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 8,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.6702637672424316,
+              0.16979946196079254,
+              0.1599368005990982
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.6702637672424316,
+                0.16979946196079254,
+                0.1599368005990982
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2925155758857727,
+                0.6719300746917725,
+                0.035554371774196625
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.25298652052879333,
+                0.7305234670639038,
+                0.01649000123143196
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Cụ thể: tình trạng kháng insulin có thể cải thiện với việc giảm cân hoặc sử dụng một số loại thuốc nhưng không bao giờ trở lại bình thường hoàn toàn.",
+            "binding": "not_table",
+            "english": "Specifically: the state of insulin resistance can improve with weight loss or the use of some medications but never completely returns to normal.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Cụ thể: Mục tiêu điều trị là kiểm soát đường huyết (HbA1C < 7%, glucose máu đói 4.4–7.2 mmol/L) và quản lý biến chứng, chứ không phải \"chữa khỏi\" bệnh.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4614894390106201,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.3006841242313385,
+              0.237826406955719,
+              0.4614894390106201
+            ],
+            "relation": "closest",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 96,
+            "kept": 92,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1370,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 837,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 733,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 835,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.3006841242313385,
+              0.237826406955719,
+              0.4614894390106201
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9760363698005676,
+                0.021419785916805267,
+                0.002543834736570716
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9316093921661377,
+                0.060586169362068176,
+                0.007804365828633308
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.9062913060188293,
+                0.07973095774650574,
+                0.013977696187794209
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Cụ thể: Mục tiêu điều trị là kiểm soát đường huyết (HbA1C < 7%, đường huyết lúc đói 4,4–7,2 mmol/L) và quản lý các biến chứng, chứ không phải để \"chữa khỏi\" bệnh.",
+            "binding": "not_table",
+            "english": "Specifically: The treatment goal is to control blood glucose (HbA1C < 7%, fasting blood glucose 4.4–7.2 mmol/L) and manage complications, not to \"cure\" the disease.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_about_sources": 1,
+        "claim_not_verified": 5
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "9c0d062548b6a84c58a523626f91bd6bdbe08a7e944dea520a3c6a731f61d1c9",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

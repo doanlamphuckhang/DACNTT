@@ -1,0 +1,95 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 356,
+        "output_tokens": 765,
+        "seconds": 83.06714893499884
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao gây co thắt và thu hẹp mạch máu.",
+        "name": "High blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các mạch máu bị tổn thương và suy yếu do huyết áp cao.",
+        "name": "blood vessels",
+        "type": "cơ quan"
+      },
+      {
+        "description": "Cơ quan bị ảnh hưởng bởi sự tổn thương mạch máu, không thể loại bỏ chất thải và dịch thừa.",
+        "name": "kidneys",
+        "type": "cơ quan"
+      },
+      {
+        "description": "Lưu lượng máu bị giảm do sự thu hẹp của mạch máu.",
+        "name": "blood flow",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các chất thải không được thận loại bỏ hoàn toàn.",
+        "name": "wastes",
+        "type": "chất"
+      },
+      {
+        "description": "Dịch thừa tích tụ trong mạch máu do thận hoạt động kém.",
+        "name": "extra fluid",
+        "type": "chất"
+      },
+      {
+        "description": "Tình trạng suy thận xảy ra do tổn thương kéo dài.",
+        "name": "kidney failure",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "co thắt, thu hẹp, tổn thương, mạch máu",
+        "relation": "High blood pressure can constrict and narrow the blood vessels, damaging and weakening them.",
+        "source": "High blood pressure",
+        "target": "blood vessels"
+      },
+      {
+        "keywords": "ảnh hưởng, thận, toàn thân",
+        "relation": "The damage to blood vessels affects the kidneys throughout the body.",
+        "source": "blood vessels",
+        "target": "kidneys"
+      },
+      {
+        "keywords": "thu hẹp, giảm, lưu lượng máu",
+        "relation": "The narrowing of blood vessels reduces blood flow.",
+        "source": "blood vessels",
+        "target": "blood flow"
+      },
+      {
+        "keywords": "tổn thương, không loại bỏ, chất thải",
+        "relation": "Damaged kidneys are not able to remove all wastes from the body.",
+        "source": "kidneys",
+        "target": "wastes"
+      },
+      {
+        "keywords": "tổn thương, không loại bỏ, dịch thừa",
+        "relation": "Damaged kidneys are not able to remove extra fluid from the body.",
+        "source": "kidneys",
+        "target": "extra fluid"
+      },
+      {
+        "keywords": "dịch thừa, tăng, huyết áp",
+        "relation": "Extra fluid in the blood vessels can raise blood pressure even more.",
+        "source": "extra fluid",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "vòng lặp nguy hiểm, tổn thương, suy thận",
+        "relation": "The cycle of high blood pressure and fluid retention causes more damage leading to kidney failure.",
+        "source": "High blood pressure",
+        "target": "kidney failure"
+      }
+    ]
+  },
+  "result_sha256": "33af8991880ad45c31002d1ec23d4656dfbb6f1e29ac565554e0028c6f317a42",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,106 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 332,
+        "output_tokens": 871,
+        "seconds": 94.27700736599945
+      }
+    ],
+    "entities": [
+      {
+        "description": "Yếu tố nguy cơ và nguyên nhân/kết quả của bệnh thận",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý thận, có thể do tăng huyết áp gây ra",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Yếu tố làm tăng nguy cơ mắc bệnh thận",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tiền sử gia đình bị suy thận làm tăng nguy cơ",
+        "name": "family history of kidney failure",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm dân tộc có nguy cơ cao mắc bệnh thận mạn (CKD)",
+        "name": "African Americans",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm dân tộc có nguy cơ cao mắc bệnh thận mạn (CKD)",
+        "name": "Hispanics",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm dân tộc có nguy cơ cao mắc bệnh thận mạn (CKD)",
+        "name": "American Indians",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh thận mạn tính",
+        "name": "CKD",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "risk factor, hypertension, nephropathy",
+        "relation": "Tăng huyết áp là yếu tố làm tăng nguy cơ mắc bệnh thận",
+        "source": "high blood pressure",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "risk factor, diabetes, nephropathy",
+        "relation": "Đái tháo đường là yếu tố làm tăng nguy cơ mắc bệnh thận",
+        "source": "diabetes",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "genetics, risk factor, kidney failure",
+        "relation": "Tiền sử gia đình bị suy thận làm tăng nguy cơ mắc bệnh thận",
+        "source": "family history of kidney failure",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "ethnicity, risk, CKD",
+        "relation": "Người Mỹ gốc Phi có nguy cơ cao hơn mắc bệnh thận mạn",
+        "source": "African Americans",
+        "target": "CKD"
+      },
+      {
+        "keywords": "ethnicity, risk, CKD",
+        "relation": "Người gốc Hispanic có nguy cơ cao hơn mắc bệnh thận mạn",
+        "source": "Hispanics",
+        "target": "CKD"
+      },
+      {
+        "keywords": "ethnicity, risk, CKD",
+        "relation": "Người Mỹ bản địa có nguy cơ cao hơn mắc bệnh thận mạn",
+        "source": "American Indians",
+        "target": "CKD"
+      },
+      {
+        "keywords": "cause, etiology, hypertension",
+        "relation": "Tăng huyết áp có thể là nguyên nhân gây ra bệnh thận",
+        "source": "high blood pressure",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "result, consequence, renal hypertension",
+        "relation": "Bệnh thận có thể là nguyên nhân dẫn đến tăng huyết áp",
+        "source": "kidney disease",
+        "target": "high blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "e6efd66be4ff04683d54b5a0f815b1547ca05d7042adc2d9bcd78886cb4d5d63",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

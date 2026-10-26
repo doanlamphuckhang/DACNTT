@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 369,
+        "output_tokens": 831,
+        "seconds": 89.3225384819998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số khối cơ thể giúp xác định cân nặng khỏe mạnh, thừa cân hoặc béo phì.",
+        "name": "BMI",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh tiểu đường type 2, có nguy cơ cao hơn ở người thừa cân.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng thừa cân, là yếu tố nguy cơ cho bệnh tiểu đường type 2.",
+        "name": "overweight",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng béo phì, liên quan đến BMI cao.",
+        "name": "obesity",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Người lớn, nhóm đối tượng áp dụng ngưỡng BMI 25 để xác định thừa cân.",
+        "name": "adults",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Người Mỹ gốc Á, có ngưỡng BMI thừa cân thấp hơn (23).",
+        "name": "Asian Americans",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Người gốc đảo Thái Bình Dương, có ngưỡng BMI thừa cân cao hơn (26).",
+        "name": "Pacific Islanders",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Người từ 20 tuổi trở lên, đối tượng sử dụng máy tính BMI cho người lớn.",
+        "name": "age 20 or older",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "BMI, cân nặng, đánh giá sức khỏe",
+        "relation": "BMI giúp xác định tình trạng thừa cân hoặc béo phì.",
+        "source": "BMI",
+        "target": "overweight"
+      },
+      {
+        "keywords": "người lớn, BMI 25, ngưỡng thừa cân",
+        "relation": "Hầu hết người lớn có BMI từ 25 trở lên được coi là thừa cân.",
+        "source": "adults",
+        "target": "overweight"
+      },
+      {
+        "keywords": "nguy cơ, tiểu đường type 2, thừa cân",
+        "relation": "Người thừa cân có nguy cơ cao hơn trong việc phát triển bệnh tiểu đường type 2.",
+        "source": "overweight",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "người Mỹ gốc Á, BMI 23, ngưỡng thừa cân",
+        "relation": "Người Mỹ gốc Á được coi là thừa cân nếu BMI từ 23 trở lên.",
+        "source": "Asian Americans",
+        "target": "overweight"
+      },
+      {
+        "keywords": "người đảo Thái Bình Dương, BMI 26, ngưỡng thừa cân",
+        "relation": "Người gốc đảo Thái Bình Dương được coi là thừa cân nếu BMI từ 26 trở lên.",
+        "source": "Pacific Islanders",
+        "target": "overweight"
+      },
+      {
+        "keywords": "tuổi 20+, máy tính BMI, người lớn",
+        "relation": "Người từ 20 tuổi trở lên nên sử dụng máy tính BMI cho người lớn để biết chỉ số khối cơ thể.",
+        "source": "age 20 or older",
+        "target": "BMI"
+      }
+    ]
+  },
+  "result_sha256": "4fe52cc19f9b247fd470245889a216c70292e92436bb16728cbf5fc09a6c319a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

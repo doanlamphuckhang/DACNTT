@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 723,
+        "output_tokens": 1415,
+        "seconds": 152.38107741699787
+      }
+    ],
+    "entities": [
+      {
+        "description": "Gồm Glucose, điện giải đồ, ure và creatinin máu",
+        "name": "sinh hóa máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm ban đầu cần thực hiện",
+        "name": "công thức máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Phát hiện acid acetoacetic bằng test nitroprusside",
+        "name": "ketone niệu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Đo trực tiếp acid beta-hydroxybutyrate, có giá trị hơn ketone niệu",
+        "name": "ketone máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm ban đầu cần thực hiện",
+        "name": "khí máu động mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm ban đầu cần thực hiện",
+        "name": "điện tâm đồ",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thường giảm nhẹ do mất qua nước tiểu, có thể bình thường hoặc tăng",
+        "name": "Na máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thường bình thường, có thể tăng ở 1/3 số BN",
+        "name": "Kali máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tăng cấp tính phản ánh giảm mức lọc cầu thận",
+        "name": "Creatinin máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Có thể tăng ở BN nhiễm toan ketone mà không có viêm tụy",
+        "name": "Amylase máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tăng liên quan với mức độ nhiễm toan, > 25.000/microL gợi ý nhiễm trùng",
+        "name": "bạch cầu đa nhân trung tính",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân cần thực hiện các xét nghiệm ban đầu",
+        "name": "BN tăng đường huyết cấp cứu",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm ban đầu, sinh hóa",
+        "relation": "Cần thực hiện xét nghiệm sinh hóa máu bao gồm Glucose, điện giải đồ, ure và creatinin máu",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "sinh hóa máu"
+      },
+      {
+        "keywords": "xét nghiệm ban đầu",
+        "relation": "Cần thực hiện xét nghiệm công thức máu",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "công thức máu"
+      },
+      {
+        "keywords": "ketone, test nitroprusside",
+        "relation": "Cần thực hiện xét nghiệm ketone niệu để phát hiện acid acetoacetic",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "ketone niệu"
+      },
+      {
+        "keywords": "beta-hydroxybutyrate, độ chính xác",
+        "relation": "Xét nghiệm ketone máu đo trực tiếp acid beta-hydroxybutyrate có giá trị hơn ketone niệu",
+        "source": "ketone máu",
+        "target": "ketone niệu"
+      },
+      {
+        "keywords": "điện giải, mất nước",
+        "relation": "Phần lớn BN có giảm Na máu nhẹ, nhưng xét nghiệm có thể thấy Na máu bình thường hoặc tăng",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "Na máu"
+      },
+      {
+        "keywords": "điện giải, kali",
+        "relation": "Xét nghiệm thấy đa số BN có kali máu bình thường, có thể tăng ở 1/3 số BN",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "Kali máu"
+      },
+      {
+        "keywords": "chức năng thận, áp lực thẩm thấu",
+        "relation": "Phần lớn BN có tăng cấp tính creatinin máu phản ánh giảm mức lọc cầu thận",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "Creatinin máu"
+      },
+      {
+        "keywords": "biến chứng, tụy",
+        "relation": "Amylase máu có thể tăng ở BN nhiễm toan ketone mà không có viêm tụy",
+        "source": "BN nhiễm toan ketone",
+        "target": "Amylase máu"
+      },
+      {
+        "keywords": "công thức máu, nhiễm toan",
+        "relation": "Nhiều BN có tăng bạch cầu đa nhân trung tính liên quan với mức độ nhiễm toan",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "bạch cầu đa nhân trung tính"
+      },
+      {
+        "keywords": "ngưỡng, chẩn đoán",
+        "relation": "Nếu bạch cầu tăng > 25.000/microL thì phải đi tìm nguyên nhân nhiễm trùng",
+        "source": "bạch cầu đa nhân trung tính",
+        "target": "nhiễm trùng"
+      },
+      {
+        "keywords": "xét nghiệm ban đầu",
+        "relation": "Cần thực hiện xét nghiệm khí máu động mạch",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "khí máu động mạch"
+      },
+      {
+        "keywords": "xét nghiệm ban đầu",
+        "relation": "Cần thực hiện điện tâm đồ",
+        "source": "BN tăng đường huyết cấp cứu",
+        "target": "điện tâm đồ"
+      }
+    ]
+  },
+  "result_sha256": "afc98c9f2708daa0818798da677bb9e6ce4605464088f1431e350a38ff3c9ad0",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

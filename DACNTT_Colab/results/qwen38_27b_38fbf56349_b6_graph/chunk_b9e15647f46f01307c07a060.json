@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 387,
+        "output_tokens": 830,
+        "seconds": 89.94714748099796
+      }
+    ],
+    "entities": [
+      {
+        "description": "Phương pháp xét nghiệm lấy lượng máu ít, cho kết quả nhanh và tương đối chính xác.",
+        "name": "thử đường máu mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Trạng thái chỉ số đường huyết không bình thường cần được phát hiện sớm.",
+        "name": "đường huyết bất thường",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố ảnh hưởng đến kết quả đường huyết, có thể được đánh giá qua xét nghiệm.",
+        "name": "thức ăn",
+        "type": "lối sống"
+      },
+      {
+        "description": "Yếu tố ảnh hưởng đến kết quả đường huyết, có thể được đánh giá qua xét nghiệm.",
+        "name": "thuốc",
+        "type": "thuốc"
+      },
+      {
+        "description": "Hoạt động thể chất ảnh hưởng đến đường huyết, có thể được đánh giá qua xét nghiệm.",
+        "name": "rèn luyện thể lực",
+        "type": "lối sống"
+      },
+      {
+        "description": "Phương án can thiệp y tế được xây dựng dựa trên kết quả xét nghiệm và thảo luận.",
+        "name": "kế hoạch điều trị",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Người thực hiện xét nghiệm và tham gia thảo luận với bác sĩ.",
+        "name": "bệnh nhân",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chuyên gia y tế thảo luận với bệnh nhân để lập kế hoạch điều trị.",
+        "name": "bác sỹ",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phát hiện sớm, bất thường",
+        "relation": "thử đường máu mao mạch giúp phát hiện sớm khi đường huyết bất thường",
+        "source": "thử đường máu mao mạch",
+        "target": "đường huyết bất thường"
+      },
+      {
+        "keywords": "đánh giá, ảnh hưởng",
+        "relation": "thử đường máu mao mạch đánh giá được sự ảnh hưởng của thức ăn",
+        "source": "thử đường máu mao mạch",
+        "target": "thức ăn"
+      },
+      {
+        "keywords": "đánh giá, ảnh hưởng",
+        "relation": "thử đường máu mao mạch đánh giá được sự ảnh hưởng của thuốc",
+        "source": "thử đường máu mao mạch",
+        "target": "thuốc"
+      },
+      {
+        "keywords": "đánh giá, ảnh hưởng",
+        "relation": "thử đường máu mao mạch đánh giá được sự ảnh hưởng của rèn luyện thể lực",
+        "source": "thử đường máu mao mạch",
+        "target": "rèn luyện thể lực"
+      },
+      {
+        "keywords": "thảo luận, kịp thời",
+        "relation": "bệnh nhân thảo luận với bác sỹ để có kế hoạch điều trị kịp thời",
+        "source": "bệnh nhân",
+        "target": "bác sỹ"
+      },
+      {
+        "keywords": "lập kế hoạch, điều trị",
+        "relation": "bác sỹ tham gia thảo luận để lập kế hoạch điều trị kịp thời",
+        "source": "bác sỹ",
+        "target": "kế hoạch điều trị"
+      }
+    ]
+  },
+  "result_sha256": "fbfa7deba9b149d71486864f7a53f97b1d24c60c8aea689c8cb421deae26f8dc",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

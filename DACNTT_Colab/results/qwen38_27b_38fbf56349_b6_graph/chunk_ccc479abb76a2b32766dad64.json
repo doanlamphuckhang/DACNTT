@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 364,
+        "output_tokens": 1363,
+        "seconds": 147.78290458799893
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp, được chia thành mức độ nhẹ đến trung bình và nặng.",
+        "name": "Low Blood Glucose",
+        "type": "bệnh"
+      },
+      {
+        "description": "Triệu chứng run rẩy hoặc bồn chồn khi đường huyết thấp.",
+        "name": "shaky or jittery",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Cảm giác đói khi đường huyết thấp.",
+        "name": "hungry",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Cảm giác mệt mỏi khi đường huyết thấp.",
+        "name": "tired",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chóng mặt hoặc choáng váng khi đường huyết thấp.",
+        "name": "dizzy, lightheaded",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tình trạng lú lẫn khi đường huyết thấp.",
+        "name": "confused",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tính khí dễ cáu gắt khi đường huyết thấp.",
+        "name": "irritable",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tim đập nhanh hoặc không đều khi đường huyết thấp.",
+        "name": "heart is beating too fast or not steadily",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Đau đầu khi đường huyết thấp.",
+        "name": "headache",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Khó nhìn hoặc nói rõ ràng khi đường huyết thấp.",
+        "name": "can’t see or speak clearly",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mất ý thức khi đường huyết rất thấp.",
+        "name": "lose consciousness",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Co giật khi đường huyết rất thấp.",
+        "name": "seizure",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể cảm thấy run rẩy hoặc bồn chồn.",
+        "source": "Low Blood Glucose",
+        "target": "shaky or jittery"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể cảm thấy đói.",
+        "source": "Low Blood Glucose",
+        "target": "hungry"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể cảm thấy mệt mỏi.",
+        "source": "Low Blood Glucose",
+        "target": "tired"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể chóng mặt hoặc choáng váng.",
+        "source": "Low Blood Glucose",
+        "target": "dizzy, lightheaded"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể bị lú lẫn.",
+        "source": "Low Blood Glucose",
+        "target": "confused"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể trở nên cáu gắt.",
+        "source": "Low Blood Glucose",
+        "target": "irritable"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, tim có thể đập quá nhanh hoặc không đều.",
+        "source": "Low Blood Glucose",
+        "target": "heart is beating too fast or not steadily"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể bị đau đầu.",
+        "source": "Low Blood Glucose",
+        "target": "headache"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, mild-to-moderate",
+        "relation": "Khi đường huyết thấp, người bệnh có thể không nhìn hoặc nói rõ ràng.",
+        "source": "Low Blood Glucose",
+        "target": "can’t see or speak clearly"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, severe",
+        "relation": "Khi đường huyết rất thấp, người bệnh có thể mất ý thức.",
+        "source": "Low Blood Glucose",
+        "target": "lose consciousness"
+      },
+      {
+        "keywords": "hypoglycemia, symptoms, severe",
+        "relation": "Khi đường huyết rất thấp, người bệnh có thể bị co giật.",
+        "source": "Low Blood Glucose",
+        "target": "seizure"
+      },
+      {
+        "keywords": "hypoglycemia, severe, treatment urgency",
+        "relation": "Hạ đường huyết nặng là nguy hiểm và cần được điều trị ngay lập tức.",
+        "source": "Low Blood Glucose",
+        "target": "seizure"
+      }
+    ]
+  },
+  "result_sha256": "0a7a9097e2c563a167605075eb269b8f1dbed6c66eef5411aabb860a66cb5bd0",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 453,
+        "output_tokens": 924,
+        "seconds": 99.78546452499722
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số sinh lý có giá trị bình thường từ 275 – 295.",
+        "name": "Áp lực thẩm thấu máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân mắc bệnh đái tháo đường.",
+        "name": "BN đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng áp lực thẩm thấu máu cao bất thường.",
+        "name": "tăng áp lực thẩm thấu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số được ước tính để đánh giá áp lực thẩm thấu, thường > 320 mosmol/kg ở BN ĐTĐ có tăng áp lực thẩm thấu.",
+        "name": "áp lực thẩm thấu hiệu dụng",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Natri đo được, dùng trong công thức tính áp lực thẩm thấu hiệu dụng.",
+        "name": "Na",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đường huyết, dùng trong công thức tính áp lực thẩm thấu hiệu dụng.",
+        "name": "glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biến chứng cấp tính của đái tháo đường.",
+        "name": "nhiễm toan ketone",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tăng áp lực thẩm thấu máu (ALTT).",
+        "name": "tăng ALTT",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đái tháo đường, áp lực thẩm thấu, bình thường",
+        "relation": "Bình thường từ 275 – 295, nhưng ở BN đái tháo đường có thể tăng.",
+        "source": "Áp lực thẩm thấu máu",
+        "target": "BN đái tháo đường"
+      },
+      {
+        "keywords": "đái tháo đường, biến chứng, tăng áp lực",
+        "relation": "BN đái tháo đường có thể có tình trạng tăng áp lực thẩm thấu.",
+        "source": "BN đái tháo đường",
+        "target": "tăng áp lực thẩm thấu"
+      },
+      {
+        "keywords": "tăng áp lực, hiệu dụng, ngưỡng 320",
+        "relation": "Khi có tăng áp lực thẩm thấu, áp lực thẩm thấu hiệu dụng thường > 320 mosmol/kg.",
+        "source": "tăng áp lực thẩm thấu",
+        "target": "áp lực thẩm thấu hiệu dụng"
+      },
+      {
+        "keywords": "công thức, Na, tính toán",
+        "relation": "Áp lực thẩm thấu hiệu dụng được ước tính bằng công thức sử dụng Na đo được.",
+        "source": "áp lực thẩm thấu hiệu dụng",
+        "target": "Na"
+      },
+      {
+        "keywords": "công thức, glucose, tính toán",
+        "relation": "Áp lực thẩm thấu hiệu dụng được ước tính bằng công thức sử dụng glucose.",
+        "source": "áp lực thẩm thấu hiệu dụng",
+        "target": "glucose"
+      },
+      {
+        "keywords": "chẩn đoán, nhiễm toan, biến chứng",
+        "relation": "BN đái tháo đường có thể bị chẩn đoán nhiễm toan ketone.",
+        "source": "BN đái tháo đường",
+        "target": "nhiễm toan ketone"
+      },
+      {
+        "keywords": "chẩn đoán, tăng ALTT, biến chứng",
+        "relation": "BN đái tháo đường có thể bị chẩn đoán tăng ALTT.",
+        "source": "BN đái tháo đường",
+        "target": "tăng ALTT"
+      }
+    ]
+  },
+  "result_sha256": "b148b0eba54e54c223356f1889c97f64b57fc628ce8bdf80fea87a20d33de9b7",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 362,
+        "output_tokens": 673,
+        "seconds": 72.50511359900156
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp, có thể nhẹ đến trung bình hoặc nặng.",
+        "name": "Low blood glucose",
+        "type": "bệnh"
+      },
+      {
+        "description": "Trạng thái hôn mê do đường huyết thấp nghiêm trọng.",
+        "name": "Coma",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tử vong do đường huyết thấp nghiêm trọng.",
+        "name": "Death",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Mức đường huyết cao, có thể xảy ra sau các đợt hạ đường huyết lặp đi lặp lại.",
+        "name": "High blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các loại thuốc cần thiết để kiểm soát bệnh tiểu đường.",
+        "name": "Medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Bệnh tiểu đường, cần được quản lý bằng thuốc.",
+        "name": "Diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng không nhận biết được các triệu chứng của hạ đường huyết cho đến khi mức đường huyết giảm rất thấp.",
+        "name": "Hypoglycemia unawareness",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạ đường huyết nặng, hôn mê, biến chứng",
+        "relation": "Severely low blood glucose can cause coma",
+        "source": "Low blood glucose",
+        "target": "Coma"
+      },
+      {
+        "keywords": "hạ đường huyết nặng, tử vong, biến chứng",
+        "relation": "Severely low blood glucose can cause death",
+        "source": "Low blood glucose",
+        "target": "Death"
+      },
+      {
+        "keywords": "hạ đường huyết lặp lại, tăng đường huyết, biến chứng",
+        "relation": "Repeated episodes of low blood glucose can lead to high blood glucose levels",
+        "source": "Low blood glucose",
+        "target": "High blood glucose levels"
+      },
+      {
+        "keywords": "thuốc, kiểm soát, tiểu đường",
+        "relation": "Medicines are needed to manage diabetes",
+        "source": "Medicines",
+        "target": "Diabetes"
+      },
+      {
+        "keywords": "mất cảm giác hạ đường huyết, triệu chứng, đường huyết thấp",
+        "relation": "Hypoglycemia unawareness is a condition where symptoms of low blood glucose are not noticed until levels drop very low",
+        "source": "Hypoglycemia unawareness",
+        "target": "Low blood glucose"
+      }
+    ]
+  },
+  "result_sha256": "8884711f956e542734284f471523723d2d69858a69678ff93ab9adda9fe89b2a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

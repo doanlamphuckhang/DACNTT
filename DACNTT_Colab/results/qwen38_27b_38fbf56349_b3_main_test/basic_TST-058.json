@@ -1,0 +1,686 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:33:05+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 3,
+          "end": 1060,
+          "origin": "top_unit",
+          "score": 0.8399400115013123,
+          "start": 938,
+          "text": "Metformin dạng phóng thích chậm (XR) giúp chỉ phải uống thuốc một lần/ ngày và giúp giảm tác dụng phụ trên đường tiêu hóa."
+        },
+        {
+          "citation_id": 2,
+          "end": 352,
+          "origin": "top_unit",
+          "score": 0.8394845128059387,
+          "start": 189,
+          "text": "Metformin: hiện nay cơ quan thuốc và dược phẩm Mỹ (FDA) không còn cảnh báo trong thông tin kê đơn của metformin về suy tim, tuy nhiên cần chú ý đến chức năng thận."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "2": [
+          [
+            189,
+            352
+          ]
+        ],
+        "3": [
+          [
+            938,
+            1060
+          ]
+        ]
+      },
+      "state": "abstain",
+      "withheld_citations": [
+        1,
+        5,
+        6
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              158.3,
+              162.0,
+              172.6
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              178.8,
+              527.1,
+              208.1
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              273.9
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              527.1,
+              369.7
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              376.2,
+              527.0,
+              435.5
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              442.0,
+              527.1,
+              501.2
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              507.9,
+              526.6,
+              537.1
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2. Metformin Là thuốc duy nhất trong nhóm biguanide còn được sử dụng hiện nay. Thuốc khác trong nhóm là phenformin đã bị cấm dùng vì tăng nguy cơ nhiễm acid lactic. Cơ chế tác dụng: giảm sản xuất glucose ở gan. Có tác dụng yếu trên tăng hiệu ứng incretin. Thuốc làm giảm HbA1c khoảng 1 – 1,5%. Liều thường dùng 500-2000 mg/ngày. Ít khi cần dùng đến liều 2500mg/ngày, ở liều này tác dụng giảm glucose huyết không tăng nhiều nhưng tác dụng phụ sẽ nhiều hơn. Chống chỉ định: BN suy thận (độ lọc cầu thận ước tính eGFR < 30 mL/phút, giảm liều khi độ lọc cầu thận ước tính trong khoảng 30-45 mL/phút), suy tim nặng, các tình huống giảm lượng máu đến tổ chức (mô) và/hoặc giảm oxy đến các tổ chức (mô) như choáng, bệnh phổi tắc nghẽn mạn tính. Nếu BN đái tháo đường mới chẩn đoán đã có độ lọc cầu thận ước tính <45mL/phút, nên cân nhắc cẩn thận việc dùng metformin. Thận trọng khi dùng Metformin ở BN > 80 tuổi, những BN có nguy cơ nhiễm acid lactic như suy thận, nghiện rượu mạn. Ngưng Metformin 24 giờ trước khi chụp hình với thuốc cản quang, phẫu thuật. Cho BN uống đủ nước hay truyền dịch để phòng ngừa suy thận do thuốc cản quang. Thuốc dùng đơn độc không gây hạ glucose máu, không làm thay đổi cân nặng hoặc có thể giảm cân nhẹ, làm giảm hấp thu vitamin B12 nhưng ít khi gây thiếu máu. Tác dụng phụ thường gặp là buồn nôn, đau bụng, tiêu chảy, có thể hạn chế bằng cách dùng liều thấp tăng dần, uống sau bữa ăn hoặc dùng dạng phóng thích chậm. Thuốc có thể làm giảm nguy cơ tim mạch và nguy cơ ung thư, tuy nhiên bằng chứng chưa rõ ràng.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bc1b3eef9c8f8336bd8ea047599ce8a5403feaeab19ec2ce6ab2ba9e489ce349",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          216,
+          217
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              281.1,
+              205.1,
+              293.1
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              300.6,
+              484.8,
+              326.4
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              334.2,
+              484.9,
+              360.0
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              85.0,
+              367.8,
+              460.0,
+              379.8
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              239.2,
+              412.2,
+              302.9,
+              426.3
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              477.4,
+              484.8,
+              503.2
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              85.0,
+              511.0,
+              351.7,
+              523.0
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              530.8,
+              484.8,
+              556.6
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              564.4,
+              484.9,
+              590.2
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              85.0,
+              598.0,
+              331.3,
+              610.0
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              617.8,
+              484.9,
+              671.2
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              58.4,
+              485.0,
+              97.9
+            ],
+            "page": 217
+          }
+        ],
+        "retrieval_score": 0.03149801587301587,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "5. Sử dụng thuốc hạ glucose Insulin nếu dùng liều cao có thể giữ muối và làm tăng thể tích dịch, nên bắt đầu bằng liều thấp và theo dõi cẩn thận trên lâm sàng, người bệnh cần hạn chế muối.\nMetformin: hiện nay cơ quan thuốc và dược phẩm Mỹ (FDA) không còn cảnh báo trong thông tin kê đơn của metformin về suy tim, tuy nhiên cần chú ý đến chức năng thận.\nKhông dùng thiazolidinedion khi người bệnh suy tim hoặc có tiền sử suy tim.\nĐỘT QUỊ Đột quỵ xảy ra khi giảm tưới máu não với thời gian đủ lâu để làm chết tế bào và gây ra triệu chứng thần kinh cục bộ.\nĐột quị xuất huyết: máu chảy từ mạch máu và mô não.\nĐột quị thiếu máu: do tắc nghẽn mạch máu. Có nhiều loại: tắc nghẽn mạch máu lớn, thuyên tắc mạch từ tim, tắc mạch máu nhỏ.\nCác nguyên nhân khác của đột quị: tăng đông, bóc tách động mạch, bệnh hồng cầu hình liềm.\nĐTĐ làm tăng nguy cơ đột quị lên khoảng 2-5 lần.\nĐTĐ có nhiều yếu tố nguy cơ làm tăng đột quị: ĐTĐ tăng khả năng bị xơ vữa động mạch và các bệnh lý mạch máu nhỏ, ĐTĐ cũng thường kết hợp với các tình trạng tăng đông và/hoặc tăng nguy cơ bệnh tim mạch thí dụ béo phì, THA, rối loạn chuyển hóa lipid.\nKiểu đột quị thường kết hợp với ĐTĐ là dạng lỗ khuyết do tắc mạch máu nhỏ, tuy nhiên cũng có thể gặp thuyên tắc do cục máu đông từ tim (gặp trong bệnh van tim, rung nhĩ), tình trạng tăng đông và các dạng khác.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 5. Sử dụng thuốc hạ glucose",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              233.1,
+              268.4,
+              247.4
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              253.6,
+              527.1,
+              327.7
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              334.3,
+              526.9,
+              378.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              459.3
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              466.0,
+              526.8,
+              495.2
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          }
+        ],
+        "retrieval_score": 0.0304147465437788,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "8. Các loại thuốc viên phối hợp Do bản chất đa dạng của cơ chế bệnh sinh ĐTĐ típ 2, việc phối hợp thuốc trong điều trị sẽ mang lại hiệu quả giảm glucose huyết tốt hơn, đồng thời giảm tác dụng phụ khi tăng liều một loại thuốc đến tối đa. Nguyên tắc phối hợp là không phối hợp 2 loại thuốc trong cùng 1 nhóm, thí dụ không phối hợp gliclazide với glimepiride. Nên phối hợp các thuốc có cơ chế tác dụng bổ sung để hiệp đồng tác dụng. Ngoài ra viên thuốc phối hợp 2 nhóm thuốc sẽ giúp cho số viên thuốc cần sử dụng ít hơn, làm tăng tính tuân thủ dùng thuốc của BN. Bất lợi của viên thuốc phối hợp là không thể chỉnh liều 1 loại thuốc. Việt Nam hiện có các thuốc viên phối hợp Glyburide/ Metformin, Glimepiride/ Metformin, Linagliptin/Metformin, Sitagliptin/ Metformin, Vildagliptin/ Metformin, Saxagliptin/Metformin dạng phóng thích chậm. Pioglitazone/Metformin, Empagliflozin/Metformin và Dapagliflozin/ Metformin dạng phóng thích chậm (XR). Metformin dạng phóng thích chậm (XR) giúp chỉ phải uống thuốc một lần/ ngày và giúp giảm tác dụng phụ trên đường tiêu hóa. Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường uống và thuốc tiêm không thuộc nhóm insulin",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 8. Các loại thuốc viên phối hợp",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              543.8,
+              526.9,
+              588.0
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              527.1,
+              623.9
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.030309988518943745,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Cách dùng: dùng trước hoặc sau ăn, nên khởi đầu ở liều thấp và tăng liều từ từ mỗi 5 – 7 ngày để làm giảm tác dụng phụ trên đường tiêu hóa, dạng bào chế phóng thích chậm (XR) có thể giảm tác dụng phụ trên đường tiêu hóa Metformin thường được lựa chọn là thuốc khởi đầu điều trị ở BN đái tháo đường típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cf99b764376ed6f682a30aa8972baf690c19458cc309758342c2d14e14d77aae",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          23
+        ],
+        "regions": [
+          {
+            "bbox": [
+              141.3,
+              58.2,
+              471.9,
+              72.5
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              72.0,
+              73.2,
+              326.2,
+              131.9
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              71.4,
+              104.5,
+              543.4,
+              145.7
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              72.1,
+              200.2,
+              424.1,
+              214.5
+            ],
+            "page": 23
+          }
+        ],
+        "retrieval_score": 0.0288981288981289,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Phụ lục 2.3: QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG BN ĐTĐ có chỉ định (BN đã được điều trị ổn định ở tuyến trên BN ĐTĐ có chỉ định quản lý tại TYT (BN đã được điều trị ổn định ở tuyến trên thì điều trị theo phác đồ của tuyến đó) Bước 1. Dùng Metformin 500mg/ngày, uống 1 lần ngay sau ăn tối.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Phụ lục 2.3: QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "bd0a7316abd7708587fefe784e89a818d4afd00d9c2801d0daaf252b4e3b3505",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          31
+        ],
+        "regions": [
+          {
+            "bbox": [
+              146.7,
+              58.2,
+              466.5,
+              87.5
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              75.3,
+              119.5,
+              547.2,
+              160.5
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              305.0,
+              199.8,
+              308.5,
+              295.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              75.9,
+              215.2,
+              427.8,
+              229.5
+            ],
+            "page": 31
+          }
+        ],
+        "retrieval_score": 0.028782894736842105,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "E. SƠ ĐỒ QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG BN ĐTĐ có chỉ định quản lý tại TYT (BN đã được điều trị ổn định ở tuyến trên thì điều trị theo phác đồ của tuyến đó) g ằn ê Bước 1. Dùng Metformin 500mg/ngày, uống 1 lần ngay sau ăn tối.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / E. SƠ ĐỒ QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03225806451612903,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "You may need to take medicines to manage your type 2 diabetes, in addition to consuming healthy foods and beverages and being physically active. You can take many diabetes medicines by mouth. These medicines are called oral medicines. Most people with type 2 diabetes start with metformin pills. Metformin also comes as a liquid. Metformin helps your liver make less glucose and helps your body use insulin better. This drug may help you lose a small amount of weight. Other oral medicines act in different ways to lower blood glucose levels. Combining two or three kinds of diabetes medicines can lower blood glucose levels better than taking just one medicine. Read about different kinds of diabetes medicines (PDF, 2.8 MB) from the FDA.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What oral medicines treat type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.031099324975891997,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Certain medicines may harm the pancreas or affect the way insulin works in the body. Some of these medicines may include antipsychotics that are used to treat certain mental health problems antiseizure medicines that are used to treat epilepsy beta-blockers and diuretics that are used to treat high blood pressure glucocorticoids that are used to treat certain inflammatory diseases immunosuppressants that are used after an organ transplant niacin, a type of vitamin B that is sometimes used to treat high blood cholesterol Statins, which are medicines to reduce LDL (“bad”) cholesterol levels, can slightly increase the chance that you’ll develop diabetes. However, statins help protect you from heart disease and stroke. For this reason, the strong benefits of taking statins outweigh the small chance that you could develop diabetes. If you take medicines for these conditions, you may want to ask your primary health care professional if your medicines could affect your risk of developing diabetes.",
+        "title": "Symptoms & Causes of Diabetes / What else can cause diabetes? / Taking certain medicines",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-058",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1624847220009542,
+        "input_tokens": 304,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.10845947265625,
+        "reasoning": "off",
+        "seconds": 0.8028145019998192,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.71932430538179
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6696969559998251,
+        "input_tokens": 3300,
+        "output_tokens": 335,
+        "peak_gpu_gib": 56.855427265167236,
+        "reasoning": "low",
+        "seconds": 36.674513427999045,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.134408849286745
+      }
+    ],
+    "model_question": "Metformin có gây rụng tóc không?",
+    "omitted": [],
+    "question": "Metformin có gây rụng tóc không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether Metformin causes hair loss (rụng tóc). I need to check the provided documents for any mention of hair loss as a side effect of Metformin.\n\nLooking through the documents:\n\n[1] Mentions side effects of Metformin: \"Tác dụng phụ thường gặp là buồn nôn, đau bụng, tiêu chảy\" (common side effects are nausea, abdominal pain, diarrhea). Also mentions it can reduce vitamin B12 absorption but rarely causes anemia. No mention of hair loss.\n\n[2] Mentions Metformin regarding heart failure and kidney function. No mention of hair loss.\n\n[3] Mentions combined tablets with Metformin. No mention of hair loss.\n\n[4] Mentions how to use Metformin - before or after meals, start at low dose. No mention of hair loss.\n\n[5] and [6] Mention starting dose of Metformin 500mg/day. No mention of hair loss.\n\n[7] Mentions metformin helps liver make less glucose, helps body use insulin better, may help lose a small amount of weight. No mention of hair loss.\n\n[8] Mentions certain medicines that can cause diabetes. No mention of hair loss related to metformin.\n\nNone of the provided documents mention hair loss (rụng tóc) as a side effect or any effect of Metformin. Therefore, I cannot confirm or deny this based on the provided documents. The appropriate response is to state that there is insufficient evidence in the provided documents.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+      "bc1b3eef9c8f8336bd8ea047599ce8a5403feaeab19ec2ce6ab2ba9e489ce349",
+      "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+      "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+      "cf99b764376ed6f682a30aa8972baf690c19458cc309758342c2d14e14d77aae",
+      "bd0a7316abd7708587fefe784e89a818d4afd00d9c2801d0daaf252b4e3b3505",
+      "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+      "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 37.689,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 36.689,
+      "retrieve": 0.013,
+      "route": 0.806,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "bc1b3eef9c8f8336bd8ea047599ce8a5403feaeab19ec2ce6ab2ba9e489ce349",
+            "score": 0.03149801587301587
+          },
+          {
+            "chunk_id": "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+            "score": 0.0304147465437788
+          },
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.030309988518943745
+          },
+          {
+            "chunk_id": "cf99b764376ed6f682a30aa8972baf690c19458cc309758342c2d14e14d77aae",
+            "score": 0.0288981288981289
+          },
+          {
+            "chunk_id": "bd0a7316abd7708587fefe784e89a818d4afd00d9c2801d0daaf252b4e3b3505",
+            "score": 0.028782894736842105
+          },
+          {
+            "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+            "score": 0.03225806451612903
+          },
+          {
+            "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+            "score": 0.031099324975891997
+          }
+        ],
+        "query": "Metformin có gây rụng tóc không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "d68b8abe32f524bf066633d27d25aca02e4307549b9d04e1f9c95967cda93a3c",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

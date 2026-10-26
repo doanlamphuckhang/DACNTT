@@ -1,0 +1,1296 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T15:56:23+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1699,
+                  "start": 1587,
+                  "text": "Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu)."
+                },
+                {
+                  "citation_id": 1,
+                  "end": 1765,
+                  "start": 1703,
+                  "text": "Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Theo hướng dẫn của Bộ Y tế 2019, người đái tháo đường típ 2 kèm tăng huyết áp và có protein niệu nên ưu tiên dùng nhóm ức chế men chuyển (ACEi) hoặc nhóm chẹn thụ thể angiotensin (ARB)."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Lý do là hai nhóm thuốc này có tác dụng bảo vệ thận, làm giảm quá trình tăng lọc cầu thận và giảm bài tiết albumin qua nước tiểu ngoài tác dụng hạ áp."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Khi một trong hai nhóm không dung nạp (ví dụ ho với ACEi), có thể thay bằng nhóm còn lại."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nếu huyết áp chưa đạt mục tiêu sau khi dùng ACEi hoặc ARB, có thể phối hợp thêm thuốc chẹn kênh canxi hoặc thuốc lợi tiểu."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 4,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            1587,
+            1699
+          ],
+          [
+            1703,
+            1765
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0315136476426799,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              117.3,
+              73.2,
+              495.9,
+              87.5
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              72.1,
+              118.3,
+              571.6,
+              135.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              72.1,
+              135.2,
+              571.6,
+              154.6
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.0264808362369338,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "TĂNG HUYẾT ÁP VÀ ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ Đối tượng áp dụng Người mắc bệnh tăng huyết áp và đái tháo đường",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / TĂNG HUYẾT ÁP VÀ ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              58.4,
+              240.7,
+              85.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              86.0,
+              240.8,
+              140.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              141.0,
+              240.8,
+              264.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              265.2,
+              568.7,
+              319.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              320.4,
+              569.2,
+              347.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              348.0,
+              569.2,
+              375.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              375.6,
+              569.0,
+              416.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              95.4,
+              417.0,
+              306.8,
+              430.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.023415977961432508,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "B. Nguyên tắc điều trị 1. THA, ĐTĐ cần điều trị đúng và đủ hàng ngày; quản lý và theo dõi đều, điều trị lâu dài, chỉnh liều định kỳ. 2. Mục tiêu điều trị THA, ĐTĐ nhằm ngăn ngừa hoặc làm chậm tiến triển các biến chứng của THA, ĐTĐ trên cơ quan đích, nghĩa là cần đạt “huyết áp, đường huyết mục tiêu” và giảm tối đa “nguy cơ tổn thương cơ quan đích”, 3. Cần khởi trị sớm, tích cực để nhanh chóng đạt HA, đường huyết mục tiêu trong vòng 1- 3 tháng. 4. Chiến lược điều trị luôn bao gồm biện pháp thay đổi lối sống kết hợp thuốc hạ HA, hạ đường máu khi có chỉ định. 5. Tiếp tục duy trì lâu dài phác đồ điều trị khi đã đạt HA, đường huyết mục tiêu, cũng như cần theo dõi chặt để định kỳ chỉnh thuốc. 6. Kiểm soát đồng thời các yếu tố nguy cơ tim mạch khác như rối loạn lipid máu, chống đông... để tăng tối đa hiệu quả dự phòng tổn thương cơ quan đích và giảm thiểu nguy cơ tim mạch tổng thể. 7. Dùng thuốc hạ HA nhóm UCMC/UCTT nếu ĐTĐ có biến chứng thận (có protein niệu). 8. Chú ý cá thể hoá điều trị trên cơ sở đánh giá toàn diện HA, đường huyết, bộ lipid máu, hiệu quả/giá thành và khả năng tuân thủ điều trị.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / B. Nguyên tắc điều trị",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5899291aae17c6a71edfe61655579dd86f2d66d067de9747c71627da6c8d7252",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          13
+        ],
+        "regions": [
+          {
+            "bbox": [
+              71.8,
+              301.9,
+              574.8,
+              333.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              89.8,
+              334.5,
+              575.0,
+              363.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              71.8,
+              367.3,
+              574.9,
+              704.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              450.2,
+              388.3,
+              564.8,
+              404.1
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              450.2,
+              404.7,
+              564.8,
+              494.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              459.6,
+              495.3,
+              564.8,
+              629.3
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              71.8,
+              705.4,
+              575.0,
+              737.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              89.8,
+              738.3,
+              516.6,
+              752.7
+            ],
+            "page": 13
+          }
+        ],
+        "retrieval_score": 0.022011385199240986,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "B. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên 1. Khi chưa đủ các thông tin về YTNC tim mạch khác, về tổn thương cơ quan đích và các bệnh lý phối hợp thì có thể khởi trị THA như đối với người không có chỉ định ưu tiên theo phác đồ sau:\n• Đa số các trường hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế xã; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về. 2. Nên phối hợp sớm 2 thuốc để nhanh chóng đạt HA mục tiêu trừ các trường hợp THA độ I • Đa số các trường hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế xã; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về.\nnguy cơ thấp, người ≥ 80 tuổi hoặc dễ tổn thương. 3. Cá thể hoá các lựa chọn thuốc hạ huyết áp hoặc khi có các chỉ định ưu tiên để chọn thuốc HA: tham khảo Hướng dẫn chẩn đoán và điều trị THA dành cho tuyến y tế cơ sở.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / B. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "990e85ea0fe985ea6a15421098c59a449ae51ea4f3df121c5d4aefe41e84f9bb",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          33,
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              63.9,
+              58.2,
+              514.3,
+              132.8
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              87.6,
+              73.1,
+              525.8,
+              88.6
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.02186103982511168,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "G. MỘT SỐ THUỐC THIẾT YẾU ĐIỀU TRỊ TĂNG HUYẾT ÁP, ĐÁI THÁO ĐƯỜNG VÀ RỐI LOẠN LIPID MÁU TẠI TRẠM Y TẾ XÃ Tên thuốc trong nhóm Liều Liều tối ưu Một số điểm lưu ý thuốc khởi đầu duy trì hàng Phụ lục 3.1. MỘT SỐ BIẾN CHỨNG CỦA BỆNH ĐÁI THÁO ĐƯỜNG.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / G. MỘT SỐ THUỐC THIẾT YẾU ĐIỀU TRỊ TĂNG HUYẾT ÁP, ĐÁI THÁO",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "0b701d81618f4add374743fe7a1d94eb246df09c879cbc337fb082bb3417d8f1",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              76.3,
+              435.9,
+              570.2,
+              464.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              453.5,
+              487.3,
+              566.6,
+              502.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              76.3,
+              496.6,
+              570.5,
+              741.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              453.5,
+              503.2,
+              566.6,
+              589.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              462.8,
+              590.3,
+              566.6,
+              719.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              76.3,
+              741.9,
+              570.5,
+              771.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              94.3,
+              771.8,
+              521.2,
+              786.1
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.02088815789473684,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "C. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên 1. Khi chưa đủ các thông tin về YTNC tim mạch khác, về tổn thương cơ quan đích và các bệnh • Đa số các trường • Đa số các trường hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về. 2. Nên phối hợp sớm 2 thuốc để nhanh chóng đạt HA mục tiêu trừ các trường hợp THA độ I hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về.\nnguy cơ thấp, người ≥ 80 tuổi hoặc dễ tổn thương. 3. Cá thể hoá các lựa chọn thuốc hạ huyết áp hoặc khi có các chỉ định ưu tiên để chọn thuốc HA: tham khảo Hướng dẫn chẩn đoán và điều trị THA dành cho tuyến y tế cơ sở.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / C. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              74.1,
+              439.1,
+              97.6
+            ],
+            "page": 17
+          },
+          {
+            "bbox": [
+              72.0,
+              97.9,
+              571.6,
+              114.8
+            ],
+            "page": 17
+          },
+          {
+            "bbox": [
+              72.0,
+              114.8,
+              571.6,
+              147.7
+            ],
+            "page": 17
+          }
+        ],
+        "retrieval_score": 0.019609700644183402,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ Đối tượng áp dụng 1. Người trưởng thành có nguy cơ mắc đái tháo đường (ĐTĐ) típ 2 đến trạm y tế. 2. Người bệnh ĐTĐ sau khi điều trị ổn định, được chuyển từ tuyến trên về.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              91.2,
+              77.2,
+              527.5,
+              91.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              70.8,
+              106.6,
+              340.3,
+              154.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              70.8,
+              154.7,
+              268.5,
+              186.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              88.8,
+              187.6,
+              303.5,
+              203.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              113.9,
+              745.8,
+              522.8,
+              757.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              117.9,
+              764.3,
+              518.8,
+              775.6
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.01674641148325359,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "ĐỂ PHÒNG CHỐNG TĂNG HUYẾT ÁP, TBMMN VÀ ĐÁI THÁO ĐƯỜNG Muối trong một số món ăn: - Sáng: Phở bò chín bình dân: 3,32g - Trưa: Cơm suất văn phòng (thịt nạc vai, đậu phụ): 5,15g - Tối: Cơm rang thập cẩm: 3,24g Cộng: 11,71g (chỉ nên ăn <5g/ngày) Giảm muối giúp đưa huyết áp về mức lý tưởng do vậy mọi người đều nên thực hiện ăn giảm muối Người mắc bệnh tim-mạch, đái tháo đường cần tuân thủ nghiêm ngặt hơn chế độ ăn giảm muối.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / ĐỂ PHÒNG CHỐNG TĂNG HUYẾT ÁP, TBMMN VÀ ĐÁI THÁO ĐƯỜNG",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-010",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16423380500054918,
+        "input_tokens": 328,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11535835266113,
+        "reasoning": "off",
+        "seconds": 0.796012160997634,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.793835500235286
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1632925849989988,
+        "input_tokens": 267,
+        "output_tokens": 402,
+        "peak_gpu_gib": 56.10008907318115,
+        "reasoning": "low",
+        "seconds": 43.14792872899852,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.316785575615057
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2019, người đái tháo đường có tăng huyết áp và đã có protein niệu nên ưu tiên nhóm thuốc hạ áp nào?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2019, người đái tháo đường có tăng huyết áp và đã có protein niệu nên ưu tiên nhóm thuốc hạ áp nào?",
+    "raw_answer": "Theo hướng dẫn của Bộ Y tế 2019, người đái tháo đường típ 2 kèm tăng huyết áp và có protein niệu nên ưu tiên dùng nhóm ức chế men chuyển (ACEi) hoặc nhóm chẹn thụ thể angiotensin (ARB).\nLý do là hai nhóm thuốc này có tác dụng bảo vệ thận, làm giảm quá trình tăng lọc cầu thận và giảm bài tiết albumin qua nước tiểu ngoài tác dụng hạ áp.\nKhi một trong hai nhóm không dung nạp (ví dụ ho với ACEi), có thể thay bằng nhóm còn lại.\nNếu huyết áp chưa đạt mục tiêu sau khi dùng ACEi hoặc ARB, có thể phối hợp thêm thuốc chẹn kênh canxi hoặc thuốc lợi tiểu.",
+    "reasoning": "low",
+    "reasoning_text": "The question asks about the 2019 Vietnamese Ministry of Health guideline for a patient with diabetes type 2, hypertension, and proteinuria - which antihypertensive drug class should be prioritized.\n\nBased on Vietnamese guidelines (Bộ Y tế 2019 - Hướng dẫn chẩn đoán và điều trị tăng huyết áp), for diabetic patients with hypertension and proteinuria (albuminuria), the recommended first-line antihypertensive drugs are:\n\n1. ACE inhibitors (ức chế men chuyển) or ARBs (chẹn thụ thể angiotensin) are the preferred first-line agents for diabetic patients with hypertension, especially when there is proteinuria/albuminuria, due to their renoprotective effects.\n\nThe guideline states that for diabetic patients with hypertension:\n- Priority: ACE inhibitors (ACEi) or ARBs\n- This is especially important when there is microalbuminuria or proteinuria, as these drugs have nephroprotective effects beyond their blood pressure-lowering effect.\n\nLet me formulate the answer in Vietnamese, following the formatting rules: plain text, each sentence on one line with full subject, no bold, no headers, no tables, no citation codes.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+      "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+      "5899291aae17c6a71edfe61655579dd86f2d66d067de9747c71627da6c8d7252",
+      "990e85ea0fe985ea6a15421098c59a449ae51ea4f3df121c5d4aefe41e84f9bb",
+      "0b701d81618f4add374743fe7a1d94eb246df09c879cbc337fb082bb3417d8f1",
+      "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+      "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 46.084,
+    "source_usage": {
+      "retrieved_by_language": {
+        "vi": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 43.152,
+      "retrieve": 0.014,
+      "route": 0.799,
+      "verify": 1.963
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.0315136476426799
+          },
+          {
+            "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+            "score": 0.0264808362369338
+          },
+          {
+            "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+            "score": 0.023415977961432508
+          },
+          {
+            "chunk_id": "5899291aae17c6a71edfe61655579dd86f2d66d067de9747c71627da6c8d7252",
+            "score": 0.022011385199240986
+          },
+          {
+            "chunk_id": "990e85ea0fe985ea6a15421098c59a449ae51ea4f3df121c5d4aefe41e84f9bb",
+            "score": 0.02186103982511168
+          },
+          {
+            "chunk_id": "0b701d81618f4add374743fe7a1d94eb246df09c879cbc337fb082bb3417d8f1",
+            "score": 0.02088815789473684
+          },
+          {
+            "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+            "score": 0.019609700644183402
+          },
+          {
+            "chunk_id": "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+            "score": 0.01674641148325359
+          }
+        ],
+        "query": "Theo Bộ Y tế 2019, người đái tháo đường có tăng huyết áp và đã có protein niệu nên ưu tiên nhóm thuốc hạ áp nào?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo hướng dẫn của Bộ Y tế 2019, người đái tháo đường típ 2 kèm tăng huyết áp và có protein niệu nên ưu tiên dùng nhóm ức chế men chuyển (ACEi) hoặc nhóm chẹn thụ thể angiotensin (ARB).\nLý do là hai nhóm thuốc này có tác dụng bảo vệ thận, làm giảm quá trình tăng lọc cầu thận và giảm bài tiết albumin qua nước tiểu ngoài tác dụng hạ áp.\nKhi một trong hai nhóm không dung nạp (ví dụ ho với ACEi), có thể thay bằng nhóm còn lại.\nNếu huyết áp chưa đạt mục tiêu sau khi dùng ACEi hoặc ARB, có thể phối hợp thêm thuốc chẹn kênh canxi hoặc thuốc lợi tiểu.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo hướng dẫn của Bộ Y tế 2019, người đái tháo đường típ 2 kèm tăng huyết áp và có protein niệu nên ưu tiên dùng nhóm ức chế men chuyển (ACEi) hoặc nhóm chẹn thụ thể angiotensin (ARB).",
+          "Lý do là hai nhóm thuốc này có tác dụng bảo vệ thận, làm giảm quá trình tăng lọc cầu thận và giảm bài tiết albumin qua nước tiểu ngoài tác dụng hạ áp.",
+          "Khi một trong hai nhóm không dung nạp (ví dụ ho với ACEi), có thể thay bằng nhóm còn lại.",
+          "Nếu huyết áp chưa đạt mục tiêu sau khi dùng ACEi hoặc ARB, có thể phối hợp thêm thuốc chẹn kênh canxi hoặc thuốc lợi tiểu."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.6780837774276733,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn của Bộ Y tế 2019, người đái tháo đường típ 2 kèm tăng huyết áp và có protein niệu nên ưu tiên dùng nhóm ức chế men chuyển (ACEi) hoặc nhóm chẹn thụ thể angiotensin (ARB).",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8430484533309937,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "window",
+            "probs": [
+              0.6780837774276733,
+              0.10598517954349518,
+              0.2159310281276703
+            ],
+            "relation": "closest",
+            "unit_index": null,
+            "unit_indices": [
+              19,
+              20
+            ]
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1376,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 765,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 791,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 742,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.012529727071523666,
+              0.1444217562675476,
+              0.8430484533309937
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.6780837774276733,
+                0.10598517954349518,
+                0.2159310281276703
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                19,
+                20
+              ]
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.47376492619514465,
+                0.4625193476676941,
+                0.06371575593948364
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4178735017776489,
+                0.22803911566734314,
+                0.3540874123573303
+              ],
+              "unit_index": 19,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.265634685754776,
+          "binding": "not_table",
+          "claim": "Lý do là hai nhóm thuốc này có tác dụng bảo vệ thận, làm giảm quá trình tăng lọc cầu thận và giảm bài tiết albumin qua nước tiểu ngoài tác dụng hạ áp.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.012614422477781773,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 71,
+            "kept": 67,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1362,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 751,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 777,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 728,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.25422999262809753,
+              0.7331556081771851,
+              0.012614422477781773
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.265634685754776,
+                0.7332501411437988,
+                0.0011151726357638836
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.25422999262809753,
+                0.7331556081771851,
+                0.012614422477781773
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.20908261835575104,
+                0.7892400026321411,
+                0.0016774244140833616
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.7400481104850769,
+          "binding": "not_table",
+          "claim": "Khi một trong hai nhóm không dung nạp (ví dụ ho với ACEi), có thể thay bằng nhóm còn lại.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.24101978540420532,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 71,
+            "kept": 67,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1331,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 720,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 746,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 697,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.13799560070037842,
+              0.6209846138954163,
+              0.24101978540420532
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.7400481104850769,
+                0.21072295308113098,
+                0.049228981137275696
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7121269106864929,
+                0.2605137526988983,
+                0.027359314262866974
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6229000687599182,
+                0.34058868885040283,
+                0.03651125729084015
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.907420814037323,
+          "binding": "not_table",
+          "claim": "Nếu huyết áp chưa đạt mục tiêu sau khi dùng ACEi hoặc ARB, có thể phối hợp thêm thuốc chẹn kênh canxi hoặc thuốc lợi tiểu.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.04218977317214012,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 71,
+            "kept": 67,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1352,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 741,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 767,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 718,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.25778400897979736,
+              0.7000262141227722,
+              0.04218977317214012
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.907420814037323,
+                0.07921037822961807,
+                0.013368797488510609
+              ],
+              "unit_index": 16,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8995615839958191,
+                0.09010684490203857,
+                0.010331549681723118
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7150142192840576,
+                0.2769506275653839,
+                0.008035150356590748
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 4
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "2d6449a5c6e1ce011887be152b37c370e8dd0ca2eb22d4a6040a055ce507ffb3",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 522,
+        "output_tokens": 877,
+        "seconds": 94.53483660299935
+      }
+    ],
+    "entities": [
+      {
+        "description": "Phương pháp chia đĩa 9 inch thành ba phần để kiểm soát khẩu phần ăn mà không cần đếm hay đo lường.",
+        "name": "plate method",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh tiểu đường, tình trạng sức khỏe cần kiểm soát chế độ ăn uống.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Rau không chứa tinh bột như rau lá xanh, ớt, cà rốt, đậu xanh.",
+        "name": "Nonstarchy vegetables",
+        "type": "nhóm thực phẩm"
+      },
+      {
+        "description": "Thực phẩm chứa carbohydrate giàu chất xơ như gạo lứt, ngũ cốc nguyên hạt, đậu, trái cây.",
+        "name": "Carb foods that are high in fiber",
+        "type": "nhóm thực phẩm"
+      },
+      {
+        "description": "Thực phẩm giàu protein như thịt nạc, cá, sữa, đậu phụ.",
+        "name": "Protein foods",
+        "type": "nhóm thực phẩm"
+      },
+      {
+        "description": "Thuốc insulin, việc sử dụng hay không sử dụng ảnh hưởng đến nhu cầu đếm carb.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Liệu pháp dinh dưỡng y tế, bao gồm tư vấn để tạo và tuân thủ kế hoạch ăn uống.",
+        "name": "medical nutrition therapy",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chuyên gia dinh dưỡng đăng ký, người cung cấp liệu pháp dinh dưỡng y tế.",
+        "name": "registered dietitian",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "diabetes, portion control, plate method",
+        "relation": "Plate method giúp người bệnh diabetes kiểm soát khẩu phần ăn.",
+        "source": "plate method",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "plate method, nonstarchy vegetables, half plate",
+        "relation": "Nonstarchy vegetables nên chiếm một nửa đĩa trong plate method.",
+        "source": "Nonstarchy vegetables",
+        "target": "plate method"
+      },
+      {
+        "keywords": "plate method, high fiber carbs, quarter plate",
+        "relation": "Carb foods that are high in fiber nên chiếm một phần tư đĩa trong plate method.",
+        "source": "Carb foods that are high in fiber",
+        "target": "plate method"
+      },
+      {
+        "keywords": "plate method, protein foods, quarter plate",
+        "relation": "Protein foods nên chiếm một phần tư đĩa trong plate method.",
+        "source": "Protein foods",
+        "target": "plate method"
+      },
+      {
+        "keywords": "insulin, carb counting, plate method",
+        "relation": "Nếu không dùng insulin, có thể không cần đếm carb khi dùng plate method.",
+        "source": "insulin",
+        "target": "plate method"
+      },
+      {
+        "keywords": "registered dietitian, medical nutrition therapy",
+        "relation": "Registered dietitian có thể cung cấp medical nutrition therapy.",
+        "source": "registered dietitian",
+        "target": "medical nutrition therapy"
+      },
+      {
+        "keywords": "medical nutrition therapy, meal plan, diabetes",
+        "relation": "Medical nutrition therapy bao gồm tư vấn giúp tạo và tuân thủ kế hoạch ăn uống cho người bệnh diabetes.",
+        "source": "medical nutrition therapy",
+        "target": "diabetes"
+      }
+    ]
+  },
+  "result_sha256": "db2fd6acaa29e9623b0ad076d5687b69cdf06d701a6d281c185648d6d60910f6",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

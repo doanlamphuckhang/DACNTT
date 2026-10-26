@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 575,
+        "output_tokens": 1271,
+        "seconds": 137.23579433599662
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường, làm hẹp mạch máu và tăng nguy cơ tim mạch.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thói quen hút thuốc lá, làm hẹp mạch máu và tăng gánh nặng cho tim.",
+        "name": "smoking",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nhồi máu cơ tim, nguy cơ giảm khi bỏ thuốc lá.",
+        "name": "heart attack",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đột quỵ, nguy cơ giảm khi bỏ thuốc lá.",
+        "name": "stroke",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đường huyết, có thể cải thiện khi bỏ thuốc lá.",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Huyết áp, có thể cải thiện khi bỏ thuốc lá.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol, có thể cải thiện khi bỏ thuốc lá.",
+        "name": "cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số HbA1c, mục tiêu cần theo dõi trong quản lý tiểu đường.",
+        "name": "A1C",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tuần hoàn máu, cải thiện sau khi bỏ thuốc lá.",
+        "name": "blood circulation",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các bệnh về thần kinh, thận và mắt, nguy cơ giảm khi bỏ thuốc lá.",
+        "name": "nerve, kidney, and eye disease",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Cắt cụt chi, nguy cơ giảm khi bỏ thuốc lá.",
+        "name": "amputation",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thuốc lá điện tử, không phải là lựa chọn an toàn.",
+        "name": "E-cigarettes",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hẹp mạch máu, tim, gánh nặng",
+        "relation": "Cả hai đều làm hẹp mạch máu, khiến tim phải hoạt động mạnh hơn.",
+        "source": "smoking",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "không an toàn, thay thế",
+        "relation": "Thuốc lá điện tử không phải là lựa chọn an toàn để thay thế.",
+        "source": "E-cigarettes",
+        "target": "smoking"
+      },
+      {
+        "keywords": "giảm nguy cơ, bỏ thuốc",
+        "relation": "Bỏ thuốc lá làm giảm nguy cơ nhồi máu cơ tim.",
+        "source": "smoking",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "giảm nguy cơ, bỏ thuốc",
+        "relation": "Bỏ thuốc lá làm giảm nguy cơ đột quỵ.",
+        "source": "smoking",
+        "target": "stroke"
+      },
+      {
+        "keywords": "giảm nguy cơ, biến chứng",
+        "relation": "Bỏ thuốc lá làm giảm nguy cơ bệnh về thần kinh, thận và mắt.",
+        "source": "smoking",
+        "target": "nerve, kidney, and eye disease"
+      },
+      {
+        "keywords": "giảm nguy cơ, biến chứng",
+        "relation": "Bỏ thuốc lá làm giảm nguy cơ cắt cụt chi.",
+        "source": "smoking",
+        "target": "amputation"
+      },
+      {
+        "keywords": "cải thiện, chỉ số",
+        "relation": "Bỏ thuốc lá có thể cải thiện mức đường huyết.",
+        "source": "smoking",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "cải thiện, chỉ số",
+        "relation": "Bỏ thuốc lá có thể cải thiện huyết áp.",
+        "source": "smoking",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "cải thiện, chỉ số",
+        "relation": "Bỏ thuốc lá có thể cải thiện mức cholesterol.",
+        "source": "smoking",
+        "target": "cholesterol"
+      },
+      {
+        "keywords": "cải thiện, tuần hoàn",
+        "relation": "Bỏ thuốc lá cải thiện tuần hoàn máu.",
+        "source": "smoking",
+        "target": "blood circulation"
+      },
+      {
+        "keywords": "theo dõi, mục tiêu",
+        "relation": "Cần theo dõi mục tiêu A1C trong kế hoạch chăm sóc tiểu đường.",
+        "source": "diabetes",
+        "target": "A1C"
+      },
+      {
+        "keywords": "theo dõi, mục tiêu",
+        "relation": "Cần theo dõi mục tiêu huyết áp trong kế hoạch chăm sóc tiểu đường.",
+        "source": "diabetes",
+        "target": "blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "35aa06c619f80593d6aa3b7a0b84fc17fd887a66bef8188582a792079aafd8ed",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

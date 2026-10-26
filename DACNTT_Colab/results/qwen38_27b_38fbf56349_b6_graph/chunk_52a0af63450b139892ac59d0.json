@@ -1,0 +1,144 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 395,
+        "output_tokens": 1227,
+        "seconds": 132.32725047100394
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý nền gây ra các biến chứng và tổn thương cơ quan đích được liệt kê.",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng thần kinh do tăng huyết áp.",
+        "name": "Đột quị",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng thần kinh do tăng huyết áp.",
+        "name": "thiếu máu não thoáng qua",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng thần kinh do tăng huyết áp.",
+        "name": "sa sút trí tuệ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tổn thương mạch máu do tăng huyết áp.",
+        "name": "hẹp động mạch cảnh",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tổn thương tim do tăng huyết áp, phát hiện qua điện tâm đồ hay siêu âm tim.",
+        "name": "Phì đại thất trái",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng tim mạch do tăng huyết áp.",
+        "name": "suy tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng tim mạch do tăng huyết áp.",
+        "name": "Nhồi máu cơ tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng tim mạch do tăng huyết áp.",
+        "name": "cơn đau thắt ngực",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tổn thương mạch máu ngoại vi do tăng huyết áp.",
+        "name": "Bệnh mạch máu ngoại vi",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tổn thương mắt do tăng huyết áp.",
+        "name": "Xuất huyết hoặc xuất tiết võng mạc",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tổn thương thận do tăng huyết áp, kèm protein niệu và tăng creatinin huyết thanh.",
+        "name": "suy thận",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng, thần kinh",
+        "relation": "tăng huyết áp gây ra Đột quị",
+        "source": "tăng huyết áp",
+        "target": "Đột quị"
+      },
+      {
+        "keywords": "biến chứng, thần kinh",
+        "relation": "tăng huyết áp gây ra thiếu máu não thoáng qua",
+        "source": "tăng huyết áp",
+        "target": "thiếu máu não thoáng qua"
+      },
+      {
+        "keywords": "biến chứng, thần kinh",
+        "relation": "tăng huyết áp gây ra sa sút trí tuệ",
+        "source": "tăng huyết áp",
+        "target": "sa sút trí tuệ"
+      },
+      {
+        "keywords": "biến chứng, mạch máu",
+        "relation": "tăng huyết áp gây ra hẹp động mạch cảnh",
+        "source": "tăng huyết áp",
+        "target": "hẹp động mạch cảnh"
+      },
+      {
+        "keywords": "biến chứng, tim",
+        "relation": "tăng huyết áp gây ra Phì đại thất trái",
+        "source": "tăng huyết áp",
+        "target": "Phì đại thất trái"
+      },
+      {
+        "keywords": "biến chứng, tim",
+        "relation": "tăng huyết áp gây ra suy tim",
+        "source": "tăng huyết áp",
+        "target": "suy tim"
+      },
+      {
+        "keywords": "biến chứng, tim",
+        "relation": "tăng huyết áp gây ra Nhồi máu cơ tim",
+        "source": "tăng huyết áp",
+        "target": "Nhồi máu cơ tim"
+      },
+      {
+        "keywords": "biến chứng, tim",
+        "relation": "tăng huyết áp gây ra cơn đau thắt ngực",
+        "source": "tăng huyết áp",
+        "target": "cơn đau thắt ngực"
+      },
+      {
+        "keywords": "biến chứng, mạch máu",
+        "relation": "tăng huyết áp gây ra Bệnh mạch máu ngoại vi",
+        "source": "tăng huyết áp",
+        "target": "Bệnh mạch máu ngoại vi"
+      },
+      {
+        "keywords": "biến chứng, mắt",
+        "relation": "tăng huyết áp gây ra Xuất huyết hoặc xuất tiết võng mạc",
+        "source": "tăng huyết áp",
+        "target": "Xuất huyết hoặc xuất tiết võng mạc"
+      },
+      {
+        "keywords": "biến chứng, thận",
+        "relation": "tăng huyết áp gây ra suy thận",
+        "source": "tăng huyết áp",
+        "target": "suy thận"
+      }
+    ]
+  },
+  "result_sha256": "bda6c143f989195047421561d4f28f849d624b9c095e10e5bb1521398d3ebe21",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

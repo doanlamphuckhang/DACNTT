@@ -1,0 +1,102 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 337,
+        "output_tokens": 882,
+        "seconds": 95.18195483199815
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nền có các biến chứng cấp tính được đề cập trong phần tài liệu.",
+        "name": "Đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Một biến chứng cấp tính của đái tháo đường.",
+        "name": "Nhiễm toan ketone",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một biến chứng cấp tính của đái tháo đường.",
+        "name": "Nhiễm toan lactic",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một biến chứng cấp tính của đái tháo đường.",
+        "name": "Tăng áp lực thẩm thấu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Quy trình y tế áp dụng cho các biến chứng cấp tính.",
+        "name": "Chẩn đoán",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Quy trình y tế áp dụng cho các biến chứng cấp tính.",
+        "name": "Điều trị",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng cấp tính, đái tháo đường",
+        "relation": "Nhiễm toan ketone là biến chứng cấp tính của đái tháo đường",
+        "source": "Nhiễm toan ketone",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "biến chứng cấp tính, đái tháo đường",
+        "relation": "Nhiễm toan lactic là biến chứng cấp tính của đái tháo đường",
+        "source": "Nhiễm toan lactic",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "biến chứng cấp tính, đái tháo đường",
+        "relation": "Tăng áp lực thẩm thấu là biến chứng cấp tính của đái tháo đường",
+        "source": "Tăng áp lực thẩm thấu",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "chẩn đoán, biến chứng",
+        "relation": "Chẩn đoán được áp dụng cho nhiễm toan ketone",
+        "source": "Chẩn đoán",
+        "target": "Nhiễm toan ketone"
+      },
+      {
+        "keywords": "chẩn đoán, biến chứng",
+        "relation": "Chẩn đoán được áp dụng cho nhiễm toan lactic",
+        "source": "Chẩn đoán",
+        "target": "Nhiễm toan lactic"
+      },
+      {
+        "keywords": "chẩn đoán, biến chứng",
+        "relation": "Chẩn đoán được áp dụng cho tăng áp lực thẩm thấu",
+        "source": "Chẩn đoán",
+        "target": "Tăng áp lực thẩm thấu"
+      },
+      {
+        "keywords": "điều trị, biến chứng",
+        "relation": "Điều trị được áp dụng cho nhiễm toan ketone",
+        "source": "Điều trị",
+        "target": "Nhiễm toan ketone"
+      },
+      {
+        "keywords": "điều trị, biến chứng",
+        "relation": "Điều trị được áp dụng cho nhiễm toan lactic",
+        "source": "Điều trị",
+        "target": "Nhiễm toan lactic"
+      },
+      {
+        "keywords": "điều trị, biến chứng",
+        "relation": "Điều trị được áp dụng cho tăng áp lực thẩm thấu",
+        "source": "Điều trị",
+        "target": "Tăng áp lực thẩm thấu"
+      }
+    ]
+  },
+  "result_sha256": "e27de6bd23aa0ac070bb3109db2a4b51f5c936c1f712dc25b3ced854654fef82",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

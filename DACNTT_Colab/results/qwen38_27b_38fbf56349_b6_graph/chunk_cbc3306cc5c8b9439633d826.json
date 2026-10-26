@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 326,
+        "output_tokens": 538,
+        "seconds": 58.2792036450046
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "name": "Acarbose",
+        "type": "thuốc"
+      },
+      {
+        "description": "Đường dùng của thuốc",
+        "name": "Uống",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Dạng bào chế của thuốc",
+        "name": "Viên",
+        "type": "dạng bào chế"
+      },
+      {
+        "description": "Hàm lượng của thuốc",
+        "name": "50 mg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hàm lượng của thuốc",
+        "name": "100 mg",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "danh mục thuốc thiết yếu, điều trị",
+        "relation": "Acarbose là thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "source": "Acarbose",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "đường dùng",
+        "relation": "Acarbose có đường dùng là uống",
+        "source": "Acarbose",
+        "target": "Uống"
+      },
+      {
+        "keywords": "dạng bào chế",
+        "relation": "Acarbose có dạng bào chế là viên",
+        "source": "Acarbose",
+        "target": "Viên"
+      },
+      {
+        "keywords": "hàm lượng",
+        "relation": "Acarbose có hàm lượng 50 mg",
+        "source": "Acarbose",
+        "target": "50 mg"
+      },
+      {
+        "keywords": "hàm lượng",
+        "relation": "Acarbose có hàm lượng 100 mg",
+        "source": "Acarbose",
+        "target": "100 mg"
+      }
+    ]
+  },
+  "result_sha256": "239f64fa0e69c2f1fcc9aef1e2d106f86d4ef925144d043c89ed2f6978ba4b18",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

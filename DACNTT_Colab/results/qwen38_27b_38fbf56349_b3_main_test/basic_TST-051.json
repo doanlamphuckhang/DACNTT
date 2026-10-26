@@ -1,0 +1,851 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:10:11+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 2,
+          "end": 1018,
+          "origin": "top_unit",
+          "score": 0.8719556927680969,
+          "start": 820,
+          "text": "- Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng."
+        },
+        {
+          "citation_id": 5,
+          "end": 339,
+          "origin": "top_unit",
+          "score": 0.8635815978050232,
+          "start": 245,
+          "text": "Ít nhất ở giai đoạn đầu hoặc có khi suốt cuộc sống BN ĐTĐ típ 2 không cần insulin để sống sót."
+        },
+        {
+          "citation_id": 3,
+          "end": 548,
+          "origin": "top_unit",
+          "score": 0.8626556396484375,
+          "start": 356,
+          "text": "Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác."
+        },
+        {
+          "citation_id": 5,
+          "end": 157,
+          "origin": "top_unit",
+          "score": 0.859950840473175,
+          "start": 26,
+          "text": "Đái tháo đường típ 2 trước kia được gọi là ĐTĐ của người lớn tuổi hay ĐTĐ không phụ thuộc insulin, chiếm 90-95% các trường hợp ĐTĐ."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "2": [
+          [
+            820,
+            1018
+          ]
+        ],
+        "3": [
+          [
+            356,
+            548
+          ]
+        ],
+        "5": [
+          [
+            245,
+            339
+          ],
+          [
+            26,
+            157
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              527.0,
+              100.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              527.1,
+              211.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              217.5,
+              524.5,
+              232.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              238.5,
+              527.1,
+              253.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              253.6,
+              335.2,
+              267.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              274.4,
+              440.0,
+              288.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              295.3,
+              473.4,
+              309.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              316.3,
+              248.2,
+              330.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              337.2,
+              319.4,
+              351.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              527.1,
+              372.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              116.7,
+              373.4,
+              527.1,
+              402.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              297.9,
+              423.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              430.1,
+              527.1,
+              444.6
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              445.2,
+              527.1,
+              519.3
+            ],
+            "page": 65
+          }
+        ],
+        "retrieval_score": 0.030776515151515152,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2) Glucose được lọc qua cầu thận sau đó được tái hấp thu chủ yếu ở ống thận gần dưới tác dụng của kênh đồng vận chuyển Natri-glucose (Sodium Glucose CoTransporters (SGlT). SGLT2 giúp tái hấp thu khoảng 90% glucose lọc qua cầu thận, do đó ức chế tác dụng kênh này ở BN ĐTĐ típ 2 sẽ làm tăng thải glucose qua đường tiểu và giúp giảm glucose huyết. Thuốc có cơ chế tác dụng hoàn toàn mới so với các thuốc hạ đường huyết trước đây là tăng thải đường qua thận và hoàn toàn độc lập với insulin nên có thể: - Kiểm soát đường huyết hiệu quả và lâu dài ở mọi giai đoạn của bệnh ĐTĐ típ 2. - Phối hợp lý tưởng với các thuốc điều trị ĐTĐ có cơ chế phụ thuộc insulin, để giúp kiểm soát đường huyết cho BN tốt hơn - Khi phối hợp cùng với Insulin có tác dụng làm giảm liều insulin - Ổn định đường huyết trước ăn và sau ăn sớm, chỉ sau một tuần điều trị - Không gây hạ đường huyết - Kiểm soát các yếu tố nguy cơ tim mạch: + Kiểm soát và cải thiện được cân nặng, thuốc gây giảm cân khoảng 3kg (khoảng 3% trọng lượng cơ thể), trong đó chủ yếu là mỡ và mỡ tạng nhiều hơn mỡ dưới da + Giảm huyết áp khoảng 2-4 mmHg - Bên cạnh tác dụng kiểm soát đường huyết, thuốc còn có tác dụng trên hệ thống tim mạch- thận.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.029386529386529386,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.028577260665441927,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "56dfcedd09978db96297d7f1dc2cbdc3a0fe031ad28082f11c10a96540074e42",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          42
+        ],
+        "regions": [
+          {
+            "bbox": [
+              281.2,
+              71.5,
+              331.0,
+              85.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              243.6,
+              92.4,
+              368.5,
+              106.7
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              527.1,
+              157.3
+            ],
+            "page": 42
+          }
+        ],
+        "retrieval_score": 0.02832415420928403,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHẦN 6 HẠ ĐƯỜNG HUYẾT Hạ glucose huyết (hay hạ đường huyết) là biến chứng cấp tính, thường gặp ở BN đái tháo đường, là rào cản lớn trong việc kiểm soát đường huyết đạt mục tiêu, kiểm soát chặt cho cả BN đái tháo đường típ 1 và típ 2.",
+        "title": "PHẦN 6",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              152.1,
+              236.0,
+              166.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              85.1,
+              172.8,
+              527.1,
+              396.5
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.02819138376017471,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.2. Đái tháo đường típ 2 Đái tháo đường típ 2 trước kia được gọi là ĐTĐ của người lớn tuổi hay ĐTĐ không phụ thuộc insulin, chiếm 90-95% các trường hợp ĐTĐ. Thể bệnh này bao gồm những người có thiếu insulin tương đối cùng với đề kháng insulin. Ít nhất ở giai đoạn đầu hoặc có khi suốt cuộc sống BN ĐTĐ típ 2 không cần insulin để sống sót. Có nhiều nguyên nhân của ĐTĐ típ 2 nhưng không có một nguyên nhân chuyên biệt nào. BN không có sự phá hủy tế bào beta do tự miễn, không có kháng thể tự miễn trong máu. Đa số BN có béo phì hoặc thừa cân và/hoặc béo phì vùng bụng với vòng eo to. Béo phì nhất là béo phì vùng bụng có liên quan với tăng acid béo trong máu, mô mỡ cũng tiết ra một số hormon làm giảm tác dụng của insulin ở các cơ quan đích như gan, tế bào mỡ, tế bào cơ (đề kháng insulin tại các cơ quan đích). Do tình trạng đề kháng insulin, ở giai đoạn đầu tế bào beta bù trừ và tăng tiết insulin trong máu, nếu tình trạng đề kháng insulin kéo dài hoặc nặng dần, tế bào beta sẽ không tiết đủ insulin và ĐTĐ típ 2 lâm sàng sẽ xuất hiện. Tình trạng đề kháng insulin có thể cải thiện khi giảm cân, hoặc dùng một số thuốc nhưng không bao giờ hoàn toàn trở lại bình thường.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 2.2. Đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6d6ca0cf3ed1b2567b5e4966c7ed52a4ce5c740d3efd94da88bdf498d19dcbad",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              430.7,
+              353.5,
+              445.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              451.5,
+              527.0,
+              466.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              466.7,
+              382.3,
+              481.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              502.6,
+              527.1,
+              531.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              538.5,
+              527.0,
+              553.0
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              553.5,
+              504.1,
+              567.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              144.3,
+              574.9,
+              468.0,
+              589.2
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0266900790166813,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "* Mục tiêu điều trị ở các cá nhân có thể khác nhau. - Mục tiêu có thể thấp hơn (HbA1c <6,5%) ở BN trẻ, mới chẩn đoán, không có các bệnh lý tim mạch, nguy cơ hạ glucose máu thấp. - Ngược lại, mục tiêu có thể cao hơn (HbA1c từ 7,5 – 8%) ở những BN lớn tuổi, mắc bệnh đái tháo đường đã lâu, có nhiều bệnh lý đi kèm, có tiền sử hạ glucose máu nặng trước đó. - Cần chú ý mục tiêu glucose huyết sau ăn (sau khi bắt đầu ăn 1-2 giờ) nếu đã đạt được mục tiêu glucose huyết lúc đói nhưng chưa đạt được mục tiêu HbA1c. Bảng 5: Mục tiêu điều trị đái tháo đường ở người cao tuổi",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 2. Mục tiêu điều trị",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3426d43ba284bc27851a848f9407ca9cb670a160eb1283ea925084fcb5b720a6",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0304147465437788,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Along with following your diabetes care plan, you may need diabetes medicines, which may include pills or medicines you inject under your skin, such as insulin. Over time, you may need more than one diabetes medicine to manage your blood glucose. Even if you don’t take insulin, you may need it at special times, such as during pregnancy or if you are in the hospital. You also may need medicines for high blood pressure, high cholesterol, or other conditions. Learn more about medicines, insulin, and other diabetes treatments.",
+        "title": "Type 2 Diabetes / What medicines do I need to treat my type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      },
+      {
+        "chunk_id": "3ce934a8f4cdd3fb04e01dddd900e7dc9c9a583fb941542a5db0fcd93c4e5e5a",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03028233151183971,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Managing your blood glucose, blood pressure, and cholesterol, and quitting smoking if you smoke, are important ways to manage your type 2 diabetes. Lifestyle changes that include planning healthy meals, limiting calories if you are overweight, and being physically active are also part of managing your diabetes. So is taking any prescribed medicines. Work with your health care team to create a diabetes care plan that works for you. Following your meal plan helps you manage your diabetes.",
+        "title": "Type 2 Diabetes / How can I manage my type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-051",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16198996099956275,
+        "input_tokens": 314,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11072397232056,
+        "reasoning": "off",
+        "seconds": 0.8073997689989483,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.669806790605012
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6416604309997638,
+        "input_tokens": 3086,
+        "output_tokens": 240,
+        "peak_gpu_gib": 56.80259704589844,
+        "reasoning": "low",
+        "seconds": 26.567676077000215,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.033533806435157
+      }
+    ],
+    "model_question": "Châm cứu có giúp hạ đường huyết ở người đái tháo đường típ 2 không?",
+    "omitted": [],
+    "question": "Châm cứu có giúp hạ đường huyết ở người đái tháo đường típ 2 không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether acupuncture (châm cứu) helps lower blood glucose in people with type 2 diabetes.\n\nLet me review the provided documents to see if any mention acupuncture (châm cứu):\n\n[1] - About SGLT2 inhibitors, mechanism of action\n[2] - About lifestyle changes, exercise recommendations\n[3] - About hypertension in diabetes, GLP-1 RA and SGLT2 effects on blood pressure\n[4] - About hypoglycemia\n[5] - About diagnosis and classification of type 2 diabetes\n[6] - About treatment goals\n[7] - NIDDK about medicines for type 2 diabetes\n[8] - NIDDK about managing type 2 diabetes\n\nNone of the provided documents mention acupuncture (châm cứu) at all. There is no evidence in the provided documents about whether acupuncture helps lower blood glucose in type 2 diabetes.\n\nAccording to my instructions: \"Nếu tài liệu không có bằng chứng cho ý nào được hỏi, chỉ viết đúng: KHÔNG ĐỦ BẰNG CHỨNG\"",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "56dfcedd09978db96297d7f1dc2cbdc3a0fe031ad28082f11c10a96540074e42",
+      "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+      "6d6ca0cf3ed1b2567b5e4966c7ed52a4ce5c740d3efd94da88bdf498d19dcbad",
+      "3426d43ba284bc27851a848f9407ca9cb670a160eb1283ea925084fcb5b720a6",
+      "3ce934a8f4cdd3fb04e01dddd900e7dc9c9a583fb941542a5db0fcd93c4e5e5a"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 27.576,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 26.582,
+      "retrieve": 0.014,
+      "route": 0.811,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+            "score": 0.030776515151515152
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.029386529386529386
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.028577260665441927
+          },
+          {
+            "chunk_id": "56dfcedd09978db96297d7f1dc2cbdc3a0fe031ad28082f11c10a96540074e42",
+            "score": 0.02832415420928403
+          },
+          {
+            "chunk_id": "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+            "score": 0.02819138376017471
+          },
+          {
+            "chunk_id": "6d6ca0cf3ed1b2567b5e4966c7ed52a4ce5c740d3efd94da88bdf498d19dcbad",
+            "score": 0.0266900790166813
+          },
+          {
+            "chunk_id": "3426d43ba284bc27851a848f9407ca9cb670a160eb1283ea925084fcb5b720a6",
+            "score": 0.0304147465437788
+          },
+          {
+            "chunk_id": "3ce934a8f4cdd3fb04e01dddd900e7dc9c9a583fb941542a5db0fcd93c4e5e5a",
+            "score": 0.03028233151183971
+          }
+        ],
+        "query": "Châm cứu có giúp hạ đường huyết ở người đái tháo đường típ 2 không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "b0883da557e6426bb7a0c1c68ac1878f4cf705c80e0baab0e377080da1a03c78",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

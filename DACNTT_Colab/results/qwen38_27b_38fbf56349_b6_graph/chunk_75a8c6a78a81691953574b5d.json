@@ -1,0 +1,73 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 318,
+        "output_tokens": 606,
+        "seconds": 65.42297474000225
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được chỉ định trong bảng 2 cho người bệnh đái tháo đường",
+        "name": "Acid uric",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm đối tượng cần thực hiện các xét nghiệm theo hướng dẫn",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng bệnh lý ảnh hưởng đến tần suất tái khám xét nghiệm",
+        "name": "Suy thận",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh lý đi kèm ảnh hưởng đến chỉ định xét nghiệm",
+        "name": "gút mạn",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý đi kèm ảnh hưởng đến chỉ định xét nghiệm",
+        "name": "viêm khớp",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "Người bệnh đái tháo đường cần thực hiện xét nghiệm Acid uric lần đầu",
+        "source": "người bệnh đái tháo đường",
+        "target": "Acid uric"
+      },
+      {
+        "keywords": "tái khám, tùy tình trạng, xét nghiệm",
+        "relation": "Tần suất tái khám xét nghiệm Acid uric tùy thuộc vào tình trạng người bệnh",
+        "source": "người bệnh đái tháo đường",
+        "target": "Acid uric"
+      },
+      {
+        "keywords": "suy thận, chỉ định, tái khám",
+        "relation": "Suy thận là một tình trạng ảnh hưởng đến chỉ định tái khám xét nghiệm Acid uric",
+        "source": "Suy thận",
+        "target": "Acid uric"
+      },
+      {
+        "keywords": "gút mạn, chỉ định, tái khám",
+        "relation": "Gút mạn là một tình trạng ảnh hưởng đến chỉ định tái khám xét nghiệm Acid uric",
+        "source": "gút mạn",
+        "target": "Acid uric"
+      },
+      {
+        "keywords": "viêm khớp, chỉ định, tái khám",
+        "relation": "Viêm khớp là một tình trạng ảnh hưởng đến chỉ định tái khám xét nghiệm Acid uric",
+        "source": "viêm khớp",
+        "target": "Acid uric"
+      }
+    ]
+  },
+  "result_sha256": "babbc1d548f25bfa8b0803efe0b8059c7300fb56dd528c5bf05a46ac9452d5ec",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

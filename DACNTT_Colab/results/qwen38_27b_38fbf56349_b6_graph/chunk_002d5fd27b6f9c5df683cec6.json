@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 295,
+        "output_tokens": 373,
+        "seconds": 40.497810879998724
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số sức khỏe cần được hạ thấp",
+        "name": "Cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bộ công cụ bao gồm thay đổi lối sống và thực đơn mẫu",
+        "name": "Therapeutic Lifestyle Changes (TLC)",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các thay đổi trong lối sống được đề xuất",
+        "name": "lifestyle changes",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thực đơn mẫu hỗ trợ việc hạ cholesterol",
+        "name": "sample menus",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạ cholesterol, điều trị",
+        "relation": "TLC giúp hạ thấp cholesterol",
+        "source": "Therapeutic Lifestyle Changes (TLC)",
+        "target": "Cholesterol"
+      },
+      {
+        "keywords": "thành phần, lối sống",
+        "relation": "TLC bao gồm các thay đổi lối sống",
+        "source": "Therapeutic Lifestyle Changes (TLC)",
+        "target": "lifestyle changes"
+      },
+      {
+        "keywords": "thành phần, dinh dưỡng",
+        "relation": "TLC bao gồm các thực đơn mẫu",
+        "source": "Therapeutic Lifestyle Changes (TLC)",
+        "target": "sample menus"
+      }
+    ]
+  },
+  "result_sha256": "ef665314213dce64cf7253ad71b7def9b5579410aaed202be778b1ce0e47c75e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

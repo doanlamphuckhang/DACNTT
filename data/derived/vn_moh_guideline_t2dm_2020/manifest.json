@@ -1,0 +1,14 @@
+{
+  "document_id": "vn_moh_guideline_t2dm_2020",
+  "files": {
+    "tables.jsonl": {
+      "bytes": 60626,
+      "sha256": "51b3a767e4da17719afb0049ada79349a3fb41c8a410f64382a01436e0274ec3"
+    },
+    "unicode_repaired.pdf": {
+      "bytes": 2286311,
+      "sha256": "8c21e3d91d1daf20937af8608657abf4f72fd5cfdb84419e9709c89cffa0d996"
+    }
+  },
+  "note": "Byte-identical to the ingestion outputs recorded in documents.jsonl and review_policy.json."
+}

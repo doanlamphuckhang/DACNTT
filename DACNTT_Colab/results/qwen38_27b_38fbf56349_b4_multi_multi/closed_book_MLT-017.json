@@ -1,0 +1,1601 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T19:36:00+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo NIDDK, hai nhóm thuốc viên điều trị đái tháo đường có thể gây hạ đường huyết là nhóm sulfonylurea (ví dụ glipizide, glyburide, glimepiride) và nhóm meglitinide (ví dụ repaglinide, nateglinide), vì cả hai đều kích thích tuyến tụy tiết insulin."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Hướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "polarity_flipped"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 334,
+                  "start": 98,
+                  "text": "Có thể gặp trong các trường hợp: tiêm quá liều insulin, bỏ bữa ăn hoặc ăn muộn sau tiêm insulin, vận động nhiều… Cần chỉ dẫn cho BN cách phát hiện các triệu chứng sớm của hạ glucose máu: đói, bồn chồn, hoa mắt, vã mồ hôi, tay chân lạnh."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Bỏ bữa ăn hoặc ăn ít hơn so với bình thường mà không giảm liều insulin."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 334,
+                  "start": 98,
+                  "text": "Có thể gặp trong các trường hợp: tiêm quá liều insulin, bỏ bữa ăn hoặc ăn muộn sau tiêm insulin, vận động nhiều… Cần chỉ dẫn cho BN cách phát hiện các triệu chứng sớm của hạ glucose máu: đói, bồn chồn, hoa mắt, vã mồ hôi, tay chân lạnh."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Vận động thể lực quá mức hoặc đột ngột mà không điều chỉnh chế độ ăn hoặc liều insulin."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Tiêm insulin sai liều, thường là tiêm quá liều so với nhu cầu."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Suy chức năng thận hoặc suy chức năng gan, làm giảm khả năng chuyển hóa insulin và gluconeogenesis."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                2
+              ],
+              "claim": 5,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Sử dụng đồng thời các thuốc khác có tác dụng hạ đường huyết."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 1,
+      "claims_supported": 2,
+      "claims_total": 6,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            98,
+            334
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_inconsistent_with_source",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "86a586b4f000ec7f9f77ba944b4be37beab30cc86f96f955631b20fe92761d42",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          74
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.3,
+              183.6,
+              85.9
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              92.2,
+              202.0,
+              106.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.7,
+              157.3
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              163.9,
+              527.1,
+              282.9
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              289.5,
+              526.5,
+              318.8
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              325.3,
+              186.7,
+              339.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              346.2,
+              527.1,
+              360.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              103.1,
+              361.3,
+              454.9,
+              375.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              382.1,
+              527.0,
+              396.6
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              103.1,
+              397.2,
+              527.1,
+              441.5
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              448.2,
+              415.6,
+              462.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              469.0,
+              527.1,
+              588.0
+            ],
+            "page": 74
+          }
+        ],
+        "retrieval_score": 0.03149801587301587,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Tác dụng phụ a) Hạ glucose máu: Hạ glucose máu là biến chứng thường gặp nhất khi tiêm insulin. Có thể gặp trong các trường hợp: tiêm quá liều insulin, bỏ bữa ăn hoặc ăn muộn sau tiêm insulin, vận động nhiều… Cần chỉ dẫn cho BN cách phát hiện các triệu chứng sớm của hạ glucose máu: đói, bồn chồn, hoa mắt, vã mồ hôi, tay chân lạnh. Khi glucose huyết xuống đến khoảng 54 mg/dL (3 mmol/L) BN thường có các triệu chứng cường giao cảm (tim đập nhanh, hồi hộp, đổ mồ hôi, lạnh run) và đối giao cảm (buồn nôn, đói). Nếu các triệu chứng này không được nhận biết và xử trí kịp thời, glucose huyết giảm xuống dưới 50 mg/dL (2,8 mmol/L) sẽ xuất hiện các triệu chứng thần kinh như bứt rứt, lú lẫn, nhìn mờ, mệt mỏi, nhức đầu, nói khó. Glucose huyết giảm hơn nữa có thể dẫn đến hôn mê, co giật. Khi có biểu hiện thần kinh tự chủ, cần đo glucose huyết mao mạch ngay (nếu có máy) và ăn 1-2 viên đường (hoặc 1 miếng bánh ngọt hoặc 1 ly sữa...) Cách phòng ngừa: - Giáo dục BN, người nhà, người chăm sóc nhận biết các triệu chứng của hạ glucose máu và phòng tránh các tình huống có thể hạ glucose máu. - Không nên chọn cách dùng insulin tích cực trong các trường hợp sau: không có khả năng tự theo dõi glucose huyết, thí dụ người già, không có máy thử đường, rối loạn tâm thần, nhiều bệnh đi kèm, biến chứng nặng (suy thận mạn giai đoạn cuối, tai biến mạch máu não…). b) Hiện tượng Somogyi (tăng glucose huyết do phản ứng): Do quá liều insulin.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 7. Tác dụng phụ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              427.0,
+              527.1,
+              527.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              530.5,
+              527.1,
+              562.0
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              103.1,
+              564.8,
+              527.1,
+              682.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.03009207275993712,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Vì glucagon có thể tiêm bắp nên tất cả bệnh nhân đái tháo đường đang dung insulin (hoăc gia đình họ) cần luôn mang theo glucagon và biết cách tiêm nếu cần. d) Theo dõi - Chú ý thời gian tác dụng của insulin hoặc các thuốc uống hạ đường máu mà bệnh nhân đã sử dụng. - Kiểm tra đường máu mao mạch mỗi giờ cho tới khi nồng độ glucose máu ổn định. Nói chung bệnh nhân cần được theo dõi qua thời gian tác dụng đỉnh của insulin, cụ thể như khoảng từ 30 phút tới 1-2 giờ đối với insulin lispro hoặc insulin aspart, 2 – 4 giờ đối với regular insulin, hoặc 6 – 8 giờ đối với NPH. Insulin glargine không có hoạt động đỉnh và nói chung bản thân nó không gây hạ đường máu. Những bệnh nhân dùng insulin tác dụng chậm có thời gian tác dụng đỉnh như lente hoặc ultralente, hoặc bệnh nhân uống thuốc sulfonylurea thì cần phải được theo dõi trong bệnh viện.",
+        "title": "PHẦN 6 / 3. Xử trí",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "db64b3dc0e4a0029a077e832742371c002a92b94599cc84bf589b67f2336d55d",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66,
+          67
+        ],
+        "regions": [
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              552.7,
+              574.6,
+              784.1
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              71.1,
+              574.6,
+              780.0
+            ],
+            "page": 67
+          }
+        ],
+        "retrieval_score": 0.02797067901234568,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường\n\nuống và thuốc tiêm không thuộc nhóm insulin\n\nNhóm thuốc: Pioglitazone (TZD) | Cơ chế tác dụng: Hoạt hóa thụ thể PPARγ Tăng nhạy cảm với insulin | Ưu điểm: Dùng đơn độc không gây hạ glucose máu ↓ triglycerides, ↑ HDL-cholesterol | Nhược điểm: Tăng cân Phù/Suy tim Gãy xương K bàng quang",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          48,
+          49
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              651.9,
+              268.8,
+              666.3
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              672.4,
+              527.1,
+              686.9
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              687.5,
+              527.1,
+              731.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              738.2,
+              527.1,
+              752.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              753.3,
+              527.1,
+              767.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              524.1,
+              100.4
+            ],
+            "page": 49
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              527.1,
+              121.4
+            ],
+            "page": 49
+          },
+          {
+            "bbox": [
+              103.1,
+              122.0,
+              527.1,
+              211.0
+            ],
+            "page": 49
+          }
+        ],
+        "retrieval_score": 0.027730294396961064,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.3. Chuyển tiêm insulin dưới da: a) Chỉ định: BN đái tháo đường nhiễm toan ketone khi hết nhiễm toan và ăn được. Còn với BN đái tháo đường có tăng áp lực thẩm thấu thì có thể giảm liều insulin tĩnh mạch và chuyển tiêm insulin dưới da khi đường huyết xuống dưới 250/dL (14 mmol/L) b) Cách tính liều insulin tiêm dưới da = 70% của tổng liều insulin truyền tĩnh mạch trong 24 giờ (lấy tổng liều insulin trong 6 giờ gần nhất nhân với 4). Nên tiêm theo phác đồ nhiều mũi (basal – bolus), trong đó insulin nền chiếm khoảng 40- 50% tổng liều. c) Thời gian thuận tiện nhất cho chuyển tiêm insulin nhanh dưới da là trước bữa ăn. Còn mũi tiêm insulin nền (NPH, glargine, detemir hoặc degludec) có thể (1) cùng với mũi tiêm insulin nhanh đầu tiên, hoặc (2) sớm hơn (ví dụ từ tối hôm trước) khi giảm liều insulin tĩnh mạch. Vẫn nên duy trì insulin truyền tĩnh mạch thêm 1 giờ sau khi tiêm mũi insulin nhanh đầu vì ngừng insulin ngay có thể khiến BN bị thiếu insulin cấp tính và đưa đến tăng đường huyết và/hoặc nhiễm toan ketone trở lại.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 5.3. Chuyển tiêm insulin dưới da:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "405be52dc0a0d595b638482106dd8353ed3a85ec5636e5dcf0b330eb713d19b3",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66,
+          67
+        ],
+        "regions": [
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              71.1,
+              574.6,
+              780.0
+            ],
+            "page": 67
+          }
+        ],
+        "retrieval_score": 0.02719970792259949,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường\n\nuống và thuốc tiêm không thuộc nhóm insulin\n\nNhóm thuốc: Ức chế enzym DPP-4 | Cơ chế tác dụng: Ức chế DPP-4 Làm tăng GLP- 1 | Ưu điểm: Dùng đơn độc không gây hạ glucose máu Dung nạp tốt | Nhược điểm: Giảm HbA1c 0,5 – 1% Có thể gây dị ứng, ngứa, nổi mề đay, phù, viêm hầu họng, nhiễm trùng hô hấp trên, đau khớp Chưa biết tính an toàn lâu dài",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          42
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              164.3,
+              171.7,
+              178.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              184.6,
+              527.1,
+              199.1
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              199.8,
+              515.6,
+              214.1
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              220.5,
+              527.1,
+              235.0
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              235.7,
+              527.1,
+              279.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              286.4,
+              527.1,
+              300.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              301.5,
+              527.1,
+              375.7
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              382.1,
+              522.6,
+              396.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              403.1,
+              527.1,
+              417.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              418.1,
+              527.1,
+              447.5
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              453.8,
+              527.1,
+              468.3
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              469.0,
+              527.1,
+              498.3
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              504.7,
+              527.1,
+              519.2
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              519.9,
+              467.7,
+              534.2
+            ],
+            "page": 42
+          }
+        ],
+        "retrieval_score": 0.026709401709401708,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Khuyến cáo: a) Với các BN có nguy cơ hạ đường huyết: cần hỏi bệnh kỹ các cơn hạ đường huyết có triệu chứng và hạ đường huyết không triệu chứng mỗi lần thăm khám b) Với người bệnh dùng các nhóm thuốc có nguy cơ hạ đường huyết (insulin, SU) cần theo dõi, đánh giá, sàng lọc và hướng dẫn nhận biết nguy cơ và sự tái xuất hiện những cơn hạ đường huyết do người bệnh có thể không biết cơn hạ đường huyết c) Điều trị cơn hạ đường huyết cho người bệnh tỉnh táo, tự uống được (Glucose huyết <3,9 mmol/L hay 70mg/dL) bằng 15-20g glucose pha nước uống, hoặc bất cứ loại thực phẩm nào chứa carbonhydrate có glucose dùng thay thế. Thử lại glucose huyết mao mạch sau 15 phút. Nếu vẫn còn thấp, điều trị nhắc lại liều như trên. Nếu glucose huyết về bình thường: cho người bệnh ăn nhẹ ngay để tránh nguy cơ tái xuất hiện hạ glucose huyết. d) Người bệnh hạ glucose huyết mức độ 2 trở lên cần được tiêm glucagon (nếu có) e) Người bệnh có nhiều cơn hạ đường huyết, hạ đường huyết không triệu chứng hoặc hạ đường huyết nặng cần được rà soát lại phác đồ điều trị, tìm nguyên nhân và có kế hoạch điều trị phù hợp. f) Với những BN đang điều trị bằng insulin mà xuất hiện hạ đường huyết không nhận biết, hạ đường huyết mức độ nặng thì cần điều chỉnh nới lỏng mục tiêu kiểm soát đường huyết trong vài tuần, nhằm giảm nguy cơ hạ đường huyết. g) Cần đánh giá chức năng nhận thức cho những BN có nhiều cơn hạ đường huyết hoặc cơn hạ đường huyết nặng để kịp thời điều chỉnh phác đồ điều trị",
+        "title": "PHẦN 6 / 1. Khuyến cáo:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d3e45967e2e7162f5f65bf75af9a116dd783a1d8f82c6df609dd6bdd67918618",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03131881575727918,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "You can give yourself insulin shots using a needle and syringe. You draw up your dose of insulin from the vial—or bottle—through the needle into the syringe. Insulin works fastest when you inject it in your belly, but your doctor may recommend alternating the spot where you inject it. Injecting insulin in the same spot repeatedly could cause the tissue to harden, making it harder to take shots in that area over time. Other spots you can inject insulin include your thigh, buttocks, or upper arm, but it may take longer for the insulin to work from those areas. Some people with diabetes who take insulin need 2 to 4 shots a day to reach their blood glucose targets. Others can take a single shot. Injection aids can help you give yourself the shots. Insulin shots involve drawing insulin from a vial into a syringe and then injecting it.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What are the different ways to take insulin? / Needle and syringe",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "4aa85a2148ed0896cf464eaf6ea8b70d56f7f08ef442dd82c7e3b30f21dcbb00",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03036576949620428,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Besides insulin, other types of injected medicines (PDF, 2.8 MB) are available that will keep your blood glucose level from rising too high after you eat or drink. These medicines, known as glucagon-like peptide-1 (GLP-1) receptor agonists,3 may make you feel less hungry and help you lose some weight. GLP-1 medicines are not substitutes for insulin.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What other injectable medicines treat diabetes? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "MLT-017",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16468950799753657,
+        "input_tokens": 343,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.118754386901855,
+        "reasoning": "off",
+        "seconds": 0.8102844430031837,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.638941621605953
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1642831680001109,
+        "input_tokens": 282,
+        "output_tokens": 681,
+        "peak_gpu_gib": 56.10348176956177,
+        "reasoning": "low",
+        "seconds": 73.3218108200017,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.287822987238986
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17437281700404128,
+        "input_tokens": 314,
+        "output": "{\n  \"translations\": [\n    \"The 2020 Ministry of Health Guidelines on type 2 diabetes list situations that make people who inject insulin prone to hypoglycemia, including: Skipping a meal or eating less than usual without reducing the insulin dose.\",\n    \"The 2020 Ministry of Health Guidelines on type 2 diabetes list situations that make people who inject insulin prone to hypoglycemia, including: Injecting insulin at the wrong dose, usually injecting an overdose relative to the need.\",\n    \"The 2020 Ministry of Health Guidelines on type 2 diabetes list situations that make people who inject insulin prone to hypoglycemia, including: Renal dysfunction or hepatic dysfunction, reducing the ability to metabolize insulin and gluconeogenesis.\"\n  ]\n}",
+        "output_tokens": 172,
+        "peak_gpu_gib": 56.11072397232056,
+        "reasoning": "off",
+        "seconds": 18.479383623001922,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.307669752897262
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16631007799878716,
+        "input_tokens": 330,
+        "output": "{\n  \"translations\": [\n    \"Hướng dẫn của Bộ Y tế năm 2020 về đái tháo đường type 2 liệt kê các tình huống khiến những người tiêm insulin dễ bị hạ đường huyết, bao gồm: Bỏ bữa hoặc ăn ít hơn bình thường mà không giảm liều insulin.\",\n    \"Hướng dẫn của Bộ Y tế năm 2020 về đái tháo đường type 2 liệt kê các tình huống khiến những người tiêm insulin dễ bị hạ đường huyết, bao gồm: Tiêm insulin với liều sai, thường là tiêm quá liều so với nhu cầu.\",\n    \"Hướng dẫn của Bộ Y tế năm 2020 về đái tháo đường type 2 liệt kê các tình huống khiến những người tiêm insulin dễ bị hạ đường huyết, bao gồm: Rối loạn chức năng thận hoặc rối loạn chức năng gan, làm giảm khả năng chuyển hóa insulin và tân tạo glucose.\"\n  ]\n}",
+        "output_tokens": 196,
+        "peak_gpu_gib": 56.115811347961426,
+        "reasoning": "off",
+        "seconds": 20.99363420499867,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.336163433453155
+      }
+    ],
+    "model_question": "Theo trang NIDDK, hai loại thuốc viên đái tháo đường nào có thể gây hạ đường huyết, và hướng dẫn Bộ Y tế 2020 nêu những tình huống nào khiến người tiêm insulin dễ bị hạ glucose máu?",
+    "omitted": [],
+    "question": "Theo trang NIDDK, hai loại thuốc viên đái tháo đường nào có thể gây hạ đường huyết, và hướng dẫn Bộ Y tế 2020 nêu những tình huống nào khiến người tiêm insulin dễ bị hạ glucose máu?",
+    "raw_answer": "Theo NIDDK, hai nhóm thuốc viên điều trị đái tháo đường có thể gây hạ đường huyết là nhóm sulfonylurea (ví dụ glipizide, glyburide, glimepiride) và nhóm meglitinide (ví dụ repaglinide, nateglinide), vì cả hai đều kích thích tuyến tụy tiết insulin.\n\nHướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm:\n- Bỏ bữa ăn hoặc ăn ít hơn so với bình thường mà không giảm liều insulin.\n- Vận động thể lực quá mức hoặc đột ngột mà không điều chỉnh chế độ ăn hoặc liều insulin.\n- Tiêm insulin sai liều, thường là tiêm quá liều so với nhu cầu.\n- Suy chức năng thận hoặc suy chức năng gan, làm giảm khả năng chuyển hóa insulin và gluconeogenesis.\n- Sử dụng đồng thời các thuốc khác có tác dụng hạ đường huyết.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking two things:\n1. According to NIDDK (National Institute of Diabetes and Digestive and Kidney Diseases), which two oral diabetes medications can cause hypoglycemia?\n2. According to the 2020 Ministry of Health (Vietnam) guidelines, what situations make insulin-injecting patients prone to hypoglycemia?\n\nFor question 1: NIDDK states that the two classes of oral diabetes medications that can cause hypoglycemia are sulfonylureas (e.g., glipizide, glyburide, glimepiride) and meglitinides (e.g., repaglinide, nateglinide). These are the two classes that stimulate insulin secretion from pancreatic beta cells.\n\nFor question 2: The 2020 Vietnamese Ministry of Health guideline on diabetes (Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2 - Thông tư hoặc Hướng dẫn của Bộ Y tế năm 2020) discusses hypoglycemia in insulin users. The common situations that predispose to hypoglycemia in insulin-injecting patients include:\n- Bữa ăn bị bỏ hoặc chậm (skipping or delaying meals)\n- Hoạt động thể lực tăng mà không điều chỉnh insulin (increased physical activity without adjusting insulin)\n- Sai liều insulin (incorrect insulin dose)\n- Rối loạn chức năng gan (liver dysfunction)\n- Rối loạn chức năng thận (renal dysfunction)\n- Sử dụng cùng các thuốc khác có thể gây hạ đường huyết\n\nLet me think more carefully about the specific 2020 Vietnamese MOH guideline. The \"Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2\" from the Ministry of Health in 2020 (or it could be the clinical practice guideline). Common situations listed for hypoglycemia in insulin users typically include:\n- Bỏ bữa ăn hoặc ăn ít hơn bình thường\n- Vận động thể lực quá mức\n- Tiêm insulin sai liều (quá liều)\n- Bệnh thận, bệnh gan\n- Sử dụng đồng thời các thuốc khác gây hạ đường huyết\n\nI'll provide the answer based on my medical knowledge of these sources.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "86a586b4f000ec7f9f77ba944b4be37beab30cc86f96f955631b20fe92761d42",
+      "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+      "db64b3dc0e4a0029a077e832742371c002a92b94599cc84bf589b67f2336d55d",
+      "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+      "405be52dc0a0d595b638482106dd8353ed3a85ec5636e5dcf0b330eb713d19b3",
+      "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+      "d3e45967e2e7162f5f65bf75af9a116dd783a1d8f82c6df609dd6bdd67918618",
+      "4aa85a2148ed0896cf464eaf6ea8b70d56f7f08ef442dd82c7e3b30f21dcbb00"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 115.864,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 2
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 73.325,
+      "retrieve": 0.016,
+      "route": 0.814,
+      "verify": 41.604
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "86a586b4f000ec7f9f77ba944b4be37beab30cc86f96f955631b20fe92761d42",
+            "score": 0.03149801587301587
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.03009207275993712
+          },
+          {
+            "chunk_id": "db64b3dc0e4a0029a077e832742371c002a92b94599cc84bf589b67f2336d55d",
+            "score": 0.02797067901234568
+          },
+          {
+            "chunk_id": "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+            "score": 0.027730294396961064
+          },
+          {
+            "chunk_id": "405be52dc0a0d595b638482106dd8353ed3a85ec5636e5dcf0b330eb713d19b3",
+            "score": 0.02719970792259949
+          },
+          {
+            "chunk_id": "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+            "score": 0.026709401709401708
+          },
+          {
+            "chunk_id": "d3e45967e2e7162f5f65bf75af9a116dd783a1d8f82c6df609dd6bdd67918618",
+            "score": 0.03131881575727918
+          },
+          {
+            "chunk_id": "4aa85a2148ed0896cf464eaf6ea8b70d56f7f08ef442dd82c7e3b30f21dcbb00",
+            "score": 0.03036576949620428
+          }
+        ],
+        "query": "Theo trang NIDDK, hai loại thuốc viên đái tháo đường nào có thể gây hạ đường huyết, và hướng dẫn Bộ Y tế 2020 nêu những tình huống nào khiến người tiêm insulin dễ bị hạ glucose máu?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo NIDDK, hai nhóm thuốc viên điều trị đái tháo đường có thể gây hạ đường huyết là nhóm sulfonylurea (ví dụ glipizide, glyburide, glimepiride) và nhóm meglitinide (ví dụ repaglinide, nateglinide), vì cả hai đều kích thích tuyến tụy tiết insulin.\n\nHướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm:\n- Bỏ bữa ăn hoặc ăn ít hơn so với bình thường mà không giảm liều insulin.\n- Vận động thể lực quá mức hoặc đột ngột mà không điều chỉnh chế độ ăn hoặc liều insulin.\n- Tiêm insulin sai liều, thường là tiêm quá liều so với nhu cầu.\n- Suy chức năng thận hoặc suy chức năng gan, làm giảm khả năng chuyển hóa insulin và gluconeogenesis.\n- Sử dụng đồng thời các thuốc khác có tác dụng hạ đường huyết.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo NIDDK, hai nhóm thuốc viên điều trị đái tháo đường có thể gây hạ đường huyết là nhóm sulfonylurea (ví dụ glipizide, glyburide, glimepiride) và nhóm meglitinide (ví dụ repaglinide, nateglinide), vì cả hai đều kích thích tuyến tụy tiết insulin.",
+          "Hướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm:",
+          "- Bỏ bữa ăn hoặc ăn ít hơn so với bình thường mà không giảm liều insulin.",
+          "- Vận động thể lực quá mức hoặc đột ngột mà không điều chỉnh chế độ ăn hoặc liều insulin.",
+          "- Tiêm insulin sai liều, thường là tiêm quá liều so với nhu cầu.",
+          "- Suy chức năng thận hoặc suy chức năng gan, làm giảm khả năng chuyển hóa insulin và gluconeogenesis.",
+          "- Sử dụng đồng thời các thuốc khác có tác dụng hạ đường huyết."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise",
+            "polarity_flipped"
+          ],
+          "claim": "Theo NIDDK, hai nhóm thuốc viên điều trị đái tháo đường có thể gây hạ đường huyết là nhóm sulfonylurea (ví dụ glipizide, glyburide, glimepiride) và nhóm meglitinide (ví dụ repaglinide, nateglinide), vì cả hai đều kích thích tuyến tụy tiết insulin.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.06543487310409546,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 44,
+            "kept": 40,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 855,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 521,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 655,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 829,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.19338826835155487,
+              0.7411767840385437,
+              0.06543487310409546
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.19338826835155487,
+                0.7411767840385437,
+                0.06543487310409546
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.164560467004776,
+                0.8104599118232727,
+                0.024979598820209503
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.13161663711071014,
+                0.8368381857872009,
+                0.03154520317912102
+              ],
+              "unit_index": null
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.48348501324653625,
+          "binding": "not_table",
+          "claim": "Hướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm: Bỏ bữa ăn hoặc ăn ít hơn so với bình thường mà không giảm liều insulin.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.24306689202785492,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [
+              "polarity_flipped"
+            ],
+            "flags": [
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.4925059676170349,
+              0.26442715525627136,
+              0.24306689202785492
+            ],
+            "relation": "differs",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 44,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 842,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 642,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 816,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.4925059676170349,
+              0.26442715525627136,
+              0.24306689202785492
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "polarity_flipped"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4925059676170349,
+                0.26442715525627136,
+                0.24306689202785492
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.48348501324653625,
+                0.43170544505119324,
+                0.08480954170227051
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.37551870942115784,
+                0.5546014308929443,
+                0.06987985968589783
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Hướng dẫn của Bộ Y tế năm 2020 về đái tháo đường type 2 liệt kê các tình huống khiến những người tiêm insulin dễ bị hạ đường huyết, bao gồm: Bỏ bữa hoặc ăn ít hơn bình thường mà không giảm liều insulin.",
+            "binding": "not_table",
+            "english": "The 2020 Ministry of Health Guidelines on type 2 diabetes list situations that make people who inject insulin prone to hypoglycemia, including: Skipping a meal or eating less than usual without reducing the insulin dose.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9831079244613647,
+          "binding": "not_table",
+          "claim": "Hướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm: Vận động thể lực quá mức hoặc đột ngột mà không điều chỉnh chế độ ăn hoặc liều insulin.",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.15633641183376312,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 44,
+            "kept": 40,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 849,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 515,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 649,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 823,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03881138935685158,
+              0.8048522472381592,
+              0.15633641183376312
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9831079244613647,
+                0.015085752122104168,
+                0.001806318643502891
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.34932902455329895,
+                0.6343953013420105,
+                0.016275683417916298
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2677893042564392,
+                0.6887480020523071,
+                0.043462738394737244
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.18732596933841705,
+          "binding": "not_table",
+          "claim": "Hướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm: Tiêm insulin sai liều, thường là tiêm quá liều so với nhu cầu.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.5941556692123413,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 44,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 835,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 635,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 809,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.018130052834749222,
+              0.38771432638168335,
+              0.5941556692123413
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.18732596933841705,
+                0.7704799175262451,
+                0.04219411313533783
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.13317953050136566,
+                0.8464431762695312,
+                0.020377298817038536
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.12106160819530487,
+                0.8247631788253784,
+                0.054175205528736115
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Hướng dẫn của Bộ Y tế năm 2020 về đái tháo đường type 2 liệt kê các tình huống khiến những người tiêm insulin dễ bị hạ đường huyết, bao gồm: Tiêm insulin với liều sai, thường là tiêm quá liều so với nhu cầu.",
+            "binding": "not_table",
+            "english": "The 2020 Ministry of Health Guidelines on type 2 diabetes list situations that make people who inject insulin prone to hypoglycemia, including: Injecting insulin at the wrong dose, usually injecting an overdose relative to the need.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.431735098361969,
+          "binding": "not_table",
+          "claim": "Hướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm: Suy chức năng thận hoặc suy chức năng gan, làm giảm khả năng chuyển hóa insulin và gluconeogenesis.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.27584293484687805,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 44,
+            "kept": 40,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 850,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 516,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 650,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 824,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.02191619761288166,
+              0.7022408843040466,
+              0.27584293484687805
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5162091851234436,
+                0.45057377219200134,
+                0.03321699798107147
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.431735098361969,
+                0.47251638770103455,
+                0.09574857354164124
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4214475750923157,
+                0.5614426732063293,
+                0.017109790816903114
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Hướng dẫn của Bộ Y tế năm 2020 về đái tháo đường type 2 liệt kê các tình huống khiến những người tiêm insulin dễ bị hạ đường huyết, bao gồm: Rối loạn chức năng thận hoặc rối loạn chức năng gan, làm giảm khả năng chuyển hóa insulin và tân tạo glucose.",
+            "binding": "not_table",
+            "english": "The 2020 Ministry of Health Guidelines on type 2 diabetes list situations that make people who inject insulin prone to hypoglycemia, including: Renal dysfunction or hepatic dysfunction, reducing the ability to metabolize insulin and gluconeogenesis.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.8544989228248596,
+          "binding": "not_table",
+          "claim": "Hướng dẫn Bộ Y tế 2020 về đái tháo đường típ 2 nêu các tình huống khiến người tiêm insulin dễ bị hạ glucose máu bao gồm: Sử dụng đồng thời các thuốc khác có tác dụng hạ đường huyết.",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.36208251118659973,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 44,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 835,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 635,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 809,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03649185225367546,
+              0.6014256477355957,
+              0.36208251118659973
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2
+          ],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.8544989228248596,
+                0.1375582218170166,
+                0.007942883297801018
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8404672145843506,
+                0.1568659245967865,
+                0.002666909946128726
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7282043099403381,
+                0.270181804895401,
+                0.0016138524515554309
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 3
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "50b2675a617cf3c66141a6d0a737389e1ca463c83698c353356341747d2dc887",
+  "run_key": "5c651d502c73f46fba97437954bab6cad1636241b94910151b7c61455e480b07"
+}

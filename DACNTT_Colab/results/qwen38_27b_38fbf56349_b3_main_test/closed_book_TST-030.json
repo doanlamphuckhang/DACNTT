@@ -1,0 +1,1894 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T13:13:37+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nhiễm nấm sinh dục (ở cả nam và nữ) là tác dụng phụ thường gặp nhất do glucosuria tạo môi trường thuận lợi cho nấm phát triển."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 826,
+                  "start": 117,
+                  "text": "Nhóm thuốc: Nhóm ức chế kênh đồng vận chuyển Natri- glucose SGLT2 | Cơ chế tác dụng: Ức chế tác dụng của kênh đồng vận chuyển SGLT2 tại ống lượn gần ở thận, giúp tăng thải glucose qua đường tiểu | Ưu điểm: Dùng đơn độc ít gây hạ glucose máu Giảm cân, giảm huyết áp Giảm biến cố tim mạch chính ở BN ĐTĐ típ 2 có nguy cơ tim mạch cao, rất cao và tiền sử bệnh lý tim mạch do xơ vữa. Giảm tỷ lệ nhập viện do suy tim và tử vong tim mạch đồng thời dự phòng xuất hiện suy tim bảo vệ thận (thoái triển giảm albumin niệu và giảm tiến triển bệnh thận mạn và bệnh thận giai đoạn cuối) | Nhược điểm: Giảm HbA1c 0,5-1% Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Nhiễm trùng đường tiết niệu do đường niệu tăng cao."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Mất thể tích dịch, hạ huyết áp thế đứng do lợi tiểu thẩm thấu."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Xetoan toan máu đường huyết bình thường (euglycemic DKA), hiếm nhưng nặng, có thể xảy ra ngay cả khi đường huyết không cao."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [
+                "name_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 851,
+                  "start": 786,
+                  "text": "- Khi phối hợp cùng với Insulin có tác dụng làm giảm liều insulin"
+                }
+              ],
+              "reason": "claim_inconsistent_with_source",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Hạ đường huyết khi phối hợp với insulin hoặc sulfonylurea;"
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [
+                "name_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 826,
+                  "start": 117,
+                  "text": "Nhóm thuốc: Nhóm ức chế kênh đồng vận chuyển Natri- glucose SGLT2 | Cơ chế tác dụng: Ức chế tác dụng của kênh đồng vận chuyển SGLT2 tại ống lượn gần ở thận, giúp tăng thải glucose qua đường tiểu | Ưu điểm: Dùng đơn độc ít gây hạ glucose máu Giảm cân, giảm huyết áp Giảm biến cố tim mạch chính ở BN ĐTĐ típ 2 có nguy cơ tim mạch cao, rất cao và tiền sử bệnh lý tim mạch do xơ vữa. Giảm tỷ lệ nhập viện do suy tim và tử vong tim mạch đồng thời dự phòng xuất hiện suy tim bảo vệ thận (thoái triển giảm albumin niệu và giảm tiến triển bệnh thận mạn và bệnh thận giai đoạn cuối) | Nhược điểm: Giảm HbA1c 0,5-1% Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)"
+                }
+              ],
+              "reason": "claim_inconsistent_with_source",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "khi dùng đơn độc thì rất ít gây hạ đường huyết."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 6,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Tăng nguy cơ cắt cụt chi dưới, đặc biệt ghi nhận với canagliflozin trong thử nghiệm CANVAS, còn tranh cãi ở các thuốc khác trong nhóm."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 7,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 7,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "2": [
+          [
+            786,
+            851
+          ]
+        ],
+        "3": [
+          [
+            117,
+            826
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_inconsistent_with_source",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "53c0d1e6b6262906be3a682df33098fc1a1ebf3f3e1d55cee153e8c3fcbf2a9e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65,
+          66
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              696.5,
+              527.1,
+              770.6
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.1,
+              190.1
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              196.7,
+              527.1,
+              226.0
+            ],
+            "page": 66
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Đặc biệt, nghiên cứu DAPA - CKD cho thấy trên nền điều trị chuẩn tối ưu với thuốc ức chế men chuyển và thuốc ức chế thụ thể, dapagliflozin làm giảm tỷ lệ biến cố gộp trên thận (bao gồm giảm duy trì ≥ 50% độ lọc cầu thận ước tính eGFR hoặc bệnh thận giai đoạn cuối hoặc tử vong do bệnh thận hay do bệnh tim mạch) và giảm tỷ lệ tử vong do mọi nguyên nhân so với với giả dược ở các BN bệnh thận mạn, có hoặc không có mắc kèm ĐTĐ típ 2. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). Tác dụng phụ chính: nhiễm khuẩn hoặc nhiễm nấm sinh dục, nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2), nguy cơ giảm thể tích tuần hoàn …",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              527.0,
+              100.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              527.1,
+              211.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              217.5,
+              524.5,
+              232.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              238.5,
+              527.1,
+              253.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              253.6,
+              335.2,
+              267.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              274.4,
+              440.0,
+              288.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              295.3,
+              473.4,
+              309.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              316.3,
+              248.2,
+              330.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              337.2,
+              319.4,
+              351.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              527.1,
+              372.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              116.7,
+              373.4,
+              527.1,
+              402.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              297.9,
+              423.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              430.1,
+              527.1,
+              444.6
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              445.2,
+              527.1,
+              519.3
+            ],
+            "page": 65
+          }
+        ],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2) Glucose được lọc qua cầu thận sau đó được tái hấp thu chủ yếu ở ống thận gần dưới tác dụng của kênh đồng vận chuyển Natri-glucose (Sodium Glucose CoTransporters (SGlT). SGLT2 giúp tái hấp thu khoảng 90% glucose lọc qua cầu thận, do đó ức chế tác dụng kênh này ở BN ĐTĐ típ 2 sẽ làm tăng thải glucose qua đường tiểu và giúp giảm glucose huyết. Thuốc có cơ chế tác dụng hoàn toàn mới so với các thuốc hạ đường huyết trước đây là tăng thải đường qua thận và hoàn toàn độc lập với insulin nên có thể: - Kiểm soát đường huyết hiệu quả và lâu dài ở mọi giai đoạn của bệnh ĐTĐ típ 2. - Phối hợp lý tưởng với các thuốc điều trị ĐTĐ có cơ chế phụ thuộc insulin, để giúp kiểm soát đường huyết cho BN tốt hơn - Khi phối hợp cùng với Insulin có tác dụng làm giảm liều insulin - Ổn định đường huyết trước ăn và sau ăn sớm, chỉ sau một tuần điều trị - Không gây hạ đường huyết - Kiểm soát các yếu tố nguy cơ tim mạch: + Kiểm soát và cải thiện được cân nặng, thuốc gây giảm cân khoảng 3kg (khoảng 3% trọng lượng cơ thể), trong đó chủ yếu là mỡ và mỡ tạng nhiều hơn mỡ dưới da + Giảm huyết áp khoảng 2-4 mmHg - Bên cạnh tác dụng kiểm soát đường huyết, thuốc còn có tác dụng trên hệ thống tim mạch- thận.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66,
+          67
+        ],
+        "regions": [
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              71.1,
+              574.6,
+              780.0
+            ],
+            "page": 67
+          }
+        ],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường\n\nuống và thuốc tiêm không thuộc nhóm insulin\n\nNhóm thuốc: Nhóm ức chế kênh đồng vận chuyển Natri- glucose SGLT2 | Cơ chế tác dụng: Ức chế tác dụng của kênh đồng vận chuyển SGLT2 tại ống lượn gần ở thận, giúp tăng thải glucose qua đường tiểu | Ưu điểm: Dùng đơn độc ít gây hạ glucose máu Giảm cân, giảm huyết áp Giảm biến cố tim mạch chính ở BN ĐTĐ típ 2 có nguy cơ tim mạch cao, rất cao và tiền sử bệnh lý tim mạch do xơ vữa. Giảm tỷ lệ nhập viện do suy tim và tử vong tim mạch đồng thời dự phòng xuất hiện suy tim bảo vệ thận (thoái triển giảm albumin niệu và giảm tiến triển bệnh thận mạn và bệnh thận giai đoạn cuối) | Nhược điểm: Giảm HbA1c 0,5-1% Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              445.2,
+              527.1,
+              519.3
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              525.9,
+              527.1,
+              540.4
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              540.9,
+              527.1,
+              674.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              681.3,
+              527.1,
+              695.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              696.5,
+              527.1,
+              770.6
+            ],
+            "page": 65
+          }
+        ],
+        "retrieval_score": 0.031746031746031744,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Các nghiên cứu cho thấy các thuốc nhóm ức chế SGLT2 (canagliflozin, dapagliflozin và empagliflozin) có khả năng làm giảm biến cố tim mạch lớn ở những BN ĐTĐ típ 2 đã có bệnh lý tim mạch do xơ vữa hoặc có nguy cơ tim mạch cao/ rất cao. Empagliflozin được chỉ định làm giảm nguy cơ tử vong tim mạch ở BN trưởng thành ĐTĐ típ 2 và có sẵn bệnh lý tim mạch. - Tác dụng trên suy tim: Kết quả các thử nghiệm dự hậu tim mạch (CVOTs) ghi nhận các thuốc ức chế SGLT2 ngăn ngừa tái nhập viện do suy tim trên phổ rộng BN ĐTĐ típ 2. Hướng dẫn phòng ngừa bệnh lý tim mạch tiên phát của ACC/AHA cập nhật dữ liệu từ nghiên cứu DECLARE (dapagliflozin) đã khuyến cáo mức độ IIb cho việc sử dụng thuốc Ức chế SGLT2 để dự phòng bệnh lý tim mạch tiên phát ở BN ĐTĐ típ 2 sau khi điều trị với metformin. Đặc biệt nghiên cứu DAPA-HF cho thấy trên nền điều trị chuẩn, dapagliflozin làm giảm tỷ lệ suy tim nặng lên, giảm tử vong do nguyên nhân tim mạch và tử vong do mọi nguyên nhân ở các BN suy tim phân suất tống máu giảm, có hoặc không có mắc kèm ĐTĐ típ 2. - Tác dụng trên thận: Các nghiên cứu CREDENCE (canagliflozin), EMPA-REG OUTCOME (empagliflozin), và DECLARE-TIMI 58 (dapagliflozin) chứng minh rằng các thuốc ức chế SGLT2 có tác dụng bảo vệ thận ( giảm albumin niệu và giảm tiến triển của bệnh thận mạn, giảm tử vong do bệnh thận), độc lập với tác dụng kiểm soát đường huyết ở các BN ĐTĐ típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          24,
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              199.5,
+              681.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              687.9,
+              527.1,
+              702.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              703.1,
+              527.1,
+              762.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              527.1,
+              136.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              137.0,
+              527.1,
+              226.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              232.6,
+              530.4,
+              247.2
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              527.1,
+              291.9
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.029273504273504274,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.2. Lựa chọn cụ thể a) Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2 cùng với thay đổi lối sống (bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực). Có thể kết hợp thay đổi lối sống và metformin ngay từ đầu. Thay đổi lối sống đơn thuần chỉ thực hiện ở những BN mới chẩn đoán, chưa có biến chứng mạn và mức đường huyết gần bình thường. b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). - Đối tượng mắc kèm suy tim hoặc bệnh thận mạn: cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim và/hoặc tiến triển bệnh thận mạn. Nếu SGLT-2i không dung nạp hoặc chống chỉ định hoặc eGFR không phù hợp thì bổ sung GLP-1 RA đã được chứng minh lợi ích trên tim mạch.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              233.1,
+              268.4,
+              247.4
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              253.6,
+              527.1,
+              327.7
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              334.3,
+              526.9,
+              378.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              459.3
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              466.0,
+              526.8,
+              495.2
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          }
+        ],
+        "retrieval_score": 0.029211087420042643,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "8. Các loại thuốc viên phối hợp Do bản chất đa dạng của cơ chế bệnh sinh ĐTĐ típ 2, việc phối hợp thuốc trong điều trị sẽ mang lại hiệu quả giảm glucose huyết tốt hơn, đồng thời giảm tác dụng phụ khi tăng liều một loại thuốc đến tối đa. Nguyên tắc phối hợp là không phối hợp 2 loại thuốc trong cùng 1 nhóm, thí dụ không phối hợp gliclazide với glimepiride. Nên phối hợp các thuốc có cơ chế tác dụng bổ sung để hiệp đồng tác dụng. Ngoài ra viên thuốc phối hợp 2 nhóm thuốc sẽ giúp cho số viên thuốc cần sử dụng ít hơn, làm tăng tính tuân thủ dùng thuốc của BN. Bất lợi của viên thuốc phối hợp là không thể chỉnh liều 1 loại thuốc. Việt Nam hiện có các thuốc viên phối hợp Glyburide/ Metformin, Glimepiride/ Metformin, Linagliptin/Metformin, Sitagliptin/ Metformin, Vildagliptin/ Metformin, Saxagliptin/Metformin dạng phóng thích chậm. Pioglitazone/Metformin, Empagliflozin/Metformin và Dapagliflozin/ Metformin dạng phóng thích chậm (XR). Metformin dạng phóng thích chậm (XR) giúp chỉ phải uống thuốc một lần/ ngày và giúp giảm tác dụng phụ trên đường tiêu hóa. Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường uống và thuốc tiêm không thuộc nhóm insulin",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 8. Các loại thuốc viên phối hợp",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.029083245521601686,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "When healthy lifestyle changes alone do not control or lower high blood pressure, your provider may prescribe blood pressure medicines. These medicines act in different ways to lower blood pressure. When prescribing medicines, your provider also considers their effects on other conditions you may have, such as heart or kidney disease.\n\nKeep up your healthy lifestyle changes while taking these medicines. The combination of medicines and heart-healthy lifestyle changes can help control and lower your high blood pressure and prevent heart disease.\n\nTalk to your provider if you have any concerns about side effects from the medicines. Your provider may change the dose or give you a new medicine. To manage high blood pressure, many people need to take two or more medicines.\n\nThere are several common high blood pressure medicines your provider can prescribe:\n\nAngiotensin-converting enzyme inhibitors keep your blood vessels from narrowing as much.\n\nAngiotensin II receptor blockers also keep blood vessels from narrowing.\n\nCalcium channel blockers prevent calcium from entering the muscle cells of your heart and blood vessels. This allows blood vessels to relax.\n\nDiuretics remove extra water and sodium (salt) from your body, lowering the amount of fluid in your blood. The main diuretic for high blood pressure treatment is thiazide. Diuretics are often used with other high blood pressure medicines, sometimes in one combined pill.",
+        "title": "High Blood Pressure Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      },
+      {
+        "chunk_id": "4aa85a2148ed0896cf464eaf6ea8b70d56f7f08ef442dd82c7e3b30f21dcbb00",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.02900988017658188,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Besides insulin, other types of injected medicines (PDF, 2.8 MB) are available that will keep your blood glucose level from rising too high after you eat or drink. These medicines, known as glucagon-like peptide-1 (GLP-1) receptor agonists,3 may make you feel less hungry and help you lose some weight. GLP-1 medicines are not substitutes for insulin.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What other injectable medicines treat diabetes? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-030",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16246214599959785,
+        "input_tokens": 311,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11004590988159,
+        "reasoning": "off",
+        "seconds": 0.8203384229982476,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.533063676836887
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16349538399845187,
+        "input_tokens": 250,
+        "output_tokens": 522,
+        "peak_gpu_gib": 56.094773292541504,
+        "reasoning": "low",
+        "seconds": 55.561488932999055,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.394996606902914
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1665009860007558,
+        "input_tokens": 259,
+        "output": "{\n  \"translations\": [\n    \"Genital fungal infection (in both males and females) is the most common side effect due to glucosuria creating a favorable environment for fungal growth.\",\n    \"Urinary tract infection due to high urinary glucose.\",\n    \"Fluid volume loss, orthostatic hypotension due to osmotic diuresis.\",\n    \"Euglycemic diabetic ketoacidosis (euglycemic DKA), rare but severe, can occur even when blood glucose is not high.\"\n  ]\n}",
+        "output_tokens": 116,
+        "peak_gpu_gib": 56.0982780456543,
+        "reasoning": "off",
+        "seconds": 12.387083752999388,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.364593177301474
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.163154066000061,
+        "input_tokens": 272,
+        "output": "{\n  \"translations\": [\n    \"Nhiễm nấm sinh dục (ở cả nam và nữ) là tác dụng phụ phổ biến nhất do glucosuria tạo ra môi trường thuận lợi cho sự phát triển của nấm.\",\n    \"Nhiễm trùng đường tiết niệu do glucose nước tiểu cao.\",\n    \"Mất thể tích dịch, hạ huyết áp tư thế đứng do lợi tiểu thẩm thấu.\",\n    \"Toan ceton đái tháo đường đường huyết bình thường (euglycemic DKA), hiếm nhưng nặng, có thể xảy ra ngay cả khi đường huyết không cao.\"\n  ]\n}",
+        "output_tokens": 133,
+        "peak_gpu_gib": 56.10121726989746,
+        "reasoning": "off",
+        "seconds": 14.126960568999493,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.414622441281393
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16303634799987776,
+        "input_tokens": 190,
+        "output": "{\"translations\": [\"Increased risk of lower limb amputation, particularly noted with canagliflozin in the CANVAS trial, while controversial for other drugs in the class.\"]}",
+        "output_tokens": 37,
+        "peak_gpu_gib": 56.079729080200195,
+        "reasoning": "off",
+        "seconds": 3.9891578599999775,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.275140593207864
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16214272500110383,
+        "input_tokens": 209,
+        "output": "{\n  \"translations\": [\n    \"Tăng nguy cơ cắt cụt chi dưới, đặc biệt được ghi nhận với canagliflozin trong thử nghiệm CANVAS, trong khi gây tranh cãi đối với các thuốc khác trong nhóm.\"\n  ]\n}",
+        "output_tokens": 56,
+        "peak_gpu_gib": 56.08549642562866,
+        "reasoning": "off",
+        "seconds": 5.981214663999708,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.362646744156837
+      }
+    ],
+    "model_question": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 là gì?",
+    "omitted": [],
+    "question": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 là gì?",
+    "raw_answer": "- Nhiễm nấm sinh dục (ở cả nam và nữ) là tác dụng phụ thường gặp nhất do glucosuria tạo môi trường thuận lợi cho nấm phát triển.\n- Nhiễm trùng đường tiết niệu do đường niệu tăng cao.\n- Mất thể tích dịch, hạ huyết áp thế đứng do lợi tiểu thẩm thấu.\n- Xetoan toan máu đường huyết bình thường (euglycemic DKA), hiếm nhưng nặng, có thể xảy ra ngay cả khi đường huyết không cao.\n- Hạ đường huyết khi phối hợp với insulin hoặc sulfonylurea; khi dùng đơn độc thì rất ít gây hạ đường huyết.\n- Tăng nguy cơ cắt cụt chi dưới, đặc biệt ghi nhận với canagliflozin trong thử nghiệm CANVAS, còn tranh cãi ở các thuốc khác trong nhóm.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the main side effects of SGLT2 inhibitors. Let me think about what I know about this class of drugs.\n\nSGLT2 inhibitors (e.g., empagliflozin, dapagliflozin, canagliflozin) work by blocking the sodium-glucose cotransporter 2 in the proximal renal tubule, reducing glucose reabsorption and causing glycosuria.\n\nMain side effects include:\n1. Genitourinary infections (urinary tract infections, genital mycotic infections - this is one of the most common)\n2. Volume depletion/dehydration (due to osmotic diuresis)\n3. Hypoglycemia (rare when used alone, but can occur when combined with insulin or sulfonylureas)\n4. DKA (euglycemic diabetic ketoacidosis - rare but serious)\n5. Increased risk of lower limb amputation (this was seen with canagliflozin specifically in the CANVAS trial, though the overall evidence is debated)\n6. Weight loss (this is more of an effect than a side effect)\n7. Transient increase in LDL cholesterol\n\nThe most clinically relevant and common side effects are:\n- Genital mycotic infections (nhiễm nấm sinh dục)\n- Urinary tract infections (nhiễm trùng đường tiết niệu)\n- Volume depletion (mất thể tích dịch)\n- Euglycemic DKA (xetoan toan máu đường huyết bình thường)\n\nLet me format this properly in Vietnamese, using bullet points, one idea per line, no bold, no headings.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "53c0d1e6b6262906be3a682df33098fc1a1ebf3f3e1d55cee153e8c3fcbf2a9e",
+      "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+      "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+      "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+      "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+      "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+      "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+      "4aa85a2148ed0896cf464eaf6ea8b70d56f7f08ef442dd82c7e3b30f21dcbb00"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 95.73,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 55.565,
+      "retrieve": 0.014,
+      "route": 0.823,
+      "verify": 39.158
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "53c0d1e6b6262906be3a682df33098fc1a1ebf3f3e1d55cee153e8c3fcbf2a9e",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+            "score": 0.031746031746031744
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.029273504273504274
+          },
+          {
+            "chunk_id": "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+            "score": 0.029211087420042643
+          },
+          {
+            "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+            "score": 0.029083245521601686
+          },
+          {
+            "chunk_id": "4aa85a2148ed0896cf464eaf6ea8b70d56f7f08ef442dd82c7e3b30f21dcbb00",
+            "score": 0.02900988017658188
+          }
+        ],
+        "query": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 là gì?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Nhiễm nấm sinh dục (ở cả nam và nữ) là tác dụng phụ thường gặp nhất do glucosuria tạo môi trường thuận lợi cho nấm phát triển.\n- Nhiễm trùng đường tiết niệu do đường niệu tăng cao.\n- Mất thể tích dịch, hạ huyết áp thế đứng do lợi tiểu thẩm thấu.\n- Xetoan toan máu đường huyết bình thường (euglycemic DKA), hiếm nhưng nặng, có thể xảy ra ngay cả khi đường huyết không cao.\n- Hạ đường huyết khi phối hợp với insulin hoặc sulfonylurea; khi dùng đơn độc thì rất ít gây hạ đường huyết.\n- Tăng nguy cơ cắt cụt chi dưới, đặc biệt ghi nhận với canagliflozin trong thử nghiệm CANVAS, còn tranh cãi ở các thuốc khác trong nhóm.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Nhiễm nấm sinh dục (ở cả nam và nữ) là tác dụng phụ thường gặp nhất do glucosuria tạo môi trường thuận lợi cho nấm phát triển.",
+          "- Nhiễm trùng đường tiết niệu do đường niệu tăng cao.",
+          "- Mất thể tích dịch, hạ huyết áp thế đứng do lợi tiểu thẩm thấu.",
+          "- Xetoan toan máu đường huyết bình thường (euglycemic DKA), hiếm nhưng nặng, có thể xảy ra ngay cả khi đường huyết không cao.",
+          "- Hạ đường huyết khi phối hợp với insulin hoặc sulfonylurea;",
+          "khi dùng đơn độc thì rất ít gây hạ đường huyết.",
+          "- Tăng nguy cơ cắt cụt chi dưới, đặc biệt ghi nhận với canagliflozin trong thử nghiệm CANVAS, còn tranh cãi ở các thuốc khác trong nhóm."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.011871992610394955,
+          "binding": "not_table",
+          "claim": "Nhiễm nấm sinh dục (ở cả nam và nữ) là tác dụng phụ thường gặp nhất do glucosuria tạo môi trường thuận lợi cho nấm phát triển.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.008357003331184387,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 47,
+            "kept": 40,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 629,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 803,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "unit",
+                "tokens": 516,
+                "unit_index": 1
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 567,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 886,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 822,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 715,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.00840271171182394,
+              0.9832403063774109,
+              0.008357003331184387
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.011871992610394955,
+                0.985383152961731,
+                0.00274492590688169
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.008716613054275513,
+                0.9888904094696045,
+                0.0023929800372570753
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.008467791602015495,
+                0.9898389577865601,
+                0.001693238620646298
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Nhiễm nấm sinh dục (ở cả nam và nữ) là tác dụng phụ phổ biến nhất do glucosuria tạo ra môi trường thuận lợi cho sự phát triển của nấm.",
+            "binding": "not_table",
+            "english": "Genital fungal infection (in both males and females) is the most common side effect due to glucosuria creating a favorable environment for fungal growth.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.46814316511154175,
+          "binding": "not_table",
+          "claim": "Nhiễm trùng đường tiết niệu do đường niệu tăng cao.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.547111988067627,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.016476597636938095,
+              0.9754359722137451,
+              0.008087384514510632
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 47,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 588,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 762,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 526,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 845,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 781,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 674,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.13426567614078522,
+              0.31862226128578186,
+              0.547111988067627
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.46814316511154175,
+                0.3730836510658264,
+                0.15877316892147064
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.42786258459091187,
+                0.45867720246315,
+                0.1134602427482605
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3855435848236084,
+                0.4042159616947174,
+                0.2102404236793518
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Nhiễm trùng đường tiết niệu do glucose nước tiểu cao.",
+            "binding": "not_table",
+            "english": "Urinary tract infection due to high urinary glucose.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.7794712781906128,
+          "binding": "not_table",
+          "claim": "Mất thể tích dịch, hạ huyết áp thế đứng do lợi tiểu thẩm thấu.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.7865864634513855,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 47,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 598,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 772,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 536,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 855,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 791,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 684,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.09017739444971085,
+              0.12323620170354843,
+              0.7865864634513855
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7794712781906128,
+                0.12814535200595856,
+                0.09238342195749283
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7548360824584961,
+                0.10461395233869553,
+                0.14054997265338898
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6850228905677795,
+                0.23651963472366333,
+                0.07845744490623474
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Mất thể tích dịch, hạ huyết áp tư thế đứng do lợi tiểu thẩm thấu.",
+            "binding": "not_table",
+            "english": "Fluid volume loss, orthostatic hypotension due to osmotic diuresis.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.32236605882644653,
+          "binding": "not_table",
+          "claim": "Xetoan toan máu đường huyết bình thường (euglycemic DKA), hiếm nhưng nặng, có thể xảy ra ngay cả khi đường huyết không cao.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.05632948875427246,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 47,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 617,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 791,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 555,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 874,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 810,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 703,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.23827990889549255,
+              0.7053905725479126,
+              0.05632948875427246
+            ],
+            "unit_index": 0,
+            "unit_kind": "caption"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.32236605882644653,
+                0.6570108532905579,
+                0.020623119547963142
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.263999342918396,
+                0.7067686915397644,
+                0.029232002794742584
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.24663645029067993,
+                0.7206276655197144,
+                0.03273589164018631
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Toan ceton đái tháo đường đường huyết bình thường (euglycemic DKA), hiếm nhưng nặng, có thể xảy ra ngay cả khi đường huyết không cao.",
+            "binding": "not_table",
+            "english": "Euglycemic diabetic ketoacidosis (euglycemic DKA), rare but severe, can occur even when blood glucose is not high.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise",
+            "polarity_flipped"
+          ],
+          "claim": "Hạ đường huyết khi phối hợp với insulin hoặc sulfonylurea;",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9384751319885254,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [
+              "name_not_in_premise"
+            ],
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.8858234286308289,
+              0.09419521689414978,
+              0.019981365650892258
+            ],
+            "relation": "closest",
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 47,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 588,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 762,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 526,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 845,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 781,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 674,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03374067321419716,
+              0.02778409607708454,
+              0.9384751319885254
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9615034461021423,
+                0.02729908376932144,
+                0.011197427287697792
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.932435154914856,
+                0.03783941641449928,
+                0.029725486412644386
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8858234286308289,
+                0.09419521689414978,
+                0.019981365650892258
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise",
+            "polarity_flipped"
+          ],
+          "claim": "khi dùng đơn độc thì rất ít gây hạ đường huyết.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.03676370531320572,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [
+              "name_not_in_premise"
+            ],
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1049598827958107,
+              0.8868571519851685,
+              0.00818296056240797
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 47,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 587,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 761,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 525,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 844,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 780,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 673,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "polarity_flipped",
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0752803385257721,
+              0.8879559636116028,
+              0.03676370531320572
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1049598827958107,
+                0.8868571519851685,
+                0.00818296056240797
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "polarity_flipped",
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.0752803385257721,
+                0.8879559636116028,
+                0.03676370531320572
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05358939245343208,
+                0.9367085099220276,
+                0.009702114388346672
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.005352694075554609,
+          "binding": "not_table",
+          "claim": "Tăng nguy cơ cắt cụt chi dưới, đặc biệt ghi nhận với canagliflozin trong thử nghiệm CANVAS, còn tranh cãi ở các thuốc khác trong nhóm.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9637271761894226,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 47,
+            "kept": 41,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 621,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 795,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 559,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 878,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 814,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 707,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.001416782382875681,
+              0.03485606238245964,
+              0.9637271761894226
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.024464726448059082,
+                0.9214001893997192,
+                0.0541350431740284
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.021809061989188194,
+                0.9196988344192505,
+                0.05849212408065796
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.017970072105526924,
+                0.9426341652870178,
+                0.039395734667778015
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Tăng nguy cơ cắt cụt chi dưới, đặc biệt được ghi nhận với canagliflozin trong thử nghiệm CANVAS, trong khi gây tranh cãi đối với các thuốc khác trong nhóm.",
+            "binding": "not_table",
+            "english": "Increased risk of lower limb amputation, particularly noted with canagliflozin in the CANVAS trial, while controversial for other drugs in the class.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 2,
+        "claim_not_verified": 5
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "97254a868b6d9933f0838c6c5dd867e609fb263736a5937c465225d9ce2cb74b",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

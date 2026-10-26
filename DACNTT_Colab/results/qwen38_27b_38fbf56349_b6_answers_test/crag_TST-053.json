@@ -1,0 +1,760 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T09:47:57+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 2,
+          "end": 488,
+          "origin": "top_unit",
+          "score": 0.8766427040100098,
+          "start": 0,
+          "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định);"
+        },
+        {
+          "citation_id": 4,
+          "end": 1138,
+          "origin": "top_unit",
+          "score": 0.8752055168151855,
+          "start": 955,
+          "text": "Nếu không dung nạp hoặc chống chỉ định với SGLT-2i hoặc mức lọc cầu thận không phù hợp, bổ sung GLP-1 RA - Tác động không có lợi hoặc thận trọng, giảm liều khi suy thận: SU, Metformin"
+        },
+        {
+          "citation_id": 4,
+          "end": 459,
+          "origin": "top_unit",
+          "score": 0.866240382194519,
+          "start": 391,
+          "text": "e) Không ảnh hưởng nhiều lên cân nặng: ức chế enzym DPP-4, metformin"
+        },
+        {
+          "citation_id": 5,
+          "end": 244,
+          "origin": "top_unit",
+          "score": 0.8626954555511475,
+          "start": 192,
+          "text": "d) Xét nghiệm nồng độ metformin trong máu có thể cao"
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "2": [
+          [
+            0,
+            488
+          ]
+        ],
+        "4": [
+          [
+            955,
+            1138
+          ],
+          [
+            391,
+            459
+          ]
+        ],
+        "5": [
+          [
+            192,
+            244
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              543.8,
+              526.9,
+              588.0
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              527.1,
+              623.9
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Cách dùng: dùng trước hoặc sau ăn, nên khởi đầu ở liều thấp và tăng liều từ từ mỗi 5 – 7 ngày để làm giảm tác dụng phụ trên đường tiêu hóa, dạng bào chế phóng thích chậm (XR) có thể giảm tác dụng phụ trên đường tiêu hóa Metformin thường được lựa chọn là thuốc khởi đầu điều trị ở BN đái tháo đường típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              133.1,
+              71.5,
+              482.4,
+              85.9
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              228.2,
+              92.4,
+              384.1,
+              106.7
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              134.0,
+              527.1,
+              223.0
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định); và insulin là điều trị hàng thứ ba. Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "title": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n2. Kiểm soát đường huyết chặt chẽ là nền tảng để phòng ngừa và làm chậm biến chứng thận do ĐTĐ. Metformin là thuốc lựa chọn đầu tay trừ khi có chống chỉ định (eGFR < 30mL/ph/1,73m2 da). Ức chế SGLT-2 được chỉ định là thuốc hàng thứ nhì khi có tỷ số A/C > 30 mg/g. Nếu có nguy cơ cao tim mạch kèm theo, đồng vận thụ thể GLP-1 được xem xét chỉ định.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22,
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              658.3,
+              523.4,
+              672.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              679.3,
+              462.8,
+              693.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              77.5,
+              389.7,
+              91.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              97.9,
+              258.0,
+              112.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              118.9,
+              349.0,
+              133.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              139.9,
+              333.9,
+              154.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              160.7,
+              451.3,
+              175.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              181.7,
+              479.9,
+              196.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              202.6,
+              340.8,
+              217.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              223.8,
+              527.1,
+              238.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              238.8,
+              228.1,
+              253.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              259.6,
+              314.7,
+              274.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              520.2,
+              295.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              301.6,
+              436.4,
+              316.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              322.6,
+              420.9,
+              337.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              343.5,
+              213.8,
+              358.0
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              364.6,
+              526.6,
+              379.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              379.7,
+              527.1,
+              408.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              415.5,
+              516.2,
+              430.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              436.4,
+              252.5,
+              450.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              457.5,
+              478.7,
+              472.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              478.5,
+              526.9,
+              493.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              493.6,
+              527.1,
+              537.8
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              544.3,
+              526.9,
+              558.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              559.4,
+              527.1,
+              603.7
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2 Hình 2: Lược đồ lựa chọn thuốc và phương pháp điều trị ĐTĐ típ 2 4. 1. Các yếu tố cần xem xét khi chọn lựa thuốc điều trị: a) Hiệu quả giảm glucose huyết b) Nguy cơ hạ glucose máu: sulfonylurea, insulin c) Tăng cân: Pioglitazon, insulin, sulfonylurea d) Giảm cân: GLP-1 RA, ức chế SGLT2, ức chế DPP-4 (giảm cân ít) e) Không ảnh hưởng nhiều lên cân nặng: ức chế enzym DPP-4, metformin f) Ảnh hưởng lên bệnh lý tim mạch do xơ vữa: - Hiệu quả có lợi (bằng chứng rõ ràng: GLP-1 RA và ức chế SGLT-2 trừ lixisenatide trung tính) - Có thể có lợi pioglitazone và metformin g) Ảnh hưởng lên suy tim, đặc biệt suy tim phân suất tống máu giảm LVEF<45%: - SGLT-2i giảm tiến triển suy tim, nguy cơ nhập viện do duy tim - Chống chỉ định dùng nhóm TZD do tăng suy tim sung huyết h) Ảnh hưởng lên thận: - Tác động tốt, giúp phục hồi chức năng thận, giảm tiến triển bệnh thận mạn: AECi, SGLT-2i. Nếu không dung nạp hoặc chống chỉ định với SGLT-2i hoặc mức lọc cầu thận không phù hợp, bổ sung GLP-1 RA - Tác động không có lợi hoặc thận trọng, giảm liều khi suy thận: SU, Metformin i) Các đối tượng BN đặc biệt: - Người cao tuổi ( > 65 tuổi): Không cần chỉnh liều GLP-1 RA, SGLT-2i - Suy thận: Không cần chỉnh liều GLP-1 RA, Linaglipin đối với suy thận nhẹ, trung bình hay nặng. SGLT-2i được ưu tiên trên BN có eGFR 30-60 mL/phút/1,73m2 da hoặc albumin niệu>30mg/g creatinin để giảm tiến triển bệnh thận mạn - Suy gan: Không cần chỉnh liều GLP-1 RA, SGLT-2i đối với suy gan nhẹ hoặc trung bình.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "029acd5a940620c911305bcd0904c20430dbf3fd52e27d5107a10e9e29714d40",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          46
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              491.0,
+              312.3,
+              505.3
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              511.4,
+              479.6,
+              525.9
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              532.3,
+              350.0,
+              546.9
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              553.3,
+              276.5,
+              567.9
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              574.2,
+              386.6,
+              588.7
+            ],
+            "page": 46
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3.4. Đái tháo đường có nhiễm toan lactic: a) Lacate máu ≥ 5 mmol/L (4mEq/L), ngay cả khi không có nhiễm toan rõ b) Khí máu: pH < 7,35, bicarbonate < 10 mmol/L c) Khoảng trống anion > 16 mEq/L d) Xét nghiệm nồng độ metformin trong máu có thể cao",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 3.4. Đái tháo đường có nhiễm toan lactic:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              152.1,
+              236.0,
+              166.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              85.1,
+              172.8,
+              527.1,
+              396.5
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.2. Đái tháo đường típ 2 Đái tháo đường típ 2 trước kia được gọi là ĐTĐ của người lớn tuổi hay ĐTĐ không phụ thuộc insulin, chiếm 90-95% các trường hợp ĐTĐ. Thể bệnh này bao gồm những người có thiếu insulin tương đối cùng với đề kháng insulin. Ít nhất ở giai đoạn đầu hoặc có khi suốt cuộc sống BN ĐTĐ típ 2 không cần insulin để sống sót. Có nhiều nguyên nhân của ĐTĐ típ 2 nhưng không có một nguyên nhân chuyên biệt nào. BN không có sự phá hủy tế bào beta do tự miễn, không có kháng thể tự miễn trong máu. Đa số BN có béo phì hoặc thừa cân và/hoặc béo phì vùng bụng với vòng eo to. Béo phì nhất là béo phì vùng bụng có liên quan với tăng acid béo trong máu, mô mỡ cũng tiết ra một số hormon làm giảm tác dụng của insulin ở các cơ quan đích như gan, tế bào mỡ, tế bào cơ (đề kháng insulin tại các cơ quan đích). Do tình trạng đề kháng insulin, ở giai đoạn đầu tế bào beta bù trừ và tăng tiết insulin trong máu, nếu tình trạng đề kháng insulin kéo dài hoặc nặng dần, tế bào beta sẽ không tiết đủ insulin và ĐTĐ típ 2 lâm sàng sẽ xuất hiện. Tình trạng đề kháng insulin có thể cải thiện khi giảm cân, hoặc dùng một số thuốc nhưng không bao giờ hoàn toàn trở lại bình thường.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 2.2. Đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-053",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6596734280028613,
+        "input_tokens": 3278,
+        "output": "{\"grades\": {\"1\": \"sai\", \"2\": \"sai\", \"3\": \"sai\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 60,
+        "peak_gpu_gib": 57.91603469848633,
+        "reasoning": "off",
+        "seconds": 7.204676759996801,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.327923930348076
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1611549850058509,
+        "input_tokens": 110,
+        "output": "{\"query\": \"đái tháo đường típ 2 metformin hiến máu\"}",
+        "output_tokens": 18,
+        "peak_gpu_gib": 57.12574291229248,
+        "reasoning": "off",
+        "seconds": 1.9786197659996105,
+        "stage": "crag_rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.09725067408608
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.27194859299925156,
+        "input_tokens": 1204,
+        "output_tokens": 372,
+        "peak_gpu_gib": 57.39826154708862,
+        "reasoning": "low",
+        "seconds": 40.76714758599701,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.124994561252484
+      }
+    ],
+    "model_question": "Người đái tháo đường típ 2 đang dùng metformin có được hiến máu không?",
+    "omitted": [],
+    "question": "Người đái tháo đường típ 2 đang dùng metformin có được hiến máu không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether a person with type 2 diabetes who is currently taking metformin can donate blood.\n\nLet me review the provided documents:\n\n[1] - Discusses metformin usage: take before or after meals, start at low dose and gradually increase every 5-7 days to reduce GI side effects, XR formulation can reduce GI side effects. Metformin is usually the first-line choice for T2DM.\n\n[2] - Lists essential medicines for T2DM treatment: diet, physical activity, and metformin as first-line; sulfonylurea as second-line (or first-line if metformin is contraindicated).\n\n[3] - Metformin is first-line unless contraindicated (eGFR < 30). GLP-1 RA considered if high cardiovascular risk.\n\n[4] - Drug selection for T2DM: if intolerant or contraindicated to SGLT-2i or renal function not suitable, add GLP-1 RA. Unfavorable effects or caution, dose reduction in renal failure: SU, Metformin.\n\n[5] - About lactic acidosis in diabetes: blood metformin concentration may be high.\n\n[6] - Definition of T2DM: previously called adult-onset or insulin-independent diabetes, accounts for 90-95% of diabetes cases. Includes relative insulin deficiency with insulin resistance.\n\nNone of these documents contain any information about blood donation eligibility for diabetic patients or those taking metformin. The documents are about diagnosis and treatment guidelines for T2DM, not about blood donation criteria.\n\nTherefore, I should respond with: KHÔNG ĐỦ BẰNG CHỨNG",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+      "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+      "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+      "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+      "029acd5a940620c911305bcd0904c20430dbf3fd52e27d5107a10e9e29714d40",
+      "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 50.173,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.218,
+      "crag_rewrite": 1.98,
+      "crag_search": 0.015,
+      "generate": 40.773,
+      "retrieve": 0.01,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8817406892776489
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.8746174573898315
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.8718202114105225
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.869519829750061
+          },
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.8688105344772339
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8672674894332886
+          },
+          {
+            "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+            "score": 0.8611667156219482
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.8609262704849243
+          }
+        ],
+        "query": "Người đái tháo đường típ 2 đang dùng metformin có được hiến máu không?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+            "score": 0.03055037313432836
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.0288981288981289
+          },
+          {
+            "chunk_id": "029acd5a940620c911305bcd0904c20430dbf3fd52e27d5107a10e9e29714d40",
+            "score": 0.028693528693528692
+          },
+          {
+            "chunk_id": "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+            "score": 0.028169014084507043
+          },
+          {
+            "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+            "score": 0.02844163539403516
+          },
+          {
+            "chunk_id": "0dccc2ebe2e77d37d5e05c5b22547f4a125b0e65a180279c882916e9fbff0754",
+            "score": 0.027432808155699723
+          }
+        ],
+        "query": "đái tháo đường típ 2 metformin hiến máu",
+        "stage": "crag_search"
+      },
+      {
+        "action": "incorrect",
+        "added": 8,
+        "grades": [
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "8096b1d0b9b6fe0514fcfe85bbcc943ab2b1f35d1fc948ce9eb029b77a6ee02b",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 285,
+        "output_tokens": 593,
+        "seconds": 63.784399287998895
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường, chủ đề chính của đoạn văn.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các bệnh do thay đổi gen gây ra.",
+        "name": "diseases caused by changes in your genes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến thể gen, cách gọi khác của thay đổi gen.",
+        "name": "gene variants",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các bệnh nội tiết.",
+        "name": "endocrine diseases",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng tổn thương hoặc cắt bỏ tuyến tụy.",
+        "name": "damage to or removal of the pancreas",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Việc sử dụng một số loại thuốc nhất định.",
+        "name": "taking certain medicines",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguyên nhân, gen, di truyền",
+        "relation": "Là một trong những nguyên nhân khác có thể gây ra bệnh tiểu đường.",
+        "source": "diseases caused by changes in your genes",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "định nghĩa, gen",
+        "relation": "Được gọi là biến thể gen.",
+        "source": "diseases caused by changes in your genes",
+        "target": "gene variants"
+      },
+      {
+        "keywords": "nguyên nhân, nội tiết",
+        "relation": "Là một trong những nguyên nhân khác có thể gây ra bệnh tiểu đường.",
+        "source": "endocrine diseases",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "nguyên nhân, tuyến tụy",
+        "relation": "Là một trong những nguyên nhân khác có thể gây ra bệnh tiểu đường.",
+        "source": "damage to or removal of the pancreas",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "nguyên nhân, thuốc",
+        "relation": "Là một trong những nguyên nhân khác có thể gây ra bệnh tiểu đường.",
+        "source": "taking certain medicines",
+        "target": "diabetes"
+      }
+    ]
+  },
+  "result_sha256": "801d010cd5fa23a106cc52d54ec324893d103cafb8061641af690f615005c9dc",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

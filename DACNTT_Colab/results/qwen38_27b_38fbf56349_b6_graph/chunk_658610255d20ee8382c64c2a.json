@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 432,
+        "output_tokens": 1010,
+        "seconds": 109.09375341599662
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý sinh học xảy ra sau thời gian dài, không có triệu chứng đặc trưng, thường phát hiện muộn.",
+        "name": "Rối loạn lipid máu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng nồng độ lipid máu cao kéo dài dẫn đến xuất hiện triệu chứng lâm sàng.",
+        "name": "nồng độ các thành phần lipid máu cao kéo dài",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biến chứng ở cơ quan do nồng độ lipid máu cao kéo dài.",
+        "name": "xơ vữa động mạch",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng ở cơ quan do nồng độ lipid máu cao kéo dài.",
+        "name": "nhồi máu cơ tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng ở cơ quan do nồng độ lipid máu cao kéo dài.",
+        "name": "tai biến mạch não",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Triệu chứng lâm sàng xuất hiện khi nồng độ lipid máu cao kéo dài.",
+        "name": "ban vàng ở mi mắt, khuỷu tay, đầu gối",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Biến chứng có thể do rối loạn lipid máu gây ra.",
+        "name": "viêm tụy cấp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm bệnh lý trong đó rối loạn lipid máu thường được phát hiện muộn.",
+        "name": "nhóm bệnh tim mạch - nội tiết - chuyển hóa",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "triệu chứng, phát hiện, lipid máu",
+        "relation": "Rối loạn lipid máu không có triệu chứng đặc trưng, triệu chứng chỉ xuất hiện khi nồng độ lipid máu cao kéo dài.",
+        "source": "Rối loạn lipid máu",
+        "target": "nồng độ các thành phần lipid máu cao kéo dài"
+      },
+      {
+        "keywords": "biến chứng, cơ quan, lipid",
+        "relation": "Nồng độ lipid máu cao kéo dài gây ra biến chứng xơ vữa động mạch.",
+        "source": "nồng độ các thành phần lipid máu cao kéo dài",
+        "target": "xơ vữa động mạch"
+      },
+      {
+        "keywords": "biến chứng, cơ quan, lipid",
+        "relation": "Nồng độ lipid máu cao kéo dài gây ra biến chứng nhồi máu cơ tim.",
+        "source": "nồng độ các thành phần lipid máu cao kéo dài",
+        "target": "nhồi máu cơ tim"
+      },
+      {
+        "keywords": "biến chứng, cơ quan, lipid",
+        "relation": "Nồng độ lipid máu cao kéo dài gây ra biến chứng tai biến mạch não.",
+        "source": "nồng độ các thành phần lipid máu cao kéo dài",
+        "target": "tai biến mạch não"
+      },
+      {
+        "keywords": "triệu chứng, lâm sàng, lipid",
+        "relation": "Nồng độ lipid máu cao kéo dài dẫn đến xuất hiện ban vàng ở mi mắt, khuỷu tay, đầu gối.",
+        "source": "nồng độ các thành phần lipid máu cao kéo dài",
+        "target": "ban vàng ở mi mắt, khuỷu tay, đầu gối"
+      },
+      {
+        "keywords": "biến chứng, nguyên nhân, tụy",
+        "relation": "Rối loạn lipid máu có thể gây viêm tụy cấp.",
+        "source": "Rối loạn lipid máu",
+        "target": "viêm tụy cấp"
+      },
+      {
+        "keywords": "phát hiện muộn, nhóm bệnh, lâm sàng",
+        "relation": "Rối loạn lipid máu thường được phát hiện muộn trong các bệnh lý thuộc nhóm tim mạch - nội tiết - chuyển hóa.",
+        "source": "Rối loạn lipid máu",
+        "target": "nhóm bệnh tim mạch - nội tiết - chuyển hóa"
+      }
+    ]
+  },
+  "result_sha256": "953624b1016ca2d8bd1e5c3a7e4e500645207a2ebcea68a65b59e0a95f41deeb",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

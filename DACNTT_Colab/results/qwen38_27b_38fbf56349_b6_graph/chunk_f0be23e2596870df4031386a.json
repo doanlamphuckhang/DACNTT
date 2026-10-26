@@ -1,0 +1,128 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 649,
+        "output_tokens": 1351,
+        "seconds": 146.2036531600006
+      }
+    ],
+    "entities": [
+      {
+        "description": "Mức huyết áp cụ thể yêu cầu điều trị thay đổi lối sống trước tiên",
+        "name": "huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biện pháp can thiệp không dùng thuốc, bao gồm giảm cân, chế độ ăn, hạn chế rượu, tăng vận động",
+        "name": "thay đổi lối sống",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm thuốc dùng để kiểm soát huyết áp khi thay đổi lối sống không hiệu quả hoặc trong trường hợp tăng huyết áp nặng",
+        "name": "thuốc hạ huyết áp",
+        "type": "thuốc"
+      },
+      {
+        "description": "Mức huyết áp tăng nặng hơn, yêu cầu điều trị bằng thuốc kết hợp lối sống ngay khi chẩn đoán",
+        "name": "HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân đặc biệt có chỉ định bắt buộc về loại thuốc hạ áp",
+        "name": "BN tăng huyết áp có đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm thuốc ưu tiên cho bệnh nhân đái tháo đường, chống chỉ định ở phụ nữ có thai",
+        "name": "thuốc ức chế men chuyển",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc ưu tiên cho bệnh nhân đái tháo đường, không phối hợp với ức chế men chuyển",
+        "name": "thuốc ức chế thụ thể",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm người bệnh bị chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể",
+        "name": "phụ nữ có thai",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm thuốc bắt buộc phải có khi phối hợp 3 loại thuốc hạ huyết áp",
+        "name": "thuốc lợi tiểu",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc có thể phối hợp với ức chế men chuyển hoặc ức chế thụ thể (ví dụ Amlodipin)",
+        "name": "thuốc chẹn kênh calci",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị ban đầu, thời gian 3 tháng, lối sống",
+        "relation": "Cần điều trị bằng thay đổi lối sống trong thời gian tối đa 3 tháng trước khi dùng thuốc",
+        "source": "huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg",
+        "target": "thay đổi lối sống"
+      },
+      {
+        "keywords": "tăng huyết áp nặng, điều trị kết hợp, chẩn đoán",
+        "relation": "Cần điều trị bằng thuốc hạ huyết áp kết hợp với thay đổi lối sống ngay khi chẩn đoán",
+        "source": "HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg",
+        "target": "thuốc hạ huyết áp"
+      },
+      {
+        "keywords": "đái tháo đường, chỉ định bắt buộc, ưu tiên",
+        "relation": "Phải bao gồm thuốc ức chế men chuyển trong phác đồ điều trị",
+        "source": "BN tăng huyết áp có đái tháo đường",
+        "target": "thuốc ức chế men chuyển"
+      },
+      {
+        "keywords": "đái tháo đường, chỉ định bắt buộc, ưu tiên",
+        "relation": "Phải bao gồm thuốc ức chế thụ thể trong phác đồ điều trị",
+        "source": "BN tăng huyết áp có đái tháo đường",
+        "target": "thuốc ức chế thụ thể"
+      },
+      {
+        "keywords": "chống chỉ định phối hợp, tương tác thuốc",
+        "relation": "Không được phối hợp với nhau",
+        "source": "thuốc ức chế men chuyển",
+        "target": "thuốc ức chế thụ thể"
+      },
+      {
+        "keywords": "chống chỉ định, an toàn thai kỳ",
+        "relation": "Chống chỉ định dùng",
+        "source": "phụ nữ có thai",
+        "target": "thuốc ức chế men chuyển"
+      },
+      {
+        "keywords": "chống chỉ định, an toàn thai kỳ",
+        "relation": "Chống chỉ định dùng",
+        "source": "phụ nữ có thai",
+        "target": "thuốc ức chế thụ thể"
+      },
+      {
+        "keywords": "phối hợp 3 thuốc, bắt buộc, lợi tiểu",
+        "relation": "Bắt buộc phải có khi phối hợp 3 loại thuốc hạ huyết áp",
+        "source": "thuốc lợi tiểu",
+        "target": "thuốc hạ huyết áp"
+      },
+      {
+        "keywords": "phối hợp khuyến cáo, Amlodipin",
+        "relation": "Thường được khuyến cáo phối hợp với nhau",
+        "source": "thuốc ức chế men chuyển",
+        "target": "thuốc chẹn kênh calci"
+      },
+      {
+        "keywords": "phối hợp khuyến cáo, Amlodipin",
+        "relation": "Thường được khuyến cáo phối hợp với nhau",
+        "source": "thuốc ức chế thụ thể",
+        "target": "thuốc chẹn kênh calci"
+      }
+    ]
+  },
+  "result_sha256": "a12f22705cc2e54b8315c217ee476a0671db0638703dba5a1b570478a2d739e3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

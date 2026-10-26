@@ -1,0 +1,981 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:44:34+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 1,
+          "end": 148,
+          "origin": "top_unit",
+          "score": 0.8392106294631958,
+          "start": 0,
+          "text": "- Thuốc tiêm hạ đường huyết - Kiểm soát tăng huyết áp - Kiểm soát rối loạn lipid máu - Chống đông - Điều trị và kiểm soát biến chứng, bệnh đồng mắc."
+        },
+        {
+          "citation_id": 5,
+          "end": 240,
+          "origin": "top_unit",
+          "score": 0.8361071944236755,
+          "start": 81,
+          "text": "- Xét nghiệm lipid máu định kỳ, nhất là đối với người có yếu tố nguy cơ như đái tháo đường, béo phì… - Khi đã phát hiện có rối loạn lipid máu nên điều trị sớm."
+        },
+        {
+          "citation_id": 4,
+          "end": 298,
+          "origin": "top_unit",
+          "score": 0.8279010057449341,
+          "start": 17,
+          "text": "a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa."
+        },
+        {
+          "citation_id": 4,
+          "end": 783,
+          "origin": "top_unit",
+          "score": 0.8269597291946411,
+          "start": 555,
+          "text": "- BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL)."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            0,
+            148
+          ]
+        ],
+        "4": [
+          [
+            17,
+            298
+          ],
+          [
+            555,
+            783
+          ]
+        ],
+        "5": [
+          [
+            81,
+            240
+          ]
+        ]
+      },
+      "state": "abstain",
+      "withheld_citations": [
+        6
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "42d8f46c14d33261ad4ef33287a620ab90901d1106d112edad9ac041abe039b2",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              88.5,
+              523.2,
+              253.6,
+              537.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              544.2,
+              236.0,
+              558.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              565.2,
+              262.0,
+              579.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              586.2,
+              173.5,
+              600.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              607.2,
+              369.1,
+              621.7
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.028782894736842105,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Thuốc tiêm hạ đường huyết - Kiểm soát tăng huyết áp - Kiểm soát rối loạn lipid máu - Chống đông - Điều trị và kiểm soát biến chứng, bệnh đồng mắc.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.028370221327967807,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          44
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              122.4,
+              158.5,
+              136.7
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              142.9,
+              527.1,
+              157.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              157.9,
+              469.2,
+              172.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              178.9,
+              527.1,
+              193.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              193.9,
+              485.0,
+              208.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              229.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              229.8,
+              527.1,
+              318.9
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              325.5,
+              527.1,
+              340.0
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              340.6,
+              527.1,
+              384.8
+            ],
+            "page": 44
+          }
+        ],
+        "retrieval_score": 0.027777777777777776,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Đại cương - Đái tháo đường có nhiễm toan ketone, toan lactic và tăng đường huyết có tăng áp lực thẩm thấu là những biến chứng cấp tính đe dọa tính mạng BN. - Tỷ lệ BN đái tháo đường nhập viện vì nhiễm toan ketone cao hơn nhưng tỷ lệ tử vong lại thấp hơn (bằng 1/10) so với BN ĐTĐ có tăng áp lực thẩm thấu. - Cơ chế bệnh sinh của đái tháo đường nhiễm toan ketone và đái tháo đường có tăng áp lực thẩm thấu đều do hậu quả của thiếu insulin (tuyệt đối hoặc tương đối) và tăng các hormone đối nghịch (như glucagon, cortisol, GH, catecholamine…). Các yếu tố thúc đẩy sự xuất hiện đái tháo đường có nhiễm toan ketone và/hoặc có tăng áp lực thẩm thấu phổ biến là không tuân thủ điều trị insulin, nhiễm trùng, nhồi máu cơ tim, tai biến mạch não hoặc do dùng các thuốc như corticoid, lợi tiểu… - Nhiễm toan lactic là tình trạng toan chuyển hóa với tăng khoảng trống anion do tăng lactate máu > 5 mmol/L. Nhiễm toan lactic ở BN đái tháo đường chủ yếu có liên quan với điều trị thuốc biaguanide. Tuy hiếm gặp nhưng toan lactic do metformin có tỷ lệ tử vong rất cao, có thể đến 45-50%.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 1. Đại cương",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35,
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              579.7,
+              167.8,
+              594.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              600.5,
+              527.1,
+              615.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              615.6,
+              527.1,
+              659.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              666.3,
+              214.0,
+              680.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              687.3,
+              527.0,
+              701.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              702.5,
+              373.6,
+              716.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              723.3,
+              527.1,
+              737.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              219.4,
+              752.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              71.1,
+              527.1,
+              85.6
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              86.2,
+              527.1,
+              130.4
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              137.0,
+              527.1,
+              151.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              152.0,
+              527.1,
+              196.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              202.7,
+              527.1,
+              217.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              217.8,
+              350.0,
+              232.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              238.8,
+              527.1,
+              253.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.027031963470319637,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.2.2. Điều trị: a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa. b) Điều trị bằng thuốc: - BN đái tháo đường 40-75 tuổi bất kể nguy cơ tim mạch xơ vữa 10 năm là bao nhiêu, cần được điều trị statin cường độ trung bình. - BN đái tháo đường 20-39 tuổi có yếu tố nguy cơ bệnh tim mạch xơ vữa, có thể bắt đầu điều trị statin. - BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL). - BN đái tháo đường nguy cơ rất cao (có bệnh tim mạch xơ vữa, có tổn thương cơ quan đích, có ≥3 yếu tố nguy cơ chính) cần hạ LDL-C ≥50% hoặc dưới 1.4 mmol/L (55 mg/dL). Nếu chưa đạt mục tiêu khi đã dùng statin liều tối đa có thể dung nạp, cân nhắc phối hợp ezetimibe hoặc PCSK9i. - LDL-C được khuyến cáo là chỉ số chính trong sàng lọc, chẩn đoán và quản lý BN trong tiên lượng nguy cơ biến cố tim mạch - Các mục tiêu lipid máu khác bao gồm nồng độ triglycerides <150 mg/dL (1,7 mmol/L) và HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ. Cần chú ý ưu tiên mục tiêu điều trị LDL cholesterol với statin trước.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          262
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              505.5,
+              144.1,
+              517.5
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              85.0,
+              525.8,
+              215.6,
+              537.9
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              85.0,
+              546.4,
+              294.5,
+              558.6
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              56.6,
+              567.2,
+              484.9,
+              593.0
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              85.0,
+              601.6,
+              368.9,
+              613.8
+            ],
+            "page": 262
+          }
+        ],
+        "retrieval_score": 0.026973565905412694,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "VI. DỰ PHÒNG - Chế độ tiết thực hợp lý.\n- Tăng cường vận động-tập luyện thể lực.\n- Xét nghiệm lipid máu định kỳ, nhất là đối với người có yếu tố nguy cơ như đái tháo đường, béo phì… - Khi đã phát hiện có rối loạn lipid máu nên điều trị sớm.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / VI. DỰ PHÒNG",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.026182294223531334,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03149801587301587,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "When healthy lifestyle changes alone do not control or lower high blood pressure, your provider may prescribe blood pressure medicines. These medicines act in different ways to lower blood pressure. When prescribing medicines, your provider also considers their effects on other conditions you may have, such as heart or kidney disease.\n\nKeep up your healthy lifestyle changes while taking these medicines. The combination of medicines and heart-healthy lifestyle changes can help control and lower your high blood pressure and prevent heart disease.\n\nTalk to your provider if you have any concerns about side effects from the medicines. Your provider may change the dose or give you a new medicine. To manage high blood pressure, many people need to take two or more medicines.\n\nThere are several common high blood pressure medicines your provider can prescribe:\n\nAngiotensin-converting enzyme inhibitors keep your blood vessels from narrowing as much.\n\nAngiotensin II receptor blockers also keep blood vessels from narrowing.\n\nCalcium channel blockers prevent calcium from entering the muscle cells of your heart and blood vessels. This allows blood vessels to relax.\n\nDiuretics remove extra water and sodium (salt) from your body, lowering the amount of fluid in your blood. The main diuretic for high blood pressure treatment is thiazide. Diuretics are often used with other high blood pressure medicines, sometimes in one combined pill.",
+        "title": "High Blood Pressure Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03057889822595705,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-061",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16369272600059048,
+        "input_tokens": 311,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11004590988159,
+        "reasoning": "off",
+        "seconds": 0.8094935240005725,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.647382335321868
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.684485809000762,
+        "input_tokens": 3454,
+        "output_tokens": 322,
+        "peak_gpu_gib": 56.893213748931885,
+        "reasoning": "low",
+        "seconds": 35.279405901001155,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.127137823793747
+      }
+    ],
+    "model_question": "Nam giới đái tháo đường bị rối loạn cương có dùng được sildenafil không?",
+    "omitted": [],
+    "question": "Nam giới đái tháo đường bị rối loạn cương có dùng được sildenafil không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether men with diabetes who have erectile dysfunction can use sildenafil. I need to check the provided documents for any evidence about sildenafil use in diabetic patients with erectile dysfunction.\n\nLet me review each document:\n\n[1] - About general principles of treating type 2 diabetes (blood glucose lowering, blood pressure control, lipid disorder control, anticoagulation, complications management). No mention of sildenafil or erectile dysfunction.\n\n[2] - About treatment of hypertension in diabetes, GLP-1 RA and SGLT2 inhibitors having mild blood pressure lowering effect. No mention of sildenafil.\n\n[3] - About acute complications of diabetes (DKA, lactic acidosis, HHS). No mention of sildenafil.\n\n[4] - About lipid management in diabetes (statins, LDL-C targets). No mention of sildenafil.\n\n[5] - About prevention of endocrine/metabolic diseases. No mention of sildenafil.\n\n[6] - About dietary recommendations for diabetes (protein, fruits, vegetables). No mention of sildenafil.\n\n[7] - About high blood pressure treatment (ACE inhibitors, ARBs, calcium channel blockers, diuretics). No mention of sildenafil.\n\n[8] - About blood cholesterol treatment (statins, ezetimibe, bile acid sequestrants). No mention of sildenafil.\n\nNone of the provided documents contain any information about sildenafil or erectile dysfunction in diabetic patients. Therefore, I must respond with \"KHÔNG ĐỦ BẰNG CHỨNG\".",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "42d8f46c14d33261ad4ef33287a620ab90901d1106d112edad9ac041abe039b2",
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+      "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+      "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 36.292,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 35.297,
+      "retrieve": 0.014,
+      "route": 0.813,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "42d8f46c14d33261ad4ef33287a620ab90901d1106d112edad9ac041abe039b2",
+            "score": 0.028782894736842105
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.028370221327967807
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.027777777777777776
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.027031963470319637
+          },
+          {
+            "chunk_id": "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+            "score": 0.026973565905412694
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.026182294223531334
+          },
+          {
+            "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+            "score": 0.03149801587301587
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.03057889822595705
+          }
+        ],
+        "query": "Nam giới đái tháo đường bị rối loạn cương có dùng được sildenafil không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "1d180d45aea5faa9d096ac600f5ad68e91ed1fd38883639e6f3fcd7f2e9d03a1",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

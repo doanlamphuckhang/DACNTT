@@ -1,0 +1,108 @@
+{
+  "absence_terms_found": 0,
+  "added_chunks": {
+    "nhlbi_checks_bp_cholesterol": 5,
+    "nhlbi_cholesterol_causes": 8,
+    "nhlbi_cholesterol_diagnosis": 5,
+    "nhlbi_cholesterol_living_with": 3,
+    "nhlbi_cholesterol_overview": 1,
+    "nhlbi_cholesterol_symptoms": 1,
+    "nhlbi_cholesterol_treatment": 6,
+    "nhlbi_hbp_causes": 10,
+    "nhlbi_hbp_diagnosis": 8,
+    "nhlbi_hbp_living_with": 6,
+    "nhlbi_hbp_overview": 3,
+    "nhlbi_hbp_symptoms": 1,
+    "nhlbi_hbp_treatment": 5,
+    "niddk_diabetes_heart_stroke": 23,
+    "niddk_hbp_kidney": 21,
+    "vn_moh_endocrine_2014": 41,
+    "vn_moh_guideline_htn_2010": 23,
+    "vn_moh_ncd_commune_2019": 51
+  },
+  "artifacts": {
+    "accepted_recheck": {
+      "bytes": 175834,
+      "path": "data/chunks/cardiometabolic_v1/accepted_recheck.jsonl",
+      "sha256": "cf71b0bd68b4a4e2116dcd46dba06c2e90d79b8fec44890d72116ee0eaaf43e4"
+    },
+    "chunks": {
+      "bytes": 2669333,
+      "path": "data/chunks/cardiometabolic_v1/chunks.jsonl",
+      "sha256": "4c981d0bf02bce4ad1cd1c78c4b0dde6160a070f7337ca97cb683322d92233c5"
+    },
+    "decisions": {
+      "bytes": 434154,
+      "path": "data/chunks/cardiometabolic_v1/decisions.jsonl",
+      "sha256": "5bd288c7c158c56038b22b09b0797b77887c41eaeb466535654e51bec6f098f8"
+    },
+    "excluded_source_parts": {
+      "bytes": 362097,
+      "path": "data/chunks/cardiometabolic_v1/excluded_source_parts.jsonl",
+      "sha256": "ff29304b976cf3b9d05634704590e959709ad5f3c8006f98db60d186f4ece088"
+    },
+    "quarantine": {
+      "bytes": 0,
+      "path": "data/chunks/cardiometabolic_v1/quarantine.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review_policy": {
+      "bytes": 2143,
+      "path": "data/chunks/cardiometabolic_v1/review_policy.json",
+      "sha256": "08445a27f3e9d7e5a56922b56d40816cc0f5682ec56f25cee81605f9366db891"
+    },
+    "summary": {
+      "bytes": 1918,
+      "path": "data/chunks/cardiometabolic_v1/summary.json",
+      "sha256": "89f75fbf16ed4225883743fab7e52ad381a67644cd7773b5833b294700907890"
+    }
+  },
+  "base_chunks_kept": 338,
+  "base_release": "review356_v4",
+  "built_utc": "2026-10-25T05:04:13+00:00",
+  "clinical_currency_verified": false,
+  "decisions": {
+    "context_attached": 17,
+    "excluded": 127,
+    "repaired": 200,
+    "retained": 12
+  },
+  "dropped_documents": [
+    "dia_heart_disease",
+    "dia_kidney_disease",
+    "dia_medication_use",
+    "dia_prevention_t2d"
+  ],
+  "excluded_new_parts": {
+    "article_navigation": 18,
+    "bibliography": 5,
+    "bibliography_or_boilerplate": 5,
+    "exact_duplicate_block": 53,
+    "out_of_scope_population_mention": 27,
+    "overlaid_text_artifact": 10,
+    "page_chrome_outside_article": 158,
+    "page_number_or_nontext": 209,
+    "running_header_or_table_fragment": 120,
+    "table_cells_not_separable": 371,
+    "title_without_content": 10,
+    "unmapped_symbol_glyph": 1,
+    "visual_review_figure_text": 18,
+    "visual_review_unruled_table": 102
+  },
+  "gold_evidence_missing": 0,
+  "html_block_checks": 1123,
+  "output_chunks": 559,
+  "pdf_region_checks": 584,
+  "reviewed_original_chunks": 356,
+  "run_id": "cardiometabolic_v1",
+  "schema_version": 2,
+  "source_checks": {
+    "document_span": 856,
+    "html_node": 41,
+    "pdf_cell": 628,
+    "pdf_region": 540,
+    "separator": 1510,
+    "tables_reextracted": 15
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,132 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 387,
+        "output_tokens": 1148,
+        "seconds": 123.87254420700629
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thủ thuật đo lường kích thước vòng eo của người bệnh.",
+        "name": "Đo vòng eo",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số khối cơ thể được tính toán trong quy trình khám.",
+        "name": "BMI",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Dấu hiệu lâm sàng cần được khám và đánh giá.",
+        "name": "Phù",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Huyết áp, chỉ số sinh tồn cần đo.",
+        "name": "HA",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mạch máu ở các chi, cần được bắt và đánh giá.",
+        "name": "Mạch ngoại vi",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Dấu hiệu nghe tim mạch bất thường ở động mạch cảnh.",
+        "name": "Tiếng thổi động mạch cảnh",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu nghe tim mạch bất thường ở động mạch bụng.",
+        "name": "Tiếng thổi động mạch bụng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu lâm sàng khi khám bụng.",
+        "name": "Gan to",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Vết loét trên bàn chân cần được kiểm tra.",
+        "name": "Loét bàn chân",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Mạch máu ở mu chân, cần kiểm tra khi khám bàn chân.",
+        "name": "Mạch mu chân",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức độ người bệnh tuân theo phác đồ điều trị, cần đánh giá khi tái khám.",
+        "name": "Tuân thủ điều trị",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm người bệnh quay lại khám để đánh giá hiệu quả và tuân thủ.",
+        "name": "Người bệnh tái khám",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đo lường, chỉ số, quy trình",
+        "relation": "Đo vòng eo và tính BMI là các bước đầu tiên trong quy trình khám.",
+        "source": "Đo vòng eo",
+        "target": "BMI"
+      },
+      {
+        "keywords": "khám lâm sàng, dấu hiệu",
+        "relation": "Khám phù được thực hiện cùng với đo vòng eo và tính BMI.",
+        "source": "Phù",
+        "target": "Đo vòng eo"
+      },
+      {
+        "keywords": "sinh tồn, mạch máu",
+        "relation": "Đo HA và bắt mạch ngoại vi là các bước tiếp theo trong quy trình khám.",
+        "source": "HA",
+        "target": "Mạch ngoại vi"
+      },
+      {
+        "keywords": "nghe tim, dấu hiệu bất thường",
+        "relation": "Khi nghe tim cần chú ý xem có tiếng thổi động mạch cảnh hay không.",
+        "source": "Tiếng thổi động mạch cảnh",
+        "target": "HA"
+      },
+      {
+        "keywords": "nghe tim, dấu hiệu bất thường",
+        "relation": "Khi nghe tim cần chú ý xem có tiếng thổi động mạch bụng hay không.",
+        "source": "Tiếng thổi động mạch bụng",
+        "target": "HA"
+      },
+      {
+        "keywords": "khám bụng, dấu hiệu",
+        "relation": "Khi khám bụng cần chú ý tìm xem có gan to không.",
+        "source": "Gan to",
+        "target": "Khám bụng"
+      },
+      {
+        "keywords": "khám chi dưới, biến chứng",
+        "relation": "Khám bàn chân bao gồm kiểm tra vết chai, loét, móng chân, cảm giác và mạch mu chân.",
+        "source": "Loét bàn chân",
+        "target": "Khám bàn chân"
+      },
+      {
+        "keywords": "mạch máu, chi dưới",
+        "relation": "Mạch mu chân là một trong các yếu tố cần kiểm tra khi khám bàn chân.",
+        "source": "Mạch mu chân",
+        "target": "Khám bàn chân"
+      },
+      {
+        "keywords": "tái khám, quản lý bệnh",
+        "relation": "Người bệnh tái khám cần được đánh giá sự tuân thủ điều trị.",
+        "source": "Người bệnh tái khám",
+        "target": "Tuân thủ điều trị"
+      }
+    ]
+  },
+  "result_sha256": "c9b61d24c52603ff29fa095fe5ab1c38b513e19715b9757721da21ed82899c5a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

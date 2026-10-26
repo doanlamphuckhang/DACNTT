@@ -1,0 +1,33 @@
+{
+  "result": {
+    "failed": false,
+    "grades": {
+      "Y1": {
+        "grade": "du",
+        "sentences": [
+          1
+        ]
+      },
+      "Y2": {
+        "grade": "khong",
+        "sentences": []
+      }
+    },
+    "parts": [
+      0,
+      1
+    ],
+    "retries": 0,
+    "sentences": 5,
+    "violations": [
+      {
+        "id": "C1",
+        "sentences": [
+          1
+        ]
+      }
+    ]
+  },
+  "result_sha256": "6ca8299ae73ba42bd2cb9b6f9233724bcba53176d44ea61d171748ef12d3974b",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

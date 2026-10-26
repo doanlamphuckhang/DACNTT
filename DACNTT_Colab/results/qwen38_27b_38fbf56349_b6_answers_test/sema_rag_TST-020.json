@@ -1,0 +1,1762 @@
+{
+  "result": {
+    "baseline": {
+      "label": "SEMA-RAG",
+      "name": "sema_rag",
+      "paper": "Huang et al., Findings of ACL 2026, arXiv:2605.17101",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T04:39:56+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Chẩn đoán tăng huyết áp ở người đái tháo đường:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 90,
+                  "start": 26,
+                  "text": "Theo dõi huyết áp: Phải đo huyết áp định kỳ ở mỗi lần thăm khám."
+                },
+                {
+                  "citation_id": 1,
+                  "end": 200,
+                  "start": 91,
+                  "text": "Nếu huyết áp tâm thu ≥ 130mmHg hay huyết áp tâm trương ≥80 mmHg cần phải kiểm tra lại huyết áp vào ngày khác."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Khi đo huyết áp định kỳ, nếu huyết áp tâm thu ≥ 130 mmHg hoặc huyết áp tâm trương ≥ 80 mmHg, cần kiểm tra lại vào ngày khác."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 308,
+                  "start": 201,
+                  "text": "Chẩn đoán tăng huyết áp khi kiểm tra lại có huyết áp tâm thu ≥140 mmHg và/hay huyết áp tâm trương ≥90 mmHg."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Chẩn đoán xác định tăng huyết áp khi kết quả kiểm tra lại có huyết áp tâm thu ≥ 140 mmHg và/hoặc huyết áp tâm trương ≥ 90 mmHg."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Mục tiêu huyết áp cho đa số người bệnh:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 419,
+                  "start": 316,
+                  "text": "Mục tiêu điều trị về huyết áp: Mục tiêu huyết áp tâm thu <140 mmHg phù hợp với đa số BN đái tháo đường."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Huyết áp tâm thu < 140 mmHg"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [
+                "comparator_mismatch"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 308,
+                  "start": 201,
+                  "text": "Chẩn đoán tăng huyết áp khi kiểm tra lại có huyết áp tâm thu ≥140 mmHg và/hay huyết áp tâm trương ≥90 mmHg."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Huyết áp tâm trương < 90 mmHg"
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 1,
+      "claims_supported": 2,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            26,
+            90
+          ],
+          [
+            91,
+            200
+          ],
+          [
+            201,
+            308
+          ],
+          [
+            316,
+            419
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              529.3,
+              188.4,
+              543.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              549.9,
+              526.9,
+              609.0
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              615.7,
+              527.1,
+              704.8
+            ],
+            "page": 34
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1. Tăng huyết áp 6.1.1. Theo dõi huyết áp: Phải đo huyết áp định kỳ ở mỗi lần thăm khám. Nếu huyết áp tâm thu ≥ 130mmHg hay huyết áp tâm trương ≥80 mmHg cần phải kiểm tra lại huyết áp vào ngày khác. Chẩn đoán tăng huyết áp khi kiểm tra lại có huyết áp tâm thu ≥140 mmHg và/hay huyết áp tâm trương ≥90 mmHg. 6.1.2. Mục tiêu điều trị về huyết áp: Mục tiêu huyết áp tâm thu <140 mmHg phù hợp với đa số BN đái tháo đường. Mục tiêu huyết áp tâm trương < 90 mmHg. Có thể đặt mục tiêu huyết áp tâm thu cao hơn hay thấp hơn tùy vào đặc điểm của BN và đáp ứng với điều trị. BN còn trẻ, có thể giảm huyết áp đến <130/90-80 mmHg nếu BN dung nạp được. Mục tiêu huyết áp ở BN ĐTĐ và bệnh thận mạn có thể <130/80-85 mmHg.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1. Tăng huyết áp",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9a5dc35ff7d41b230176acfc82a0828ebd3ae45dfe921c2e49dbaf19411812b4",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              94.3,
+              71.5,
+              517.8,
+              85.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              547.3,
+              424.3
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              430.7,
+              353.5,
+              445.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              451.5,
+              527.0,
+              466.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              466.7,
+              382.3,
+              481.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              502.6,
+              527.1,
+              531.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              538.5,
+              527.0,
+              553.0
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              553.5,
+              504.1,
+              567.9
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai\n\nMục tiêu: Lipid máu | Chỉ số: LDL cholesterol <100 mg/dL (2,6 mmol/L), nếu chưa có biến chứng tim mạch LDL cholesterol <70 mg/dL (1,8 mmol/L) nếu đã có bệnh tim mạch vữa xơ, hoặc có thể thấp hơn <50 mg/dL nếu có yếu tố nguy cơ xơ vữa cao Triglycerides <150 mg/dL (1,7 mmol/L) HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ\n\n* Mục tiêu điều trị ở các cá nhân có thể khác nhau.\n\n- Mục tiêu có thể thấp hơn (HbA1c <6,5%) ở BN trẻ, mới chẩn đoán, không có\n\ncác bệnh lý tim mạch, nguy cơ hạ glucose máu thấp.\n\n- Ngược lại, mục tiêu có thể cao hơn (HbA1c từ 7,5 – 8%) ở những BN lớn tuổi,\n\nmắc bệnh đái tháo đường đã lâu, có nhiều bệnh lý đi kèm, có tiền sử hạ glucose máu nặng trước đó.\n\n- Cần chú ý mục tiêu glucose huyết sau ăn (sau khi bắt đầu ăn 1-2 giờ) nếu đã đạt\n\nđược mục tiêu glucose huyết lúc đói nhưng chưa đạt được mục tiêu HbA1c.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6d6ca0cf3ed1b2567b5e4966c7ed52a4ce5c740d3efd94da88bdf498d19dcbad",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              430.7,
+              353.5,
+              445.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              451.5,
+              527.0,
+              466.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              466.7,
+              382.3,
+              481.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              502.6,
+              527.1,
+              531.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              538.5,
+              527.0,
+              553.0
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              553.5,
+              504.1,
+              567.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              144.3,
+              574.9,
+              468.0,
+              589.2
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "* Mục tiêu điều trị ở các cá nhân có thể khác nhau. - Mục tiêu có thể thấp hơn (HbA1c <6,5%) ở BN trẻ, mới chẩn đoán, không có các bệnh lý tim mạch, nguy cơ hạ glucose máu thấp. - Ngược lại, mục tiêu có thể cao hơn (HbA1c từ 7,5 – 8%) ở những BN lớn tuổi, mắc bệnh đái tháo đường đã lâu, có nhiều bệnh lý đi kèm, có tiền sử hạ glucose máu nặng trước đó. - Cần chú ý mục tiêu glucose huyết sau ăn (sau khi bắt đầu ăn 1-2 giờ) nếu đã đạt được mục tiêu glucose huyết lúc đói nhưng chưa đạt được mục tiêu HbA1c. Bảng 5: Mục tiêu điều trị đái tháo đường ở người cao tuổi",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 2. Mục tiêu điều trị",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "900686400f724654a116ea23ed049ca5e56bead0eeaef48e1fe4f968c0dadeca",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              94.3,
+              71.5,
+              517.8,
+              85.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              547.3,
+              424.3
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              430.7,
+              353.5,
+              445.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              451.5,
+              527.0,
+              466.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              466.7,
+              382.3,
+              481.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              502.6,
+              527.1,
+              531.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              538.5,
+              527.0,
+              553.0
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              553.5,
+              504.1,
+              567.9
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai\n\nMục tiêu: Huyết áp | Chỉ số: Tâm thu <140 mmHg, Tâm trương <90 mmHg Nếu đã có biến chứng thận, hoặc có yếu tố nguy cơ tim mạch do xơ vữa cao: Huyết áp <130/80 mmHg\n\n* Mục tiêu điều trị ở các cá nhân có thể khác nhau.\n\n- Mục tiêu có thể thấp hơn (HbA1c <6,5%) ở BN trẻ, mới chẩn đoán, không có\n\ncác bệnh lý tim mạch, nguy cơ hạ glucose máu thấp.\n\n- Ngược lại, mục tiêu có thể cao hơn (HbA1c từ 7,5 – 8%) ở những BN lớn tuổi,\n\nmắc bệnh đái tháo đường đã lâu, có nhiều bệnh lý đi kèm, có tiền sử hạ glucose máu nặng trước đó.\n\n- Cần chú ý mục tiêu glucose huyết sau ăn (sau khi bắt đầu ăn 1-2 giờ) nếu đã đạt\n\nđược mục tiêu glucose huyết lúc đói nhưng chưa đạt được mục tiêu HbA1c.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a9f998f6c8e7b0d1d25f720018f6770be371f9fb9a94c47e02b5723c1c8401e9",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              94.3,
+              71.5,
+              517.8,
+              85.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              547.3,
+              424.3
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              430.7,
+              353.5,
+              445.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              451.5,
+              527.0,
+              466.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              466.7,
+              382.3,
+              481.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              502.6,
+              527.1,
+              531.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              538.5,
+              527.0,
+              553.0
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              553.5,
+              504.1,
+              567.9
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai\n\nMục tiêu: Đỉnh glucose huyết tương mao mạch sau ăn 1-2 giờ | Chỉ số: <180 mg/dL (10,0 mmol/L)*\n\n* Mục tiêu điều trị ở các cá nhân có thể khác nhau.\n\n- Mục tiêu có thể thấp hơn (HbA1c <6,5%) ở BN trẻ, mới chẩn đoán, không có\n\ncác bệnh lý tim mạch, nguy cơ hạ glucose máu thấp.\n\n- Ngược lại, mục tiêu có thể cao hơn (HbA1c từ 7,5 – 8%) ở những BN lớn tuổi,\n\nmắc bệnh đái tháo đường đã lâu, có nhiều bệnh lý đi kèm, có tiền sử hạ glucose máu nặng trước đó.\n\n- Cần chú ý mục tiêu glucose huyết sau ăn (sau khi bắt đầu ăn 1-2 giờ) nếu đã đạt\n\nđược mục tiêu glucose huyết lúc đói nhưng chưa đạt được mục tiêu HbA1c.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7b9de801abcd1563bdac151f67c8544d10b870354662440c0e274b4b8ddfc5fe",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              94.3,
+              71.5,
+              517.8,
+              85.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              547.3,
+              424.3
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              430.7,
+              353.5,
+              445.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              451.5,
+              527.0,
+              466.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              466.7,
+              382.3,
+              481.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              502.6,
+              527.1,
+              531.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              538.5,
+              527.0,
+              553.0
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              553.5,
+              504.1,
+              567.9
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai\n\nMục tiêu: Glucose huyết tương mao mạch lúc đói, trước ăn | Chỉ số: 80-130 mg/dL (4,4-7,2 mmol/L)*\n\n* Mục tiêu điều trị ở các cá nhân có thể khác nhau.\n\n- Mục tiêu có thể thấp hơn (HbA1c <6,5%) ở BN trẻ, mới chẩn đoán, không có\n\ncác bệnh lý tim mạch, nguy cơ hạ glucose máu thấp.\n\n- Ngược lại, mục tiêu có thể cao hơn (HbA1c từ 7,5 – 8%) ở những BN lớn tuổi,\n\nmắc bệnh đái tháo đường đã lâu, có nhiều bệnh lý đi kèm, có tiền sử hạ glucose máu nặng trước đó.\n\n- Cần chú ý mục tiêu glucose huyết sau ăn (sau khi bắt đầu ăn 1-2 giờ) nếu đã đạt\n\nđược mục tiêu glucose huyết lúc đói nhưng chưa đạt được mục tiêu HbA1c.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-020",
+    "method": "dense",
+    "mode": "sema_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16634867399989162,
+        "input_tokens": 217,
+        "output": "{\n  \"intent\": \"chẩn đoán và điều trị\",\n  \"entities\": [\n    \"tăng huyết áp\",\n    \"đái tháo đường\",\n    \"huyết áp\"\n  ],\n  \"constraints\": [\n    \"người đái tháo đường\",\n    \"hướng dẫn Bộ Y tế 2020\"\n  ],\n  \"query\": \"ngưỡng chẩn đoán tăng huyết áp và mục tiêu huyết áp ở bệnh nhân đái tháo đường theo Bộ Y tế 2020\"\n}",
+        "output_tokens": 117,
+        "peak_gpu_gib": 57.152891635894775,
+        "reasoning": "off",
+        "seconds": 12.768729465999058,
+        "stage": "sema_interpret",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.163010330162525
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.657230847995379,
+        "input_tokens": 3201,
+        "output": "{\"sufficient\": true, \"gap\": \"\", \"queries\": []}",
+        "output_tokens": 16,
+        "peak_gpu_gib": 57.89714288711548,
+        "reasoning": "off",
+        "seconds": 2.5198609989893157,
+        "stage": "sema_explore",
+        "stop_reason": "eos",
+        "tokens_per_second": 6.349556585231248
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6358808060031151,
+        "input_tokens": 3087,
+        "output_tokens": 750,
+        "peak_gpu_gib": 57.86840772628784,
+        "reasoning": "off",
+        "seconds": 81.32431337099115,
+        "stage": "sema_arbiter",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.222334243125983
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.2275071790063521,
+        "input_tokens": 984,
+        "output_tokens": 346,
+        "peak_gpu_gib": 57.34407186508179,
+        "reasoning": "low",
+        "seconds": 37.805953025002964,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.151997828785666
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2020, huyết áp bao nhiêu thì chẩn đoán tăng huyết áp ở người đái tháo đường, và mục tiêu huyết áp cho đa số người bệnh là bao nhiêu?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2020, huyết áp bao nhiêu thì chẩn đoán tăng huyết áp ở người đái tháo đường, và mục tiêu huyết áp cho đa số người bệnh là bao nhiêu?",
+    "raw_answer": "**Chẩn đoán tăng huyết áp ở người đái tháo đường:**\n\n- Khi đo huyết áp định kỳ, nếu huyết áp tâm thu ≥ 130 mmHg hoặc huyết áp tâm trương ≥ 80 mmHg, cần kiểm tra lại vào ngày khác [1].\n- Chẩn đoán xác định tăng huyết áp khi kết quả kiểm tra lại có huyết áp tâm thu ≥ 140 mmHg và/hoặc huyết áp tâm trương ≥ 90 mmHg [1].\n\n**Mục tiêu huyết áp cho đa số người bệnh:**\n\n- Huyết áp tâm thu < 140 mmHg [1, 4]\n- Huyết áp tâm trương < 90 mmHg [1, 4]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the diagnostic criteria for hypertension in diabetes patients and the blood pressure treatment goals for most patients, according to the Ministry of Health 2020 guidelines.\n\nBased on the evidence report provided:\n\n1. Diagnosis of hypertension:\n- When periodic blood pressure measurement shows systolic BP ≥ 130 mmHg or diastolic BP ≥ 80 mmHg, recheck on another day is needed.\n- Confirmed diagnosis of hypertension when the recheck shows systolic BP ≥ 140 mmHg and/or diastolic BP ≥ 90 mmHg [1].\n\n2. Blood pressure goals for most patients:\n- Systolic BP < 140 mmHg [1, 4]\n- Diastolic BP < 90 mmHg [1, 4]\n\nI'll provide a clear, concise answer in Vietnamese with the appropriate document codes.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+      "9a5dc35ff7d41b230176acfc82a0828ebd3ae45dfe921c2e49dbaf19411812b4",
+      "6d6ca0cf3ed1b2567b5e4966c7ed52a4ce5c740d3efd94da88bdf498d19dcbad",
+      "900686400f724654a116ea23ed049ca5e56bead0eeaef48e1fe4f968c0dadeca",
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "a9f998f6c8e7b0d1d25f720018f6770be371f9fb9a94c47e02b5723c1c8401e9",
+      "7b9de801abcd1563bdac151f67c8544d10b870354662440c0e274b4b8ddfc5fe",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 136.346,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 37.812,
+      "retrieve": 0.011,
+      "sema_arbiter": 81.335,
+      "sema_explore": 2.531,
+      "sema_interpret": 12.771,
+      "verify": 1.626
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+            "score": 0.8920047283172607
+          },
+          {
+            "chunk_id": "9a5dc35ff7d41b230176acfc82a0828ebd3ae45dfe921c2e49dbaf19411812b4",
+            "score": 0.8809537887573242
+          },
+          {
+            "chunk_id": "6d6ca0cf3ed1b2567b5e4966c7ed52a4ce5c740d3efd94da88bdf498d19dcbad",
+            "score": 0.8799471259117126
+          },
+          {
+            "chunk_id": "900686400f724654a116ea23ed049ca5e56bead0eeaef48e1fe4f968c0dadeca",
+            "score": 0.876973569393158
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.8763666152954102
+          },
+          {
+            "chunk_id": "a9f998f6c8e7b0d1d25f720018f6770be371f9fb9a94c47e02b5723c1c8401e9",
+            "score": 0.8724873661994934
+          },
+          {
+            "chunk_id": "7b9de801abcd1563bdac151f67c8544d10b870354662440c0e274b4b8ddfc5fe",
+            "score": 0.8720520734786987
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8711782097816467
+          }
+        ],
+        "query": "ngưỡng chẩn đoán tăng huyết áp và mục tiêu huyết áp ở bệnh nhân đái tháo đường theo Bộ Y tế 2020; chẩn đoán và điều trị; tăng huyết áp, đái tháo đường, huyết áp; người đái tháo đường, hướng dẫn Bộ Y tế 2020",
+        "stage": "retrieve"
+      },
+      {
+        "gap": "",
+        "next_queries": 0,
+        "round": 1,
+        "stage": "sema",
+        "sufficient": true
+      }
+    ],
+    "variant": "sema_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "**Chẩn đoán tăng huyết áp ở người đái tháo đường:**\n\n- Khi đo huyết áp định kỳ, nếu huyết áp tâm thu ≥ 130 mmHg hoặc huyết áp tâm trương ≥ 80 mmHg, cần kiểm tra lại vào ngày khác.\n- Chẩn đoán xác định tăng huyết áp khi kết quả kiểm tra lại có huyết áp tâm thu ≥ 140 mmHg và/hoặc huyết áp tâm trương ≥ 90 mmHg.\n\n**Mục tiêu huyết áp cho đa số người bệnh:**\n\n- Huyết áp tâm thu < 140 mmHg\n- Huyết áp tâm trương < 90 mmHg",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "**Chẩn đoán tăng huyết áp ở người đái tháo đường:**",
+          "- Khi đo huyết áp định kỳ, nếu huyết áp tâm thu ≥ 130 mmHg hoặc huyết áp tâm trương ≥ 80 mmHg, cần kiểm tra lại vào ngày khác.",
+          "- Chẩn đoán xác định tăng huyết áp khi kết quả kiểm tra lại có huyết áp tâm thu ≥ 140 mmHg và/hoặc huyết áp tâm trương ≥ 90 mmHg.",
+          "**Mục tiêu huyết áp cho đa số người bệnh:**",
+          "- Huyết áp tâm thu < 140 mmHg",
+          "- Huyết áp tâm trương < 90 mmHg"
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.8993181586265564,
+          "binding": "not_table",
+          "claim": "Chẩn đoán tăng huyết áp ở người đái tháo đường: Khi đo huyết áp định kỳ, nếu huyết áp tâm thu ≥ 130 mmHg hoặc huyết áp tâm trương ≥ 80 mmHg, cần kiểm tra lại vào ngày khác.",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.3893733620643616,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 70,
+            "kept": 63,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 517,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 665,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 574,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 861,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 535,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 538,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.05199557915329933,
+              0.5586310029029846,
+              0.3893733620643616
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.8993181586265564,
+                0.08726654946804047,
+                0.013415285386145115
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.40152233839035034,
+                0.5910449624061584,
+                0.007432654965668917
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.16745245456695557,
+                0.7992781400680542,
+                0.03326939791440964
+              ],
+              "unit_index": 2,
+              "unit_kind": "note"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9617964625358582,
+          "binding": "not_table",
+          "claim": "Chẩn đoán tăng huyết áp ở người đái tháo đường: Chẩn đoán xác định tăng huyết áp khi kết quả kiểm tra lại có huyết áp tâm thu ≥ 140 mmHg và/hoặc huyết áp tâm trương ≥ 90 mmHg.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9671129584312439,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.9617964625358582,
+              0.03480019047856331,
+              0.003403299953788519
+            ],
+            "relation": "closest",
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.9629182815551758,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 70,
+            "kept": 63,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 520,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 668,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 577,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 864,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 538,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 541,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 820,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.013667396269738674,
+              0.019219638779759407,
+              0.9671129584312439
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9617964625358582,
+                0.03480019047856331,
+                0.003403299953788519
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9364688396453857,
+                0.05912872403860092,
+                0.004402463790029287
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8449780344963074,
+                0.13195475935935974,
+                0.02306717075407505
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9644477367401123,
+          "binding": "not_table",
+          "claim": "Mục tiêu huyết áp cho đa số người bệnh: Huyết áp tâm thu < 140 mmHg",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.5041710734367371,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 69,
+            "kept": 65,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 613,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 522,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 809,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 765,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.007299172692000866,
+              0.488529771566391,
+              0.5041710734367371
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              4
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9644477367401123,
+                0.026872435584664345,
+                0.008679846301674843
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.9125336408615112,
+                0.023297473788261414,
+                0.06416886299848557
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.5499042868614197,
+                0.38112661242485046,
+                0.06896915286779404
+              ],
+              "unit_index": null
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.946928858757019,
+          "binding": "not_table",
+          "claim": "Mục tiêu huyết áp cho đa số người bệnh: Huyết áp tâm trương < 90 mmHg",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.986372172832489,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [
+              "comparator_mismatch"
+            ],
+            "flags": [
+              "comparator_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.004453002940863371,
+              0.8468499183654785,
+              0.14869706332683563
+            ],
+            "relation": "differs",
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.986372172832489,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 71,
+            "kept": 67,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 614,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 523,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 810,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 766,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.007839950732886791,
+              0.005787880625575781,
+              0.986372172832489
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.946928858757019,
+                0.010999798774719238,
+                0.0420713797211647
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                4,
+                5
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.8267151713371277,
+                0.04845118895173073,
+                0.12483356893062592
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5303573608398438,
+                0.3147352635860443,
+                0.15490736067295074
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 2,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        0,
+        2
+      ],
+      "spans": {
+        "1": [
+          [
+            26,
+            90
+          ],
+          [
+            91,
+            200
+          ],
+          [
+            316,
+            419
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "6987feee9c5127fbc768d52c18aca1cd454b21c0a17f1d5c13885d7c64dd1b7b",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

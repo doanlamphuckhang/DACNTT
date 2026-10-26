@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 712,
+        "output_tokens": 1380,
+        "seconds": 149.1633662819986
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc hạ glucose máu đường uống bao gồm canagliflozin, dapagliflozin và empagliflozin.",
+        "name": "Thuốc ức chế SGLT2",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2, đối tượng chính trong các nghiên cứu về tác dụng của thuốc ức chế SGLT2.",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các sự kiện tim mạch nghiêm trọng được ghi nhận giảm khi sử dụng thuốc ức chế SGLT2.",
+        "name": "Biến cố tim mạch lớn",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng suy tim, đặc biệt là suy tim phân suất tống máu giảm, được cải thiện khi dùng dapagliflozin.",
+        "name": "Suy tim",
+        "type": "bệnh"
+      },
+      {
+        "description": "Cái chết do nguyên nhân tim mạch, nguy cơ được giảm bởi empagliflozin và dapagliflozin.",
+        "name": "Tử vong tim mạch",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh thận mạn tính, tiến triển được làm chậm bởi tác dụng bảo vệ thận của nhóm thuốc.",
+        "name": "Bệnh thận mạn",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số phản ánh tổn thương thận, được ghi nhận giảm khi sử dụng thuốc ức chế SGLT2.",
+        "name": "Albumin niệu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc hạ đường huyết, được đề cập như điều trị nền tảng trước khi cân nhắc dùng thuốc ức chế SGLT2.",
+        "name": "Metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nghiên cứu thử nghiệm lâm sàng đánh giá tác dụng của dapagliflozin trên bệnh nhân suy tim.",
+        "name": "DAPA-HF",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nghiên cứu cung cấp dữ liệu cho khuyến cáo dự phòng tim mạch tiên phát của ACC/AHA.",
+        "name": "DECLARE",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tim mạch, xơ vữa, nguy cơ cao",
+        "relation": "Thuốc ức chế SGLT2 làm giảm biến cố tim mạch lớn ở BN ĐTĐ típ 2 có bệnh lý tim mạch do xơ vữa hoặc nguy cơ cao.",
+        "source": "Thuốc ức chế SGLT2",
+        "target": "Biến cố tim mạch lớn"
+      },
+      {
+        "keywords": "empagliflozin, tử vong, chỉ định",
+        "relation": "Empagliflozin được chỉ định làm giảm nguy cơ tử vong tim mạch ở BN trưởng thành ĐTĐ típ 2 có sẵn bệnh lý tim mạch.",
+        "source": "Empagliflozin",
+        "target": "Tử vong tim mạch"
+      },
+      {
+        "keywords": "suy tim, tái nhập viện, CVOTs",
+        "relation": "Thuốc ức chế SGLT2 ngăn ngừa tái nhập viện do suy tim trên phổ rộng BN ĐTĐ típ 2.",
+        "source": "Thuốc ức chế SGLT2",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "ACC/AHA, dự phòng, metformin, khuyến cáo IIb",
+        "relation": "ACC/AHA khuyến cáo mức độ IIb sử dụng thuốc ức chế SGLT2 để dự phòng tim mạch tiên phát ở BN ĐTĐ típ 2 sau khi điều trị với metformin.",
+        "source": "Thuốc ức chế SGLT2",
+        "target": "Metformin"
+      },
+      {
+        "keywords": "dapagliflozin, suy tim nặng, DAPA-HF",
+        "relation": "Dapagliflozin làm giảm tỷ lệ suy tim nặng lên ở các BN suy tim phân suất tống máu giảm, có hoặc không có ĐTĐ típ 2.",
+        "source": "Dapagliflozin",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "dapagliflozin, tử vong, suy tim",
+        "relation": "Dapagliflozin làm giảm tử vong do nguyên nhân tim mạch và tử vong do mọi nguyên nhân ở BN suy tim phân suất tống máu giảm.",
+        "source": "Dapagliflozin",
+        "target": "Tử vong tim mạch"
+      },
+      {
+        "keywords": "bảo vệ thận, bệnh thận mạn, độc lập đường huyết",
+        "relation": "Thuốc ức chế SGLT2 có tác dụng bảo vệ thận, giảm tiến triển của bệnh thận mạn độc lập với tác dụng kiểm soát đường huyết.",
+        "source": "Thuốc ức chế SGLT2",
+        "target": "Bệnh thận mạn"
+      },
+      {
+        "keywords": "albumin niệu, thận, giảm",
+        "relation": "Thuốc ức chế SGLT2 làm giảm albumin niệu ở các BN ĐTĐ típ 2.",
+        "source": "Thuốc ức chế SGLT2",
+        "target": "Albumin niệu"
+      },
+      {
+        "keywords": "tử vong, bệnh thận, bảo vệ",
+        "relation": "Thuốc ức chế SGLT2 giúp giảm tử vong do bệnh thận ở các BN ĐTĐ típ 2.",
+        "source": "Thuốc ức chế SGLT2",
+        "target": "Tử vong tim mạch"
+      }
+    ]
+  },
+  "result_sha256": "2d46f0a711c5b56077c1667bef63c12e024a96287dd131897d6d555e5404622d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

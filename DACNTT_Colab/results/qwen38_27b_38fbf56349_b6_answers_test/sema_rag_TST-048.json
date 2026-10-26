@@ -1,0 +1,2214 @@
+{
+  "result": {
+    "baseline": {
+      "label": "SEMA-RAG",
+      "name": "sema_rag",
+      "paper": "Huang et al., Findings of ACL 2026, arXiv:2605.17101",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T09:09:01+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 6,
+          "end": 1551,
+          "origin": "top_unit",
+          "score": 0.8669490218162537,
+          "start": 1336,
+          "text": "SGLT-2i được ưu tiên trên BN có eGFR 30-60 mL/phút/1,73m2 da hoặc albumin niệu>30mg/g creatinin để giảm tiến triển bệnh thận mạn - Suy gan: Không cần chỉnh liều GLP-1 RA, SGLT-2i đối với suy gan nhẹ hoặc trung bình."
+        },
+        {
+          "citation_id": 5,
+          "end": 1432,
+          "origin": "top_unit",
+          "score": 0.8664954900741577,
+          "start": 1358,
+          "text": "- Tư vấn tuân thủ điều trị, kiểm soát cân nặng - Thuốc uống hạ đường huyết"
+        },
+        {
+          "citation_id": 6,
+          "end": 1138,
+          "origin": "top_unit",
+          "score": 0.8634634017944336,
+          "start": 955,
+          "text": "Nếu không dung nạp hoặc chống chỉ định với SGLT-2i hoặc mức lọc cầu thận không phù hợp, bổ sung GLP-1 RA - Tác động không có lợi hoặc thận trọng, giảm liều khi suy thận: SU, Metformin"
+        },
+        {
+          "citation_id": 5,
+          "end": 795,
+          "origin": "top_unit",
+          "score": 0.8593235015869141,
+          "start": 510,
+          "text": "- Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "5": [
+          [
+            1358,
+            1432
+          ],
+          [
+            510,
+            795
+          ]
+        ],
+        "6": [
+          [
+            1336,
+            1551
+          ],
+          [
+            955,
+            1138
+          ]
+        ]
+      },
+      "state": "abstain",
+      "withheld_citations": [
+        3,
+        13,
+        15
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "b702c4233303ff66219e304893306b8997d1fd4a3352a17279645b1139fa2975",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          47,
+          48
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              628.0,
+              150.1,
+              642.4
+            ],
+            "page": 47
+          },
+          {
+            "bbox": [
+              85.1,
+              648.7,
+              213.9,
+              663.0
+            ],
+            "page": 47
+          },
+          {
+            "bbox": [
+              85.1,
+              669.4,
+              527.1,
+              683.9
+            ],
+            "page": 47
+          },
+          {
+            "bbox": [
+              103.1,
+              684.6,
+              527.1,
+              728.8
+            ],
+            "page": 47
+          },
+          {
+            "bbox": [
+              85.1,
+              735.2,
+              527.1,
+              749.7
+            ],
+            "page": 47
+          },
+          {
+            "bbox": [
+              103.1,
+              750.3,
+              527.1,
+              764.7
+            ],
+            "page": 47
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.1,
+              100.4
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              527.1,
+              121.4
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              122.0,
+              527.1,
+              166.3
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              172.6,
+              527.1,
+              187.1
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              187.8,
+              118.6,
+              202.1
+            ],
+            "page": 48
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.4. Insulin Sử dụng insulin regular a) Nên điều trị insulin regular tĩnh mạch cho tất cả những BN đái tháo đường có nhiễm toan ketone hay tăng áp lực thẩm thấu mức độ vừa đến nặng có kali máu ≥ 3,3 mmol/L. Nếu kali máu < 3,3 mmol/L nên bù dịch và kali trước khi điều trị insulin. b) Bắt đầu bằng tiêm tĩnh mạch 1 mũi insulin regular 0,1 UI/kg, sau đó truyền tĩnh mạch liên tục insulin regular 0,1UI/kg/h. Nếu đường huyết chỉ giảm < 50mg/dL trong giờ đầu thì có thể tăng (gấp đôi) liều mỗi giờ cho tới khi đường huyết giảm đến mức này. c) Khi đường huyết giảm xuống 200mg/dL (11 mmol/L) ở BN nhiễm toan ketone hay 250 mg/dL (14 mmol/L) ở BN tăng áp lực thẩm thấu thì chuyển sang truyền glucose 5% + NaCl 0,9% và đồng thời giảm tốc độ truyền insulin xuống 0,02 - 0,05 UI/kg/h. d) Một số BN đái tháo đường có nhiễm toan ketone nhẹ có thể điều trị insulin dưới da",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 4.4. Insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              113.2,
+              392.7,
+              127.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              133.9,
+              527.0,
+              148.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              148.9,
+              527.1,
+              178.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              184.6,
+              400.9,
+              199.1
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              205.7,
+              527.1,
+              220.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              220.8,
+              527.1,
+              250.0
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              256.6,
+              527.1,
+              271.2
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              271.7,
+              527.1,
+              315.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              322.4,
+              527.1,
+              336.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              337.5,
+              527.1,
+              366.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              373.3,
+              527.1,
+              387.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              388.4,
+              387.2,
+              402.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              409.2,
+              473.1,
+              423.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              430.2,
+              527.1,
+              444.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              445.2,
+              527.1,
+              474.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              481.1,
+              339.1,
+              495.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              502.1,
+              256.5,
+              516.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Nguyên tắc điều trị cho người bệnh đái tháo đường a) Lập kế hoạch toàn diện, tổng thể, lấy người bệnh làm trung tâm, cá nhân hóa cho mỗi người mắc đái tháo đường, phát hiện và dự phòng sớm, tích cực các yếu tố nguy cơ, giảm các tai biến và biến cố. b) Đánh giá tổng thể và quyết định điều trị dựa trên cơ sở: - Tình trạng sức khỏe chung, bệnh lý đi kèm, các chức năng trong hoạt động thường ngày, thói quen sinh hoạt, điều kiện kinh tế, xã hội, yếu tố tâm lý, tiên lượng sống, cá thể hoá mục tiêu điều trị. - Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có. c) Dịch vụ tư vấn dinh dưỡng, hoạt động thể lực, tự theo dõi, hỗ trợ điều trị nên được triển khai, sẵn sàng cung cấp, hỗ trợ cho bác sỹ điều trị, điều dưỡng, nhân viên y tế, người chăm sóc và BN. d) Chất lượng chăm sóc, điều trị BN đái tháo đường cần được thường xuyên giám sát, lượng giá và hiệu chỉnh cho phù hợp 1-2 lần/năm e) Các phương pháp điều trị tổng thể bao gồm một số các biện pháp sau: - Tư vấn, hỗ trợ, can thiệp thay đổi lối sống: không hút thuốc, không uống rượu bia, chế độ ăn và hoạt động thể lực (áp dụng cho tất cả người bệnh, các giai đoạn). - Tư vấn tuân thủ điều trị, kiểm soát cân nặng - Thuốc uống hạ đường huyết",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22,
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              658.3,
+              523.4,
+              672.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              679.3,
+              462.8,
+              693.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              77.5,
+              389.7,
+              91.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              97.9,
+              258.0,
+              112.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              118.9,
+              349.0,
+              133.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              139.9,
+              333.9,
+              154.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              160.7,
+              451.3,
+              175.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              181.7,
+              479.9,
+              196.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              202.6,
+              340.8,
+              217.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              223.8,
+              527.1,
+              238.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              238.8,
+              228.1,
+              253.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              259.6,
+              314.7,
+              274.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              520.2,
+              295.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              301.6,
+              436.4,
+              316.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              322.6,
+              420.9,
+              337.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              343.5,
+              213.8,
+              358.0
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              364.6,
+              526.6,
+              379.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              379.7,
+              527.1,
+              408.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              415.5,
+              516.2,
+              430.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              436.4,
+              252.5,
+              450.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              457.5,
+              478.7,
+              472.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              478.5,
+              526.9,
+              493.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              493.6,
+              527.1,
+              537.8
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              544.3,
+              526.9,
+              558.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              559.4,
+              527.1,
+              603.7
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2 Hình 2: Lược đồ lựa chọn thuốc và phương pháp điều trị ĐTĐ típ 2 4. 1. Các yếu tố cần xem xét khi chọn lựa thuốc điều trị: a) Hiệu quả giảm glucose huyết b) Nguy cơ hạ glucose máu: sulfonylurea, insulin c) Tăng cân: Pioglitazon, insulin, sulfonylurea d) Giảm cân: GLP-1 RA, ức chế SGLT2, ức chế DPP-4 (giảm cân ít) e) Không ảnh hưởng nhiều lên cân nặng: ức chế enzym DPP-4, metformin f) Ảnh hưởng lên bệnh lý tim mạch do xơ vữa: - Hiệu quả có lợi (bằng chứng rõ ràng: GLP-1 RA và ức chế SGLT-2 trừ lixisenatide trung tính) - Có thể có lợi pioglitazone và metformin g) Ảnh hưởng lên suy tim, đặc biệt suy tim phân suất tống máu giảm LVEF<45%: - SGLT-2i giảm tiến triển suy tim, nguy cơ nhập viện do duy tim - Chống chỉ định dùng nhóm TZD do tăng suy tim sung huyết h) Ảnh hưởng lên thận: - Tác động tốt, giúp phục hồi chức năng thận, giảm tiến triển bệnh thận mạn: AECi, SGLT-2i. Nếu không dung nạp hoặc chống chỉ định với SGLT-2i hoặc mức lọc cầu thận không phù hợp, bổ sung GLP-1 RA - Tác động không có lợi hoặc thận trọng, giảm liều khi suy thận: SU, Metformin i) Các đối tượng BN đặc biệt: - Người cao tuổi ( > 65 tuổi): Không cần chỉnh liều GLP-1 RA, SGLT-2i - Suy thận: Không cần chỉnh liều GLP-1 RA, Linaglipin đối với suy thận nhẹ, trung bình hay nặng. SGLT-2i được ưu tiên trên BN có eGFR 30-60 mL/phút/1,73m2 da hoặc albumin niệu>30mg/g creatinin để giảm tiến triển bệnh thận mạn - Suy gan: Không cần chỉnh liều GLP-1 RA, SGLT-2i đối với suy gan nhẹ hoặc trung bình.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "89fe312273702119629a3c4ed859105dacb2a39a847005d2748b183adb800d82",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          45
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              487.8,
+              379.1,
+              502.2
+            ],
+            "page": 45
+          },
+          {
+            "bbox": [
+              85.1,
+              508.3,
+              527.1,
+              522.8
+            ],
+            "page": 45
+          },
+          {
+            "bbox": [
+              103.1,
+              523.4,
+              527.1,
+              552.7
+            ],
+            "page": 45
+          },
+          {
+            "bbox": [
+              85.1,
+              559.4,
+              498.6,
+              573.7
+            ],
+            "page": 45
+          },
+          {
+            "bbox": [
+              85.1,
+              580.3,
+              454.9,
+              594.6
+            ],
+            "page": 45
+          },
+          {
+            "bbox": [
+              122.8,
+              601.6,
+              489.3,
+              616.0
+            ],
+            "page": 45
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.4. Áp lực thẩm thấu máu: Bình thường từ 275 – 295 a) Ở BN đái tháo đường có tăng áp lực thẩm thấu, áp lực thẩm thấu hiệu dụng thường > 320 mosmol/kg. Có thể ước tính áp lực thẩm thấu hiệu dụng bằng công thức sau, sử dụng Na đo được chức không phải Na ―hiệu chỉnh‖: Áp lực thẩm thấu hiệu dụng = [2 x Na (mEq/L)] + [glucose (mg/dL) : 18] hoặc Áp lực thẩm thấu hiệu dụng = [2 x Na (mmol/L)] + Glucose (mmol/L) Bảng 7: Chẩn đoán BN ĐTĐ có nhiễm toan ketone và tăng ALTT",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 2.4. Áp lực thẩm thấu máu: Bình thường từ 275 – 295",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              427.0,
+              527.1,
+              527.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              530.5,
+              527.1,
+              562.0
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              103.1,
+              564.8,
+              527.1,
+              682.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Vì glucagon có thể tiêm bắp nên tất cả bệnh nhân đái tháo đường đang dung insulin (hoăc gia đình họ) cần luôn mang theo glucagon và biết cách tiêm nếu cần. d) Theo dõi - Chú ý thời gian tác dụng của insulin hoặc các thuốc uống hạ đường máu mà bệnh nhân đã sử dụng. - Kiểm tra đường máu mao mạch mỗi giờ cho tới khi nồng độ glucose máu ổn định. Nói chung bệnh nhân cần được theo dõi qua thời gian tác dụng đỉnh của insulin, cụ thể như khoảng từ 30 phút tới 1-2 giờ đối với insulin lispro hoặc insulin aspart, 2 – 4 giờ đối với regular insulin, hoặc 6 – 8 giờ đối với NPH. Insulin glargine không có hoạt động đỉnh và nói chung bản thân nó không gây hạ đường máu. Những bệnh nhân dùng insulin tác dụng chậm có thời gian tác dụng đỉnh như lente hoặc ultralente, hoặc bệnh nhân uống thuốc sulfonylurea thì cần phải được theo dõi trong bệnh viện.",
+        "title": "PHẦN 6 / 3. Xử trí",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 9,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+        "citation_id": 10,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              298.4,
+              527.1,
+              312.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              313.5,
+              527.1,
+              342.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              349.3,
+              527.1,
+              363.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              364.3,
+              186.9,
+              378.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              399.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              400.2,
+              527.1,
+              429.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              436.1,
+              413.1,
+              450.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              457.1,
+              527.1,
+              471.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              472.1,
+              173.5,
+              486.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              493.1,
+              425.9,
+              507.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              513.9,
+              527.1,
+              528.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              529.2,
+              527.1,
+              558.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              564.9,
+              527.1,
+              579.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              579.9,
+              527.1,
+              654.1
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              660.5,
+              527.1,
+              675.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              675.7,
+              149.7,
+              690.0
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "c) Phối hợp thuốc sớm nên được cân nhắc ở một số BN khi bắt đầu khởi trị để hạn chế thất bại và đạt mục tiêu điều trị nhanh, tốt hơn. Không lựa chọn các thuốc cùng 1 nhóm, cùng cơ chế tác dụng. d) Sau khi khởi trị, metformin nên được duy trì nếu vẫn dung nạp và không có chống chỉ định. e) Với các BN không có bệnh tim mạch do vữa xơ hoặc không có yếu tố nguy cơ BTMDVX: sau khi khởi trị metformin mà không đạt mục tiêu đường huyết thì cân nhắc lựa chọn các nhóm khác theo phác đồ: - Nếu chi phí điều trị là vấn đề chính: ưu tiên chọn SU, TZD - Nếu người bệnh có nguy cơ cao hạ glucose máu: ưu tiên chọn DPP-4i, SGLT-2i, GLP-1, TZD - Nếu người bệnh cần giảm cân: ưu tiên chọn SGLT-2i, GLP-1 f) Sử dụng sớm insulin nên cân nhắc nếu có bằng chứng của dị hóa (giảm cân), triệu chứng tăng đường huyết, hoặc nếu mức A1C ≥9% hoặc mức glucose huyết rất cao ≥300 mg/dL (16.7 mmol/L). g) Ở BN ĐTĐ típ 2 không đạt được HbA1c mục tiêu với thuốc hạ đường huyết uống thì thuốc đồng vận thụ thể GLP-1 được ưu tiên hơn là insulin nhờ vào khả năng kiểm soát đường huyết tốt, cải thiện chức năng tế bào beta, hiệu quả giảm cân tốt, lợi ích trên tim mạch và tỉ lệ mắc biến chứng hạ đường huyết thấp của GLP-1 RA khi đơn trị liệu hay phối hợp với các thuốc điều trị đái tháo đường dạng uống đã được chứng minh. h) Với BN ĐTĐ típ 2 không đạt mục tiêu điều trị, cần điều trị tích cực ngay không trì hoãn.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "342ab29914994b63c53d237a7db5c4137260526a8fe760ca1901214243ed74a0",
+        "citation_id": 11,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              628.5,
+              266.9,
+              643.0
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              649.1,
+              527.1,
+              663.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              664.2,
+              402.9,
+              678.5
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              685.1,
+              347.6,
+              699.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3. Các loại thuốc điều trị ĐTĐ - Thuốc uống: Metformin, Sulfonylurea, ức chế enzym alpha glucosidase, ức chế kênh SGLT2, ức chế enzym DPP- 4, TZD (Pioglitazon). - Thuốc tiêm: Insulin, đồng vận thụ thể GLP-1.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 3. Các loại thuốc điều trị ĐTĐ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+        "citation_id": 12,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          3,
+          4
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              508.1,
+              530.7,
+              539.7
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              546.4,
+              390.2,
+              561.9
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              568.5,
+              425.6,
+              584.0
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              590.6,
+              269.2,
+              606.1
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              612.7,
+              362.4,
+              628.2
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              634.8,
+              560.3,
+              666.4
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              672.9,
+              431.9,
+              688.5
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              72.2,
+              545.8,
+              136.0
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              142.7,
+              347.9,
+              158.2
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              164.8,
+              557.9,
+              196.4
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              202.9,
+              518.9,
+              218.5
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              225.0,
+              194.5,
+              240.5
+            ],
+            "page": 4
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4.2. Các biện pháp tích cực thay đổi lối sống: áp dụng cho mọi bệnh nhân để ngăn ngừa tiến triển và giảm được huyết áp, giảm số thuốc cần dùng … - Chế độ ăn hợp lý, đảm bảo đủ kali và các yếu tố vi lượng:\n+ Giảm ăn mặn (< 6 gam muối hay 1 thìa cà phê muối mỗi ngày).\n+ Tăng cường rau xanh, hoa quả tươi.\n+ Hạn chế thức ăn có nhiều cholesterol và axít béo no.\n- Tích cực giảm cân (nếu quá cân), duy trì cân nặng lý tưởng với chỉ số khối cơ thể (BMI: body mass index) từ 18,5 đến 22,9 kg/m2.\n- Cố gắng duy trì vòng bụng dưới 90cm ở nam và dưới 80cm ở nữ.\n- Hạn chế uống rượu, bia: số lượng ít hơn 3 cốc chuẩn/ngày (nam), ít hơn 2 cốc chuẩn/ngày (nữ) và tổng cộng ít hơn 14 cốc chuẩn/tuần (nam), ít hơn 9 cốc chuẩn/tuần (nữ). 1 cốc chuẩn chứa 10g ethanol tương đương với 330ml bia hoặc 120ml rượu vang, hoặc 30ml rượu mạnh.\n- Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào.\n- Tăng cường hoạt động thể lực ở mức thích hợp: tập thể dục, đi bộ hoặc vận động ở mức độ vừa phải, đều đặn khoảng 30-60 phút mỗi ngày.\n- Tránh lo âu, căng thẳng thần kinh; cần chú ý đến việc thư giãn, nghỉ ngơi hợp lý.\n- Tránh bị lạnh đột ngột.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4.2. Các biện pháp tích cực thay đổi lối sống: áp dụng cho mọi bệnh nhân để ngăn",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "a6d43b9f6f03ca498417d27522e7f430ae8e641f84aed970199c75585f3ab8ee",
+        "citation_id": 13,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          63
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              361.3,
+              527.1,
+              420.5
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              426.9,
+              527.1,
+              441.5
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              103.1,
+              442.0,
+              527.1,
+              486.3
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              492.7,
+              527.1,
+              507.2
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              103.1,
+              507.9,
+              527.1,
+              552.1
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              558.5,
+              524.0,
+              573.0
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              573.7,
+              527.1,
+              603.0
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              103.1,
+              605.8,
+              527.1,
+              637.8
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              103.1,
+              650.2,
+              513.0,
+              664.6
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              671.3,
+              492.5,
+              685.8
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              692.1,
+              527.1,
+              781.2
+            ],
+            "page": 63
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Nguy cơ viêm tụy cấp thay đổi theo nghiên cứu. - Saxagliptin: viên 2,5-5mg, uống 1 lần trong ngày. Liều giảm đến 2,5 mg/ngày khi độ lọc cầu thận giảm dưới 50 mL/1 phút. Thuốc giảm HbA1c khoảng 0,5- 0,9%. Tác dụng phụ gồm viêm hầu họng, nhiễm trùng hô hấp trên, mẩn ngứa, dị ứng, nhiễm trùng tiết niệu. - Vildagliptin: viên 50 mg, uống 1-2 lần/ngày. Giảm HbA1c khoảng 0,5-1%. Tác dụng phụ gồm viêm hầu họng, nhiễm trùng hô hấp trên, chóng mặt, nhức đầu. Có 1 số báo cáo hiếm gặp về viêm gan khi dùng thuốc. Khuyến cáo theo dõi chức năng gan mỗi 3 tháng trong năm đầu tiên khi sử dụng và định kỳ sau đó. - Linagliptin: viên 5 mg uống 1 lần trong ngày. Thuốc giảm HbA1c khoảng 0,4- 0,6% khi kết hợp với sulfonylurea, metformin, pioglitazone. - 90% thuốc được thải không chuyển hóa qua đường gan mật, 1-6% thải qua đường thận vào nước tiểu. Thuốc không cần chỉnh liều khi độ lọc cầu thận giảm đến 15 mL/phút. Tác dụng phụ có thể gặp: ho, viêm hầu họng, mẩn ngứa, dị ứng, viêm tụy cấp. b) Thuốc đồng vận thụ thể GLP-1 (GLP-1RA: GLP-1 Receptor Agonist) Thuốc đồng vận thụ thể GLP-1 hoạt động thông qua tương tác đặc hiệu với các thụ thể GLP-1 trên tế bào beta tụy, kích thích sự tiết insulin và làm giảm sự tiết glucagon không thích hợp theo cách phụ thuộc glucose. GLP-1 RA làm chậm sự làm rỗng dạ dày, làm giảm cân nặng và khối lượng chất béo trong cơ thể qua cơ chế bao gồm làm giảm cảm giác đói và giảm năng lượng nạp vào.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 6. Thuốc có tác dụng Incretin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+        "citation_id": 14,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              73.2,
+              550.3,
+              567.8,
+              678.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              679.3,
+              571.8,
+              721.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              722.4,
+              569.9,
+              750.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              751.2,
+              549.7,
+              793.7
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Giáo dục, tư vấn cho người bệnh tăng huyết áp 1. Tích cực thay đổi lối sống: a) Chế độ ăn hợp lý: - Giảm ăn mặn, đảm bảo đủ kali và các yếu tố vi lượng; - Tăng cường rau xanh, quả tươi, nhiều mầu sắc, ưu tiên các loại hạt thô, dầu thực vật; - Hạn chế thức ăn nhiều cholesterol và axít béo no; cân đối dầu thực vật và mỡ động vật; - Hạn chế thức ăn chế biến sẵn, đồ uống ngọt có gas. b) Duy trì cân nặng lý tưởng: BMI 18,5 đến 22,9 kg/m2; vòng bụng <90cm (nam) và <80cm (nữ); c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ). Không uống rượu nhiều cùng một lúc; d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc; e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động); f) Tránh lo âu, căng thẳng; cần có thời gian thư giãn, nghỉ ngơi hợp lý, tránh bị lạnh đột ngột. 2. Tuân thủ điều trị, không tự ý bỏ thuốc hoặc giảm liều khi không có chỉ định của Bác sỹ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Giáo dục, tư vấn cho người bệnh tăng huyết áp",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+        "citation_id": 15,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          73
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              400.9,
+              223.6,
+              415.4
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              421.5,
+              527.1,
+              436.1
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              436.6,
+              201.3,
+              450.9
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              457.4,
+              267.8,
+              471.9
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              478.3,
+              527.1,
+              492.8
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              493.5,
+              527.1,
+              522.8
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              529.2,
+              527.1,
+              543.7
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              544.4,
+              527.1,
+              573.6
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              580.1,
+              527.0,
+              594.6
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              595.2,
+              527.1,
+              624.5
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              631.0,
+              527.1,
+              645.5
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              646.0,
+              527.1,
+              705.3
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              711.6,
+              527.1,
+              726.2
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              726.8,
+              487.1,
+              741.2
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              747.6,
+              301.0,
+              762.2
+            ],
+            "page": 73
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6. Cách sử dụng insulin - Insulin là thuốc có tác dụng hạ glucose máu mạnh nhất. Không có giới hạn trong việc giảm HbA1c. - Không có giới hạn liều insulin. - Insulin chỉ được tiêm dưới da (ngoại trừ trường hợp cấp cứu), vị trí tiêm là ở bụng, phần trên cánh tay, đùi. Insulin được hấp thu thay đổi tùy tình trạng BN vị trí tiêm. - Trường hợp cấp cứu hôn mê do nhiễm ceton acid, tăng áp lực thẩm thấu máu, lúc phẫu thuật, Regular insulin (Insulin thường) được sử dụng để truyền tĩnh mạch. - Dùng phối hợp với thuốc viên: liều khởi đầu của insulin nền (dùng insulin tác dụng trung bình hay tác dụng dài) là 0,1 – 0,2 đơn vị/kg cân nặng, tiêm dưới da vào buổi tối trước khi đi ngủ hoặc vào một giờ nhất định trong ngày. - Điều trị chỉ bằng insulin (ĐTĐ típ 1- ĐTĐ típ 2) có biểu hiện thiếu hụt insulin nặng: liều khởi đầu insulin là: 0,25 – 0,5 đơn vị/kg cân nặng/ngày. Tổng liều Insulin chia thành 1/2 -1/3 dùng cho insulin nền (Degludec, Glargine, Detemir hoặc NPH), phần còn lại chia tiêm trước 3 bữa ăn sáng, trưa, chiều (Aspart, Lispro, Glulisine, hoặc Regular insulin). - Có thể dùng insulin trộn sẵn, thường insulin trộn sẵn tiêm 2 lần/ngày vào bữa ăn sáng và chiều. Một số Insulin trộn sẵn loại analog có thể tiêm 3 lần/ngày. - Điều chỉnh liều insulin mỗi 3-4 ngày.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 6. Cách sử dụng insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "c67adbedc5539da3eba16b532b02223745840f8f4d28790f6dc4dfed046fee8b",
+        "citation_id": 16,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          216
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              154.5,
+              154.7,
+              166.5
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              174.0,
+              484.9,
+              213.6
+            ],
+            "page": 216
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "3. Suy tim tâm thu Dùng lợi tiểu, ức chế men chuyển hoặc ức chế thụ thể, chẹn beta, thuốc kháng aldosteron, digitalis; nếu người bệnh có bệnh cơ tim thiếu máu, dùng statin. Kiểm soát nhịp tim và huyết áp.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 3. Suy tim tâm thu",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-048",
+    "method": "dense",
+    "mode": "sema_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16428608700516634,
+        "input_tokens": 206,
+        "output": "{\n  \"intent\": \"điều trị\",\n  \"entities\": [\n    \"allopurinol\",\n    \"bệnh gút\",\n    \"đái tháo đường\"\n  ],\n  \"constraints\": [\n    \"người đái tháo đường\"\n  ],\n  \"query\": \"hướng dẫn liều allopurinol điều trị bệnh gút ở bệnh nhân đái tháo đường\"\n}",
+        "output_tokens": 92,
+        "peak_gpu_gib": 57.1504020690918,
+        "reasoning": "off",
+        "seconds": 9.957165576997795,
+        "stage": "sema_interpret",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.239577195796628
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.8076086819928605,
+        "input_tokens": 3979,
+        "output": "{\"sufficient\": false, \"gap\": \"Các tài liệu hiện tại chỉ tập trung vào chẩn đoán và điều trị đái tháo đường (ĐTĐ) (hạ đường huyết, insulin, thuốc uống hạ đường huyết) mà không đề cập đến việc điều trị bệnh gút bằng allopurinol, đặc biệt là liều dùng cho bệnh nhân ĐTĐ. Cần tìm tài liệu hướng dẫn điều trị bệnh gút hoặc tương tác thuốc allopurinol với ĐTĐ.\", \"queries\": [\"liều allopurinol bệnh gút đái tháo đường\", \"hướng dẫn điều trị bệnh gút allopurinol\", \"allopurinol liều dùng bệnh nhân suy thận đái tháo đường\"]}",
+        "output_tokens": 146,
+        "peak_gpu_gib": 58.09081411361694,
+        "reasoning": "off",
+        "seconds": 16.62507248998736,
+        "stage": "sema_explore",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.781916595427187
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 1.3541276540054241,
+        "input_tokens": 6789,
+        "output_tokens": 365,
+        "peak_gpu_gib": 58.79128408432007,
+        "reasoning": "off",
+        "seconds": 41.02702528500231,
+        "stage": "sema_arbiter",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.896574817804986
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16498370699991938,
+        "input_tokens": 588,
+        "output_tokens": 139,
+        "peak_gpu_gib": 57.24565315246582,
+        "reasoning": "low",
+        "seconds": 15.107440681007574,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.200764241606114
+      }
+    ],
+    "model_question": "Tài liệu có hướng dẫn dùng allopurinol điều trị bệnh gút ở người đái tháo đường không? Nếu có thì liều bao nhiêu?",
+    "omitted": [],
+    "question": "Tài liệu có hướng dẫn dùng allopurinol điều trị bệnh gút ở người đái tháo đường không? Nếu có thì liều bao nhiêu?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether the provided evidence report contains guidance on using allopurinol to treat gout in diabetic patients, and if so, what the dose would be.\n\nLooking at the evidence report, it clearly states that:\n1. None of the 16 documents mention gout or allopurinol\n2. The documents focus on type 2 diabetes, hypertension, and related complications\n3. The information about allopurinol for gout in diabetic patients is completely absent from the document set\n\nTherefore, the correct answer based on the evidence report is that there is insufficient evidence to answer this question.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "b702c4233303ff66219e304893306b8997d1fd4a3352a17279645b1139fa2975",
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+      "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+      "89fe312273702119629a3c4ed859105dacb2a39a847005d2748b183adb800d82",
+      "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+      "342ab29914994b63c53d237a7db5c4137260526a8fe760ca1901214243ed74a0",
+      "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+      "a6d43b9f6f03ca498417d27522e7f430ae8e641f84aed970199c75585f3ab8ee",
+      "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+      "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+      "c67adbedc5539da3eba16b532b02223745840f8f4d28790f6dc4dfed046fee8b"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 83.316,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 15.112,
+      "retrieve": 0.011,
+      "sema_arbiter": 41.048,
+      "sema_explore": 16.638,
+      "sema_interpret": 9.959,
+      "sema_search": 0.029,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8800511956214905
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.875859260559082
+          },
+          {
+            "chunk_id": "b702c4233303ff66219e304893306b8997d1fd4a3352a17279645b1139fa2975",
+            "score": 0.8709218502044678
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.8705737590789795
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.8701650500297546
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.8694434762001038
+          },
+          {
+            "chunk_id": "89fe312273702119629a3c4ed859105dacb2a39a847005d2748b183adb800d82",
+            "score": 0.8686137199401855
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.8685101270675659
+          }
+        ],
+        "query": "hướng dẫn liều allopurinol điều trị bệnh gút ở bệnh nhân đái tháo đường; điều trị; allopurinol, bệnh gút, đái tháo đường; người đái tháo đường",
+        "stage": "retrieve"
+      },
+      {
+        "gap": "Các tài liệu hiện tại chỉ tập trung vào chẩn đoán và điều trị đái tháo đường (ĐTĐ) (hạ đường huyết, insulin, thuốc uống hạ đường huyết) mà không đề cập đến việc điều trị bệnh gút bằng allopurinol, đặc biệt là liều dùng cho bệnh nhân ĐTĐ. Cần tìm tài liệu hướng dẫn điều trị bệnh gút hoặc tương tác th",
+        "next_queries": 3,
+        "round": 1,
+        "stage": "sema",
+        "sufficient": false
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8776116371154785
+          },
+          {
+            "chunk_id": "89fe312273702119629a3c4ed859105dacb2a39a847005d2748b183adb800d82",
+            "score": 0.8753941059112549
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8741464614868164
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.873964786529541
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.8733017444610596
+          },
+          {
+            "chunk_id": "b702c4233303ff66219e304893306b8997d1fd4a3352a17279645b1139fa2975",
+            "score": 0.8726343512535095
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.8723176121711731
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.8699455261230469
+          }
+        ],
+        "query": "liều allopurinol bệnh gút đái tháo đường",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "342ab29914994b63c53d237a7db5c4137260526a8fe760ca1901214243ed74a0",
+            "score": 0.8578425645828247
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8563524484634399
+          },
+          {
+            "chunk_id": "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+            "score": 0.8556629419326782
+          },
+          {
+            "chunk_id": "a6d43b9f6f03ca498417d27522e7f430ae8e641f84aed970199c75585f3ab8ee",
+            "score": 0.8536742925643921
+          },
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.852850079536438
+          },
+          {
+            "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+            "score": 0.8522457480430603
+          },
+          {
+            "chunk_id": "c67adbedc5539da3eba16b532b02223745840f8f4d28790f6dc4dfed046fee8b",
+            "score": 0.8518823385238647
+          },
+          {
+            "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+            "score": 0.8516342639923096
+          }
+        ],
+        "query": "hướng dẫn điều trị bệnh gút allopurinol",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.881759762763977
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.874505877494812
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8741961121559143
+          },
+          {
+            "chunk_id": "b702c4233303ff66219e304893306b8997d1fd4a3352a17279645b1139fa2975",
+            "score": 0.8730644583702087
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8716541528701782
+          },
+          {
+            "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+            "score": 0.8697339296340942
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.8690437078475952
+          },
+          {
+            "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+            "score": 0.8667442202568054
+          }
+        ],
+        "query": "allopurinol liều dùng bệnh nhân suy thận đái tháo đường",
+        "stage": "sema_search"
+      }
+    ],
+    "variant": "sema_rag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "b3c0ca124f98f589776cf851fed91991c627c7db0f932a61c9b872f31866b010",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

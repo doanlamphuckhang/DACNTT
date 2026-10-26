@@ -1,0 +1,9 @@
+{
+  "chunks": 559,
+  "entities": 2476,
+  "extraction_calls": 568,
+  "failed_chunks": 9,
+  "fingerprint": "75b58c88167dfe37e50313128a49ac0789b8dc4c2fa64df8cad73513fcdb357a",
+  "output_tokens": 517584,
+  "relations": 3908
+}

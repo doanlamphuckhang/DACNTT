@@ -1,0 +1,374 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T03:11:29+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 451,
+                  "start": 0,
+                  "text": "Đáng lưu ý, có tới 70% trường hợp ĐTĐ típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…) Ở Việt Nam, năm 1990 của thế kỷ trước, tỷ lệ bệnh ĐTĐ chỉ là 1,1% (ở thành phố Hà Nội), 2,52% (ở thành phố Hồ Chí Minh), 0,96% (ở thành phố Huế), thì nghiên cứu năm 2012 của Bệnh viện Nội tiết Trung ương cho thấy: tỷ lệ hiện mắc đái tháo đường trên toàn quốc ở người trưởng thành là 5,42%,"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo Bộ Y tế, có tới 70% trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…)."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            0,
+            451
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              269.1,
+              527.1,
+              432.9
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              439.5,
+              527.1,
+              648.3
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Đáng lưu ý, có tới 70% trường hợp ĐTĐ típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…) Ở Việt Nam, năm 1990 của thế kỷ trước, tỷ lệ bệnh ĐTĐ chỉ là 1,1% (ở thành phố Hà Nội), 2,52% (ở thành phố Hồ Chí Minh), 0,96% (ở thành phố Huế), thì nghiên cứu năm 2012 của Bệnh viện Nội tiết Trung ương cho thấy: tỷ lệ hiện mắc đái tháo đường trên toàn quốc ở người trưởng thành là 5,42%, tỷ lệ đái tháo đường chưa được chẩn đoán trong cộng đồng là 63,6%. Tỷ lệ rối loạn dung nạp glucose là 7,3%, rối loạn glucose huyết lúc đói 1,9% (toàn quốc năm 2003). Theo kết quả điều tra STEPwise về các yếu tố nguy cơ của bệnh không lây nhiễm do Bộ Y tế thực hiện năm 2015, ở nhóm tuổi từ 18-69, cho thấy tỷ lệ ĐTĐ toàn quốc là 4,1%, tiền ĐTĐ là 3,6%, trong đó tỷ lệ ĐTĐ được chẩn đoán là 31,1%, tỷ lệ ĐTĐ chưa được chẩn đoán là 69,9%. Trong số những người được chẩn đoán, tỷ lệ ĐTĐ được quản lý tại cơ sở y tế: 28,9%, tỷ lệ ĐTĐ chưa được quản lý: 71,1%. Dữ liệu cập nhật của Liên đoàn Đái tháo đường Quốc tế (IDF) cho thấy năm 2019 Việt Nam có tỷ lệ 6% người trưởng thành mắc ĐTĐ.",
+        "title": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-009",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6221959719987353,
+        "input_tokens": 3046,
+        "output": "{\"grades\": {\"1\": \"dung\", \"2\": \"sai\", \"3\": \"sai\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 59,
+        "peak_gpu_gib": 57.857664585113525,
+        "reasoning": "off",
+        "seconds": 7.191710015998979,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.203890294345314
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17016745699947933,
+        "input_tokens": 652,
+        "output_tokens": 156,
+        "peak_gpu_gib": 57.26160383224487,
+        "reasoning": "low",
+        "seconds": 17.176136357003998,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.082368511611584
+      }
+    ],
+    "model_question": "Theo Bộ Y tế, có tới bao nhiêu phần trăm trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bằng lối sống lành mạnh?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế, có tới bao nhiêu phần trăm trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bằng lối sống lành mạnh?",
+    "raw_answer": "Theo Bộ Y tế, có tới **70%** trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…). [1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about what percentage of type 2 diabetes cases can be prevented or delayed by healthy lifestyle according to the Ministry of Health.\n\nLooking at document [1], the first sentence states: \"Đáng lưu ý, có tới 70% trường hợp ĐTĐ típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…)\"\n\nSo the answer is 70%.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 24.535,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.207,
+      "generate": 17.181,
+      "retrieve": 0.012,
+      "verify": 0.077
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+            "score": 0.8835670948028564
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8671831488609314
+          },
+          {
+            "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+            "score": 0.8638201951980591
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8622926473617554
+          },
+          {
+            "chunk_id": "19fd678ec4d9576e16d8a9ec2edca1a401a5c2b88750d7e67efc82de946bbaf8",
+            "score": 0.8597831726074219
+          },
+          {
+            "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+            "score": 0.8576012849807739
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": 0.8541293144226074
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.8534324169158936
+          }
+        ],
+        "query": "Theo Bộ Y tế, có tới bao nhiêu phần trăm trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bằng lối sống lành mạnh?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "dung",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Bộ Y tế, có tới **70%** trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…).",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Bộ Y tế, có tới **70%** trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…)."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9301637411117554,
+          "binding": "not_table",
+          "claim": "Theo Bộ Y tế, có tới 70% trường hợp đái tháo đường típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…).",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.519160270690918,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 7,
+            "kept": 6,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 762,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.20758098363876343,
+              0.2732587456703186,
+              0.519160270690918
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              0
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9301637411117554,
+                0.03318560868501663,
+                0.0366506427526474
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7923106551170349,
+                0.16453136503696442,
+                0.04315794259309769
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5963753461837769,
+                0.2741951048374176,
+                0.12942954897880554
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0
+      ],
+      "spans": {
+        "1": [
+          [
+            0,
+            451
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "bc82968270357ecc52ccc3e0e9411a534aa3b1bb364945a0629de2787c202c88",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

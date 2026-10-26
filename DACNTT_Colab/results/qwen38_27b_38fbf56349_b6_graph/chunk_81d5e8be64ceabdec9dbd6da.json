@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 626,
+        "output_tokens": 1401,
+        "seconds": 150.81407803799993
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nhân cần duy trì 3 bữa ăn chính và cá nhân hóa bữa phụ.",
+        "name": "BN",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số cần được kiểm soát, có nguy cơ hạ hoặc tăng.",
+        "name": "đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm thuốc có nguy cơ gây hạ đường huyết.",
+        "name": "thuốc kích thích insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Phương pháp điều trị có nguy cơ gây hạ đường huyết.",
+        "name": "tiêm insulin",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng nguy hiểm cần phòng ngừa bằng bữa phụ.",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Hoạt động cần bổ sung bữa phụ trước và trong khi tập.",
+        "name": "tập thể dục thể thao cường độ cao",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bệnh lý kèm theo cần tư vấn chuyên gia về bữa phụ.",
+        "name": "bệnh lý gan, thận",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm thực phẩm như bánh mỳ, khoai nướng không nên dùng trong bữa phụ.",
+        "name": "thực phẩm tăng đường huyết nhanh",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thực phẩm nhiều xơ, nước, ít bột đường phù hợp khi đường huyết cao.",
+        "name": "dưa chuột",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các sản phẩm như bánh, sữa, ngũ cốc được khuyến nghị sử dụng.",
+        "name": "sản phẩm dành cho BN đái tháo đường",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nhóm bệnh nhân đang giảm cân cần báo bác sĩ nếu đường huyết thấp.",
+        "name": "BN thừa cân",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bữa ăn bổ sung chiếm 10-15% tổng năng lượng trong ngày.",
+        "name": "bữa phụ",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cá nhân hóa, kiểm soát đường huyết",
+        "relation": "BN cần cá nhân hóa bữa phụ dựa trên tình trạng kiểm soát đường huyết.",
+        "source": "BN",
+        "target": "bữa phụ"
+      },
+      {
+        "keywords": "nguy cơ, hạ đường huyết",
+        "relation": "Sử dụng thuốc kích thích insulin có nguy cơ gây hạ đường huyết.",
+        "source": "thuốc kích thích insulin",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "nguy cơ, hạ đường huyết",
+        "relation": "Tiêm insulin có nguy cơ gây hạ đường huyết vào thời điểm nhất định.",
+        "source": "tiêm insulin",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "phòng ngừa, thời điểm",
+        "relation": "Nếu có nguy cơ hạ đường huyết, BN nên có bữa phụ vào thời điểm đó.",
+        "source": "hạ đường huyết",
+        "target": "bữa phụ"
+      },
+      {
+        "keywords": "bổ sung năng lượng, tập luyện",
+        "relation": "BN tập thể dục cường độ cao nên có bữa phụ trước và trong khi tập.",
+        "source": "tập thể dục thể thao cường độ cao",
+        "target": "bữa phụ"
+      },
+      {
+        "keywords": "tư vấn, chuyên gia dinh dưỡng",
+        "relation": "BN có bệnh lý gan, thận cần hỏi bác sĩ để được hướng dẫn bữa phụ hợp lý.",
+        "source": "bệnh lý gan, thận",
+        "target": "bữa phụ"
+      },
+      {
+        "keywords": "cấm, bánh mỳ, khoai nướng",
+        "relation": "Không sử dụng các thực phẩm tăng đường huyết nhanh trong bữa phụ.",
+        "source": "thực phẩm tăng đường huyết nhanh",
+        "target": "bữa phụ"
+      },
+      {
+        "keywords": "nhiều xơ, ít bột đường",
+        "relation": "Khi đường huyết cao, BN nên lựa chọn dưa chuột cho bữa phụ.",
+        "source": "đường huyết",
+        "target": "dưa chuột"
+      },
+      {
+        "keywords": "khuyến nghị, bánh, sữa",
+        "relation": "Nên sử dụng các sản phẩm dành cho BN đái tháo đường trong bữa phụ.",
+        "source": "BN đái tháo đường",
+        "target": "sản phẩm dành cho BN đái tháo đường"
+      },
+      {
+        "keywords": "giảm cân, điều chỉnh",
+        "relation": "Nếu đường huyết thấp giữa các bữa, BN thừa cân nên báo bác sĩ để điều chỉnh.",
+        "source": "BN thừa cân",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "dư thừa, tăng cân",
+        "relation": "Nếu năng lượng bữa phụ dư thừa có thể gây tăng đường huyết.",
+        "source": "bữa phụ",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "thời điểm, nửa đêm",
+        "relation": "Bữa phụ cuối chiều hoặc trước ngủ chỉ thực hiện nếu có nguy cơ hạ đường huyết.",
+        "source": "bữa phụ",
+        "target": "hạ đường huyết"
+      }
+    ]
+  },
+  "result_sha256": "c357b12a42780d38b4b755fb1920585f20ce6a9bff36f0634f5a12aecb41d422",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

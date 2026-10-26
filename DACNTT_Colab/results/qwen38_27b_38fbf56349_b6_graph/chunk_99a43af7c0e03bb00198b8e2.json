@@ -1,0 +1,34 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 273,
+        "output_tokens": 169,
+        "seconds": 18.344263469996804
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số huyết áp cần được theo dõi",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Phiếu theo dõi số liệu sức khỏe",
+        "name": "Tracking Your Numbers worksheet",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "theo dõi, huyết áp, phiếu",
+        "relation": "Phiếu theo dõi số liệu được sử dụng để theo dõi tiến độ huyết áp",
+        "source": "Tracking Your Numbers worksheet",
+        "target": "blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "26a0e4afc8290726769dfbc12976411491e6a767f06b408248d3e93a92e35bb7",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

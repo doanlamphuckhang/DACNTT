@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 437,
+        "output_tokens": 1057,
+        "seconds": 114.13386715300294
+      }
+    ],
+    "entities": [
+      {
+        "description": "Mức độ nguy cơ tim mạch cao nhất dựa trên các yếu tố nguy cơ cụ thể",
+        "name": "Nguy cơ rất cao",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh tim mạch đã có, là yếu tố xác định nguy cơ rất cao",
+        "name": "bệnh động mạch (ĐM) vành",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường, bệnh nền đi kèm tổn thương cơ quan đích hoặc yếu tố nguy cơ chính",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Dấu hiệu tổn thương cơ quan đích trong bệnh ĐTĐ",
+        "name": "protein niệu",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tăng huyết áp độ III, là yếu tố nguy cơ tim mạch chính",
+        "name": "THA độ III",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số lipid máu dùng để đánh giá nguy cơ tim mạch",
+        "name": "cholesterol toàn phần máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tình trạng suy giảm chức năng thận nghiêm trọng",
+        "name": "Suy thận nặng",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tốc độ lọc cầu thận, chỉ số đánh giá chức năng thận",
+        "name": "MLCT",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Công cụ đánh giá nguy cơ tim mạch tổng thể 10 năm",
+        "name": "thang điểm SCORE",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tim mạch, biến cố, yếu tố nguy cơ",
+        "relation": "Đã có bệnh động mạch vành là yếu tố xác định nguy cơ rất cao",
+        "source": "bệnh động mạch (ĐM) vành",
+        "target": "Nguy cơ rất cao"
+      },
+      {
+        "keywords": "đái tháo đường, tổn thương cơ quan đích",
+        "relation": "ĐTĐ kèm tổn thương cơ quan đích hoặc yếu tố nguy cơ chính xác định nguy cơ rất cao",
+        "source": "ĐTĐ",
+        "target": "Nguy cơ rất cao"
+      },
+      {
+        "keywords": "tổn thương cơ quan đích, thận",
+        "relation": "Protein niệu là dấu hiệu tổn thương cơ quan đích trong ĐTĐ",
+        "source": "protein niệu",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "tăng huyết áp, yếu tố nguy cơ chính",
+        "relation": "THA độ III là yếu tố nguy cơ tim mạch chính dẫn đến nguy cơ rất cao khi kèm ĐTĐ",
+        "source": "THA độ III",
+        "target": "Nguy cơ rất cao"
+      },
+      {
+        "keywords": "lipid máu, ngưỡng, yếu tố nguy cơ chính",
+        "relation": "Cholesterol toàn phần máu ≥ 8 mmol/L (≥ 310mg/dL) là yếu tố nguy cơ chính dẫn đến nguy cơ rất cao khi kèm ĐTĐ",
+        "source": "cholesterol toàn phần máu",
+        "target": "Nguy cơ rất cao"
+      },
+      {
+        "keywords": "chức năng thận, biến chứng",
+        "relation": "Suy thận nặng là yếu tố xác định nguy cơ rất cao",
+        "source": "Suy thận nặng",
+        "target": "Nguy cơ rất cao"
+      },
+      {
+        "keywords": "tốc độ lọc cầu thận, ngưỡng, chức năng thận",
+        "relation": "MLCT < 30 ml/phút xác định tình trạng suy thận nặng",
+        "source": "MLCT",
+        "target": "Suy thận nặng"
+      },
+      {
+        "keywords": "đánh giá nguy cơ, 10 năm, ngưỡng",
+        "relation": "Nguy cơ tim mạch tổng thể 10 năm theo thang điểm SCORE > 10% xác định nguy cơ rất cao",
+        "source": "thang điểm SCORE",
+        "target": "Nguy cơ rất cao"
+      }
+    ]
+  },
+  "result_sha256": "572e007d5bb6524ca55ab13d01c03d576d281ea4ce242da5b267875cc9960211",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

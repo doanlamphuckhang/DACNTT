@@ -1,0 +1,643 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T16:51:35+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo khuyến cáo của NHLBI và AHA/ACC, Lp(a) không nằm trong bộ mỡ máu thường quy (gồm cholesterol toàn phần, LDL-C, HDL-C và triglyceride)."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Tuy nhiên, NHLBI khuyến cáo đo Lp(a) ít nhất một lần trong đời người trưởng thành như một yếu tố tăng nguy cơ, đặc biệt khi có tiền sử gia đình mắc bệnh mạch vành sớm hoặc bản thân đã có biến cố mạch máu dù LDL-C đã đạt mục tiêu."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "125"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Lp(a) cao (thường >50 mg/dL hoặc >125 nmol/L) là yếu tố nguy cơ độc lập của bệnh động mạch vành, đột quỵ và hẹp van động mạch chủ do vôi hóa."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "90"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nồng độ Lp(a) chủ yếu do di truyền quy định (khoảng 90% bởi gen LPA), nên tương đối ổn định trong suốt đời và ít bị ảnh hưởng bởi chế độ ăn hay tập luyện."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Lp(a) cao có thể giải thích hiện tượng biến cố mạch máu tái phát hoặc xảy ra sớm dù mức LDL-C đã được kiểm soát tốt."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 5,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "575f3098ea35327de3745c7c6011cb42eee90f3270d9e3fe3e376e9a686a6c65",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.024386724386724387,
+        "source_label": "NHLBI, Cholesterol máu: chẩn đoán",
+        "text": "A lipoprotein-a, or Lp(a), test is not usually part of a routine lipid panel. High levels of Lp(a) may mean you are at higher risk of heart or blood vessel diseases, even if your other cholesterol levels are healthy. The genes you inherit from your parents determine how much Lp(a) you have. Your Lp(a) level is unlikely to change much from childhood to old age.\n\nYour healthcare provider may order an Lp(a) test if you have a family history of stroke, early heart disease, such as a heart attack, or do not know your family medical history. If you have a high Lp(a) level, your provider may prescribe statins , a medicine to help lower your heart disease risk, even if your other cholesterol levels are in the healthy range.\n\nBrochure Cholesterol & Your Health: What You Need to Know Find out what your cholesterol numbers mean and use a tool to estimate the risk of having a heart attack. View the brochure",
+        "title": "Blood Cholesterol Diagnosis / Lipoprotein-a",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis"
+      },
+      {
+        "chunk_id": "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_checks_bp_cholesterol",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0066419539938049055,
+        "source_label": "NHLBI, Kiểm tra huyết áp và cholesterol",
+        "text": "High blood cholesterol is a condition in which your blood has unhealthy levels of cholesterol—a waxy, fat-like substance.\n\nA blood test can show whether your cholesterol levels are healthy. Talk with your provider about having your cholesterol tested and how often you need it tested. Your cholesterol numbers will include total cholesterol, “bad” LDL cholesterol and “good” HDL cholesterol , and triglycerides . Ask your provider what these numbers mean for you.\n\nIf you have unhealthy cholesterol levels, your provider may suggest the lifestyle changes discussed in this topic. If heart-healthy lifestyle changes alone are not enough, your provider may prescribe a statin or other medicine to help manage your cholesterol levels.",
+        "title": "Heart-Healthy Living Get Your Blood Pressure and Cholesterol Checked / High blood cholesterol",
+        "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/blood-pressure"
+      },
+      {
+        "chunk_id": "863cc1ed2e2fafc7fd5b1431be61a6feae9cad822e56656ed882adea7542a0ef",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.006326744534291703,
+        "source_label": "NHLBI, Cholesterol máu: chẩn đoán",
+        "text": "A lipoprotein panel, also called a lipid panel or lipid profile, measures the levels of LDL and HDL cholesterol and triglycerides in your blood. Cholesterol and triglyceride levels that are higher than normal may be signs of higher risk of coronary heart disease.\n\nA lipoprotein panel gives the following types of information:\n\nTotal cholesterol\n\nLDL (“bad”) cholesterol, which is the main source of cholesterol buildup and blockages in the arteries\n\nHDL (“good”) cholesterol, which helps decrease cholesterol blockages in the arteries\n\nTriglycerides, which are another type of fat in your blood\n\nYour lipoprotein panel may also provide other potentially useful numbers, such as your non-HDL cholesterol (total cholesterol minus HDL cholesterol) and remnant LDL (total cholesterol minus LDL and HDL cholesterol).\n\nThe goal for a healthy lipid profile is to have non-HDL levels below 130 milligrams (mg) per deciliter (dL) with an HDL of at least 40 mg/dL for men and 50 mg/dL for women. Check with your provider on the lipid levels that are best for you.\n\nFor healthy persons, how often you get a lipid panel done depends on your age, risk factors, and family history of high blood cholesterol or cardiovascular diseases, such as atherosclerosis, heart attack, or stroke.\n\nHere is a general guide:\n\nAges 19 or younger: Screening begins at ages 9 to 11 and should be repeated every 5 years. Screening may be performed as early as age 2 if there is a family history of high blood cholesterol, heart attack, or stroke.\n\nAges 20 to 65: Younger adults should be screened every 5 years. Men ages 45 to 65 and women ages 55 to 65 should be screened every 1 to 2 years.\n\nOlder than 65: Older adults should be screened every year.",
+        "title": "Blood Cholesterol Diagnosis / Lipoprotein (lipid) panel",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis"
+      },
+      {
+        "chunk_id": "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.006056236481614996,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Your blood pressure reading is made up of two numbers, the top, systolic , number and the bottom, diastolic , number. These numbers measure pressure in mm HG (millimeters of mercury). To learn more about systolic and diastolic pressure, visit How the Heart Works. For most adults, a healthy blood pressure is less than 120/80 mm Hg. Your blood pressure is considered high when you have consistent systolic readings of 130 mm Hg or higher or diastolic readings of 80 mm Hg or higher.\n\nTalk to your provider if your blood pressure readings are consistently higher than 120/80 mm Hg.\n\nNHLBI-supported research has shown that systolic blood pressure higher than 120 mm Hg can cause harm to health over time, including organ damage. Readings above 180/120 mm Hg are dangerously high and require immediate medical attention.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / What the numbers mean",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005917208392573903,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To treat unhealthy blood cholesterol levels, your healthcare provider may recommend heart- healthy lifestyle changes and prescribe medicines. If a medical condition or medicine is causing your blood cholesterol problem, your provider may treat that condition or change your medicine or its dose.\n\nTalk with your provider about your cholesterol levels, your risk of developing heart disease, other medical conditions you have, and your lifestyle. You can learn about the benefits and side effects of medicines for lowering your blood cholesterol. Together, you can set up a treatment plan that will work for you.\n\nThe NHLBI leads and sponsors many studies on blood cholesterol and related conditions. Find clinical trials and observational studies for you or your loved one.",
+        "title": "Blood Cholesterol Treatment",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "01789492b28b87dd25177dee5b7755a3a4de5e7b0f950cebd8678996b790af75",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_symptoms",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0057936507936507935,
+        "source_label": "NHLBI, Cholesterol máu: triệu chứng",
+        "text": "High levels of low-density lipoprotein (LDL) cholesterol usually do not cause symptoms . Most people do not know they have high blood cholesterol until they have a blood test during a routine healthcare visit.\n\nIf your levels are very high, you may notice the following signs :\n\nFatty bumps (xanthomas) on your skin, especially on the elbows, joints, knees, hands, ankles, or buttocks\n\nGrayish-white rings ( corneal arcus ) that appear around the cornea in your eye\n\nThese signs develop mostly in people who have very high cholesterol that runs in families ( familial hypercholesterolemia ).\n\nUndiagnosed or untreated high blood cholesterol can lead to serious problems, such as heart attack and stroke. Talk to your healthcare provider about your risk and steps you can take to keep your cholesterol levels in a healthy range.",
+        "title": "Blood Cholesterol Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/symptoms"
+      },
+      {
+        "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.00574707965322154,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Video about the importance of getting your blood pressure checked regularly and understanding what your numbers mean so you can better manage your heart disease risk.\n\nYour provider will measure your blood pressure to see if you have higher-than-normal blood pressure. A blood pressure measurement is easy and painless and can be done in the provider’s office or clinic or at home. The provider uses a gauge, stethoscope, or electronic sensor and a blood pressure cuff to measure your blood pressure.\n\nPrepare for the test by following a few simple steps:\n\nDo not exercise, drink coffee, or smoke cigarettes for 30 minutes before the test.\n\nGo to the bathroom before the test.\n\nFor at least 5 minutes before the test, sit in a chair and relax.\n\nMake sure your feet are flat on the floor.\n\nDo not talk while you are relaxing or during the test.\n\nUncover your arm for the cuff.\n\nRest your arm on a table so it is supported and at the level of your heart.\n\nEven if you do prepare, your blood pressure reading may not be accurate if:\n\nYou are excited or nervous. “White coat hypertension” refers to blood pressure readings that are higher in a provider’s office than readings at home or in a pharmacy. To detect this type of high blood pressure, your provider may review readings from the office and from other places.\n\nYour blood pressure tends to be lower when measured at a provider’s office. Sometimes those with elevated blood pressure levels may show lower readings when taken at a provider’s office. This is called “masked high blood pressure.” When this happens, your provider will have difficulty detecting high blood pressure. Your provider can recognize this type of high blood pressure by looking at readings taken at the office and at home, especially at night.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Getting ready for a blood pressure measurement",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005513604219105837,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To help you lower your LDL cholesterol level, your healthcare provider may talk to you about adopting a healthy lifestyle:\n\nChoose heart-healthy foods. The Therapeutic Lifestyle Changes and DASH eating plans can help you lower your “bad” LDL cholesterol. These plans encourage:\n\nLimiting saturated fats found in fatty cuts of meats, dairy products, and desserts\n\nEating whole grains, fruits, and vegetables rather than refined carbohydrates such as sweets and other high-sugar foods\n\nEating a variety of nuts\n\nPreparing foods with little or no salt\n\nGet regular physical activity. Studies have shown that physical activity can lower LDL cholesterol and triglycerides and raise your “good” HDL cholesterol. For example, resistance training among postmenopausal women may decrease total cholesterol, LDL cholesterol, and triglycerides. Before starting any exercise program, ask your provider what level of physical activity is right for you.\n\nAim for a healthy weight. Research has shown that adults with overweight and obesity can lower “bad” LDL cholesterol and raise “good” HDL cholesterol by losing only 3% to 5% of their weight.\n\nManage stress. Research has shown that chronic stress can sometimes increase LDL cholesterol levels and decrease HDL cholesterol levels.\n\nQuit smoking. Visit Smoking and Your Heart and the NHLBI’s Your Guide to a Healthy Heart. Although these resources focus on heart health, they include basic information about how to quit smoking. For free help and support to quit smoking, you may call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nGet enough good quality sleep. Getting 7 to 9 hours of sleep a day lowers your risk for high “bad” cholesterol (LDL) and total cholesterol.\n\nLimit alcohol. Visit the National Institute on Alcohol Abuse and Alcoholism for resources on support and treatment to stop drinking.",
+        "title": "Blood Cholesterol Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-030",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1638554679993831,
+        "input_tokens": 327,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11513328552246,
+        "reasoning": "off",
+        "seconds": 0.809193523000431,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.650588272190449
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16451826299817185,
+        "input_tokens": 266,
+        "output_tokens": 597,
+        "peak_gpu_gib": 56.09986066818237,
+        "reasoning": "low",
+        "seconds": 63.92875620599807,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.338520494224584
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16552474599666311,
+        "input_tokens": 357,
+        "output": "{\n  \"translations\": [\n    \"According to the recommendations of NHLBI and AHA/ACC, Lp(a) is not included in the routine lipid panel (consisting of total cholesterol, LDL-C, HDL-C, and triglyceride).\",\n    \"However, NHLBI recommends measuring Lp(a) at least once in the life of an adult as a risk-enhancing factor, especially when there is a family history of early coronary artery disease or the individual has already had a vascular event despite LDL-C having reached the target.\",\n    \"High Lp(a) (usually >50 mg/dL or >125 nmol/L) is an independent risk factor for coronary artery disease, stroke, and calcific aortic valve stenosis.\",\n    \"Lp(a) levels are primarily determined by genetics (approximately 90% by the LPA gene), so they are relatively stable throughout life and are less affected by diet or exercise.\"\n  ]\n}",
+        "output_tokens": 206,
+        "peak_gpu_gib": 56.1219220161438,
+        "reasoning": "off",
+        "seconds": 22.000503510997078,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.363422064273653
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16368481400058954,
+        "input_tokens": 362,
+        "output": "{\n  \"translations\": [\n    \"Theo khuyến cáo của NHLBI và AHA/ACC, Lp(a) không được đưa vào bảng lipid thường quy (gồm cholesterol toàn phần, LDL-C, HDL-C và triglyceride).\",\n    \"Tuy nhiên, NHLBI khuyến cáo đo Lp(a) ít nhất một lần trong đời của một người trưởng thành như một yếu tố làm tăng nguy cơ, đặc biệt khi có tiền sử gia đình mắc bệnh động mạch vành sớm hoặc cá nhân đã từng có một sự kiện mạch máu bất chấp LDL-C đã đạt mục tiêu.\",\n    \"Lp(a) cao (thường >50 mg/dL hoặc >125 nmol/L) là một yếu tố nguy cơ độc lập cho bệnh động mạch vành, đột quỵ và hẹp van động mạch chủ do vôi hóa.\",\n    \"Mức Lp(a) chủ yếu được quyết định bởi di truyền (khoảng 90% bởi gen LPA), do đó chúng tương đối ổn định trong suốt cuộc đời và ít bị ảnh hưởng bởi chế độ ăn hoặc tập thể dục.\"\n  ]\n}",
+        "output_tokens": 238,
+        "peak_gpu_gib": 56.123053550720215,
+        "reasoning": "off",
+        "seconds": 25.36678226300137,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.382348834488718
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1665804219992424,
+        "input_tokens": 186,
+        "output": "{\"translations\": [\"High Lp(a) may explain the phenomenon of recurrent or early vascular events despite well-controlled LDL-C levels.\"]}",
+        "output_tokens": 28,
+        "peak_gpu_gib": 56.07882261276245,
+        "reasoning": "off",
+        "seconds": 3.071838514999399,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.115062482379702
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16114876099891262,
+        "input_tokens": 200,
+        "output": "{\n  \"translations\": [\n    \"Lp(a) cao có thể giải thích hiện tượng các sự kiện mạch máu tái phát hoặc sớm bất chấp mức LDL-C được kiểm soát tốt.\"\n  ]\n}",
+        "output_tokens": 47,
+        "peak_gpu_gib": 56.08345699310303,
+        "reasoning": "off",
+        "seconds": 5.049215217997698,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.308377237015097
+      }
+    ],
+    "model_question": "Theo NHLBI, xét nghiệm Lp(a) có nằm trong bộ mỡ máu thường quy không, và Lp(a) cao có ý nghĩa gì?",
+    "omitted": [],
+    "question": "Theo NHLBI, xét nghiệm Lp(a) có nằm trong bộ mỡ máu thường quy không, và Lp(a) cao có ý nghĩa gì?",
+    "raw_answer": "- Theo khuyến cáo của NHLBI và AHA/ACC, Lp(a) không nằm trong bộ mỡ máu thường quy (gồm cholesterol toàn phần, LDL-C, HDL-C và triglyceride).\n- Tuy nhiên, NHLBI khuyến cáo đo Lp(a) ít nhất một lần trong đời người trưởng thành như một yếu tố tăng nguy cơ, đặc biệt khi có tiền sử gia đình mắc bệnh mạch vành sớm hoặc bản thân đã có biến cố mạch máu dù LDL-C đã đạt mục tiêu.\n- Lp(a) cao (thường >50 mg/dL hoặc >125 nmol/L) là yếu tố nguy cơ độc lập của bệnh động mạch vành, đột quỵ và hẹp van động mạch chủ do vôi hóa.\n- Nồng độ Lp(a) chủ yếu do di truyền quy định (khoảng 90% bởi gen LPA), nên tương đối ổn định trong suốt đời và ít bị ảnh hưởng bởi chế độ ăn hay tập luyện.\n- Lp(a) cao có thể giải thích hiện tượng biến cố mạch máu tái phát hoặc xảy ra sớm dù mức LDL-C đã được kiểm soát tốt.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about Lp(a) (Lipoprotein a) in relation to NHLBI guidelines - specifically whether it's part of routine lipid panels and what elevated Lp(a) means.\n\nLet me recall what I know:\n\n1. Lp(a) and routine lipid panels:\n- According to NHLBI (National Heart, Lung, and Blood Institute) guidelines and AHA/ACC guidelines, Lp(a) is NOT part of the routine lipid panel (which typically includes total cholesterol, LDL-C, HDL-C, and triglycerides).\n- However, NHLBI/AHA recommends measuring Lp(a) at least once in an adult's lifetime as part of cardiovascular risk assessment, particularly when there is family history of premature atherosclerotic cardiovascular disease or personal history of ASCVD despite good lipid control.\n- It's considered a \"risk-enhancing factor\" in the 2018 AHA/ACC cholesterol guideline.\n\n2. Clinical significance of elevated Lp(a):\n- Lp(a) is an independent risk factor for atherosclerotic cardiovascular disease (ASCVD), including coronary artery disease, stroke, and aortic valve stenosis.\n- It is genetically determined (about 90% by LPA gene), so it remains relatively stable throughout life.\n- Elevated Lp(a) (generally >50 mg/dL or >125 nmol/L) increases cardiovascular risk.\n- It can explain premature ASCVD or recurrent events despite adequate LDL-C control.\n- It is associated with aortic valve stenosis (calcific).\n\nLet me format this properly in Vietnamese, using bullet points, no bold, no headings, one idea per sentence.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "575f3098ea35327de3745c7c6011cb42eee90f3270d9e3fe3e376e9a686a6c65",
+      "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+      "863cc1ed2e2fafc7fd5b1431be61a6feae9cad822e56656ed882adea7542a0ef",
+      "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+      "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+      "01789492b28b87dd25177dee5b7755a3a4de5e7b0f950cebd8678996b790af75",
+      "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+      "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 123.483,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 63.932,
+      "retrieve": 0.016,
+      "route": 0.812,
+      "verify": 58.598
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "575f3098ea35327de3745c7c6011cb42eee90f3270d9e3fe3e376e9a686a6c65",
+            "score": 0.024386724386724387
+          },
+          {
+            "chunk_id": "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+            "score": 0.0066419539938049055
+          },
+          {
+            "chunk_id": "863cc1ed2e2fafc7fd5b1431be61a6feae9cad822e56656ed882adea7542a0ef",
+            "score": 0.006326744534291703
+          },
+          {
+            "chunk_id": "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+            "score": 0.006056236481614996
+          },
+          {
+            "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+            "score": 0.005917208392573903
+          },
+          {
+            "chunk_id": "01789492b28b87dd25177dee5b7755a3a4de5e7b0f950cebd8678996b790af75",
+            "score": 0.0057936507936507935
+          },
+          {
+            "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+            "score": 0.00574707965322154
+          },
+          {
+            "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+            "score": 0.005513604219105837
+          }
+        ],
+        "query": "Theo NHLBI, xét nghiệm Lp(a) có nằm trong bộ mỡ máu thường quy không, và Lp(a) cao có ý nghĩa gì?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Theo khuyến cáo của NHLBI và AHA/ACC, Lp(a) không nằm trong bộ mỡ máu thường quy (gồm cholesterol toàn phần, LDL-C, HDL-C và triglyceride).\n- Tuy nhiên, NHLBI khuyến cáo đo Lp(a) ít nhất một lần trong đời người trưởng thành như một yếu tố tăng nguy cơ, đặc biệt khi có tiền sử gia đình mắc bệnh mạch vành sớm hoặc bản thân đã có biến cố mạch máu dù LDL-C đã đạt mục tiêu.\n- Lp(a) cao (thường >50 mg/dL hoặc >125 nmol/L) là yếu tố nguy cơ độc lập của bệnh động mạch vành, đột quỵ và hẹp van động mạch chủ do vôi hóa.\n- Nồng độ Lp(a) chủ yếu do di truyền quy định (khoảng 90% bởi gen LPA), nên tương đối ổn định trong suốt đời và ít bị ảnh hưởng bởi chế độ ăn hay tập luyện.\n- Lp(a) cao có thể giải thích hiện tượng biến cố mạch máu tái phát hoặc xảy ra sớm dù mức LDL-C đã được kiểm soát tốt.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "125",
+          "90"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "- Theo khuyến cáo của NHLBI và AHA/ACC, Lp(a) không nằm trong bộ mỡ máu thường quy (gồm cholesterol toàn phần, LDL-C, HDL-C và triglyceride).",
+          "- Tuy nhiên, NHLBI khuyến cáo đo Lp(a) ít nhất một lần trong đời người trưởng thành như một yếu tố tăng nguy cơ, đặc biệt khi có tiền sử gia đình mắc bệnh mạch vành sớm hoặc bản thân đã có biến cố mạch máu dù LDL-C đã đạt mục tiêu.",
+          "- Lp(a) cao (thường >50 mg/dL hoặc >125 nmol/L) là yếu tố nguy cơ độc lập của bệnh động mạch vành, đột quỵ và hẹp van động mạch chủ do vôi hóa.",
+          "- Nồng độ Lp(a) chủ yếu do di truyền quy định (khoảng 90% bởi gen LPA), nên tương đối ổn định trong suốt đời và ít bị ảnh hưởng bởi chế độ ăn hay tập luyện.",
+          "- Lp(a) cao có thể giải thích hiện tượng biến cố mạch máu tái phát hoặc xảy ra sớm dù mức LDL-C đã được kiểm soát tốt."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Theo khuyến cáo của NHLBI và AHA/ACC, Lp(a) không nằm trong bộ mỡ máu thường quy (gồm cholesterol toàn phần, LDL-C, HDL-C và triglyceride).",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Theo khuyến cáo của NHLBI và AHA/ACC, Lp(a) không được đưa vào bảng lipid thường quy (gồm cholesterol toàn phần, LDL-C, HDL-C và triglyceride).",
+            "binding": "not_table",
+            "english": "According to the recommendations of NHLBI and AHA/ACC, Lp(a) is not included in the routine lipid panel (consisting of total cholesterol, LDL-C, HDL-C, and triglyceride).",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Tuy nhiên, NHLBI khuyến cáo đo Lp(a) ít nhất một lần trong đời người trưởng thành như một yếu tố tăng nguy cơ, đặc biệt khi có tiền sử gia đình mắc bệnh mạch vành sớm hoặc bản thân đã có biến cố mạch máu dù LDL-C đã đạt mục tiêu.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Tuy nhiên, NHLBI khuyến cáo đo Lp(a) ít nhất một lần trong đời của một người trưởng thành như một yếu tố làm tăng nguy cơ, đặc biệt khi có tiền sử gia đình mắc bệnh động mạch vành sớm hoặc cá nhân đã từng có một sự kiện mạch máu bất chấp LDL-C đã đạt mục tiêu.",
+            "binding": "not_table",
+            "english": "However, NHLBI recommends measuring Lp(a) at least once in the life of an adult as a risk-enhancing factor, especially when there is a family history of early coronary artery disease or the individual has already had a vascular event despite LDL-C having reached the target.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Lp(a) cao (thường >50 mg/dL hoặc >125 nmol/L) là yếu tố nguy cơ độc lập của bệnh động mạch vành, đột quỵ và hẹp van động mạch chủ do vôi hóa.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "125"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Lp(a) cao (thường >50 mg/dL hoặc >125 nmol/L) là một yếu tố nguy cơ độc lập cho bệnh động mạch vành, đột quỵ và hẹp van động mạch chủ do vôi hóa.",
+            "binding": "not_table",
+            "english": "High Lp(a) (usually >50 mg/dL or >125 nmol/L) is an independent risk factor for coronary artery disease, stroke, and calcific aortic valve stenosis.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Nồng độ Lp(a) chủ yếu do di truyền quy định (khoảng 90% bởi gen LPA), nên tương đối ổn định trong suốt đời và ít bị ảnh hưởng bởi chế độ ăn hay tập luyện.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "90"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Mức Lp(a) chủ yếu được quyết định bởi di truyền (khoảng 90% bởi gen LPA), do đó chúng tương đối ổn định trong suốt cuộc đời và ít bị ảnh hưởng bởi chế độ ăn hoặc tập thể dục.",
+            "binding": "not_table",
+            "english": "Lp(a) levels are primarily determined by genetics (approximately 90% by the LPA gene), so they are relatively stable throughout life and are less affected by diet or exercise.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Lp(a) cao có thể giải thích hiện tượng biến cố mạch máu tái phát hoặc xảy ra sớm dù mức LDL-C đã được kiểm soát tốt.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Lp(a) cao có thể giải thích hiện tượng các sự kiện mạch máu tái phát hoặc sớm bất chấp mức LDL-C được kiểm soát tốt.",
+            "binding": "not_table",
+            "english": "High Lp(a) may explain the phenomenon of recurrent or early vascular events despite well-controlled LDL-C levels.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 5
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "4799cc370c61fc526cad02c24de01a7a543fa3090de83ebee4c7aebf50d31624",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

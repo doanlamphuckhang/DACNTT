@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 427,
+        "output_tokens": 1205,
+        "seconds": 130.5900751510053
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường, được nghi ngờ dựa trên các triệu chứng lâm sàng.",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tăng huyết áp, bao gồm cả THA thứ phát, gây tổn thương cơ quan đích.",
+        "name": "THA",
+        "type": "bệnh"
+      },
+      {
+        "description": "Triệu chứng lâm sàng gợi ý chẩn đoán ĐTĐ.",
+        "name": "sụt cân",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng lâm sàng gợi ý chẩn đoán ĐTĐ.",
+        "name": "uống nhiều",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng lâm sàng gợi ý chẩn đoán ĐTĐ.",
+        "name": "khát nhiều",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng lâm sàng gợi ý chẩn đoán ĐTĐ.",
+        "name": "tiểu nhiều",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu tổn thương cơ quan đích (não) do THA.",
+        "name": "đau đầu",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu tổn thương cơ quan đích (não) do THA.",
+        "name": "chóng mặt",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu tổn thương cơ quan đích (tim) do THA.",
+        "name": "khó thở",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu tổn thương cơ quan đích (tim) do THA.",
+        "name": "đau tức ngực",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu tổn thương cơ quan đích (mắt) do THA.",
+        "name": "nhìn mờ",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu tổn thương cơ quan đích (thận) do THA.",
+        "name": "phù",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "triệu chứng, chẩn đoán, đái tháo đường",
+        "relation": "Sụt cân là triệu chứng nghi ngờ ĐTĐ",
+        "source": "sụt cân",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "triệu chứng, chẩn đoán, đái tháo đường",
+        "relation": "Uống nhiều là triệu chứng nghi ngờ ĐTĐ",
+        "source": "uống nhiều",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "triệu chứng, chẩn đoán, đái tháo đường",
+        "relation": "Khát nhiều là triệu chứng nghi ngờ ĐTĐ",
+        "source": "khát nhiều",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "triệu chứng, chẩn đoán, đái tháo đường",
+        "relation": "Tiểu nhiều là triệu chứng nghi ngờ ĐTĐ",
+        "source": "tiểu nhiều",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "tổn thương cơ quan đích, não, tăng huyết áp",
+        "relation": "Đau đầu là dấu hiệu tổn thương não do THA",
+        "source": "đau đầu",
+        "target": "THA"
+      },
+      {
+        "keywords": "tổn thương cơ quan đích, não, tăng huyết áp",
+        "relation": "Chóng mặt là dấu hiệu tổn thương não do THA",
+        "source": "chóng mặt",
+        "target": "THA"
+      },
+      {
+        "keywords": "tổn thương cơ quan đích, tim, tăng huyết áp",
+        "relation": "Khó thở là dấu hiệu tổn thương tim do THA",
+        "source": "khó thở",
+        "target": "THA"
+      },
+      {
+        "keywords": "tổn thương cơ quan đích, tim, tăng huyết áp",
+        "relation": "Đau tức ngực là dấu hiệu tổn thương tim do THA",
+        "source": "đau tức ngực",
+        "target": "THA"
+      },
+      {
+        "keywords": "tổn thương cơ quan đích, mắt, tăng huyết áp",
+        "relation": "Nhìn mờ là dấu hiệu tổn thương mắt do THA",
+        "source": "nhìn mờ",
+        "target": "THA"
+      },
+      {
+        "keywords": "tổn thương cơ quan đích, thận, tăng huyết áp",
+        "relation": "Phù là dấu hiệu tổn thương thận do THA",
+        "source": "phù",
+        "target": "THA"
+      }
+    ]
+  },
+  "result_sha256": "472752d52a8d1532e57912f5c0bed8dcfd27ff163495323f1c3a141ff7eeb926",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 665,
+        "output_tokens": 1360,
+        "seconds": 146.54371752500083
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý chính được đánh giá trong bệnh sử và lâm sàng.",
+        "name": "đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đặc điểm khởi phát hoặc tiền sử của bệnh nhân đái tháo đường.",
+        "name": "nhiễm toan ceton đái tháo đường",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số xét nghiệm dùng để đánh giá đáp ứng điều trị.",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cơn biến chứng cần rà soát tần suất và nguyên nhân.",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm thuốc điều trị đái tháo đường cần đánh giá sự tuân thủ.",
+        "name": "thuốc uống",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc điều trị đái tháo đường cần đánh giá sự tuân thủ.",
+        "name": "thuốc tiêm",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Bệnh đồng mắc cần khai thác tiền sử.",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đồng mắc cần khai thác tiền sử.",
+        "name": "rối loạn lipid máu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm biến chứng bao gồm võng mạc, thận, thần kinh.",
+        "name": "biến chứng mạch máu nhỏ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng tâm lý cần tầm soát.",
+        "name": "trầm cảm",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng tâm lý cần tầm soát.",
+        "name": "lo âu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thông số theo dõi bằng máy thử cá nhân hoặc sổ khám bệnh.",
+        "name": "glucose huyết",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "khởi phát, đặc điểm lâm sàng",
+        "relation": "Nhiễm toan ceton đái tháo đường là một đặc điểm có thể xảy ra lúc khởi phát bệnh.",
+        "source": "đái tháo đường",
+        "target": "nhiễm toan ceton đái tháo đường"
+      },
+      {
+        "keywords": "đánh giá, đáp ứng điều trị",
+        "relation": "HbA1c được sử dụng để đánh giá đáp ứng điều trị.",
+        "source": "đái tháo đường",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "rà soát, biến chứng",
+        "relation": "Cơn hạ đường huyết là một yếu tố cần rà soát trong quá trình điều trị.",
+        "source": "đái tháo đường",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "tuân thủ, điều trị",
+        "relation": "Sự tuân thủ điều trị bằng thuốc uống cần được đánh giá.",
+        "source": "đái tháo đường",
+        "target": "thuốc uống"
+      },
+      {
+        "keywords": "tuân thủ, điều trị",
+        "relation": "Sự tuân thủ điều trị bằng thuốc tiêm cần được đánh giá.",
+        "source": "đái tháo đường",
+        "target": "thuốc tiêm"
+      },
+      {
+        "keywords": "đồng mắc, tiền sử",
+        "relation": "Tiền sử tăng huyết áp là một bệnh đồng mắc cần khai thác.",
+        "source": "đái tháo đường",
+        "target": "tăng huyết áp"
+      },
+      {
+        "keywords": "đồng mắc, tiền sử",
+        "relation": "Tiền sử rối loạn lipid máu là một bệnh đồng mắc cần khai thác.",
+        "source": "đái tháo đường",
+        "target": "rối loạn lipid máu"
+      },
+      {
+        "keywords": "biến chứng, mạch máu nhỏ",
+        "relation": "Biến chứng mạch máu nhỏ (võng mạc, thận, thần kinh) cần được đánh giá.",
+        "source": "đái tháo đường",
+        "target": "biến chứng mạch máu nhỏ"
+      },
+      {
+        "keywords": "tầm soát, tâm lý",
+        "relation": "Trầm cảm là một tình trạng cần tầm soát ở người bệnh.",
+        "source": "đái tháo đường",
+        "target": "trầm cảm"
+      },
+      {
+        "keywords": "tầm soát, tâm lý",
+        "relation": "Lo âu là một tình trạng cần tầm soát ở người bệnh.",
+        "source": "đái tháo đường",
+        "target": "lo âu"
+      },
+      {
+        "keywords": "theo dõi, kiểm tra",
+        "relation": "Thông số glucose huyết cần được kiểm tra lại từ máy thử cá nhân hoặc sổ theo dõi.",
+        "source": "đái tháo đường",
+        "target": "glucose huyết"
+      },
+      {
+        "keywords": "tiền sử, tần suất, nguyên nhân",
+        "relation": "Cả hai đều là các biến chứng/tình trạng cấp tính cần khai thác tiền sử tần suất và nguyên nhân.",
+        "source": "nhiễm toan ceton đái tháo đường",
+        "target": "hạ đường huyết"
+      }
+    ]
+  },
+  "result_sha256": "d37dcdf284d5699a9c81e792c18f8bd1072ed778ecdfab419e99240398baff4f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,2409 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:46:14+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nước dừa có chứa đường tự nhiên (sucrose, glucose, fructose), trung bình khoảng 3–6 g đường cho mỗi 100 ml."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "240"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 1355,
+                  "start": 959,
+                  "text": "- Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Một ly nước dừa khoảng 240 ml có thể cung cấp khoảng 7–15 g đường, đủ để làm tăng đường huyết nếu không được tính vào tổng lượng carbohydrate của bữa ăn."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "35",
+                "42"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Chỉ số glycemic của nước dừa ở mức trung bình-thấp (khoảng 35–42), nên tốc độ làm tăng đường huyết chậm hơn so với nước ngọt có đường."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 1355,
+                  "start": 959,
+                  "text": "- Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Uống nước dừa với lượng vừa phải và tính vào khẩu phần carbohydrate hằng ngày thường không gây tăng đường huyết đáng kể ở người đái tháo đường típ 2."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                3
+              ],
+              "claim": 4,
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 1355,
+                  "start": 959,
+                  "text": "- Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Uống với lượng lớn hằng ngày mà không điều chỉnh chế độ ăn hoặc thuốc có thể góp phần làm đường huyết tăng cao."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Hiện chưa có đủ bằng chứng xác định liều nước dừa cụ thể nào an toàn cho tất cả người đái tháo đường típ 2."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 6,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người bệnh nên theo dõi đường huyết sau khi uống để biết phản ứng của cơ thể mình với nước dừa."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 7,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 6,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "3": [
+          [
+            959,
+            1355
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": false,
+      "withheld_citations": [
+        2
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0304147465437788,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.03028233151183971,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": 0.029906956136464335,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.029411764705882353,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.029236022193768675,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.02803379416282642,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8a898a006e538e1dc938e19e36800d6a0872c48245a0ecde0a9dd5f0b390b01d",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_low_blood_glucose",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "NIDDK, Hạ đường huyết",
+        "text": "Low blood glucose levels can be a side effect of insulin or some other medicines that help your pancreas release insulin into your blood. Taking these can lower your blood glucose level. Two types of diabetes pills can cause low blood glucose sulfonylureas, usually taken once or twice per day, which increase insulin over several hours meglitinides, taken before meals to promote a short-term increase in insulin The following may also lower your blood glucose level Not eating or drinking enough carbohydrates (carbs). When you eat foods or drink beverages that contain carbohydrates, your digestive system breaks down the sugars and starches into glucose. Glucose then enters your bloodstream and raises your blood glucose level. If you don’t eat enough carbohydrates or skip or delay any meals, your blood glucose level could drop lower than what is healthy for you. Fasting. Continuing to take medicines that lower your glucose level while fasting for a medical procedure or for other purposes can also increase the risk for low blood glucose. Increasing physical activity. Increasing your physical activity level beyond your usual routine can lower your blood glucose level for up to 24 hours after the activity. Learn more about diabetes, eating, and physical activity. Drinking too much alcohol without enough food. Alcohol makes it harder for your body to keep your blood glucose level steady, especially if you haven’t eaten in a while. Alcohol can also keep you from feeling the first symptoms of low blood glucose, which can lead to severe symptoms. Being sick. When you’re sick, you may not be able to eat as much or keep food down, which can lower blood glucose.",
+        "title": "Low Blood Glucose (Hypoglycemia) / What causes low blood glucose in people with diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      },
+      {
+        "chunk_id": "5f01c2d74770811ee745febe7c2268fce8a671cdf024674e0d0bb8a9aec987f2",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_low_blood_glucose",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.031024531024531024,
+        "source_label": "NIDDK, Hạ đường huyết",
+        "text": "You are more likely to develop low blood glucose if you4 have type 1 diabetes take insulin or some other diabetes medicines are age 65 or older5 had low blood glucose before have other health problems, such as kidney disease, heart disease, or cognitive impairment",
+        "title": "Low Blood Glucose (Hypoglycemia) / Who is more likely to develop low blood glucose?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-062",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1634000969988847,
+        "input_tokens": 312,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.110270977020264,
+        "reasoning": "off",
+        "seconds": 0.8104929159999301,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.636719534265001
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1657905430001847,
+        "input_tokens": 251,
+        "output_tokens": 562,
+        "peak_gpu_gib": 56.09500169754028,
+        "reasoning": "low",
+        "seconds": 60.33743498500007,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.314283912461867
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16702327899838565,
+        "input_tokens": 304,
+        "output": "{\n  \"translations\": [\n    \"Coconut water contains natural sugars (sucrose, glucose, fructose), averaging about 3–6 g of sugar per 100 ml.\",\n    \"A glass of coconut water of about 240 ml can provide about 7–15 g of sugar, enough to raise blood sugar if not counted into the total carbohydrate amount of the meal.\",\n    \"The glycemic index of coconut water is at a medium-low level (about 35–42), so the speed of raising blood sugar is slower compared to sweetened beverages.\",\n    \"Drinking coconut water in moderate amounts and counting it into the daily carbohydrate portion usually does not cause a significant increase in blood sugar in people with type 2 diabetes.\"\n  ]\n}",
+        "output_tokens": 167,
+        "peak_gpu_gib": 56.10845947265625,
+        "reasoning": "off",
+        "seconds": 17.785057814999163,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.389904814318864
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16254939200007357,
+        "input_tokens": 323,
+        "output": "{\n  \"translations\": [\n    \"Nước dừa chứa các đường tự nhiên (sucrose, glucose, fructose), trung bình khoảng 3–6 g đường trên 100 ml.\",\n    \"Một ly nước dừa khoảng 240 ml có thể cung cấp khoảng 7–15 g đường, đủ để làm tăng đường huyết nếu không được tính vào tổng lượng carbohydrate của bữa ăn.\",\n    \"Chỉ số đường huyết của nước dừa ở mức trung bình-thấp (khoảng 35–42), do đó tốc độ làm tăng đường huyết chậm hơn so với các đồ uống có đường.\",\n    \"Uống nước dừa với lượng vừa phải và tính nó vào khẩu phần carbohydrate hàng ngày thường không gây ra sự tăng đáng kể đường huyết ở những người mắc bệnh tiểu đường type 2.\"\n  ]\n}",
+        "output_tokens": 177,
+        "peak_gpu_gib": 56.11422872543335,
+        "reasoning": "off",
+        "seconds": 18.846983609000745,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.391423246925847
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16372361899993848,
+        "input_tokens": 205,
+        "output": "{\n  \"translations\": [\n    \"There is currently not enough evidence to determine which specific dose of coconut water is safe for all people with type 2 diabetes.\",\n    \"Patients should monitor blood glucose after drinking to know their body's reaction to coconut water.\"\n  ]\n}",
+        "output_tokens": 61,
+        "peak_gpu_gib": 56.08458948135376,
+        "reasoning": "off",
+        "seconds": 6.556491733999792,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.303756105368704
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16422020999925735,
+        "input_tokens": 221,
+        "output": "{\n  \"translations\": [\n    \"Hiện tại chưa có đủ bằng chứng để xác định liều lượng cụ thể nào của nước dừa là an toàn cho tất cả những người mắc bệnh tiểu đường type 2.\",\n    \"Bệnh nhân nên theo dõi đường huyết sau khi uống để biết phản ứng của cơ thể họ với nước dừa.\"\n  ]\n}",
+        "output_tokens": 76,
+        "peak_gpu_gib": 56.088210582733154,
+        "reasoning": "off",
+        "seconds": 8.164834069999415,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.308211207776013
+      }
+    ],
+    "model_question": "Người đái tháo đường uống nước dừa hằng ngày có làm tăng đường huyết không?",
+    "omitted": [],
+    "question": "Người đái tháo đường uống nước dừa hằng ngày có làm tăng đường huyết không?",
+    "raw_answer": "Nước dừa có chứa đường tự nhiên (sucrose, glucose, fructose), trung bình khoảng 3–6 g đường cho mỗi 100 ml.\nMột ly nước dừa khoảng 240 ml có thể cung cấp khoảng 7–15 g đường, đủ để làm tăng đường huyết nếu không được tính vào tổng lượng carbohydrate của bữa ăn.\nChỉ số glycemic của nước dừa ở mức trung bình-thấp (khoảng 35–42), nên tốc độ làm tăng đường huyết chậm hơn so với nước ngọt có đường.\nUống nước dừa với lượng vừa phải và tính vào khẩu phần carbohydrate hằng ngày thường không gây tăng đường huyết đáng kể ở người đái tháo đường típ 2.\nUống với lượng lớn hằng ngày mà không điều chỉnh chế độ ăn hoặc thuốc có thể góp phần làm đường huyết tăng cao.\nHiện chưa có đủ bằng chứng xác định liều nước dừa cụ thể nào an toàn cho tất cả người đái tháo đường típ 2.\nNgười bệnh nên theo dõi đường huyết sau khi uống để biết phản ứng của cơ thể mình với nước dừa.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether drinking coconut water daily can increase blood glucose in people with diabetes.\n\nLet me think about what I know regarding coconut water and blood glucose in diabetes:\n\n1. Coconut water contains natural sugars (sucrose, glucose, fructose) - typically about 3-6 g of sugar per 100 ml, so a cup (about 240 ml) contains roughly 7-15 g of sugar.\n\n2. It has a relatively low glycemic index (around 35-42), which is lower than many other beverages.\n\n3. It contains electrolytes (potassium, magnesium) and some bioactive compounds.\n\n4. Some small studies have suggested coconut water may have some beneficial effects on glucose metabolism, but evidence is limited and not conclusive for daily use in diabetes management.\n\n5. The key point: coconut water does contain carbohydrates/sugars, so drinking it in large quantities daily CAN contribute to increased blood glucose, especially if not accounted for in the overall carbohydrate intake.\n\n6. However, moderate consumption (e.g., a small glass) is generally considered acceptable by many diabetes guidelines, as the sugar content per serving is relatively modest.\n\nSo the answer should be balanced: yes, it contains sugars that can raise blood glucose, especially in large amounts, but moderate consumption is generally manageable. I should not give specific dosing advice.\n\nLet me write this in Vietnamese, following the format rules: plain text, no bold, no headers, no tables, bullet points with \"- \" are okay, each sentence on one line with full subject.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "8a898a006e538e1dc938e19e36800d6a0872c48245a0ecde0a9dd5f0b390b01d",
+      "5f01c2d74770811ee745febe7c2268fce8a671cdf024674e0d0bb8a9aec987f2"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 117.664,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 1
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 60.341,
+      "retrieve": 0.013,
+      "route": 0.814,
+      "verify": 56.302
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.0304147465437788
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.03028233151183971
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.029906956136464335
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.029411764705882353
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.029236022193768675
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.02803379416282642
+          },
+          {
+            "chunk_id": "8a898a006e538e1dc938e19e36800d6a0872c48245a0ecde0a9dd5f0b390b01d",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "5f01c2d74770811ee745febe7c2268fce8a671cdf024674e0d0bb8a9aec987f2",
+            "score": 0.031024531024531024
+          }
+        ],
+        "query": "Người đái tháo đường uống nước dừa hằng ngày có làm tăng đường huyết không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Nước dừa có chứa đường tự nhiên (sucrose, glucose, fructose), trung bình khoảng 3–6 g đường cho mỗi 100 ml.\nMột ly nước dừa khoảng 240 ml có thể cung cấp khoảng 7–15 g đường, đủ để làm tăng đường huyết nếu không được tính vào tổng lượng carbohydrate của bữa ăn.\nChỉ số glycemic của nước dừa ở mức trung bình-thấp (khoảng 35–42), nên tốc độ làm tăng đường huyết chậm hơn so với nước ngọt có đường.\nUống nước dừa với lượng vừa phải và tính vào khẩu phần carbohydrate hằng ngày thường không gây tăng đường huyết đáng kể ở người đái tháo đường típ 2.\nUống với lượng lớn hằng ngày mà không điều chỉnh chế độ ăn hoặc thuốc có thể góp phần làm đường huyết tăng cao.\nHiện chưa có đủ bằng chứng xác định liều nước dừa cụ thể nào an toàn cho tất cả người đái tháo đường típ 2.\nNgười bệnh nên theo dõi đường huyết sau khi uống để biết phản ứng của cơ thể mình với nước dừa.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "240",
+          "35",
+          "42"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "Nước dừa có chứa đường tự nhiên (sucrose, glucose, fructose), trung bình khoảng 3–6 g đường cho mỗi 100 ml.",
+          "Một ly nước dừa khoảng 240 ml có thể cung cấp khoảng 7–15 g đường, đủ để làm tăng đường huyết nếu không được tính vào tổng lượng carbohydrate của bữa ăn.",
+          "Chỉ số glycemic của nước dừa ở mức trung bình-thấp (khoảng 35–42), nên tốc độ làm tăng đường huyết chậm hơn so với nước ngọt có đường.",
+          "Uống nước dừa với lượng vừa phải và tính vào khẩu phần carbohydrate hằng ngày thường không gây tăng đường huyết đáng kể ở người đái tháo đường típ 2.",
+          "Uống với lượng lớn hằng ngày mà không điều chỉnh chế độ ăn hoặc thuốc có thể góp phần làm đường huyết tăng cao.",
+          "Hiện chưa có đủ bằng chứng xác định liều nước dừa cụ thể nào an toàn cho tất cả người đái tháo đường típ 2.",
+          "Người bệnh nên theo dõi đường huyết sau khi uống để biết phản ứng của cơ thể mình với nước dừa."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Nước dừa có chứa đường tự nhiên (sucrose, glucose, fructose), trung bình khoảng 3–6 g đường cho mỗi 100 ml.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.04736052826046944,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 103,
+            "kept": 97,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1339,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 814,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 823,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 814,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 779,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 806,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03247995302081108,
+              0.9201594591140747,
+              0.04736052826046944
+            ],
+            "unit_index": 26,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.09187246859073639,
+                0.9062341451644897,
+                0.0018934168620035052
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05976562947034836,
+                0.9275619983673096,
+                0.01267240010201931
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05520543456077576,
+                0.9264504909515381,
+                0.01834407076239586
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Nước dừa chứa các đường tự nhiên (sucrose, glucose, fructose), trung bình khoảng 3–6 g đường trên 100 ml.",
+            "binding": "not_table",
+            "english": "Coconut water contains natural sugars (sucrose, glucose, fructose), averaging about 3–6 g of sugar per 100 ml.",
+            "failures": [
+              "comparisons_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Một ly nước dừa khoảng 240 ml có thể cung cấp khoảng 7–15 g đường, đủ để làm tăng đường huyết nếu không được tính vào tổng lượng carbohydrate của bữa ăn.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4010176658630371,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.39040547609329224,
+              0.5664846897125244,
+              0.04310983791947365
+            ],
+            "relation": "closest",
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "240"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 103,
+            "kept": 97,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1364,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 839,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 848,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 839,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 804,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 831,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.12472585588693619,
+              0.4742564857006073,
+              0.4010176658630371
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.45464327931404114,
+                0.518327534198761,
+                0.02702912501990795
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.39040547609329224,
+                0.5664846897125244,
+                0.04310983791947365
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.31792721152305603,
+                0.6196447610855103,
+                0.06242804974317551
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Một ly nước dừa khoảng 240 ml có thể cung cấp khoảng 7–15 g đường, đủ để làm tăng đường huyết nếu không được tính vào tổng lượng carbohydrate của bữa ăn.",
+            "binding": "not_table",
+            "english": "A glass of coconut water of about 240 ml can provide about 7–15 g of sugar, enough to raise blood sugar if not counted into the total carbohydrate amount of the meal.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Chỉ số glycemic của nước dừa ở mức trung bình-thấp (khoảng 35–42), nên tốc độ làm tăng đường huyết chậm hơn so với nước ngọt có đường.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.05740660801529884,
+          "numbers_not_in_evidence": [
+            "35",
+            "42"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 103,
+            "kept": 97,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1356,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 831,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 840,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 831,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 796,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 823,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.14974939823150635,
+              0.7928439974784851,
+              0.05740660801529884
+            ],
+            "unit_index": 27,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1879221349954605,
+                0.7924772500991821,
+                0.01960061676800251
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.151216521859169,
+                0.8430101871490479,
+                0.00577328959479928
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.14974939823150635,
+                0.7928439974784851,
+                0.05740660801529884
+              ],
+              "unit_index": 27,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Chỉ số đường huyết của nước dừa ở mức trung bình-thấp (khoảng 35–42), do đó tốc độ làm tăng đường huyết chậm hơn so với các đồ uống có đường.",
+            "binding": "not_table",
+            "english": "The glycemic index of coconut water is at a medium-low level (about 35–42), so the speed of raising blood sugar is slower compared to sweetened beverages.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.05280134454369545,
+          "binding": "not_table",
+          "claim": "Uống nước dừa với lượng vừa phải và tính vào khẩu phần carbohydrate hằng ngày thường không gây tăng đường huyết đáng kể ở người đái tháo đường típ 2.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.1294795274734497,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.04454481974244118,
+              0.9519319534301758,
+              0.0035232030786573887
+            ],
+            "relation": "closest",
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 103,
+            "kept": 97,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1358,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 833,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 842,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 833,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 798,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 825,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.040930796414613724,
+              0.8295896649360657,
+              0.1294795274734497
+            ],
+            "unit_index": 26,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.07500749826431274,
+                0.8235054612159729,
+                0.10148705542087555
+              ],
+              "unit_index": 15,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06994900107383728,
+                0.8872854709625244,
+                0.042765527963638306
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05781133845448494,
+                0.8437780737876892,
+                0.09841057658195496
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Uống nước dừa với lượng vừa phải và tính nó vào khẩu phần carbohydrate hàng ngày thường không gây ra sự tăng đáng kể đường huyết ở những người mắc bệnh tiểu đường type 2.",
+            "binding": "not_table",
+            "english": "Drinking coconut water in moderate amounts and counting it into the daily carbohydrate portion usually does not cause a significant increase in blood sugar in people with type 2 diabetes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9909375905990601,
+          "binding": "not_table",
+          "claim": "Uống với lượng lớn hằng ngày mà không điều chỉnh chế độ ăn hoặc thuốc có thể góp phần làm đường huyết tăng cao.",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.28952208161354065,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 103,
+            "kept": 97,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1342,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 826,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 782,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 809,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1275321990251541,
+              0.5829456448554993,
+              0.28952208161354065
+            ],
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            3
+          ],
+          "supporting_units": [
+            [
+              3,
+              9
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9909375905990601,
+                0.00764582771807909,
+                0.0014166240580379963
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9690483808517456,
+                0.02979193441569805,
+                0.001159698935225606
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9576747417449951,
+                0.038527026772499084,
+                0.0037981972564011812
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.4166916310787201,
+          "binding": "not_table",
+          "claim": "Hiện chưa có đủ bằng chứng xác định liều nước dừa cụ thể nào an toàn cho tất cả người đái tháo đường típ 2.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.09157578647136688,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 103,
+            "kept": 97,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1344,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 819,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 828,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 819,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 784,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 811,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.06962168216705322,
+              0.8388025164604187,
+              0.09157578647136688
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4166916310787201,
+                0.5665290951728821,
+                0.016779188066720963
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3420083820819855,
+                0.6559296250343323,
+                0.0020619691349565983
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2829033434391022,
+                0.6600121855735779,
+                0.057084470987319946
+              ],
+              "unit_index": 27,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Hiện tại chưa có đủ bằng chứng để xác định liều lượng cụ thể nào của nước dừa là an toàn cho tất cả những người mắc bệnh tiểu đường type 2.",
+            "binding": "not_table",
+            "english": "There is currently not enough evidence to determine which specific dose of coconut water is safe for all people with type 2 diabetes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9853435754776001,
+          "binding": "not_table",
+          "claim": "Người bệnh nên theo dõi đường huyết sau khi uống để biết phản ứng của cơ thể mình với nước dừa.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.11884309351444244,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 103,
+            "kept": 97,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 1336,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 811,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 820,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 811,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 776,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 803,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0247973445802927,
+              0.8563595414161682,
+              0.11884309351444244
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9853435754776001,
+                0.013594822958111763,
+                0.001061628689058125
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8253570795059204,
+                0.1625663787126541,
+                0.012076662853360176
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7807881236076355,
+                0.21127653121948242,
+                0.0079352967441082
+              ],
+              "unit_index": 13,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh nhân nên theo dõi đường huyết sau khi uống để biết phản ứng của cơ thể họ với nước dừa.",
+            "binding": "not_table",
+            "english": "Patients should monitor blood glucose after drinking to know their body's reaction to coconut water.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 5,
+        "translation_not_equivalent": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "4ff0a97b703f3b50a5e160e84eb39ce9c3243f61fa42e14c92e384aa1817662b",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

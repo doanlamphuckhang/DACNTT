@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 502,
+        "output_tokens": 1358,
+        "seconds": 147.12191168699792
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao cần được điều trị và kiểm soát.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh thận, có thể bị ảnh hưởng bởi huyết áp cao.",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng cân nặng vượt quá mức bình thường.",
+        "name": "overweight",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng béo phì, nguy cơ cao gây ra các vấn đề sức khỏe.",
+        "name": "obesity",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số khối cơ thể dùng để ước tính và sàng lọc thừa cân, béo phì.",
+        "name": "Body Mass Index (BMI)",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mục tiêu giảm cân trong năm đầu tiên của quá trình điều trị.",
+        "name": "reduce weight by 7 to 10 percent",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Khoảng BMI được coi là cân nặng bình thường hoặc khỏe mạnh.",
+        "name": "BMI of 18.5 to 24.9",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khoảng BMI được coi là thừa cân.",
+        "name": "BMI of 25 to 29.9",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khoảng BMI được coi là béo phì.",
+        "name": "BMI of 30 to 39.9",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khoảng BMI được coi là béo phì nặng.",
+        "name": "BMI of 40 or greater",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mục tiêu BMI để giúp kiểm soát huyết áp.",
+        "name": "BMI lower than 25",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các vấn đề sức khỏe liên quan đến huyết áp cao.",
+        "name": "health problems related to high blood pressure",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "giảm cân, điều trị, năm đầu tiên",
+        "relation": "Người thừa cân nên nhắm đến việc giảm cân 7 đến 10 phần trăm trong năm đầu tiên điều trị high blood pressure.",
+        "source": "overweight",
+        "target": "reduce weight by 7 to 10 percent"
+      },
+      {
+        "keywords": "giảm cân, điều trị, năm đầu tiên",
+        "relation": "Người béo phì nên nhắm đến việc giảm cân 7 đến 10 phần trăm trong năm đầu tiên điều trị high blood pressure.",
+        "source": "obesity",
+        "target": "reduce weight by 7 to 10 percent"
+      },
+      {
+        "keywords": "giảm nguy cơ, biến chứng, sức khỏe",
+        "relation": "Việc giảm cân 7 đến 10 phần trăm có thể làm giảm khả năng phát triển các vấn đề sức khỏe liên quan đến high blood pressure.",
+        "source": "reduce weight by 7 to 10 percent",
+        "target": "health problems related to high blood pressure"
+      },
+      {
+        "keywords": "sàng lọc, ước tính, công cụ",
+        "relation": "BMI là công cụ phổ biến nhất để ước tính và sàng lọc overweight ở người lớn.",
+        "source": "Body Mass Index (BMI)",
+        "target": "overweight"
+      },
+      {
+        "keywords": "sàng lọc, ước tính, công cụ",
+        "relation": "BMI là công cụ phổ biến nhất để ước tính và sàng lọc obesity ở người lớn.",
+        "source": "Body Mass Index (BMI)",
+        "target": "obesity"
+      },
+      {
+        "keywords": "phân loại, bình thường, khỏe mạnh",
+        "relation": "Người có BMI từ 18.5 đến 24.9 nằm trong khoảng cân nặng bình thường hoặc khỏe mạnh.",
+        "source": "BMI of 18.5 to 24.9",
+        "target": "normal or healthy weight"
+      },
+      {
+        "keywords": "phân loại, thừa cân",
+        "relation": "Người có BMI từ 25 đến 29.9 được coi là overweight.",
+        "source": "BMI of 25 to 29.9",
+        "target": "overweight"
+      },
+      {
+        "keywords": "phân loại, béo phì",
+        "relation": "Người có BMI từ 30 đến 39.9 được coi là có obesity.",
+        "source": "BMI of 30 to 39.9",
+        "target": "obesity"
+      },
+      {
+        "keywords": "phân loại, béo phì nặng",
+        "relation": "Người có BMI từ 40 trở lên được coi là có severe obesity.",
+        "source": "BMI of 40 or greater",
+        "target": "severe obesity"
+      },
+      {
+        "keywords": "mục tiêu, kiểm soát, huyết áp",
+        "relation": "Mục tiêu BMI thấp hơn 25 giúp giữ huyết áp dưới sự kiểm soát.",
+        "source": "BMI lower than 25",
+        "target": "high blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "c709d7a67bdff37154d6ef78c3a852cc617f5b7fb6ba7a852cbf176bb4046d2a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

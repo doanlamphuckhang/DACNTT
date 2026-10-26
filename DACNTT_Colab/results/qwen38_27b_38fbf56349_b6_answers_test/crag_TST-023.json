@@ -1,0 +1,364 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T05:06:50+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 163,
+                  "start": 45,
+                  "text": "Phòng ngừa tiên phát: ở BN ĐTĐ có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Theo tài liệu của Bộ Y tế 2020, ở bệnh nhân đái tháo đường có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            45,
+            163
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "bba94a5b047d33978ec4cb51efb66c388048946c62dafebb0f1588788c526fda",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              508.7,
+              307.5,
+              523.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              529.3,
+              520.9,
+              573.5
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Sử dụng thuốc chống kết tập tiểu cầu 7.1. Phòng ngừa tiên phát: ở BN ĐTĐ có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát. Có thể cân nhắc sử dụng aspirin để dự phòng tiên phát ở BN ĐTĐ có nguy cơ tim mạch cao/rất cao.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 7. Sử dụng thuốc chống kết tập tiểu cầu",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-023",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.5812105080112815,
+        "input_tokens": 2816,
+        "output": "{\"grades\": {\"1\": \"dung\", \"2\": \"sai\", \"3\": \"sai\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 59,
+        "peak_gpu_gib": 57.799742698669434,
+        "reasoning": "off",
+        "seconds": 7.063515464004013,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.352781316989622
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17016927800432313,
+        "input_tokens": 336,
+        "output_tokens": 136,
+        "peak_gpu_gib": 57.182753562927246,
+        "reasoning": "low",
+        "seconds": 14.864850712008774,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.149099619959891
+      }
+    ],
+    "model_question": "Người đái tháo đường có nguy cơ tim mạch trung bình có nên uống aspirin hằng ngày để phòng ngừa tiên phát không?",
+    "omitted": [],
+    "question": "Người đái tháo đường có nguy cơ tim mạch trung bình có nên uống aspirin hằng ngày để phòng ngừa tiên phát không?",
+    "raw_answer": "Theo tài liệu của Bộ Y tế 2020, ở bệnh nhân đái tháo đường có nguy cơ tim mạch trung bình, **không khuyến cáo** sử dụng aspirin để dự phòng tiên phát. [1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether a diabetic patient with moderate cardiovascular risk should take aspirin daily for primary prevention.\n\nLooking at the provided document [1]:\n\"Phòng ngừa tiên phát: ở BN ĐTĐ có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát.\"\n\nThis directly answers the question: For diabetic patients with moderate cardiovascular risk, aspirin is NOT recommended for primary prevention.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "bba94a5b047d33978ec4cb51efb66c388048946c62dafebb0f1588788c526fda"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 22.042,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.077,
+      "generate": 14.869,
+      "retrieve": 0.012,
+      "verify": 0.039
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "bba94a5b047d33978ec4cb51efb66c388048946c62dafebb0f1588788c526fda",
+            "score": 0.8905866742134094
+          },
+          {
+            "chunk_id": "c15eec91978794500e23b285e79b7e713bccbe4604a831ac2202dfc1f51292d7",
+            "score": 0.8722403049468994
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.8718582391738892
+          },
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.8717706203460693
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.8696608543395996
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8696438074111938
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.8674617409706116
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8648734092712402
+          }
+        ],
+        "query": "Người đái tháo đường có nguy cơ tim mạch trung bình có nên uống aspirin hằng ngày để phòng ngừa tiên phát không?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "dung",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo tài liệu của Bộ Y tế 2020, ở bệnh nhân đái tháo đường có nguy cơ tim mạch trung bình, **không khuyến cáo** sử dụng aspirin để dự phòng tiên phát.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo tài liệu của Bộ Y tế 2020, ở bệnh nhân đái tháo đường có nguy cơ tim mạch trung bình, **không khuyến cáo** sử dụng aspirin để dự phòng tiên phát."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.699286937713623,
+          "binding": "not_table",
+          "claim": "Theo tài liệu của Bộ Y tế 2020, ở bệnh nhân đái tháo đường có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8350871205329895,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.699286937713623,
+              0.2775684893131256,
+              0.023144548758864403
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.8350871205329895,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 4,
+            "kept": 4,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.01458345353603363,
+              0.1503293812274933,
+              0.8350871205329895
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.699286937713623,
+                0.2775684893131256,
+                0.023144548758864403
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.2494584023952484,
+                0.7162595391273499,
+                0.03428211808204651
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.03635527193546295,
+                0.23899810016155243,
+                0.7246466279029846
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "275bdebe3b13d068b1703feb7bf56f7cba78e234902dcf0153114a713de53639",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

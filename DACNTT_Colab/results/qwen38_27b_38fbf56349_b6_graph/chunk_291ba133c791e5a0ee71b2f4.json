@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 302,
+        "output_tokens": 272,
+        "seconds": 29.49502570200275
+      }
+    ],
+    "entities": [
+      {
+        "description": "Lực của máu đẩy vào thành mạch máu khi tim bơm máu ra.",
+        "name": "Blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Sự gia tăng lực mà máu tác động lên các mạch máu khi di chuyển trong cơ thể.",
+        "name": "High blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tên gọi khác của huyết áp cao.",
+        "name": "hypertension",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đồng nghĩa, định nghĩa",
+        "relation": "High blood pressure còn được gọi là hypertension.",
+        "source": "High blood pressure",
+        "target": "hypertension"
+      },
+      {
+        "keywords": "triệu chứng, cơ chế",
+        "relation": "High blood pressure là sự gia tăng lực của Blood pressure lên các mạch máu.",
+        "source": "High blood pressure",
+        "target": "Blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "dea23b40928a72528d55ff145c6f4e329b04cb798db0c6e9b8db737b933f1db8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 368,
+        "output_tokens": 709,
+        "seconds": 76.82668812599877
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng sức khỏe cần được quản lý thông qua lối sống lành mạnh.",
+        "name": "High Blood Pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Yếu tố lối sống được khuyến nghị để hỗ trợ sức khỏe tim mạch.",
+        "name": "Sleep",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nhóm đối tượng được đưa ra khuyến nghị về thời gian ngủ.",
+        "name": "Adults",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mức thời gian ngủ được khuyến nghị cho người lớn.",
+        "name": "7 to 9 hours of sleep per day",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các thói quen ngủ lành mạnh như đi ngủ và thức dậy đúng giờ, phòng ngủ mát và tối.",
+        "name": "Healthy sleep habits",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Những thay đổi lối sống có lợi cho tim mạch, thực hiện từng bước một.",
+        "name": "Heart-healthy changes",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mục tiêu kiểm soát huyết áp hiệu quả thông qua duy trì thói quen lành mạnh.",
+        "name": "Manage blood pressure well",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "khuyến nghị, thời gian ngủ, người lớn",
+        "relation": "Người lớn được khuyến nghị ngủ từ 7 đến 9 giờ mỗi ngày.",
+        "source": "Adults",
+        "target": "7 to 9 hours of sleep per day"
+      },
+      {
+        "keywords": "thói quen ngủ, chất lượng giấc ngủ",
+        "relation": "Việc ngủ đủ giấc liên quan đến việc phát triển các thói quen ngủ lành mạnh.",
+        "source": "Sleep",
+        "target": "Healthy sleep habits"
+      },
+      {
+        "keywords": "lối sống, huyết áp, sức khỏe tim mạch",
+        "relation": "Các thói quen ngủ lành mạnh giúp hỗ trợ quản lý huyết áp.",
+        "source": "Healthy sleep habits",
+        "target": "High Blood Pressure"
+      },
+      {
+        "keywords": "thay đổi lối sống, kiểm soát bệnh",
+        "relation": "Thực hiện các thay đổi lành mạnh cho tim mạch giúp quản lý huyết áp tốt hơn.",
+        "source": "Heart-healthy changes",
+        "target": "High Blood Pressure"
+      },
+      {
+        "keywords": "duy trì, hiệu quả điều trị, lối sống",
+        "relation": "Việc duy trì các thay đổi lành mạnh theo thời gian làm tăng khả năng quản lý huyết áp tốt.",
+        "source": "Manage blood pressure well",
+        "target": "Heart-healthy changes"
+      }
+    ]
+  },
+  "result_sha256": "5fcd699732298a29972c667e8d09156610f991e01cb1bb0cd0a8cf1fa7152e14",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

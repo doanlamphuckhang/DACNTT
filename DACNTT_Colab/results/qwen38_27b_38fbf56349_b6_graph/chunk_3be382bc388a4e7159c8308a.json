@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 287,
+        "output_tokens": 249,
+        "seconds": 26.6487584660008
+      }
+    ],
+    "entities": [
+      {
+        "description": "Changes to certain genes",
+        "name": "Gene variants",
+        "type": "biological_factor"
+      },
+      {
+        "description": "Organ affected by diseases caused by gene variants",
+        "name": "pancreas",
+        "type": "organ"
+      },
+      {
+        "description": "Condition that can result from gene variants affecting the pancreas",
+        "name": "diabetes",
+        "type": "disease"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "genetics, etiology, diabetes",
+        "relation": "Some gene variants can cause diseases that lead to diabetes",
+        "source": "Gene variants",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "genetics, pancreatic disease",
+        "relation": "Some gene variants can cause diseases that affect the pancreas",
+        "source": "Gene variants",
+        "target": "pancreas"
+      }
+    ]
+  },
+  "result_sha256": "3771770bf0be01e2fbfce2104e9165d67c03510b4852ab68f6d5c50ae9b6e9d4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 457,
+        "output_tokens": 1371,
+        "seconds": 148.07049928500055
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc dùng trong phòng ngừa thứ phát sau biến cố tim mạch, liều 75-160mg/ngày.",
+        "name": "Aspirin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc thay thế khi dị ứng/không dung nạp Aspirin, liều 75mg/ngày.",
+        "name": "Clopidogrel",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc phối hợp với Aspirin sau hội chứng mạch vành cấp.",
+        "name": "Ticagrelor",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc phối hợp với Aspirin trong vòng 12 tháng sau hội chứng mạch vành cấp.",
+        "name": "Prasugrel",
+        "type": "thuốc"
+      },
+      {
+        "description": "Biến cố tim mạch là chỉ định cho phác đồ phối hợp thuốc chống kết tập tiểu cầu.",
+        "name": "Hội chứng mạch vành cấp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng bệnh lý có thể dùng phối hợp Aspirin và Clopidogrel/Ticagrelor liều thấp.",
+        "name": "Nhồi máu cơ tim",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý có chỉ định PCI, có thể dùng phối hợp Aspirin và Clopidogrel/Ticagrelor liều thấp.",
+        "name": "Bệnh mạch vành mạn (CAD)",
+        "type": "bệnh"
+      },
+      {
+        "description": "Can thiệp mạch vành qua da, là điều kiện cho một số phác đồ phối hợp thuốc.",
+        "name": "PCI",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Phẫu thuật bắc cầu động mạch vành, là điều kiện cho phác đồ phối hợp Aspirin và Ticagrelor/Prasugrel.",
+        "name": "CABG",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng chống chỉ định dùng Aspirin, cần dùng Clopidogrel thay thế.",
+        "name": "Dị ứng/không dung nạp Aspirin",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "liều, phòng ngừa thứ phát, trọn đời",
+        "relation": "Aspirin được dùng với liều 75-160mg/ngày trọn đời để phòng ngừa thứ phát sau biến cố tim mạch.",
+        "source": "Aspirin",
+        "target": "Phòng ngừa thứ phát"
+      },
+      {
+        "keywords": "thay thế, dị ứng, liều 75mg",
+        "relation": "Clopidogrel 75mg/ngày được dùng để thay thế Aspirin khi bệnh nhân dị ứng hoặc không dung nạp Aspirin.",
+        "source": "Clopidogrel",
+        "target": "Dị ứng/không dung nạp Aspirin"
+      },
+      {
+        "keywords": "phối hợp, 12 tháng, PCI, CABG",
+        "relation": "Aspirin phối hợp với Ticagrelor trong vòng 12 tháng sau hội chứng mạch vành cấp ở bệnh nhân có chỉ định PCI hoặc CABG.",
+        "source": "Aspirin",
+        "target": "Ticagrelor"
+      },
+      {
+        "keywords": "phối hợp, 12 tháng, PCI, CABG",
+        "relation": "Aspirin phối hợp với Prasugrel trong vòng 12 tháng sau hội chứng mạch vành cấp ở bệnh nhân có chỉ định PCI hoặc CABG.",
+        "source": "Aspirin",
+        "target": "Prasugrel"
+      },
+      {
+        "keywords": "phối hợp, 12 tháng, không can thiệp",
+        "relation": "Aspirin phối hợp với Clopidogrel trong vòng 12 tháng sau hội chứng mạch vành cấp ở bệnh nhân không được can thiệp mạch vành.",
+        "source": "Aspirin",
+        "target": "Clopidogrel"
+      },
+      {
+        "keywords": "phối hợp, 12 tháng, không can thiệp",
+        "relation": "Aspirin phối hợp với Ticagrelor trong vòng 12 tháng sau hội chứng mạch vành cấp ở bệnh nhân không được can thiệp mạch vành.",
+        "source": "Aspirin",
+        "target": "Ticagrelor"
+      },
+      {
+        "keywords": "liều thấp, 12-36 tháng, nhồi máu cơ tim",
+        "relation": "Aspirin phối hợp với Clopidogrel liều thấp có thể sử dụng cho bệnh nhân sau nhồi máu cơ tim từ 12 đến 36 tháng.",
+        "source": "Aspirin",
+        "target": "Clopidogrel"
+      },
+      {
+        "keywords": "liều thấp 60mg, 12-36 tháng, nhồi máu cơ tim",
+        "relation": "Aspirin phối hợp với Ticagrelor liều thấp (60mg) có thể sử dụng cho bệnh nhân sau nhồi máu cơ tim từ 12 đến 36 tháng.",
+        "source": "Aspirin",
+        "target": "Ticagrelor"
+      },
+      {
+        "keywords": "liều thấp, CAD, PCI",
+        "relation": "Aspirin phối hợp với Clopidogrel/Ticagrelor liều thấp có thể sử dụng cho bệnh nhân bệnh mạch vành mạn (CAD) có chỉ định PCI.",
+        "source": "Aspirin",
+        "target": "Bệnh mạch vành mạn (CAD)"
+      }
+    ]
+  },
+  "result_sha256": "0aae049a5b25c04829626899e6dcffdc9292c7a9422926a0bb87aba203dc708d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

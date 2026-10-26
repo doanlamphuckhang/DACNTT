@@ -1,0 +1,13 @@
+{
+  "corpus_manifest": "data/corpus.json",
+  "corpus_manifest_sha256": "e9663bab356c745aede358b5bfd9bc76b20f0acf20ebf04387f61271a4097f1a",
+  "generation_run": false,
+  "heldout": false,
+  "method": "sentence_windows_with_balanced_scoped",
+  "model_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "reader_unit": "full audited parent chunk",
+  "run": "data/index/e5_sentence_windows_v2/run.json",
+  "run_sha256": "92ea7c4f3b8a1bf9bff42a63ae39cdd9e00234e3ba4ec7b2ffd59448420fec13",
+  "schema_version": 1,
+  "status": "release_extension"
+}

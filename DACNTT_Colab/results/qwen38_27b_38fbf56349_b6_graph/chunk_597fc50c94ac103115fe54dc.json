@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 456,
+        "output_tokens": 1300,
+        "seconds": 140.20250047800073
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc cần theo dõi chức năng thận và kali máu khi sử dụng",
+        "name": "thuốc ức chế men chuyển",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc cần theo dõi chức năng thận và kali máu khi sử dụng",
+        "name": "ức chế thụ thể",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc cần theo dõi chức năng thận và kali máu khi sử dụng",
+        "name": "lợi tiểu",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Chỉ số cần theo dõi khi dùng thuốc ức chế men chuyển, ức chế thụ thể hoặc lợi tiểu",
+        "name": "chức năng thận",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số cần theo dõi khi dùng thuốc ức chế men chuyển, ức chế thụ thể hoặc lợi tiểu",
+        "name": "nồng độ kali máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh thường đi kèm tăng huyết áp với tần suất 50-70%",
+        "name": "đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Yếu tố nguy cơ chính của bệnh mạch vành, đột quỵ và biến chứng mạch máu nhỏ",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng có nguy cơ cao do tăng huyết áp",
+        "name": "bệnh mạch vành",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng có nguy cơ cao do tăng huyết áp",
+        "name": "đột quị",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng có nguy cơ cao do tăng huyết áp",
+        "name": "biến chứng mạch máu nhỏ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm thuốc hạ đường huyết có tác dụng giảm nhẹ huyết áp",
+        "name": "GLP-1 RA",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc hạ đường huyết có tác dụng giảm nhẹ huyết áp",
+        "name": "Ức chế SGLT2",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "theo dõi, chức năng thận, thuốc",
+        "relation": "Cần theo dõi chức năng thận khi đang dùng thuốc ức chế men chuyển",
+        "source": "thuốc ức chế men chuyển",
+        "target": "chức năng thận"
+      },
+      {
+        "keywords": "theo dõi, kali máu, thuốc",
+        "relation": "Cần theo dõi nồng độ kali máu khi đang dùng thuốc ức chế men chuyển",
+        "source": "thuốc ức chế men chuyển",
+        "target": "nồng độ kali máu"
+      },
+      {
+        "keywords": "theo dõi, chức năng thận, thuốc",
+        "relation": "Cần theo dõi chức năng thận khi đang dùng thuốc ức chế thụ thể",
+        "source": "ức chế thụ thể",
+        "target": "chức năng thận"
+      },
+      {
+        "keywords": "theo dõi, kali máu, lợi tiểu",
+        "relation": "Cần theo dõi nồng độ kali máu khi đang dùng lợi tiểu",
+        "source": "lợi tiểu",
+        "target": "nồng độ kali máu"
+      },
+      {
+        "keywords": "tần suất, 50-70%, đồng mắc",
+        "relation": "Bệnh nhân đái tháo đường thường có tăng huyết áp với tần suất 50-70%",
+        "source": "đái tháo đường",
+        "target": "tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, mạch vành",
+        "relation": "Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành",
+        "source": "tăng huyết áp",
+        "target": "bệnh mạch vành"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, đột quị",
+        "relation": "Tăng huyết áp là yếu tố nguy cơ chính của đột quị",
+        "source": "tăng huyết áp",
+        "target": "đột quị"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, mạch máu nhỏ",
+        "relation": "Tăng huyết áp là yếu tố nguy cơ chính của biến chứng mạch máu nhỏ",
+        "source": "tăng huyết áp",
+        "target": "biến chứng mạch máu nhỏ"
+      },
+      {
+        "keywords": "giảm huyết áp, tác dụng phụ, điều trị",
+        "relation": "Nhóm thuốc GLP-1 RA có tác dụng giảm nhẹ huyết áp",
+        "source": "GLP-1 RA",
+        "target": "tăng huyết áp"
+      },
+      {
+        "keywords": "giảm huyết áp, tác dụng phụ, điều trị",
+        "relation": "Nhóm thuốc Ức chế SGLT2 có tác dụng giảm nhẹ huyết áp",
+        "source": "Ức chế SGLT2",
+        "target": "tăng huyết áp"
+      }
+    ]
+  },
+  "result_sha256": "0effef4488ce0f9c38d5aa26653ccb5cf965a3ccd84c22f441db14febdd68c26",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

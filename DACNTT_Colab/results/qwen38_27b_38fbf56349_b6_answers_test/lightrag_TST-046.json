@@ -1,0 +1,911 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T08:49:08+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 7,
+          "end": 280,
+          "origin": "top_unit",
+          "score": 0.8472764492034912,
+          "start": 114,
+          "text": "Còn với BN đái tháo đường có tăng áp lực thẩm thấu thì có thể giảm liều insulin tĩnh mạch và chuyển tiêm insulin dưới da khi đường huyết xuống dưới 250/dL (14 mmol/L)"
+        },
+        {
+          "citation_id": 5,
+          "end": 488,
+          "origin": "top_unit",
+          "score": 0.8426308631896973,
+          "start": 0,
+          "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định);"
+        },
+        {
+          "citation_id": 3,
+          "end": 518,
+          "origin": "top_unit",
+          "score": 0.8374966382980347,
+          "start": 452,
+          "text": "tỷ lệ đái tháo đường chưa được chẩn đoán trong cộng đồng là 63,6%."
+        },
+        {
+          "citation_id": 7,
+          "end": 536,
+          "origin": "top_unit",
+          "score": 0.8372151851654053,
+          "start": 435,
+          "text": "Nên tiêm theo phác đồ nhiều mũi (basal – bolus), trong đó insulin nền chiếm khoảng 40- 50% tổng liều."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "3": [
+          [
+            452,
+            518
+          ]
+        ],
+        "5": [
+          [
+            0,
+            488
+          ]
+        ],
+        "7": [
+          [
+            114,
+            280
+          ],
+          [
+            435,
+            536
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "d54c8531e8a7bafb8d5ecaf94e199154c210bad2192229dd312e58778e102627",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          37
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              169.6,
+              85.9
+            ],
+            "page": 37
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              526.8,
+              121.4
+            ],
+            "page": 37
+          }
+        ],
+        "retrieval_score": 1.8388888888888888,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "8. Tiêm vacxin BN ĐTĐ cần được tiêm vacxin phòng cúm, phế cầu trùng hàng năm. Ngoài ra cũng nên tiêm vacxin phòng viêm gan siêu vi B.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 8. Tiêm vacxin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              224.5,
+              340.5
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              527.1,
+              361.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              361.7,
+              483.6,
+              376.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              382.7,
+              527.1,
+              397.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              397.7,
+              527.1,
+              426.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              433.5,
+              432.8,
+              448.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              454.5,
+              485.1,
+              469.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              475.5,
+              527.1,
+              490.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              490.6,
+              527.1,
+              519.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              526.5,
+              527.1,
+              541.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              541.5,
+              527.1,
+              570.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              577.5,
+              387.7,
+              592.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              598.5,
+              476.0,
+              613.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              619.5,
+              527.1,
+              634.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              634.5,
+              418.1,
+              648.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              655.3,
+              438.7,
+              669.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              676.3,
+              527.0,
+              690.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              691.4,
+              223.0,
+              705.8
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              712.4,
+              318.1,
+              726.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              733.4,
+              409.5,
+              747.9
+            ],
+            "page": 16
+          }
+        ],
+        "retrieval_score": 1.3333333333333333,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.1. Bệnh sử - Lâm sàng: - Tuổi, đặc điểm lúc khởi phát đái tháo đường (nhiễm toan ceton đái tháo đường, phát hiện đái tháo đường bằng xét nghiệm nhưng không có triệu chứng). - Cách ăn uống, tình trạng dinh dưỡng, tiền sử cân nặng, thói quen luyện tập thể lực, đặc điểm công việc hàng ngày, trình độ học vấn, sự hiểu biết về chăm sóc sức khoẻ, bệnh ĐTĐ, tiền sử và nhu cầu về hỗ trợ tâm lý - Tiền sử sử dụng thuốc lá, đồ uống có cồn và thuốc gây nghiện. - Tìm hiểu BN có tham gia các chương trình giáo dục về ĐTĐ, tự quản lý - Rà soát lại các phác đồ điều trị trước và đáp ứng điều trị (dựa vào các số liệu HbA1c, cơn hạ đường huyết). Đánh giá sự tuân thủ điều trị thuốc uống, thuốc tiêm và các rào cản đối với sự tuân thủ điều trị. - Khai thác việc sử dụng các thuốc bổ sung và thay thế: Các thực phẩm chức năng, thuốc cổ truyền đã sử dụng. Các loại thuốc điều trị bệnh khác, thí dụ thuốc điều trị đau khớp… - Các bệnh đồng mắc và bệnh về răng miệng đang mắc. - Tầm soát trầm cảm, lo âu, các khó khăn về tài chính, sự trợ giúp xã hội - Nếu BN có máy thử glucose huyết cá nhân hoặc sổ theo dõi khám bệnh, kiểm tra lại các thông số theo dõi glucose huyết và xử trí của BN. - Tiền sử nhiễm toan ceton, tần suất, độ trầm trọng, nguyên nhân. - Tiền sử các cơn hạ glucose máu, khả năng nhận biết và cách xử trí lúc có cơn, tần suất, nguyên nhân. - Tiền sử tăng huyết áp, rối loạn lipid máu - Các biến chứng mạch máu nhỏ: võng mạc, thận, thần kinh",
+        "title": "PHẦN 3: KHÁM VÀ ĐÁNH GIÁ TOÀN DIỆN NGƯỜI BỆNH ĐTĐ / 2.1. Bệnh sử - Lâm sàng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              269.1,
+              527.1,
+              432.9
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              439.5,
+              527.1,
+              648.3
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.5352564102564102,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Đáng lưu ý, có tới 70% trường hợp ĐTĐ típ 2 có thể dự phòng hoặc làm chậm xuất hiện bệnh bằng tuân thủ lối sống lành mạnh (dinh dưỡng hợp lý, luyện tập thể dục…) Ở Việt Nam, năm 1990 của thế kỷ trước, tỷ lệ bệnh ĐTĐ chỉ là 1,1% (ở thành phố Hà Nội), 2,52% (ở thành phố Hồ Chí Minh), 0,96% (ở thành phố Huế), thì nghiên cứu năm 2012 của Bệnh viện Nội tiết Trung ương cho thấy: tỷ lệ hiện mắc đái tháo đường trên toàn quốc ở người trưởng thành là 5,42%, tỷ lệ đái tháo đường chưa được chẩn đoán trong cộng đồng là 63,6%. Tỷ lệ rối loạn dung nạp glucose là 7,3%, rối loạn glucose huyết lúc đói 1,9% (toàn quốc năm 2003). Theo kết quả điều tra STEPwise về các yếu tố nguy cơ của bệnh không lây nhiễm do Bộ Y tế thực hiện năm 2015, ở nhóm tuổi từ 18-69, cho thấy tỷ lệ ĐTĐ toàn quốc là 4,1%, tiền ĐTĐ là 3,6%, trong đó tỷ lệ ĐTĐ được chẩn đoán là 31,1%, tỷ lệ ĐTĐ chưa được chẩn đoán là 69,9%. Trong số những người được chẩn đoán, tỷ lệ ĐTĐ được quản lý tại cơ sở y tế: 28,9%, tỷ lệ ĐTĐ chưa được quản lý: 71,1%. Dữ liệu cập nhật của Liên đoàn Đái tháo đường Quốc tế (IDF) cho thấy năm 2019 Việt Nam có tỷ lệ 6% người trưởng thành mắc ĐTĐ.",
+        "title": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "2238cff9ca4f74378fcb7d969d1fd123ba6b236e745bf7972e332b66c569aabf",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              203.2,
+              161.3,
+              409.0,
+              175.6
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              79.4,
+              193.8,
+              567.1,
+              719.0
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              85.1,
+              725.4,
+              527.1,
+              784.6
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.5,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2\n\nĐặc điểm: Điều trị | Đái tháo đường típ 1: Bắt buộc dùng insulin | Đái tháo đường típ 2: Thay đổi lối sống, thuốc viên và/ hoặc insulin\n\nChú thích: bảng trên chỉ có tính tham khảo, có nhiều thể bệnh trùng lấp giữa các đặc điểm. Khi biểu hiện bệnh lý không rõ ràng, cần theo dõi một thời gian để phân loại đúng bệnh. Điều trị chủ yếu dựa trên bệnh cảnh lâm sàng của BN để quyết định có cần dùng ngay insulin hay không.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              133.1,
+              71.5,
+              482.4,
+              85.9
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              228.2,
+              92.4,
+              384.1,
+              106.7
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              134.0,
+              527.1,
+              223.0
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 0.4166666666666667,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định); và insulin là điều trị hàng thứ ba. Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "title": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.25757575757575757,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Some people with type 2 diabetes can control their blood glucose level by making lifestyle changes. These lifestyle changes include consuming healthy meals and beverages, limiting calories if they have overweight or obesity, and getting physical activity. Many people with type 2 diabetes need to take diabetes medicines as well. These medicines may include diabetes pills or medicines you inject, such as insulin. Over time, you may need more than one diabetes medicine to control your blood glucose level. Even if you do not take insulin, you may need it at special times, such as if you are pregnant or if you are in the hospital for treatment.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What type of diabetes do I have? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          48,
+          49
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              651.9,
+              268.8,
+              666.3
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              672.4,
+              527.1,
+              686.9
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              687.5,
+              527.1,
+              731.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              738.2,
+              527.1,
+              752.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              753.3,
+              527.1,
+              767.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              524.1,
+              100.4
+            ],
+            "page": 49
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              527.1,
+              121.4
+            ],
+            "page": 49
+          },
+          {
+            "bbox": [
+              103.1,
+              122.0,
+              527.1,
+              211.0
+            ],
+            "page": 49
+          }
+        ],
+        "retrieval_score": 0.25049019607843137,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.3. Chuyển tiêm insulin dưới da: a) Chỉ định: BN đái tháo đường nhiễm toan ketone khi hết nhiễm toan và ăn được. Còn với BN đái tháo đường có tăng áp lực thẩm thấu thì có thể giảm liều insulin tĩnh mạch và chuyển tiêm insulin dưới da khi đường huyết xuống dưới 250/dL (14 mmol/L) b) Cách tính liều insulin tiêm dưới da = 70% của tổng liều insulin truyền tĩnh mạch trong 24 giờ (lấy tổng liều insulin trong 6 giờ gần nhất nhân với 4). Nên tiêm theo phác đồ nhiều mũi (basal – bolus), trong đó insulin nền chiếm khoảng 40- 50% tổng liều. c) Thời gian thuận tiện nhất cho chuyển tiêm insulin nhanh dưới da là trước bữa ăn. Còn mũi tiêm insulin nền (NPH, glargine, detemir hoặc degludec) có thể (1) cùng với mũi tiêm insulin nhanh đầu tiên, hoặc (2) sớm hơn (ví dụ từ tối hôm trước) khi giảm liều insulin tĩnh mạch. Vẫn nên duy trì insulin truyền tĩnh mạch thêm 1 giờ sau khi tiêm mũi insulin nhanh đầu vì ngừng insulin ngay có thể khiến BN bị thiếu insulin cấp tính và đưa đến tăng đường huyết và/hoặc nhiễm toan ketone trở lại.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 5.3. Chuyển tiêm insulin dưới da:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.25,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-046",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16555821300426032,
+        "input_tokens": 148,
+        "output": "{\"high_level\": [\"chi phí tiêm chủng\", \"vắc xin phòng cúm\", \"người đái tháo đường\"], \"low_level\": [\"vắc xin cúm\", \"đái tháo đường\", \"giá tiêm vắc xin\"]}",
+        "output_tokens": 47,
+        "peak_gpu_gib": 57.13580846786499,
+        "reasoning": "off",
+        "seconds": 5.104201157999341,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.208101041696066
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6570839850028278,
+        "input_tokens": 3164,
+        "output_tokens": 224,
+        "peak_gpu_gib": 57.887301445007324,
+        "reasoning": "low",
+        "seconds": 25.00684731399815,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.95754659463254
+      }
+    ],
+    "model_question": "Hiện nay tiêm một mũi vắc xin phòng cúm cho người đái tháo đường tốn bao nhiêu tiền?",
+    "omitted": [],
+    "question": "Hiện nay tiêm một mũi vắc xin phòng cúm cho người đái tháo đường tốn bao nhiêu tiền?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the cost of a flu vaccine shot for a diabetic patient. Let me check the provided documents for any information about pricing or cost of vaccines.\n\nLooking through all the documents:\n- [1] mentions that diabetic patients should get flu vaccine and pneumococcal vaccine annually, and also hepatitis B vaccine. But no pricing information.\n- [2] is about clinical assessment, no pricing.\n- [3] is about epidemiology, no pricing.\n- [4] is about distinguishing type 1 and type 2 diabetes, no pricing.\n- [5] is about essential medicines, no pricing.\n- [6] is about insulin and medicines, no pricing.\n- [7] is about acute complications, no pricing.\n- [8] is about lifestyle changes and exercise, no pricing.\n\nNone of the provided documents contain any information about the cost/price of vaccines. Therefore, I should respond with \"KHÔNG ĐỦ BẰNG CHỨNG\".",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "d54c8531e8a7bafb8d5ecaf94e199154c210bad2192229dd312e58778e102627",
+      "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+      "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+      "2238cff9ca4f74378fcb7d969d1fd123ba6b236e745bf7972e332b66c569aabf",
+      "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+      "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+      "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 30.343,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 25.027,
+      "lightrag_keywords": 5.106,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "d54c8531e8a7bafb8d5ecaf94e199154c210bad2192229dd312e58778e102627",
+            "score": 1.8388888888888888
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 1.3333333333333333
+          },
+          {
+            "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+            "score": 0.5352564102564102
+          },
+          {
+            "chunk_id": "2238cff9ca4f74378fcb7d969d1fd123ba6b236e745bf7972e332b66c569aabf",
+            "score": 0.5
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.4166666666666667
+          },
+          {
+            "chunk_id": "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+            "score": 0.25757575757575757
+          },
+          {
+            "chunk_id": "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+            "score": 0.25049019607843137
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.25
+          }
+        ],
+        "query": "Hiện nay tiêm một mũi vắc xin phòng cúm cho người đái tháo đường tốn bao nhiêu tiền?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "chi phí tiêm chủng",
+          "vắc xin phòng cúm",
+          "người đái tháo đường"
+        ],
+        "low_level": [
+          "vắc xin cúm",
+          "đái tháo đường",
+          "giá tiêm vắc xin"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "0c54198ed4cf42d7003770d11d8d980443bfad346c96b10c12329a2536c51a62",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

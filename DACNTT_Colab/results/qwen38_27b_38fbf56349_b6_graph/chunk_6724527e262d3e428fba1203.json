@@ -1,0 +1,34 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 314,
+        "output_tokens": 207,
+        "seconds": 22.507621851000295
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được khuyến cáo trong bảng 2",
+        "name": "MAU/creatinin niệu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Đối tượng áp dụng các xét nghiệm trong bảng",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất, tái khám, 3-6 tháng",
+        "relation": "Xét nghiệm MAU/creatinin niệu được thực hiện lần đầu và tái khám mỗi 3-6 tháng/lần cho người bệnh đái tháo đường",
+        "source": "MAU/creatinin niệu",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "a9eb797283fb2386e16797b13fb9cb272ee720bbd0df39f55bbe9e9d0b486df5",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

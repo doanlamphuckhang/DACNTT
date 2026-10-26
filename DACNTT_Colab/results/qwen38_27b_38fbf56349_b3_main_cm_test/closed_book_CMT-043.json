@@ -1,0 +1,1584 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T17:46:26+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Liều khởi đầu khuyến cáo của chlorthalidone trong điều trị tăng huyết áp là 12,5 mg uống một lần mỗi ngày."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "25"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 632,
+                  "start": 478,
+                  "text": "c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ)."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Nếu huyết áp chưa đạt mục tiêu, liều có thể tăng lên tối đa 25 mg uống một lần mỗi ngày."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "25"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 724,
+                  "start": 448,
+                  "text": "+ Từng bước phối hợp các thuốc hạ huyến áp cơ bản, bắt đầu từ liều thấp như lợi tiểu thiazide (hydrochlorothiazide 12.5mg/ngày), chẹn kênh canxi dạng phóng thích chậm (nifedipine chậm (retard) 10-20mg/ngày), ức chế men chuyển (enalapril 5mg/ngày; perindopril 2,5-5 mg/ngày …)."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Liều 12,5 mg chlorthalidone có tác dụng lợi tiểu tương đương với 25 mg hydrochlorothiazide."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "25"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Liều 25 mg chlorthalidone có tác dụng tương đương với 50 mg hydrochlorothiazide."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các hướng dẫn thực hành hiện hành thường khuyến cáo sử dụng liều thấp nhất có hiệu quả để giảm nguy cơ rối loạn điện giải."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 5,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "2": [
+          [
+            448,
+            724
+          ]
+        ],
+        "4": [
+          [
+            478,
+            632
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": true
+    },
+    "documents": [
+      {
+        "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34,
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              711.3,
+              164.5,
+              725.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              732.2,
+              527.1,
+              746.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              747.3,
+              527.0,
+              776.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.0,
+              85.5
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              121.9,
+              527.1,
+              136.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              136.9,
+              527.1,
+              166.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              172.6,
+              527.1,
+              187.1
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              187.8,
+              527.1,
+              247.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              253.4,
+              527.1,
+              267.9
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              334.2,
+              483.6,
+              348.7
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1.3. Điều trị: a) BN có huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg cần điều trị bằng cách thay đổi lối sống trong thời gian tối đa là 3 tháng. Sau đó nếu vẫn chưa đạt được mục tiêu huyết áp, cần điều trị bằng thuốc hạ huyết áp. b) BN có tăng huyết áp nặng hơn (HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg) vào thời điểm chẩn đoán hay khi theo dõi cần điều trị bằng với thuốc hạ huyết áp kết hợp với thay đổi lối sống. c) Điều trị tăng huyết áp bằng cách thay đổi lối sống bao gồm giảm cân nếu có thừa cân. Dùng chế độ ăn dành cho người tăng huyết áp, bao gồm giảm muối và tăng lượng kali ăn vào; hạn chế uống rượu và tăng hoạt động thể lực. d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể. Nếu BN không dung nạp được nhóm này, có thể dùng nhóm khác thay thế. Không phối hợp ức chế men chuyển với ức chế thụ thể. Chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể ở phụ nữ có thai. e) Thông thường cần phải phối hợp nhiều thuốc hạ huyết áp (nhiều hơn hai thuốc ở liều tối đa) để đạt được mục tiêu huyết áp. Phối hợp thường được khuyến cáo là ức chế men chuyển hoặc ức chế thụ thể phối hợp với lợi tiểu, ức chế men chuyển hoặc ức chế thụ thể phối hợp với thuốc chẹn kênh calci (thí dụ amLodipin). Nếu phối hợp 3 loại thuốc, bắt buộc phải có thuốc lợi tiểu. f) Nên dùng một hay nhiều thuốc hạ huyết áp ở thời điểm trước khi đi ngủ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a7a17b1516749c709138c26fb43c9b45ae4eb05df690cfbc6a8faa46fde515e4",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              247.3,
+              378.3,
+              262.9
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              269.3,
+              187.0,
+              284.8
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              291.4,
+              558.8,
+              339.1
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              345.6,
+              549.2,
+              377.2
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              383.8,
+              536.8,
+              447.7
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              454.2,
+              556.0,
+              518.1
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              524.7,
+              536.2,
+              556.3
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              562.8,
+              548.5,
+              594.5
+            ],
+            "page": 4
+          }
+        ],
+        "retrieval_score": 0.029513888888888888,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4.3. Điều trị tăng huyết áp bằng thuốc tại tuyến cơ sở:\n- Chọn thuốc khởi đầu:\n+ Tăng huyết áp độ 1: có thể lựa chọn một thuốc trong số các nhóm: lợi tiểu thiazide liều thấp; ức chế men chuyển; chẹn kênh canxi loại tác dụng kéo dài; chẹn beta giao cảm (nếu không có chống chỉ định).\n+ Tăng huyết áp từ độ 2 trở lên: nên phối hợp 2 loại thuốc (lợi tiểu, chẹn kênh canxi, ức chế men chuyển, ức chế thụ thể AT1 của angiotensin II, chẹn bêta giao cảm.\n+ Từng bước phối hợp các thuốc hạ huyến áp cơ bản, bắt đầu từ liều thấp như lợi tiểu thiazide (hydrochlorothiazide 12.5mg/ngày), chẹn kênh canxi dạng phóng thích chậm (nifedipine chậm (retard) 10-20mg/ngày), ức chế men chuyển (enalapril 5mg/ngày; perindopril 2,5-5 mg/ngày …).\n- Quản lý người bệnh ngay tại tuyến cơ sở để đảm bảo bệnh nhân được uống thuốc đúng, đủ và đều; đồng thời giám sát quá trình điều trị, tái khám, phát hiện sớm các biến chứng và tác dụng phụ của thuốc theo 4 bước quản lý tăng huyết áp ở tuyến cơ sở (Phụ lục 3 – Quy trình 4 bước điều trị tăng huyết áp tại tuyến cơ sở).\n- Nếu chưa đạt huyết áp mục tiêu: chỉnh liều tối ưu hoặc bổ sung thêm một loại thuốc khác cho đến khi đạt huyết áp mục tiêu.\n- Nếu vẫn không đạt huyết áp mục tiêu hoặc có biến cố: cần chuyển tuyến trên hoặc gửi khám chuyên khoa tim mạch.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4.3. Điều trị tăng huyết áp bằng thuốc tại tuyến cơ sở:",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35,
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              579.7,
+              167.8,
+              594.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              600.5,
+              527.1,
+              615.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              615.6,
+              527.1,
+              659.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              666.3,
+              214.0,
+              680.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              687.3,
+              527.0,
+              701.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              702.5,
+              373.6,
+              716.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              723.3,
+              527.1,
+              737.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              219.4,
+              752.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              71.1,
+              527.1,
+              85.6
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              86.2,
+              527.1,
+              130.4
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              137.0,
+              527.1,
+              151.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              152.0,
+              527.1,
+              196.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              202.7,
+              527.1,
+              217.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              217.8,
+              350.0,
+              232.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              238.8,
+              527.1,
+              253.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.027108970929195647,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.2.2. Điều trị: a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa. b) Điều trị bằng thuốc: - BN đái tháo đường 40-75 tuổi bất kể nguy cơ tim mạch xơ vữa 10 năm là bao nhiêu, cần được điều trị statin cường độ trung bình. - BN đái tháo đường 20-39 tuổi có yếu tố nguy cơ bệnh tim mạch xơ vữa, có thể bắt đầu điều trị statin. - BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL). - BN đái tháo đường nguy cơ rất cao (có bệnh tim mạch xơ vữa, có tổn thương cơ quan đích, có ≥3 yếu tố nguy cơ chính) cần hạ LDL-C ≥50% hoặc dưới 1.4 mmol/L (55 mg/dL). Nếu chưa đạt mục tiêu khi đã dùng statin liều tối đa có thể dung nạp, cân nhắc phối hợp ezetimibe hoặc PCSK9i. - LDL-C được khuyến cáo là chỉ số chính trong sàng lọc, chẩn đoán và quản lý BN trong tiên lượng nguy cơ biến cố tim mạch - Các mục tiêu lipid máu khác bao gồm nồng độ triglycerides <150 mg/dL (1,7 mmol/L) và HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ. Cần chú ý ưu tiên mục tiêu điều trị LDL cholesterol với statin trước.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              73.2,
+              550.3,
+              567.8,
+              678.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              679.3,
+              571.8,
+              721.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              722.4,
+              569.9,
+              750.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              751.2,
+              549.7,
+              793.7
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.026984126984126985,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Giáo dục, tư vấn cho người bệnh tăng huyết áp 1. Tích cực thay đổi lối sống: a) Chế độ ăn hợp lý: - Giảm ăn mặn, đảm bảo đủ kali và các yếu tố vi lượng; - Tăng cường rau xanh, quả tươi, nhiều mầu sắc, ưu tiên các loại hạt thô, dầu thực vật; - Hạn chế thức ăn nhiều cholesterol và axít béo no; cân đối dầu thực vật và mỡ động vật; - Hạn chế thức ăn chế biến sẵn, đồ uống ngọt có gas. b) Duy trì cân nặng lý tưởng: BMI 18,5 đến 22,9 kg/m2; vòng bụng <90cm (nam) và <80cm (nữ); c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ). Không uống rượu nhiều cùng một lúc; d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc; e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động); f) Tránh lo âu, căng thẳng; cần có thời gian thư giãn, nghỉ ngơi hợp lý, tránh bị lạnh đột ngột. 2. Tuân thủ điều trị, không tự ý bỏ thuốc hoặc giảm liều khi không có chỉ định của Bác sỹ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Giáo dục, tư vấn cho người bệnh tăng huyết áp",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "8f25afa85dc06d22e7f978fa4db68403593c7ecd7daa4718d761eb2a3acd99f6",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          3
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              301.3,
+              194.1,
+              316.9
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              323.2,
+              539.7,
+              354.8
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              361.3,
+              513.2,
+              376.9
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              383.4,
+              557.3,
+              447.3
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              453.9,
+              559.0,
+              501.6
+            ],
+            "page": 3
+          }
+        ],
+        "retrieval_score": 0.025516795865633074,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4.1. Nguyên tắc chung:\n- Tăng huyết áp là bệnh mạn tính nên cần theo dõi đều, điều trị đúng và đủ hàng ngày, điều trị lâu dài.\n- Mục tiêu điều trị là đạt “huyết áp mục tiêu” và giảm tối đa “nguy cơ tim mạch”.\n- “Huyết áp mục tiêu” cần đạt là < 140/90 mmHg và thấp hơn nữa nếu người bệnh vẫn dung nạp được. Nếu nguy cơ tim mạch từ cao đến rất cao thì huyết áp mục tiêu cần đạt là < 130/80 mmHg. Khi điều trị đã đạt huyết áp mục tiêu, cần tiếp tục duy trì phác đồ điều trị lâu dài kèm theo việc theo dõi chặt chẽ, định kỳ để điều chỉnh kịp thời.\n- Điều trị cần hết sức tích cực ở bệnh nhân đã có tổn thương cơ quan đích. Không nên hạ huyết áp quá nhanh để tránh biến chứng thiếu máu ở các cơ quan đích, trừ tình huống cấp cứu.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4.1. Nguyên tắc chung:",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "288086536284b47d198b26c4eb0e31a70e71062d11badad07ab246dee481df55",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          1
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              154.9,
+              159.2,
+              170.5
+            ],
+            "page": 1
+          },
+          {
+            "bbox": [
+              54.0,
+              176.8,
+              519.6,
+              208.4
+            ],
+            "page": 1
+          }
+        ],
+        "retrieval_score": 0.025384615384615387,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "1. ĐỊNH NGHĨA Tăng huyết áp là khi huyết áp tâm thu ≥ 140mmHg và/hoặc huyết áp tâm trương ≥ 90mmHg.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 1. ĐỊNH NGHĨA",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "NHLBI, Tăng huyết áp: tổng quan",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure What Is High Blood Pressure? / Blood pressure levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+      },
+      {
+        "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03128054740957967,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Blood Pressure Levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-043",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1657047769986093,
+        "input_tokens": 313,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.110498905181885,
+        "reasoning": "off",
+        "seconds": 0.8107311229978222,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.634181914857614
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16366964700137032,
+        "input_tokens": 252,
+        "output_tokens": 419,
+        "peak_gpu_gib": 56.095226764678955,
+        "reasoning": "low",
+        "seconds": 45.066411789000995,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.297389860141074
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17174074800277594,
+        "input_tokens": 267,
+        "output": "{\n  \"translations\": [\n    \"If blood pressure has not reached the target, the dose can be increased to a maximum of 25 mg taken once daily.\",\n    \"A dose of 12.5 mg chlorthalidone has a diuretic effect equivalent to 25 mg hydrochlorothiazide.\",\n    \"A dose of 25 mg chlorthalidone has an effect equivalent to 50 mg hydrochlorothiazide.\",\n    \"Current practice guidelines usually recommend using the lowest effective dose to reduce the risk of electrolyte disorders.\"\n  ]\n}",
+        "output_tokens": 129,
+        "peak_gpu_gib": 56.10008907318115,
+        "reasoning": "off",
+        "seconds": 13.895099763001781,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.283848421404347
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16516352200051188,
+        "input_tokens": 285,
+        "output": "{\n  \"translations\": [\n    \"Nếu huyết áp chưa đạt được mục tiêu, liều dùng có thể được tăng lên tối đa 25 mg dùng một lần mỗi ngày.\",\n    \"Một liều 12,5 mg chlorthalidone có tác dụng lợi tiểu tương đương với 25 mg hydrochlorothiazide.\",\n    \"Một liều 25 mg chlorthalidone có tác dụng tương đương với 50 mg hydrochlorothiazide.\",\n    \"Các hướng dẫn thực hành hiện tại thường khuyến cáo sử dụng liều hiệu quả thấp nhất để giảm nguy cơ rối loạn điện giải.\"\n  ]\n}",
+        "output_tokens": 137,
+        "peak_gpu_gib": 56.10416126251221,
+        "reasoning": "off",
+        "seconds": 14.765830036001717,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.278178041191701
+      }
+    ],
+    "model_question": "Liều chlorthalidone khuyến cáo cho người tăng huyết áp là bao nhiêu?",
+    "omitted": [],
+    "question": "Liều chlorthalidone khuyến cáo cho người tăng huyết áp là bao nhiêu?",
+    "raw_answer": "Liều khởi đầu khuyến cáo của chlorthalidone trong điều trị tăng huyết áp là 12,5 mg uống một lần mỗi ngày.\nNếu huyết áp chưa đạt mục tiêu, liều có thể tăng lên tối đa 25 mg uống một lần mỗi ngày.\nLiều 12,5 mg chlorthalidone có tác dụng lợi tiểu tương đương với 25 mg hydrochlorothiazide.\nLiều 25 mg chlorthalidone có tác dụng tương đương với 50 mg hydrochlorothiazide.\nCác hướng dẫn thực hành hiện hành thường khuyến cáo sử dụng liều thấp nhất có hiệu quả để giảm nguy cơ rối loạn điện giải.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the recommended dose of chlorthalidone for hypertension in adults.\n\nLet me recall what I know about chlorthalidone dosing for hypertension:\n\n- Chlorthalidone is a thiazide-like diuretic used for hypertension.\n- The typical starting dose is 12.5 mg once daily.\n- The dose can be increased to 25 mg once daily if needed.\n- The maximum recommended dose is 25 mg once daily.\n- In many guidelines (like AHA/ACC 2017, ESC/ESH 2018, and Vietnamese guidelines), chlorthalidone 12.5-25 mg is the recommended range.\n- Some guidelines note that 12.5 mg of chlorthalidone has a diuretic effect equivalent to 25 mg of hydrochlorothiazide, and 25 mg of chlorthalidone is equivalent to 50 mg of HCTZ.\n\nSo the recommended dose for hypertension is typically 12.5 mg to 25 mg once daily.\n\nI'll answer in Vietnamese, following the formatting rules: plain text, no bold, no headings, no tables, each sentence on one line with full subject.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+      "a7a17b1516749c709138c26fb43c9b45ae4eb05df690cfbc6a8faa46fde515e4",
+      "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+      "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+      "8f25afa85dc06d22e7f978fa4db68403593c7ecd7daa4718d761eb2a3acd99f6",
+      "288086536284b47d198b26c4eb0e31a70e71062d11badad07ab246dee481df55",
+      "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+      "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 76.703,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 45.07,
+      "retrieve": 0.013,
+      "route": 0.814,
+      "verify": 30.684
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "a7a17b1516749c709138c26fb43c9b45ae4eb05df690cfbc6a8faa46fde515e4",
+            "score": 0.029513888888888888
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.027108970929195647
+          },
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.026984126984126985
+          },
+          {
+            "chunk_id": "8f25afa85dc06d22e7f978fa4db68403593c7ecd7daa4718d761eb2a3acd99f6",
+            "score": 0.025516795865633074
+          },
+          {
+            "chunk_id": "288086536284b47d198b26c4eb0e31a70e71062d11badad07ab246dee481df55",
+            "score": 0.025384615384615387
+          },
+          {
+            "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+            "score": 0.03128054740957967
+          }
+        ],
+        "query": "Liều chlorthalidone khuyến cáo cho người tăng huyết áp là bao nhiêu?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Liều khởi đầu khuyến cáo của chlorthalidone trong điều trị tăng huyết áp là 12,5 mg uống một lần mỗi ngày.\nNếu huyết áp chưa đạt mục tiêu, liều có thể tăng lên tối đa 25 mg uống một lần mỗi ngày.\nLiều 12,5 mg chlorthalidone có tác dụng lợi tiểu tương đương với 25 mg hydrochlorothiazide.\nLiều 25 mg chlorthalidone có tác dụng tương đương với 50 mg hydrochlorothiazide.\nCác hướng dẫn thực hành hiện hành thường khuyến cáo sử dụng liều thấp nhất có hiệu quả để giảm nguy cơ rối loạn điện giải.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "25"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "Liều khởi đầu khuyến cáo của chlorthalidone trong điều trị tăng huyết áp là 12,5 mg uống một lần mỗi ngày.",
+          "Nếu huyết áp chưa đạt mục tiêu, liều có thể tăng lên tối đa 25 mg uống một lần mỗi ngày.",
+          "Liều 12,5 mg chlorthalidone có tác dụng lợi tiểu tương đương với 25 mg hydrochlorothiazide.",
+          "Liều 25 mg chlorthalidone có tác dụng tương đương với 50 mg hydrochlorothiazide.",
+          "Các hướng dẫn thực hành hiện hành thường khuyến cáo sử dụng liều thấp nhất có hiệu quả để giảm nguy cơ rối loạn điện giải."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "unit_mismatch"
+          ],
+          "claim": "Liều khởi đầu khuyến cáo của chlorthalidone trong điều trị tăng huyết áp là 12,5 mg uống một lần mỗi ngày.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8692435622215271,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 56,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 837,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 770,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 834,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 774,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.013804329559206963,
+              0.11695215106010437,
+              0.8692435622215271
+            ],
+            "unit_index": 13,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9151908159255981,
+                0.06729612499475479,
+                0.01751306653022766
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5650981068611145,
+                0.31071799993515015,
+                0.12418392300605774
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.44013020396232605,
+                0.3818340599536896,
+                0.17803578078746796
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Nếu huyết áp chưa đạt mục tiêu, liều có thể tăng lên tối đa 25 mg uống một lần mỗi ngày.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.23916245996952057,
+          "nearest": {
+            "citation_id": 4,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.5960851311683655,
+              0.16475239396095276,
+              0.23916245996952057
+            ],
+            "relation": "closest",
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "25"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 56,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 839,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 772,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 836,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 776,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.5960851311683655,
+              0.16475239396095276,
+              0.23916245996952057
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5960851311683655,
+                0.16475239396095276,
+                0.23916245996952057
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.20744463801383972,
+                0.6777587532997131,
+                0.11479659378528595
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.14313945174217224,
+                0.8348378539085388,
+                0.022022627294063568
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Nếu huyết áp chưa đạt được mục tiêu, liều dùng có thể được tăng lên tối đa 25 mg dùng một lần mỗi ngày.",
+            "binding": "not_table",
+            "english": "If blood pressure has not reached the target, the dose can be increased to a maximum of 25 mg taken once daily.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Liều 12,5 mg chlorthalidone có tác dụng lợi tiểu tương đương với 25 mg hydrochlorothiazide.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.5509512424468994,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise",
+              "unit_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.25246360898017883,
+              0.19658517837524414,
+              0.5509512424468994
+            ],
+            "relation": "closest",
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "25"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 56,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 824,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 757,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 821,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 761,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "unit_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.25246360898017883,
+              0.19658517837524414,
+              0.5509512424468994
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2809210419654846,
+                0.6240825653076172,
+                0.09499644488096237
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "unit_mismatch"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.25246360898017883,
+                0.19658517837524414,
+                0.5509512424468994
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.24246439337730408,
+                0.6950255632400513,
+                0.06251004338264465
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Một liều 12,5 mg chlorthalidone có tác dụng lợi tiểu tương đương với 25 mg hydrochlorothiazide.",
+            "binding": "not_table",
+            "english": "A dose of 12.5 mg chlorthalidone has a diuretic effect equivalent to 25 mg hydrochlorothiazide.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Liều 25 mg chlorthalidone có tác dụng tương đương với 50 mg hydrochlorothiazide.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.22546397149562836,
+          "numbers_not_in_evidence": [
+            "25"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 56,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 750,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 814,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 754,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.12645375728607178,
+              0.6480822563171387,
+              0.22546397149562836
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.22732949256896973,
+                0.7175963521003723,
+                0.055074140429496765
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.22476838529109955,
+                0.7222968339920044,
+                0.05293474718928337
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.18878857791423798,
+                0.7379727363586426,
+                0.07323865592479706
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Một liều 25 mg chlorthalidone có tác dụng tương đương với 50 mg hydrochlorothiazide.",
+            "binding": "not_table",
+            "english": "A dose of 25 mg chlorthalidone has an effect equivalent to 50 mg hydrochlorothiazide.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.44597071409225464,
+          "binding": "not_table",
+          "claim": "Các hướng dẫn thực hành hiện hành thường khuyến cáo sử dụng liều thấp nhất có hiệu quả để giảm nguy cơ rối loạn điện giải.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.06622204184532166,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 56,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 847,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 780,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 844,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 784,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.25113850831985474,
+              0.6826394200325012,
+              0.06622204184532166
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.44597071409225464,
+                0.5411788821220398,
+                0.012850380502641201
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.34919318556785583,
+                0.6443530321121216,
+                0.006453779526054859
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.32181045413017273,
+                0.6619138717651367,
+                0.016275642439723015
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các hướng dẫn thực hành hiện tại thường khuyến cáo sử dụng liều hiệu quả thấp nhất để giảm nguy cơ rối loạn điện giải.",
+            "binding": "not_table",
+            "english": "Current practice guidelines usually recommend using the lowest effective dose to reduce the risk of electrolyte disorders.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 4
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "41b531fa2f1643227103ac96218a365c030b4241cc8e0edf1e3432e5680de7f1",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

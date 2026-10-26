@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 422,
+        "output_tokens": 1190,
+        "seconds": 128.53704468599972
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường type 2, có thể xảy ra ở mọi lứa tuổi nhưng phổ biến nhất ở người trung niên và cao tuổi.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm người trung niên và cao tuổi, nhóm có tỷ lệ mắc type 2 diabetes cao nhất.",
+        "name": "middle-aged and older people",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm người từ 45 tuổi trở lên, có nguy cơ cao mắc type 2 diabetes.",
+        "name": "age 45 or older",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tiền sử gia đình mắc bệnh tiểu đường, là yếu tố nguy cơ.",
+        "name": "family history of diabetes",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng thừa cân hoặc béo phì, làm tăng nguy cơ mắc bệnh.",
+        "name": "overweight or have obesity",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các nhóm dân tộc cụ thể có tỷ lệ mắc bệnh cao hơn.",
+        "name": "African American, Hispanic/Latino, American Indian, Asian American, or Pacific Islander",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thói quen ít vận động, ảnh hưởng đến khả năng phát triển bệnh.",
+        "name": "Physical inactivity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Huyết áp cao, một vấn đề sức khỏe làm tăng nguy cơ mắc bệnh.",
+        "name": "high blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tiền tiểu đường, tình trạng trước khi mắc tiểu đường type 2.",
+        "name": "prediabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tiểu đường thai kỳ, tiền sử mắc bệnh này làm tăng nguy cơ mắc type 2 diabetes.",
+        "name": "gestational diabetes",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất, độ tuổi, nhóm nguy cơ",
+        "relation": "Type 2 diabetes xảy ra thường xuyên nhất ở người trung niên và cao tuổi.",
+        "source": "type 2 diabetes",
+        "target": "middle-aged and older people"
+      },
+      {
+        "keywords": "nguy cơ, độ tuổi, yếu tố nguy cơ",
+        "relation": "Người từ 45 tuổi trở lên có khả năng mắc type 2 diabetes cao hơn.",
+        "source": "age 45 or older",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "di truyền, tiền sử gia đình, nguy cơ",
+        "relation": "Có tiền sử gia đình mắc tiểu đường làm tăng khả năng mắc type 2 diabetes.",
+        "source": "family history of diabetes",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "cân nặng, béo phì, yếu tố nguy cơ",
+        "relation": "Thừa cân hoặc béo phì làm tăng khả năng mắc type 2 diabetes.",
+        "source": "overweight or have obesity",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "dân tộc, chủng tộc, tỷ lệ mắc",
+        "relation": "Bệnh tiểu đường phổ biến hơn ở các nhóm dân tộc này.",
+        "source": "African American, Hispanic/Latino, American Indian, Asian American, or Pacific Islander",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "lối sống, vận động, nguy cơ",
+        "relation": "Ít vận động ảnh hưởng đến khả năng phát triển type 2 diabetes.",
+        "source": "Physical inactivity",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "huyết áp, bệnh đồng mắc, nguy cơ",
+        "relation": "Huyết áp cao ảnh hưởng đến khả năng phát triển type 2 diabetes.",
+        "source": "high blood pressure",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "tiền tiểu đường, tiến triển bệnh, nguy cơ",
+        "relation": "Mắc prediabetes làm tăng khả năng mắc type 2 diabetes.",
+        "source": "prediabetes",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "tiểu đường thai kỳ, tiền sử, nguy cơ",
+        "relation": "Từng mắc gestational diabetes khi mang thai làm tăng khả năng mắc type 2 diabetes.",
+        "source": "gestational diabetes",
+        "target": "type 2 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "6b08ac271a4fd6180606b4f9ba658f8d3d77a9f63b6074ecced925fdfadbfffc",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

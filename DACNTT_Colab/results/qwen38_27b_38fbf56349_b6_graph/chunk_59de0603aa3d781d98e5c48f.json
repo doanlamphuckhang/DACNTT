@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 314,
+        "output_tokens": 317,
+        "seconds": 34.02844709599958
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được khuyến cáo thực hiện cho người bệnh đái tháo đường",
+        "name": "Công thức máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm đối tượng cần thực hiện các xét nghiệm theo hướng dẫn",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2, ngữ cảnh của hướng dẫn",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "Công thức máu là xét nghiệm cần thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "Công thức máu",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, 3-6 tháng, tần suất",
+        "relation": "Công thức máu được thực hiện lại khi tái khám sau 3-6 tháng tùy tình trạng người bệnh",
+        "source": "Công thức máu",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "5d4a46edb409e4482017d849bbb87d51c6cd8fff6357bea9104c5aff32c634fb",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

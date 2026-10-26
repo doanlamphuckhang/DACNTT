@@ -1,0 +1,34 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 297,
+        "output_tokens": 184,
+        "seconds": 19.900420694997592
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được liệt kê trong bảng hướng dẫn",
+        "name": "GGT",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Đối tượng áp dụng các xét nghiệm trong bảng",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, đái tháo đường, GGT, tùy tình trạng",
+        "relation": "GGT là xét nghiệm được thực hiện tùy tình trạng người bệnh đái tháo đường",
+        "source": "GGT",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "6b8fe5b714feead43987435b3be367e959317ca534957b7fcd2835f1d437fc07",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

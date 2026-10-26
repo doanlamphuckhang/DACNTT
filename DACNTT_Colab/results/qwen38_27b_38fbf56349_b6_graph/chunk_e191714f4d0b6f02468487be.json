@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 379,
+        "output_tokens": 574,
+        "seconds": 62.308795052995265
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng sức khỏe ảnh hưởng đến gần 1/2 người lớn tại Mỹ (khoảng 108 triệu người).",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh thận mạn tính, có thể ảnh hưởng đến hơn 1/7 người lớn tại Mỹ (khoảng 37 triệu người).",
+        "name": "chronic kidney disease (CKD)",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng suy thận, có các nguyên nhân hàng đầu được liệt kê trong tài liệu.",
+        "name": "kidney failure",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh tiểu đường, là nguyên nhân hàng đầu gây suy thận tại Mỹ.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm đối tượng người lớn tại Hoa Kỳ được thống kê tỷ lệ mắc bệnh.",
+        "name": "U.S. adults",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tỷ lệ mắc, thống kê, Mỹ",
+        "relation": "Gần 1/2 người lớn tại Mỹ (khoảng 108 triệu người) mắc cao huyết áp.",
+        "source": "high blood pressure",
+        "target": "U.S. adults"
+      },
+      {
+        "keywords": "tỷ lệ mắc, thống kê, Mỹ",
+        "relation": "Hơn 1/7 người lớn tại Mỹ (khoảng 37 triệu người) có thể mắc bệnh thận mạn tính.",
+        "source": "chronic kidney disease (CKD)",
+        "target": "U.S. adults"
+      },
+      {
+        "keywords": "nguyên nhân, thứ hai, suy thận",
+        "relation": "Cao huyết áp là nguyên nhân hàng đầu thứ hai gây suy thận tại Mỹ.",
+        "source": "high blood pressure",
+        "target": "kidney failure"
+      },
+      {
+        "keywords": "nguyên nhân, hàng đầu, suy thận",
+        "relation": "Tiểu đường là nguyên nhân hàng đầu gây suy thận tại Mỹ, đứng trước cao huyết áp.",
+        "source": "diabetes",
+        "target": "kidney failure"
+      }
+    ]
+  },
+  "result_sha256": "4726187492f3c94ecd64f6f1ec7f216bf55d37f0ffafe9c6cf4060d5e76ee8e0",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

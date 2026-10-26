@@ -1,0 +1,1954 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T18:05:46+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Men gạo đỏ chứa monacolin K, có cấu trúc hóa học giống lovastatin, nên về cơ bản nó chính là một dạng statin không được chuẩn hóa về liều."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Liều monacolin K trong các chế phẩm men gạo đỏ trên thị trường rất không đồng đều, không thể đảm bảo hiệu quả hạ LDL-C ổn định như statin tổng hợp."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Một số chế phẩm men gạo đỏ có nguy cơ nhiễm citrinin, một chất độc với thận, khiến an toàn sử dụng lâu dài khó kiểm soát."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các hướng dẫn chuyên ngành (ADA, ESC, AHA) đều khuyến cáo statin tổng hợp là lựa chọn hàng đầu để hạ LDL-C ở người có đái tháo đường típ 2 hoặc nguy cơ tim mạch cao, không đề xuất men gạo đỏ như phương án thay thế."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nếu bệnh nhân không dung nạp statin, bác sĩ có thể cân nhắc các lựa chọn thay thế khác như ezetimibe, inhibitor PCSK9 hoặc bempedoic acid, chứ không dùng men gạo đỏ."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Tóm lại, men gạo đỏ không thể thay thế statin trong điều trị rối loạn lipid máu vì bản thân nó là statin không chuẩn hóa, thiếu bằng chứng hiệu quả và an toàn tương đương."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 6,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 6,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "claim_inconsistent_with_source",
+      "strict_state": "fallback",
+      "unverified_dose": false,
+      "withheld_citations": [
+        4,
+        5
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              527.1,
+              334.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              334.6,
+              527.1,
+              393.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              400.4,
+              527.1,
+              414.9
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              415.5,
+              527.1,
+              444.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              451.3,
+              527.1,
+              465.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              466.4,
+              352.4,
+              480.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              487.2,
+              290.9,
+              501.7
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ưu tiên sử dụng statin cường độ cao đến liều tối đa dung nạp được để đạt được mục tiêu điều trị. - Liệu pháp Statin được khuyến cáo là lựa chọn đầu tay cho BN có triglyceride > 2.3mmol/L (>200mg/dL) (nguy cơ cao) để giảm nguy cơ biến cố tim mạch. Nếu vẫn không đạt được mục tiêu với statin ở liều tối đa có thể dung nạp được, có thể phối hợp statin và thuốc hạ lipid máu khác, tuy nhiên các phối hợp này chưa được đánh giá trong các nghiên cứu về hiệu quả lên tim mạch hay tính an toàn. - BN đái tháo đường có nguy cơ tim mạch xơ vữa 10 năm ≥20%, đang điều trị statin với liều tối đa có thể dung nạp được có thể thêm ezetimibe để hạ LDL-C ≥50%. - BN đái tháo đường >75 tuổi đang sử dụng statin thì nên tiếp tục điều trị, nếu chưa dùng statin vẫn nên bắt đầu điều trị statin. - Chống chỉ định statin trong thai kỳ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35,
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              579.7,
+              167.8,
+              594.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              600.5,
+              527.1,
+              615.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              615.6,
+              527.1,
+              659.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              666.3,
+              214.0,
+              680.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              687.3,
+              527.0,
+              701.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              702.5,
+              373.6,
+              716.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              723.3,
+              527.1,
+              737.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              219.4,
+              752.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              71.1,
+              527.1,
+              85.6
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              86.2,
+              527.1,
+              130.4
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              137.0,
+              527.1,
+              151.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              152.0,
+              527.1,
+              196.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              202.7,
+              527.1,
+              217.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              217.8,
+              350.0,
+              232.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              238.8,
+              527.1,
+              253.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.031009615384615385,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.2.2. Điều trị: a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa. b) Điều trị bằng thuốc: - BN đái tháo đường 40-75 tuổi bất kể nguy cơ tim mạch xơ vữa 10 năm là bao nhiêu, cần được điều trị statin cường độ trung bình. - BN đái tháo đường 20-39 tuổi có yếu tố nguy cơ bệnh tim mạch xơ vữa, có thể bắt đầu điều trị statin. - BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL). - BN đái tháo đường nguy cơ rất cao (có bệnh tim mạch xơ vữa, có tổn thương cơ quan đích, có ≥3 yếu tố nguy cơ chính) cần hạ LDL-C ≥50% hoặc dưới 1.4 mmol/L (55 mg/dL). Nếu chưa đạt mục tiêu khi đã dùng statin liều tối đa có thể dung nạp, cân nhắc phối hợp ezetimibe hoặc PCSK9i. - LDL-C được khuyến cáo là chỉ số chính trong sàng lọc, chẩn đoán và quản lý BN trong tiên lượng nguy cơ biến cố tim mạch - Các mục tiêu lipid máu khác bao gồm nồng độ triglycerides <150 mg/dL (1,7 mmol/L) và HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ. Cần chú ý ưu tiên mục tiêu điều trị LDL cholesterol với statin trước.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.031009615384615385,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5b9a56af17f463e8003920659c42c02832a9ad783490e2cbcc597b40d97c1bd3",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          31,
+          32
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              595.6,
+              224.2,
+              610.1
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              616.3,
+              526.9,
+              630.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              631.4,
+              396.4,
+              645.7
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              652.3,
+              527.1,
+              666.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              667.4,
+              289.8,
+              681.7
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              85.1,
+              688.7,
+              200.0,
+              703.0
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              730.1,
+              521.9,
+              744.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              751.1,
+              527.1,
+              765.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              766.3,
+              160.8,
+              780.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              71.1,
+              476.6,
+              85.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              92.1,
+              509.3,
+              106.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              113.1,
+              527.0,
+              127.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              128.2,
+              364.0,
+              142.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              149.0,
+              350.7,
+              163.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              170.0,
+              380.0,
+              184.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              191.0,
+              305.2,
+              205.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              212.2,
+              224.2,
+              226.7
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              233.0,
+              520.7,
+              247.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              254.0,
+              527.1,
+              268.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              269.1,
+              233.6,
+              283.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              305.1,
+              170.8,
+              319.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              325.9,
+              463.5,
+              340.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              347.3,
+              214.4,
+              361.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              368.1,
+              169.6,
+              382.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              388.8,
+              450.5,
+              403.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              409.8,
+              346.5,
+              424.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              431.0,
+              157.2,
+              445.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              451.8,
+              263.0,
+              466.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              472.8,
+              527.1,
+              487.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              487.8,
+              382.5,
+              502.2
+            ],
+            "page": 32
+          }
+        ],
+        "retrieval_score": 0.030798389007344232,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Lựa chọn thực phẩm: + Hạn chế sử dụng các thực phẩm tăng đường huyết nhanh như: Khoai lang nướng, bánh mỳ, bột dong, đường kính, mật ong, … + Nên sử dụng các thực phẩm tăng đường huyết trung bình-thấp, tăng cường sử dụng rau xanh (xem bảng 3). b) Chất béo (Lipid): + Nguồn gốc động vật như: thịt mỡ, mỡ cá, bơ, sữa, phomat, lòng đỏ trứng gà. + Nguồn gốc thực vật như: dầu thực vật, lạc, vừng,đậu tương, cùi dừa, hạt dẻ, sôcôla. + Chất béo bão hòa có nhiều trong thực phẩm có nguồn gốc động vật. + Chất béo không bão hòa có nhiều trong thực phẩm có nguồn gốc thực vật. + Chất bột đường và chất đạm trong cơ thể có thể chuyển thành acid béo no nhưng không thể tổng hợp acid béo không no. - Nhu cầu: 20 - 25% tổng năng lượng, trong đó: + Chất béo bão hòa nên dưới 10% tổng năng lượng + Cholesterol nên dưới 300mg/ngày. - Lựa chọn thực phẩm: + Chọn thực phẩm có ít chất béo bão hòa như: cá, thịt nạc, đậu phụ, lạc, vừng. + Tránh ăn các thức ăn: thịt mỡ, nội tạng động vật, dầu cọ, dầu dừa, hoặc các thực ăn chiên rán kỹ. + Chọn các dầu thực vật thay thế cho mỡ động vật: dầu đậu nành, dầu hướng dương… + Không nên sử dụng lại dầu đã sử dụng ở nhiệt độ cao: xào, rán… c) Chất đạm (Protein): - Nguồn gốc: + Nguồn gốc động vật: Thịt, cá, trứng, sữa, tôm, cua, ốc, hến, … + Nguồn thực vật: đậu đỗ, lạc, vừng, gạo, … - Nhu cầu: + 15 – 20% tổng năng lượng + Khuyến cáo mức cung cấp Protein là 1g-1,2g/kg cân nặng/ ngày đối với BN ĐTĐ không có Proteine niệu, không có suy thận.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "07ef5cf7bcbf7d23ddc38fa2de3026ea39c5ece8314292dcf88e8754aec07fa5",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          260
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              213.6,
+              308.6,
+              225.6
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              56.6,
+              233.9,
+              484.9,
+              301.2
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              86.6,
+              330.4,
+              359.3,
+              342.6
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              86.6,
+              351.0,
+              358.9,
+              363.2
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              86.6,
+              371.8,
+              356.6,
+              384.0
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              86.6,
+              392.4,
+              350.6,
+              404.6
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              86.6,
+              413.1,
+              353.3,
+              425.2
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              86.6,
+              433.7,
+              353.3,
+              445.9
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              56.6,
+              454.4,
+              484.9,
+              494.0
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              85.0,
+              502.6,
+              325.9,
+              514.8
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              85.0,
+              523.4,
+              254.5,
+              535.5
+            ],
+            "page": 260
+          }
+        ],
+        "retrieval_score": 0.030679156908665108,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "4.1. Nhóm statin (HMG-CoA reductase inhibitors) - Tác dụng: ức chế enzym Hydroxymethylglutaryl CoA Reductase là một enzym tổng hợp TC, làm giảm TC nội sinh, kích thích tăng tổng hợp thụ thể LDL-c nên tăng thu giữ LDL-c tại gan. Kết quả sẽ giảm LDL-c, VLDL, TC, TG và tăng HDL-c. Ngoài ra nhóm statin còn giảm quá trình viêm của nội mạc mạch máu, giúp thoái triển mảng xơ vữa, tăng tổng hợp nitric oxide (ON) của tế bào nội mạc.\n+ Atorvastatin: 10-20mg/ngày, liều tối đa 80 mg/ngày.\n+ Rosuvastatin: 10-20mg/ngày, liều tối đa 40 mg/ngày.\n+ Simvastatin: 10-20 mg/ngày, liều tối đa 80 mg/ngày.\n+ Lovastatin: 20-40 mg/ngày, liều tối đa 80 mg/ngày.\n+ Fluvastatin: 20-40 mg/ngày, liều tối đa 80 mg/ngày.\n+ Pravastatin: 20-40 mg/ngày, liều tối đa 80 mg/ngày.\n- Tác dụng không mong muốn có thể gặp: tăng men gan, tăng men cơ khi dùng liều cao, hoặc cơ địa người già, hoặc đang dùng nhiều loại thuốc như kháng sinh nhóm macrolide.\n- Thận trọng đối với người bệnh có bệnh lý gan.\n- Chỉ định: tăng LDL-c, tăng TC.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 4.1. Nhóm statin (HMG-CoA reductase inhibitors)",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "d24fa736e268aa9d0ab0c1ee5b37ae4cedaf28a7bdf848a61ba82bb3fb829e24",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          261
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              388.0,
+              484.9,
+              441.6
+            ],
+            "page": 261
+          },
+          {
+            "bbox": [
+              85.0,
+              450.2,
+              327.4,
+              462.3
+            ],
+            "page": 261
+          }
+        ],
+        "retrieval_score": 0.03036576949620428,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "- Tác dụng không mong muốn: đỏ phừng mặt, ngứa, các triệu chứng rối loạn tiêu hóa như đầy hơi, trướng bụng, buồn nôn, giảm nhẹ chức năng gan, tăng men gan, sỏi mật, tăng men cơ, phát ban, tăng đề kháng insulin. Tác dụng phụ thường xẩy ra khi dùng liều cao, hoặc cơ địa tuổi người già, hoặc có bệnh lý thận, gan trước.\n- Chỉ định: tăng LDL-C, giảm HDL-C, tăng TG.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 4.2. Nhóm fibrate",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "NHLBI, Sống chung với cholesterol cao",
+        "text": "Statins are the most common medicine used to treat high blood cholesterol. Learn some tips to stay safe if your healthcare provider gives you statins:\n\nTake your statin medicine as prescribed. You should not stop taking this medicine on your own since that can lead to a serious problem or even cause death. Ask your provider if you have any concerns about your medicine or if you would like to stop or change to a different treatment.\n\nAsk your provider what medicines, nutritional supplements, or foods you should avoid. Some of these can interact with statins and cause serious side effects or make statins less effective. For example, grapefruit (fresh or as juice) affects how your liver breaks down some statins.\n\nTell your provider about any symptoms or side effects. Sometimes, people report muscle problems while taking statins. If you start having muscle pain, your provider may order a blood test to look for muscle damage. The pain may go away if you switch to a different statin. Muscle damage with statins is rare, and your muscles may heal when you switch to a different medicine.\n\nAdults living with HIV may benefit from daily statin use. If you have high cholesterol and live with HIV, ask your provider whether you would benefit from taking statins.",
+        "title": "Blood Cholesterol Living With High Cholesterol / Learn how to stay safe while taking statins",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/living-with"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03057889822595705,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-049",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16433705799863674,
+        "input_tokens": 309,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.10959243774414,
+        "reasoning": "off",
+        "seconds": 0.815083641999081,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.588075676297148
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16420088300219504,
+        "input_tokens": 248,
+        "output_tokens": 496,
+        "peak_gpu_gib": 56.09432029724121,
+        "reasoning": "low",
+        "seconds": 53.295723232000455,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.306562889500029
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16390486800082726,
+        "input_tokens": 323,
+        "output": "{\n  \"translations\": [\n    \"Red yeast rice contains monacolin K, which has a chemical structure similar to lovastatin, so it is essentially a form of statin that is not standardized in dose.\",\n    \"The dose of monacolin K in red yeast rice preparations on the market is very uneven, and it cannot ensure stable LDL-C lowering efficacy like synthetic statins.\",\n    \"Some red yeast rice preparations have a risk of citrinin contamination, a toxin to the kidneys, making long-term use safety difficult to control.\",\n    \"Specialty guidelines (ADA, ESC, AHA) all recommend synthetic statins as the first-line choice to lower LDL-C in people with type 2 diabetes or high cardiovascular risk, and do not propose red yeast rice as a replacement option.\"\n  ]\n}",
+        "output_tokens": 172,
+        "peak_gpu_gib": 56.11422872543335,
+        "reasoning": "off",
+        "seconds": 18.53603898000074,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.279220883468014
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16484540400051628,
+        "input_tokens": 328,
+        "output": "{\n  \"translations\": [\n    \"Nấm men đỏ chứa monacolin K, có cấu trúc hóa học tương tự lovastatin, vì vậy về cơ bản nó là một dạng statin không được chuẩn hóa về liều lượng.\",\n    \"Liều lượng monacolin K trong các chế phẩm nấm men đỏ trên thị trường rất không đồng đều, và không thể đảm bảo hiệu quả hạ LDL-C ổn định như các statin tổng hợp.\",\n    \"Một số chế phẩm nấm men đỏ có nguy cơ nhiễm citrinin, một chất độc đối với thận, khiến việc kiểm soát tính an toàn khi sử dụng lâu dài trở nên khó khăn.\",\n    \"Các hướng dẫn chuyên khoa (ADA, ESC, AHA) đều khuyến nghị statin tổng hợp là lựa chọn hàng đầu để hạ LDL-C ở người mắc đái tháo đường type 2 hoặc nguy cơ tim mạch cao, và không đề xuất nấm men đỏ như một lựa chọn thay thế.\"\n  ]\n}",
+        "output_tokens": 206,
+        "peak_gpu_gib": 56.11535835266113,
+        "reasoning": "off",
+        "seconds": 22.07807804299955,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.330522321679982
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16436023600181215,
+        "input_tokens": 196,
+        "output": "{\n  \"translations\": [\n    \"In summary, red yeast rice cannot replace statins in the treatment of dyslipidemia because it itself is a non-standardized statin, lacking evidence of equivalent efficacy and safety.\"\n  ]\n}",
+        "output_tokens": 53,
+        "peak_gpu_gib": 56.082552433013916,
+        "reasoning": "off",
+        "seconds": 5.740282351001952,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.232995305666277
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16239653400043608,
+        "input_tokens": 215,
+        "output": "{\n  \"translations\": [\n    \"Tóm lại, gạo men đỏ không thể thay thế statin trong điều trị rối loạn lipid máu vì bản thân nó là một statin không được chuẩn hóa, thiếu bằng chứng về hiệu quả và an toàn tương đương.\"\n  ]\n}",
+        "output_tokens": 61,
+        "peak_gpu_gib": 56.08685302734375,
+        "reasoning": "off",
+        "seconds": 6.561216514000989,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.297056402548524
+      }
+    ],
+    "model_question": "Men gạo đỏ có thay được statin để hạ mỡ máu không?",
+    "omitted": [],
+    "question": "Men gạo đỏ có thay được statin để hạ mỡ máu không?",
+    "raw_answer": "Men gạo đỏ chứa monacolin K, có cấu trúc hóa học giống lovastatin, nên về cơ bản nó chính là một dạng statin không được chuẩn hóa về liều.\nLiều monacolin K trong các chế phẩm men gạo đỏ trên thị trường rất không đồng đều, không thể đảm bảo hiệu quả hạ LDL-C ổn định như statin tổng hợp.\nMột số chế phẩm men gạo đỏ có nguy cơ nhiễm citrinin, một chất độc với thận, khiến an toàn sử dụng lâu dài khó kiểm soát.\nCác hướng dẫn chuyên ngành (ADA, ESC, AHA) đều khuyến cáo statin tổng hợp là lựa chọn hàng đầu để hạ LDL-C ở người có đái tháo đường típ 2 hoặc nguy cơ tim mạch cao, không đề xuất men gạo đỏ như phương án thay thế.\nNếu bệnh nhân không dung nạp statin, bác sĩ có thể cân nhắc các lựa chọn thay thế khác như ezetimibe, inhibitor PCSK9 hoặc bempedoic acid, chứ không dùng men gạo đỏ.\nTóm lại, men gạo đỏ không thể thay thế statin trong điều trị rối loạn lipid máu vì bản thân nó là statin không chuẩn hóa, thiếu bằng chứng hiệu quả và an toàn tương đương.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether red yeast rice can replace statins for lowering blood lipids. I need to answer this based on medical knowledge about type 2 diabetes, hypertension, and dyslipidemia in non-pregnant adults.\n\nKey points to address:\n1. Red yeast rice contains monacolin K, which is chemically identical to lovastatin (a statin).\n2. It is NOT a substitute for statins in the sense of being a \"natural\" alternative that is safer or equally effective.\n3. The dose of monacolin K in red yeast rice products is variable and unstandardized.\n4. There are safety concerns: potential contamination with citrinin (nephrotoxic), inconsistent dosing.\n5. Guidelines (ADA, ESC, etc.) recommend statins as first-line therapy for dyslipidemia, especially in patients with diabetes or cardiovascular risk.\n6. Red yeast rice should not be considered a replacement for statins; it is essentially an unstandardized statin product.\n\nI'll write a concise answer in Vietnamese, one point per line, no bold, no headers.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+      "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "5b9a56af17f463e8003920659c42c02832a9ad783490e2cbcc597b40d97c1bd3",
+      "07ef5cf7bcbf7d23ddc38fa2de3026ea39c5ece8314292dcf88e8754aec07fa5",
+      "d24fa736e268aa9d0ab0c1ee5b37ae4cedaf28a7bdf848a61ba82bb3fb829e24",
+      "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 111.331,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 53.299,
+      "retrieve": 0.013,
+      "route": 0.818,
+      "verify": 57.035
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.031009615384615385
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.031009615384615385
+          },
+          {
+            "chunk_id": "5b9a56af17f463e8003920659c42c02832a9ad783490e2cbcc597b40d97c1bd3",
+            "score": 0.030798389007344232
+          },
+          {
+            "chunk_id": "07ef5cf7bcbf7d23ddc38fa2de3026ea39c5ece8314292dcf88e8754aec07fa5",
+            "score": 0.030679156908665108
+          },
+          {
+            "chunk_id": "d24fa736e268aa9d0ab0c1ee5b37ae4cedaf28a7bdf848a61ba82bb3fb829e24",
+            "score": 0.03036576949620428
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.03057889822595705
+          }
+        ],
+        "query": "Men gạo đỏ có thay được statin để hạ mỡ máu không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Men gạo đỏ chứa monacolin K, có cấu trúc hóa học giống lovastatin, nên về cơ bản nó chính là một dạng statin không được chuẩn hóa về liều.\nLiều monacolin K trong các chế phẩm men gạo đỏ trên thị trường rất không đồng đều, không thể đảm bảo hiệu quả hạ LDL-C ổn định như statin tổng hợp.\nMột số chế phẩm men gạo đỏ có nguy cơ nhiễm citrinin, một chất độc với thận, khiến an toàn sử dụng lâu dài khó kiểm soát.\nCác hướng dẫn chuyên ngành (ADA, ESC, AHA) đều khuyến cáo statin tổng hợp là lựa chọn hàng đầu để hạ LDL-C ở người có đái tháo đường típ 2 hoặc nguy cơ tim mạch cao, không đề xuất men gạo đỏ như phương án thay thế.\nNếu bệnh nhân không dung nạp statin, bác sĩ có thể cân nhắc các lựa chọn thay thế khác như ezetimibe, inhibitor PCSK9 hoặc bempedoic acid, chứ không dùng men gạo đỏ.\nTóm lại, men gạo đỏ không thể thay thế statin trong điều trị rối loạn lipid máu vì bản thân nó là statin không chuẩn hóa, thiếu bằng chứng hiệu quả và an toàn tương đương.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Men gạo đỏ chứa monacolin K, có cấu trúc hóa học giống lovastatin, nên về cơ bản nó chính là một dạng statin không được chuẩn hóa về liều.",
+          "Liều monacolin K trong các chế phẩm men gạo đỏ trên thị trường rất không đồng đều, không thể đảm bảo hiệu quả hạ LDL-C ổn định như statin tổng hợp.",
+          "Một số chế phẩm men gạo đỏ có nguy cơ nhiễm citrinin, một chất độc với thận, khiến an toàn sử dụng lâu dài khó kiểm soát.",
+          "Các hướng dẫn chuyên ngành (ADA, ESC, AHA) đều khuyến cáo statin tổng hợp là lựa chọn hàng đầu để hạ LDL-C ở người có đái tháo đường típ 2 hoặc nguy cơ tim mạch cao, không đề xuất men gạo đỏ như phương án thay thế.",
+          "Nếu bệnh nhân không dung nạp statin, bác sĩ có thể cân nhắc các lựa chọn thay thế khác như ezetimibe, inhibitor PCSK9 hoặc bempedoic acid, chứ không dùng men gạo đỏ.",
+          "Tóm lại, men gạo đỏ không thể thay thế statin trong điều trị rối loạn lipid máu vì bản thân nó là statin không chuẩn hóa, thiếu bằng chứng hiệu quả và an toàn tương đương."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.11926127970218658,
+          "binding": "not_table",
+          "claim": "Men gạo đỏ chứa monacolin K, có cấu trúc hóa học giống lovastatin, nên về cơ bản nó chính là một dạng statin không được chuẩn hóa về liều.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.5480214953422546,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 80,
+            "kept": 75,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 526,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 849,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 1355,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 897,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 640,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1203269436955452,
+              0.33165156841278076,
+              0.5480214953422546
+            ],
+            "unit_index": 18,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9043827652931213,
+                0.09074846655130386,
+                0.004868688527494669
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5145471096038818,
+                0.39984816312789917,
+                0.0856047123670578
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4651637077331543,
+                0.37643876671791077,
+                0.15839752554893494
+              ],
+              "unit_index": 22,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Nấm men đỏ chứa monacolin K, có cấu trúc hóa học tương tự lovastatin, vì vậy về cơ bản nó là một dạng statin không được chuẩn hóa về liều lượng.",
+            "binding": "not_table",
+            "english": "Red yeast rice contains monacolin K, which has a chemical structure similar to lovastatin, so it is essentially a form of statin that is not standardized in dose.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.10615495592355728,
+          "binding": "not_table",
+          "claim": "Liều monacolin K trong các chế phẩm men gạo đỏ trên thị trường rất không đồng đều, không thể đảm bảo hiệu quả hạ LDL-C ổn định như statin tổng hợp.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.17832200229167938,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 80,
+            "kept": 75,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 533,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 856,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 1362,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 904,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 647,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.04152204841375351,
+              0.7801559567451477,
+              0.17832200229167938
+            ],
+            "unit_index": 26,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.12133995443582535,
+                0.8684108853340149,
+                0.010249159298837185
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.10615495592355728,
+                0.8027369976043701,
+                0.0911080464720726
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.10547918826341629,
+                0.8015450239181519,
+                0.09297583252191544
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Liều lượng monacolin K trong các chế phẩm nấm men đỏ trên thị trường rất không đồng đều, và không thể đảm bảo hiệu quả hạ LDL-C ổn định như các statin tổng hợp.",
+            "binding": "not_table",
+            "english": "The dose of monacolin K in red yeast rice preparations on the market is very uneven, and it cannot ensure stable LDL-C lowering efficacy like synthetic statins.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.22746337950229645,
+          "binding": "not_table",
+          "claim": "Một số chế phẩm men gạo đỏ có nguy cơ nhiễm citrinin, một chất độc với thận, khiến an toàn sử dụng lâu dài khó kiểm soát.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.08222366869449615,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 80,
+            "kept": 75,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 524,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 847,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 1353,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 895,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 638,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.08586171269416809,
+              0.8319146633148193,
+              0.08222366869449615
+            ],
+            "unit_index": 26,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.22746337950229645,
+                0.7616372108459473,
+                0.010899439454078674
+              ],
+              "unit_index": 22,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.16647890210151672,
+                0.8299087285995483,
+                0.0036123874597251415
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.16111858189105988,
+                0.806837260723114,
+                0.03204410895705223
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Một số chế phẩm nấm men đỏ có nguy cơ nhiễm citrinin, một chất độc đối với thận, khiến việc kiểm soát tính an toàn khi sử dụng lâu dài trở nên khó khăn.",
+            "binding": "not_table",
+            "english": "Some red yeast rice preparations have a risk of citrinin contamination, a toxin to the kidneys, making long-term use safety difficult to control.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.317165732383728,
+          "binding": "not_table",
+          "claim": "Các hướng dẫn chuyên ngành (ADA, ESC, AHA) đều khuyến cáo statin tổng hợp là lựa chọn hàng đầu để hạ LDL-C ở người có đái tháo đường típ 2 hoặc nguy cơ tim mạch cao, không đề xuất men gạo đỏ như phương án thay thế.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9665496349334717,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 80,
+            "kept": 75,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 563,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 886,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 1392,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 934,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 677,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.0012658443301916122,
+              0.032184578478336334,
+              0.9665496349334717
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8479377031326294,
+                0.14583590626716614,
+                0.006226309575140476
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3525868356227875,
+                0.57029128074646,
+                0.07712192833423615
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3306844234466553,
+                0.5286954641342163,
+                0.14062009751796722
+              ],
+              "unit_index": 22,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các hướng dẫn chuyên khoa (ADA, ESC, AHA) đều khuyến nghị statin tổng hợp là lựa chọn hàng đầu để hạ LDL-C ở người mắc đái tháo đường type 2 hoặc nguy cơ tim mạch cao, và không đề xuất nấm men đỏ như một lựa chọn thay thế.",
+            "binding": "not_table",
+            "english": "Specialty guidelines (ADA, ESC, AHA) all recommend synthetic statins as the first-line choice to lower LDL-C in people with type 2 diabetes or high cardiovascular risk, and do not propose red yeast rice as a replacement option.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise",
+            "polarity_flipped"
+          ],
+          "claim": "Nếu bệnh nhân không dung nạp statin, bác sĩ có thể cân nhắc các lựa chọn thay thế khác như ezetimibe, inhibitor PCSK9 hoặc bempedoic acid, chứ không dùng men gạo đỏ.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.16210316121578217,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 80,
+            "kept": 75,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 537,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 860,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 1366,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 908,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 651,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.05277697369456291,
+              0.7851198315620422,
+              0.16210316121578217
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.45432475209236145,
+                0.4761996269226074,
+                0.06947562098503113
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "polarity_flipped",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.42522311210632324,
+                0.4767577648162842,
+                0.09801911562681198
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3762451410293579,
+                0.549572229385376,
+                0.0741826593875885
+              ],
+              "unit_index": 16,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.19798704981803894,
+          "binding": "not_table",
+          "claim": "Tóm lại, men gạo đỏ không thể thay thế statin trong điều trị rối loạn lipid máu vì bản thân nó là statin không chuẩn hóa, thiếu bằng chứng hiệu quả và an toàn tương đương.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.915434718132019,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 80,
+            "kept": 75,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 539,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 862,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 1368,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 910,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 653,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.011763890273869038,
+              0.07280141115188599,
+              0.915434718132019
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "polarity_flipped",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5165963172912598,
+                0.1968589425086975,
+                0.2865447700023651
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3998008668422699,
+                0.34497347474098206,
+                0.25522568821907043
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.19798704981803894,
+                0.5615212321281433,
+                0.24049171805381775
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Tóm lại, gạo men đỏ không thể thay thế statin trong điều trị rối loạn lipid máu vì bản thân nó là một statin không được chuẩn hóa, thiếu bằng chứng về hiệu quả và an toàn tương đương.",
+            "binding": "not_table",
+            "english": "In summary, red yeast rice cannot replace statins in the treatment of dyslipidemia because it itself is a non-standardized statin, lacking evidence of equivalent efficacy and safety.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 5
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "0a078bd1f2104243733c2c7e76c6d0ad6bd0720eaf9249884088d2fd1841220f",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

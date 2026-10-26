@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 352,
+        "output_tokens": 424,
+        "seconds": 45.654277534005814
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc điều trị ĐTĐ típ 2, dạng viên uống, hàm lượng 2,5 mg và 5 mg",
+        "name": "Glibenclamid",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nguy cơ xảy ra cao khi sử dụng Glibenclamid",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm đối tượng bị chống chỉ định sử dụng Glibenclamid",
+        "name": "người >60 tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh tiểu đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ, tác dụng phụ, thận trọng",
+        "relation": "Glibenclamid có nguy cơ gây hạ đường huyết cao",
+        "source": "Glibenclamid",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "chống chỉ định, độ tuổi",
+        "relation": "Glibenclamid bị chống chỉ định với người >60 tuổi",
+        "source": "Glibenclamid",
+        "target": "người >60 tuổi"
+      },
+      {
+        "keywords": "danh mục thuốc thiết yếu, điều trị",
+        "relation": "Glibenclamid là thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "source": "Glibenclamid",
+        "target": "ĐTĐ típ 2"
+      }
+    ]
+  },
+  "result_sha256": "b7437315aab89591986196a037bd5183a0ce66b2d3b2d208abe7154438fe5bfa",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

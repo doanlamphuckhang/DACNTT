@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 381,
+        "output_tokens": 1434,
+        "seconds": 154.7837948680026
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng mức cholesterol trong máu không lành mạnh cần được điều trị.",
+        "name": "unhealthy blood cholesterol levels",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các thay đổi lối sống lành mạnh cho tim mạch được khuyến nghị.",
+        "name": "heart-healthy lifestyle changes",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các loại thuốc được kê đơn để điều trị cholesterol.",
+        "name": "medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng y khoa có thể là nguyên nhân gây ra vấn đề cholesterol.",
+        "name": "medical condition",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tim mạch, một rủi ro liên quan đến mức cholesterol.",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Kế hoạch điều trị được thiết lập cùng nhà cung cấp dịch vụ y tế.",
+        "name": "treatment plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tổ chức dẫn đầu và tài trợ các nghiên cứu về cholesterol (lưu ý: đây là tổ chức, nhưng trong ngữ cảnh trích xuất thực thể y khoa rộng, có thể xem là chủ thể nghiên cứu, tuy nhiên theo danh sách loại cho phép, không có 'tổ chức'. Sẽ bỏ qua hoặc gán vào nhóm khác nếu phù hợp, nhưng ở đây không có loại",
+        "name": "NHLBI",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các thử nghiệm lâm sàng liên quan đến cholesterol.",
+        "name": "clinical trials",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các nghiên cứu quan sát liên quan đến cholesterol.",
+        "name": "observational studies",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tác dụng phụ của thuốc hạ cholesterol.",
+        "name": "side effects",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Lợi ích của thuốc hạ cholesterol.",
+        "name": "benefits",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhà cung cấp dịch vụ y tế (lưu ý: đây là nhân viên y tế, không phải người bệnh. Tuy nhiên, trong đồ thị tri thức y khoa, đôi khi được xem là tác nhân. Nhưng theo danh sách loại, không có 'nhân viên y tế'. Sẽ bỏ qua để đảm bảo đúng loại.)",
+        "name": "healthcare provider",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, khuyến nghị, lối sống",
+        "relation": "Nhà cung cấp dịch vụ y tế có thể khuyến nghị thay đổi lối sống lành mạnh cho tim mạch để điều trị mức cholesterol không lành mạnh.",
+        "source": "unhealthy blood cholesterol levels",
+        "target": "heart-healthy lifestyle changes"
+      },
+      {
+        "keywords": "điều trị, kê đơn, thuốc",
+        "relation": "Nhà cung cấp dịch vụ y tế có thể kê đơn thuốc để điều trị mức cholesterol không lành mạnh.",
+        "source": "unhealthy blood cholesterol levels",
+        "target": "medicines"
+      },
+      {
+        "keywords": "nguyên nhân, gây ra, tình trạng y khoa",
+        "relation": "Một tình trạng y khoa có thể là nguyên nhân gây ra vấn đề cholesterol trong máu.",
+        "source": "medical condition",
+        "target": "unhealthy blood cholesterol levels"
+      },
+      {
+        "keywords": "nguyên nhân, gây ra, thuốc",
+        "relation": "Một loại thuốc có thể là nguyên nhân gây ra vấn đề cholesterol trong máu.",
+        "source": "medicines",
+        "target": "unhealthy blood cholesterol levels"
+      },
+      {
+        "keywords": "rủi ro, phát triển, bệnh tim",
+        "relation": "Mức cholesterol liên quan đến rủi ro phát triển bệnh tim mạch.",
+        "source": "unhealthy blood cholesterol levels",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "gây ra, tác dụng phụ, thuốc",
+        "relation": "Thuốc hạ cholesterol có thể gây ra các tác dụng phụ.",
+        "source": "medicines",
+        "target": "side effects"
+      },
+      {
+        "keywords": "mang lại, lợi ích, thuốc",
+        "relation": "Thuốc hạ cholesterol mang lại các lợi ích nhất định.",
+        "source": "medicines",
+        "target": "benefits"
+      },
+      {
+        "keywords": "thiết lập, kế hoạch điều trị, cholesterol",
+        "relation": "Một kế hoạch điều trị được thiết lập dựa trên mức cholesterol và các yếu tố khác.",
+        "source": "unhealthy blood cholesterol levels",
+        "target": "treatment plan"
+      },
+      {
+        "keywords": "dẫn đầu, tài trợ, thử nghiệm lâm sàng",
+        "relation": "NHLBI dẫn đầu và tài trợ nhiều thử nghiệm lâm sàng về cholesterol.",
+        "source": "NHLBI",
+        "target": "clinical trials"
+      },
+      {
+        "keywords": "dẫn đầu, tài trợ, nghiên cứu quan sát",
+        "relation": "NHLBI dẫn đầu và tài trợ nhiều nghiên cứu quan sát về cholesterol.",
+        "source": "NHLBI",
+        "target": "observational studies"
+      }
+    ]
+  },
+  "result_sha256": "f195c0327689febd2da47d22c469599570b206cd1f9aa23f6264d087d910cfcf",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

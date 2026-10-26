@@ -1,0 +1,1251 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T14:51:40+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 2,
+          "end": 644,
+          "origin": "top_unit",
+          "score": 0.8533251285552979,
+          "start": 487,
+          "text": "- BN đái tháo đường có nguy cơ tim mạch xơ vữa 10 năm ≥20%, đang điều trị statin với liều tối đa có thể dung nạp được có thể thêm ezetimibe để hạ LDL-C ≥50%."
+        },
+        {
+          "citation_id": 5,
+          "end": 611,
+          "origin": "top_unit",
+          "score": 0.8443827629089355,
+          "start": 509,
+          "text": "- BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ."
+        },
+        {
+          "citation_id": 6,
+          "end": 367,
+          "origin": "top_unit",
+          "score": 0.8443413972854614,
+          "start": 281,
+          "text": "- Không làm tăng các yếu tố nguy cơ như: tăng huyết áp, rối loạn chuyển hóa Lipid máu."
+        },
+        {
+          "citation_id": 6,
+          "end": 212,
+          "origin": "top_unit",
+          "score": 0.8440224528312683,
+          "start": 134,
+          "text": "- Không làm tăng đường huyết nhiều sau ăn, không làm hạ đường huyết xa bữa ăn."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "2": [
+          [
+            487,
+            644
+          ]
+        ],
+        "5": [
+          [
+            509,
+            611
+          ]
+        ],
+        "6": [
+          [
+            281,
+            367
+          ],
+          [
+            134,
+            212
+          ]
+        ]
+      },
+      "state": "abstain",
+      "withheld_citations": [
+        3
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.03200204813108039,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              527.1,
+              334.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              334.6,
+              527.1,
+              393.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              400.4,
+              527.1,
+              414.9
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              415.5,
+              527.1,
+              444.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              451.3,
+              527.1,
+              465.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              466.4,
+              352.4,
+              480.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              487.2,
+              290.9,
+              501.7
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.031099324975891997,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ưu tiên sử dụng statin cường độ cao đến liều tối đa dung nạp được để đạt được mục tiêu điều trị. - Liệu pháp Statin được khuyến cáo là lựa chọn đầu tay cho BN có triglyceride > 2.3mmol/L (>200mg/dL) (nguy cơ cao) để giảm nguy cơ biến cố tim mạch. Nếu vẫn không đạt được mục tiêu với statin ở liều tối đa có thể dung nạp được, có thể phối hợp statin và thuốc hạ lipid máu khác, tuy nhiên các phối hợp này chưa được đánh giá trong các nghiên cứu về hiệu quả lên tim mạch hay tính an toàn. - BN đái tháo đường có nguy cơ tim mạch xơ vữa 10 năm ≥20%, đang điều trị statin với liều tối đa có thể dung nạp được có thể thêm ezetimibe để hạ LDL-C ≥50%. - BN đái tháo đường >75 tuổi đang sử dụng statin thì nên tiếp tục điều trị, nếu chưa dùng statin vẫn nên bắt đầu điều trị statin. - Chống chỉ định statin trong thai kỳ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.030834914611005692,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              113.2,
+              392.7,
+              127.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              133.9,
+              527.0,
+              148.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              148.9,
+              527.1,
+              178.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              184.6,
+              400.9,
+              199.1
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              205.7,
+              527.1,
+              220.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              220.8,
+              527.1,
+              250.0
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              256.6,
+              527.1,
+              271.2
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              271.7,
+              527.1,
+              315.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              322.4,
+              527.1,
+              336.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              337.5,
+              527.1,
+              366.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              373.3,
+              527.1,
+              387.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              388.4,
+              387.2,
+              402.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              409.2,
+              473.1,
+              423.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              430.2,
+              527.1,
+              444.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              445.2,
+              527.1,
+              474.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              481.1,
+              339.1,
+              495.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              502.1,
+              256.5,
+              516.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.029138513513513514,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Nguyên tắc điều trị cho người bệnh đái tháo đường a) Lập kế hoạch toàn diện, tổng thể, lấy người bệnh làm trung tâm, cá nhân hóa cho mỗi người mắc đái tháo đường, phát hiện và dự phòng sớm, tích cực các yếu tố nguy cơ, giảm các tai biến và biến cố. b) Đánh giá tổng thể và quyết định điều trị dựa trên cơ sở: - Tình trạng sức khỏe chung, bệnh lý đi kèm, các chức năng trong hoạt động thường ngày, thói quen sinh hoạt, điều kiện kinh tế, xã hội, yếu tố tâm lý, tiên lượng sống, cá thể hoá mục tiêu điều trị. - Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có. c) Dịch vụ tư vấn dinh dưỡng, hoạt động thể lực, tự theo dõi, hỗ trợ điều trị nên được triển khai, sẵn sàng cung cấp, hỗ trợ cho bác sỹ điều trị, điều dưỡng, nhân viên y tế, người chăm sóc và BN. d) Chất lượng chăm sóc, điều trị BN đái tháo đường cần được thường xuyên giám sát, lượng giá và hiệu chỉnh cho phù hợp 1-2 lần/năm e) Các phương pháp điều trị tổng thể bao gồm một số các biện pháp sau: - Tư vấn, hỗ trợ, can thiệp thay đổi lối sống: không hút thuốc, không uống rượu bia, chế độ ăn và hoạt động thể lực (áp dụng cho tất cả người bệnh, các giai đoạn). - Tư vấn tuân thủ điều trị, kiểm soát cân nặng - Thuốc uống hạ đường huyết",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.028484848484848488,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              328.8,
+              437.1,
+              343.2
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              349.2,
+              489.0,
+              363.7
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              370.2,
+              527.9,
+              384.7
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              385.4,
+              121.8,
+              399.7
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              406.1,
+              307.1,
+              420.6
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              427.1,
+              233.1,
+              441.6
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              447.9,
+              527.8,
+              462.5
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              463.1,
+              163.3,
+              477.5
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              483.8,
+              468.2,
+              498.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              504.8,
+              260.9,
+              519.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              525.9,
+              324.3,
+              540.4
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.027443609022556388,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.2.1. Nguyên tắc cơ bản trong chế độ ăn bệnh Đái tháo đường. - Đảm bảo cung cấp đủ dinh dưỡng cân bằng cả về số lượng và chất lượng. - Không làm tăng đường huyết nhiều sau ăn, không làm hạ đường huyết xa bữa ăn. - Duy trì hoạt động thể lực bình thường. - Duy trì cân nặng hợp lý. - Không làm tăng các yếu tố nguy cơ như: tăng huyết áp, rối loạn chuyển hóa Lipid máu. - Không thay đổi quá nhanh và quá nhiều cơ cấu và khối lượng bữa ăn. - Đơn giản không quá đắt tiền. - Phù hợp với tập quán địa phương dân tộc.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.1. Nguyên tắc cơ bản trong chế độ ăn bệnh Đái tháo đường.",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b550b92145e116485320ba4a1cbb0a5c55a103285e1e7af7dae4e9e8b92e46a0",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.031009615384615385,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "There is no right or wrong way to choose healthy foods and drinks that may help manage your diabetes. Healthy meal plans for people who have diabetes may include dairy or plant-based dairy products fruits nonstarchy vegetables protein foods whole grains Try to choose foods that include nutrients such as vitamins, calcium, fiber, and healthy fats. Also try to choose drinks with little or no added sugar, such as tap or bottled water, low-fat or non-fat milk, and unsweetened tea, coffee, or sparkling water. Try to plan meals and snacks that have fewer foods high in saturated fat foods high in sodium, a mineral found in salt sugary foods, such as cookies and cakes, and sweet drinks, such as soda, juice, flavored coffee, and sports drinks Your body turns carbohydrates, or carbs, from food into glucose, which can raise your blood glucose level. Some fruits, beans, and starchy vegetables—such as potatoes and corn—have more carbs than other foods. Keep carbs in mind when planning your meals. You should also limit how much alcohol you drink. If you take insulin or certain diabetes medicines, drinking alcohol can make your blood glucose level drop too low, which is called hypoglycemia. If you do drink alcohol, be sure to eat food when you drink and remember to check your blood glucose level after drinking. Talk with your health care team about your alcohol-drinking habits. Try to choose foods that include nutrients such as vitamins, calcium, fiber, and healthy fats.",
+        "title": "Healthy Living with Diabetes / How can I plan what to eat or drink when I have diabetes? / Choose healthy foods and drinks",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      },
+      {
+        "chunk_id": "fc96577bf42d8cd43302e5f5f0d5f559a0e8d5bf0009f1a759b8329b8615d83b",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_low_blood_glucose",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.02964254577157803,
+        "source_label": "NIDDK, Hạ đường huyết",
+        "text": "Some diabetes medicines slow down the digestion of carbohydrates to keep blood glucose levels from rising too high after you eat. If you develop low blood glucose while taking these medicines, you will need to take glucose tablets or glucose gel right away. Eating or drinking other sources of carbohydrates won’t raise your blood glucose level quickly enough.",
+        "title": "Low Blood Glucose (Hypoglycemia) / How do I treat low blood glucose? / Treating low blood glucose if you take medicines that slow down digestion",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-063",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16375997200157144,
+        "input_tokens": 316,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11117744445801,
+        "reasoning": "off",
+        "seconds": 0.8129785090022779,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.610313707542774
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7760888199991314,
+        "input_tokens": 3777,
+        "output_tokens": 324,
+        "peak_gpu_gib": 56.97511339187622,
+        "reasoning": "low",
+        "seconds": 35.741000445999816,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.065219102904617
+      }
+    ],
+    "model_question": "Đường ăn kiêng như stevia hay aspartame có an toàn cho người đái tháo đường không?",
+    "omitted": [],
+    "question": "Đường ăn kiêng như stevia hay aspartame có an toàn cho người đái tháo đường không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether sugar substitutes like stevia or aspartame are safe for people with diabetes.\n\nLet me review the provided documents to see if any of them mention stevia, aspartame, or sugar substitutes (đường ăn kiêng):\n\n[1] - About OGTT (oral glucose tolerance test) - no mention of sugar substitutes\n[2] - About statin treatment for lipid disorders - no mention of sugar substitutes\n[3] - About nutrition for diabetes patients - mentions fruits, protein, fat, but no mention of stevia or aspartame\n[4] - About general principles of diabetes treatment - no mention of sugar substitutes\n[5] - About physical activity for type 2 diabetes - no mention of sugar substitutes\n[6] - About basic principles of diet for diabetes - no mention of sugar substitutes\n[7] - NIDDK about healthy foods for diabetes - mentions choosing drinks with little or no added sugar, limiting sugary foods, but does NOT mention stevia or aspartame specifically\n[8] - NIDDK about hypoglycemia treatment - no mention of sugar substitutes\n\nNone of the provided documents contain any information about stevia, aspartame, or sugar substitutes (đường ăn kiêng) and their safety for diabetic patients.\n\nAccording to my instructions: \"Nếu tài liệu không có bằng chứng cho ý nào được hỏi, chỉ viết đúng: KHÔNG ĐỦ BẰNG CHỨNG\"\n\nSo I should respond with exactly that.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+      "b550b92145e116485320ba4a1cbb0a5c55a103285e1e7af7dae4e9e8b92e46a0",
+      "fc96577bf42d8cd43302e5f5f0d5f559a0e8d5bf0009f1a759b8329b8615d83b"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 36.8,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 35.758,
+      "retrieve": 0.014,
+      "route": 0.816,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.031099324975891997
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.030834914611005692
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.029138513513513514
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.028484848484848488
+          },
+          {
+            "chunk_id": "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+            "score": 0.027443609022556388
+          },
+          {
+            "chunk_id": "b550b92145e116485320ba4a1cbb0a5c55a103285e1e7af7dae4e9e8b92e46a0",
+            "score": 0.031009615384615385
+          },
+          {
+            "chunk_id": "fc96577bf42d8cd43302e5f5f0d5f559a0e8d5bf0009f1a759b8329b8615d83b",
+            "score": 0.02964254577157803
+          }
+        ],
+        "query": "Đường ăn kiêng như stevia hay aspartame có an toàn cho người đái tháo đường không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "d7df4c95cf0b33ffca9ed6600e46088201c536dacc8c6cecd36dc0e00d0efd2e",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

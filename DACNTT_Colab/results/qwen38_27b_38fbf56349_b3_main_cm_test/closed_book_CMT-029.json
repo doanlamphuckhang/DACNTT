@@ -1,0 +1,574 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T16:46:33+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "4",
+                "6"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo NHLBI, người lớn từ 20 tuổi trở lên nên xét nghiệm cholesterol ít nhất mỗi 4 đến 6 năm nếu kết quả trước đó ở mức chấp nhận được;"
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "từ 40 tuổi trở lên nên xét nghiệm mỗi 1 đến 2 năm."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "100",
+                "30"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Mục tiêu non-HDL cholesterol được tính bằng mục tiêu LDL cộng 30 mg/dL, ví dụ nếu mục tiêu LDL dưới 100 mg/dL thì non-HDL dưới 130 mg/dL."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "60"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "HDL cholesterol dưới 40 mg/dL được xem là yếu tố nguy cơ, và trên 60 mg/dL được coi là yếu tố bảo vệ."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 4,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "863cc1ed2e2fafc7fd5b1431be61a6feae9cad822e56656ed882adea7542a0ef",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.030776515151515152,
+        "source_label": "NHLBI, Cholesterol máu: chẩn đoán",
+        "text": "A lipoprotein panel, also called a lipid panel or lipid profile, measures the levels of LDL and HDL cholesterol and triglycerides in your blood. Cholesterol and triglyceride levels that are higher than normal may be signs of higher risk of coronary heart disease.\n\nA lipoprotein panel gives the following types of information:\n\nTotal cholesterol\n\nLDL (“bad”) cholesterol, which is the main source of cholesterol buildup and blockages in the arteries\n\nHDL (“good”) cholesterol, which helps decrease cholesterol blockages in the arteries\n\nTriglycerides, which are another type of fat in your blood\n\nYour lipoprotein panel may also provide other potentially useful numbers, such as your non-HDL cholesterol (total cholesterol minus HDL cholesterol) and remnant LDL (total cholesterol minus LDL and HDL cholesterol).\n\nThe goal for a healthy lipid profile is to have non-HDL levels below 130 milligrams (mg) per deciliter (dL) with an HDL of at least 40 mg/dL for men and 50 mg/dL for women. Check with your provider on the lipid levels that are best for you.\n\nFor healthy persons, how often you get a lipid panel done depends on your age, risk factors, and family history of high blood cholesterol or cardiovascular diseases, such as atherosclerosis, heart attack, or stroke.\n\nHere is a general guide:\n\nAges 19 or younger: Screening begins at ages 9 to 11 and should be repeated every 5 years. Screening may be performed as early as age 2 if there is a family history of high blood cholesterol, heart attack, or stroke.\n\nAges 20 to 65: Younger adults should be screened every 5 years. Men ages 45 to 65 and women ages 55 to 65 should be screened every 1 to 2 years.\n\nOlder than 65: Older adults should be screened every year.",
+        "title": "Blood Cholesterol Diagnosis / Lipoprotein (lipid) panel",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis"
+      },
+      {
+        "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.019842627437564146,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To help you lower your LDL cholesterol level, your healthcare provider may talk to you about adopting a healthy lifestyle:\n\nChoose heart-healthy foods. The Therapeutic Lifestyle Changes and DASH eating plans can help you lower your “bad” LDL cholesterol. These plans encourage:\n\nLimiting saturated fats found in fatty cuts of meats, dairy products, and desserts\n\nEating whole grains, fruits, and vegetables rather than refined carbohydrates such as sweets and other high-sugar foods\n\nEating a variety of nuts\n\nPreparing foods with little or no salt\n\nGet regular physical activity. Studies have shown that physical activity can lower LDL cholesterol and triglycerides and raise your “good” HDL cholesterol. For example, resistance training among postmenopausal women may decrease total cholesterol, LDL cholesterol, and triglycerides. Before starting any exercise program, ask your provider what level of physical activity is right for you.\n\nAim for a healthy weight. Research has shown that adults with overweight and obesity can lower “bad” LDL cholesterol and raise “good” HDL cholesterol by losing only 3% to 5% of their weight.\n\nManage stress. Research has shown that chronic stress can sometimes increase LDL cholesterol levels and decrease HDL cholesterol levels.\n\nQuit smoking. Visit Smoking and Your Heart and the NHLBI’s Your Guide to a Healthy Heart. Although these resources focus on heart health, they include basic information about how to quit smoking. For free help and support to quit smoking, you may call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nGet enough good quality sleep. Getting 7 to 9 hours of sleep a day lowers your risk for high “bad” cholesterol (LDL) and total cholesterol.\n\nLimit alcohol. Visit the National Institute on Alcohol Abuse and Alcoholism for resources on support and treatment to stop drinking.",
+        "title": "Blood Cholesterol Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "c6675b79f4cb2ce00da7ea8711edcf5950ce77023b36e1df3ddb1d39f74f88a3",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.016880341880341883,
+        "source_label": "NHLBI, Cholesterol máu: nguyên nhân và yếu tố nguy cơ",
+        "text": "Your race or ethnicity may affect your risk of high blood cholesterol:\n\nOverall, non-Hispanic White people are more likely than other groups to have high levels of total cholesterol.\n\nAsian Americans, including those of Indian, Filipino, Japanese, and Vietnamese descent, are more likely to have high levels of “bad” LDL cholesterol than other groups.\n\nHispanic Americans are more likely to have lower levels of “good” HDL cholesterol than other groups.\n\nAfrican Americans are more likely than other groups to have high levels of “good” HDL cholesterol.\n\nA study found that higher levels of HDL may not be as beneficial in some Black and White adults as was once believed. Having other risk factors, such as high blood pressure, obesity, or diabetes may outweigh the health benefits of higher HDL levels.",
+        "title": "Blood Cholesterol Causes and Risk Factors / What raises the risk for unhealthy blood cholesterol levels? / Race or ethnicity",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/causes"
+      },
+      {
+        "chunk_id": "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_checks_bp_cholesterol",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.014156309247946072,
+        "source_label": "NHLBI, Kiểm tra huyết áp và cholesterol",
+        "text": "High blood cholesterol is a condition in which your blood has unhealthy levels of cholesterol—a waxy, fat-like substance.\n\nA blood test can show whether your cholesterol levels are healthy. Talk with your provider about having your cholesterol tested and how often you need it tested. Your cholesterol numbers will include total cholesterol, “bad” LDL cholesterol and “good” HDL cholesterol , and triglycerides . Ask your provider what these numbers mean for you.\n\nIf you have unhealthy cholesterol levels, your provider may suggest the lifestyle changes discussed in this topic. If heart-healthy lifestyle changes alone are not enough, your provider may prescribe a statin or other medicine to help manage your cholesterol levels.",
+        "title": "Heart-Healthy Living Get Your Blood Pressure and Cholesterol Checked / High blood cholesterol",
+        "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/blood-pressure"
+      },
+      {
+        "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.013597612958226769,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To treat unhealthy blood cholesterol levels, your healthcare provider may recommend heart- healthy lifestyle changes and prescribe medicines. If a medical condition or medicine is causing your blood cholesterol problem, your provider may treat that condition or change your medicine or its dose.\n\nTalk with your provider about your cholesterol levels, your risk of developing heart disease, other medical conditions you have, and your lifestyle. You can learn about the benefits and side effects of medicines for lowering your blood cholesterol. Together, you can set up a treatment plan that will work for you.\n\nThe NHLBI leads and sponsors many studies on blood cholesterol and related conditions. Find clinical trials and observational studies for you or your loved one.",
+        "title": "Blood Cholesterol Treatment",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "ec301613cfe566d1f3db11f0ea4c5a567492c644f424ac919bfc35f42465a0e5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0127859477124183,
+        "source_label": "NHLBI, Cholesterol máu: nguyên nhân và yếu tố nguy cơ",
+        "text": "Between ages 20 and 39, men have a greater risk for high total cholesterol than women.\n\nA woman’s risk goes up after menopause. Menopause lowers levels of female hormones that may protect against high blood cholesterol. After menopause, women’s levels of total and “bad” LDL cholesterol usually go up, while their levels of “good” HDL cholesterol go down.",
+        "title": "Blood Cholesterol Causes and Risk Factors / What raises the risk for unhealthy blood cholesterol levels? / Sex",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/causes"
+      },
+      {
+        "chunk_id": "8a99df0c8b2a0b8025cd43a5db387f419f8ee485702e1e581b7337c8aff77cca",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.011688311688311689,
+        "source_label": "NHLBI, Cholesterol máu: tổng quan",
+        "text": "Watch this video to see how cholesterol flowing through your bloodstream can build up on the wall of the blood vessel over time. This forms plaque that can partially block blood flow through the blood vessel. Medical Animation Copyright © Nucleus Medical Media, All rights reserved. Click here to view this video with an audio description.\n\nCholesterol is a waxy, fat-like substance that your body needs for good health, but in the right amounts.\n\nLipoproteins are small, round particles made of lipids (fats) and proteins . These particles carry cholesterol in your blood and throughout your body. Two types of lipoproteins include:\n\nLow-density lipoprotein (LDL), sometimes called “bad” cholesterol\n\nHigh-density lipoprotein (HDL), sometimes called “good” cholesterol\n\nHigh levels of “bad” LDL cholesterol may create a buildup of plaque (fatty deposits) in your arteries . This buildup can lead to a heart attack, stroke, or other health problems. High levels of “good” HDL cholesterol may lower your risk for health problems. HDL cholesterol carries cholesterol and plaque to the liver to be flushed out of the body.\n\nThe genes you inherit and your lifestyle habits play a major role in your cholesterol levels.\n\nRoutine blood tests can show whether your cholesterol levels are healthy or unhealthy. To help get your cholesterol levels into the healthy range, you may need heart-healthy lifestyle changes or medicines.",
+        "title": "Blood Cholesterol What is Blood Cholesterol?",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol"
+      },
+      {
+        "chunk_id": "f8afb77fcc2af94224bdfa51b9d9da32007392a6d7af2db463af6dab6dd4d435",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.009409510930809106,
+        "source_label": "NHLBI, Cholesterol máu: chẩn đoán",
+        "text": "Your healthcare provider may order a blood test called a lipid panel to screen for unhealthy cholesterol levels.\n\nYour healthcare provider may ask you to fast for 8 to 12 hours before a lipoprotein panel.",
+        "title": "Blood Cholesterol Diagnosis / Screening for high cholesterol",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-029",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16383640699859825,
+        "input_tokens": 331,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.116039752960205,
+        "reasoning": "off",
+        "seconds": 0.8121099959971616,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.61952202842294
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16349320899826125,
+        "input_tokens": 270,
+        "output_tokens": 694,
+        "peak_gpu_gib": 56.10127830505371,
+        "reasoning": "low",
+        "seconds": 74.48243423999884,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.317633171920495
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1630801320025057,
+        "input_tokens": 294,
+        "output": "{\n  \"translations\": [\n    \"According to NHLBI, adults from 20 years of age and older should have cholesterol tested at least every 4 to 6 years if previous results were at an acceptable level;\",\n    \"from 40 years of age and older should have testing every 1 to 2 years.\",\n    \"The non-HDL cholesterol goal is calculated by adding 30 mg/dL to the LDL goal, for example if the LDL goal is below 100 mg/dL then non-HDL is below 130 mg/dL.\",\n    \"HDL cholesterol below 40 mg/dL is considered a risk factor, and above 60 mg/dL is considered a protective factor.\"\n  ]\n}",
+        "output_tokens": 162,
+        "peak_gpu_gib": 56.106199741363525,
+        "reasoning": "off",
+        "seconds": 17.20444779399986,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.416169698657711
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1628673320010421,
+        "input_tokens": 318,
+        "output": "{\n  \"translations\": [\n    \"Theo NHLBI, người lớn từ 20 tuổi trở lên nên được xét nghiệm cholesterol ít nhất mỗi 4 đến 6 năm nếu các kết quả trước đó ở mức chấp nhận được;\",\n    \"từ 40 tuổi trở lên nên được xét nghiệm mỗi 1 đến 2 năm.\",\n    \"Mục tiêu cholesterol không-HDL được tính bằng cách cộng 30 mg/dL vào mục tiêu LDL, ví dụ nếu mục tiêu LDL dưới 100 mg/dL thì không-HDL dưới 130 mg/dL.\",\n    \"Cholesterol HDL dưới 40 mg/dL được coi là yếu tố nguy cơ, và trên 60 mg/dL được coi là yếu tố bảo vệ.\"\n  ]\n}",
+        "output_tokens": 168,
+        "peak_gpu_gib": 56.1116304397583,
+        "reasoning": "off",
+        "seconds": 17.91023615499944,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.380110823000216
+      }
+    ],
+    "model_question": "Theo NHLBI, người lớn 20-65 tuổi nên xét nghiệm cholesterol bao lâu một lần, và mục tiêu non-HDL và HDL cholesterol là bao nhiêu?",
+    "omitted": [],
+    "question": "Theo NHLBI, người lớn 20-65 tuổi nên xét nghiệm cholesterol bao lâu một lần, và mục tiêu non-HDL và HDL cholesterol là bao nhiêu?",
+    "raw_answer": "Theo NHLBI, người lớn từ 20 tuổi trở lên nên xét nghiệm cholesterol ít nhất mỗi 4 đến 6 năm nếu kết quả trước đó ở mức chấp nhận được; từ 40 tuổi trở lên nên xét nghiệm mỗi 1 đến 2 năm.\n\nMục tiêu non-HDL cholesterol được tính bằng mục tiêu LDL cộng 30 mg/dL, ví dụ nếu mục tiêu LDL dưới 100 mg/dL thì non-HDL dưới 130 mg/dL.\n\nHDL cholesterol dưới 40 mg/dL được xem là yếu tố nguy cơ, và trên 60 mg/dL được coi là yếu tố bảo vệ.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about NHLBI guidelines for cholesterol screening frequency in adults aged 20-65, and the targets for non-HDL and HDL cholesterol.\n\nLet me think about what I know regarding NHLBI guidelines:\n\n1. Screening frequency: The NHLBI (National Heart, Lung, and Blood Institute) recommends that adults aged 20 and older should have their cholesterol checked at least every 4 to 6 years, provided the previous level was acceptable. Some sources say every 5 years. Let me be more precise. The NHLBI recommends that adults aged 20-39 have a fasting lipid profile every 4-6 years if risk factors are acceptable. For those 40 and older, every 1-2 years. But the question specifically asks about 20-65.\n\nActually, let me reconsider. The NHLBI's \"Treat the Patient\" (ATP III and subsequent updates) and their general recommendations:\n- Adults 20-39: check every 4-6 years if risk factors are acceptable\n- Adults 40 and older: check every 1-2 years\n\nBut the question asks specifically about 20-65 as a group. I think the general NHLBI recommendation is that all adults 20 years and older should have a fasting blood cholesterol measurement at least once every 5 years. Some sources cite 4-6 years.\n\n2. Non-HDL cholesterol targets: According to ATP III (which NHLBI supports):\n- Non-HDL-C goal = LDL goal + 30 mg/dL\n- So if LDL goal is <100, non-HDL goal is <130\n- If LDL goal is <70, non-HDL goal is <100\n- If LDL goal is <160, non-HDL goal is <190\n\n3. HDL cholesterol:\n- HDL <40 mg/dL is a risk factor\n- HDL >60 mg/dL is considered a \"negative risk factor\" (protective)\n- There isn't really a \"target\" for HDL in the same way as LDL, but <40 is considered low and >60 is protective.\n\nLet me be careful here. The NHLBI doesn't set a specific \"target\" for HDL like they do for LDL. They identify HDL <40 as a risk factor and HDL ≥60 as protective.\n\nFor non-HDL, the ATP III defines it as an optional goal = LDL goal + 30 mg/dL.\n\nLet me provide a clear, concise answer.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "863cc1ed2e2fafc7fd5b1431be61a6feae9cad822e56656ed882adea7542a0ef",
+      "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+      "c6675b79f4cb2ce00da7ea8711edcf5950ce77023b36e1df3ddb1d39f74f88a3",
+      "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+      "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+      "ec301613cfe566d1f3db11f0ea4c5a567492c644f424ac919bfc35f42465a0e5",
+      "8a99df0c8b2a0b8025cd43a5db387f419f8ee485702e1e581b7337c8aff77cca",
+      "f8afb77fcc2af94224bdfa51b9d9da32007392a6d7af2db463af6dab6dd4d435"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 112.053,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 74.486,
+      "retrieve": 0.016,
+      "route": 0.815,
+      "verify": 36.638
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "863cc1ed2e2fafc7fd5b1431be61a6feae9cad822e56656ed882adea7542a0ef",
+            "score": 0.030776515151515152
+          },
+          {
+            "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+            "score": 0.019842627437564146
+          },
+          {
+            "chunk_id": "c6675b79f4cb2ce00da7ea8711edcf5950ce77023b36e1df3ddb1d39f74f88a3",
+            "score": 0.016880341880341883
+          },
+          {
+            "chunk_id": "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+            "score": 0.014156309247946072
+          },
+          {
+            "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+            "score": 0.013597612958226769
+          },
+          {
+            "chunk_id": "ec301613cfe566d1f3db11f0ea4c5a567492c644f424ac919bfc35f42465a0e5",
+            "score": 0.0127859477124183
+          },
+          {
+            "chunk_id": "8a99df0c8b2a0b8025cd43a5db387f419f8ee485702e1e581b7337c8aff77cca",
+            "score": 0.011688311688311689
+          },
+          {
+            "chunk_id": "f8afb77fcc2af94224bdfa51b9d9da32007392a6d7af2db463af6dab6dd4d435",
+            "score": 0.009409510930809106
+          }
+        ],
+        "query": "Theo NHLBI, người lớn 20-65 tuổi nên xét nghiệm cholesterol bao lâu một lần, và mục tiêu non-HDL và HDL cholesterol là bao nhiêu?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo NHLBI, người lớn từ 20 tuổi trở lên nên xét nghiệm cholesterol ít nhất mỗi 4 đến 6 năm nếu kết quả trước đó ở mức chấp nhận được; từ 40 tuổi trở lên nên xét nghiệm mỗi 1 đến 2 năm.\n\nMục tiêu non-HDL cholesterol được tính bằng mục tiêu LDL cộng 30 mg/dL, ví dụ nếu mục tiêu LDL dưới 100 mg/dL thì non-HDL dưới 130 mg/dL.\n\nHDL cholesterol dưới 40 mg/dL được xem là yếu tố nguy cơ, và trên 60 mg/dL được coi là yếu tố bảo vệ.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "100",
+          "30",
+          "4",
+          "6",
+          "60"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "Theo NHLBI, người lớn từ 20 tuổi trở lên nên xét nghiệm cholesterol ít nhất mỗi 4 đến 6 năm nếu kết quả trước đó ở mức chấp nhận được;",
+          "từ 40 tuổi trở lên nên xét nghiệm mỗi 1 đến 2 năm.",
+          "Mục tiêu non-HDL cholesterol được tính bằng mục tiêu LDL cộng 30 mg/dL, ví dụ nếu mục tiêu LDL dưới 100 mg/dL thì non-HDL dưới 130 mg/dL.",
+          "HDL cholesterol dưới 40 mg/dL được xem là yếu tố nguy cơ, và trên 60 mg/dL được coi là yếu tố bảo vệ."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Theo NHLBI, người lớn từ 20 tuổi trở lên nên xét nghiệm cholesterol ít nhất mỗi 4 đến 6 năm nếu kết quả trước đó ở mức chấp nhận được;",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "4",
+            "6"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Theo NHLBI, người lớn từ 20 tuổi trở lên nên được xét nghiệm cholesterol ít nhất mỗi 4 đến 6 năm nếu các kết quả trước đó ở mức chấp nhận được;",
+            "binding": "not_table",
+            "english": "According to NHLBI, adults from 20 years of age and older should have cholesterol tested at least every 4 to 6 years if previous results were at an acceptable level;",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "từ 40 tuổi trở lên nên xét nghiệm mỗi 1 đến 2 năm.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "từ 40 tuổi trở lên nên được xét nghiệm mỗi 1 đến 2 năm.",
+            "binding": "not_table",
+            "english": "from 40 years of age and older should have testing every 1 to 2 years.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Mục tiêu non-HDL cholesterol được tính bằng mục tiêu LDL cộng 30 mg/dL, ví dụ nếu mục tiêu LDL dưới 100 mg/dL thì non-HDL dưới 130 mg/dL.",
+          "failure": "translation_not_equivalent",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "100",
+            "30"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Mục tiêu cholesterol không-HDL được tính bằng cách cộng 30 mg/dL vào mục tiêu LDL, ví dụ nếu mục tiêu LDL dưới 100 mg/dL thì không-HDL dưới 130 mg/dL.",
+            "binding": "not_table",
+            "english": "The non-HDL cholesterol goal is calculated by adding 30 mg/dL to the LDL goal, for example if the LDL goal is below 100 mg/dL then non-HDL is below 130 mg/dL.",
+            "failures": [
+              "negation_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "HDL cholesterol dưới 40 mg/dL được xem là yếu tố nguy cơ, và trên 60 mg/dL được coi là yếu tố bảo vệ.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "60"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Cholesterol HDL dưới 40 mg/dL được coi là yếu tố nguy cơ, và trên 60 mg/dL được coi là yếu tố bảo vệ.",
+            "binding": "not_table",
+            "english": "HDL cholesterol below 40 mg/dL is considered a risk factor, and above 60 mg/dL is considered a protective factor.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 3,
+        "translation_not_equivalent": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "cf34a31830f769a1294fc41bdec006636c985aab9f4895715771b9f5a06b0cfe",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 353,
+        "output_tokens": 665,
+        "seconds": 71.86875039400184
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc viên hạ glucose máu uống, hàm lượng 50 mg",
+        "name": "Vildagliptin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Hàm lượng và liều dùng mỗi ngày của Vildagliptin",
+        "name": "50 mg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tần suất uống thuốc Vildagliptin",
+        "name": "1-2 lần/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số men gan dùng để đánh giá chống chỉ định",
+        "name": "AST/ALT",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Ngưỡng tăng của AST/ALT gây chống chỉ định",
+        "name": "tăng gấp 2,5 giới hạn trên của bình thường",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời gian tác dụng của Vildagliptin",
+        "name": "24 giờ",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "liều dùng, hàm lượng, Vildagliptin",
+        "relation": "Vildagliptin có hàm lượng 50 mg và liều dùng mỗi ngày là 50 mg",
+        "source": "Vildagliptin",
+        "target": "50 mg"
+      },
+      {
+        "keywords": "tần suất, uống, Vildagliptin",
+        "relation": "Vildagliptin được uống 1-2 lần/ngày",
+        "source": "Vildagliptin",
+        "target": "1-2 lần/ngày"
+      },
+      {
+        "keywords": "chống chỉ định, men gan, Vildagliptin",
+        "relation": "Vildagliptin chống chỉ định khi AST/ALT tăng",
+        "source": "Vildagliptin",
+        "target": "AST/ALT"
+      },
+      {
+        "keywords": "ngưỡng, men gan, chống chỉ định",
+        "relation": "AST/ALT tăng gấp 2,5 giới hạn trên của bình thường là ngưỡng chống chỉ định",
+        "source": "AST/ALT",
+        "target": "tăng gấp 2,5 giới hạn trên của bình thường"
+      },
+      {
+        "keywords": "thời gian tác dụng, Vildagliptin",
+        "relation": "Thời gian tác dụng của Vildagliptin là 24 giờ",
+        "source": "Vildagliptin",
+        "target": "24 giờ"
+      }
+    ]
+  },
+  "result_sha256": "710ef8e2e2c1502700e5ec9a0ad90fd07eefc9cd107e54276c56b65f6a1ddb68",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

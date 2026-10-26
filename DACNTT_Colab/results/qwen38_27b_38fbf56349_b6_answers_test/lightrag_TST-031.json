@@ -1,0 +1,1083 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T06:15:45+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo hướng dẫn, khi sử dụng pioglitazone cần thực hiện các bước sau liên quan đến ung thư bàng quang:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                2
+              ],
+              "claim": 0,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Hỏi kỹ bệnh nhân về tiền sử ung thư, đặc biệt là ung thư bàng quang."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                2
+              ],
+              "claim": 1,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Kiểm tra nước tiểu tìm hồng cầu trong nước tiểu."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                2
+              ],
+              "claim": 2,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nên dùng liều thấp và không nên dùng kéo dài."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {},
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false,
+      "withheld_citations": [
+        2
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "db64b3dc0e4a0029a077e832742371c002a92b94599cc84bf589b67f2336d55d",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66,
+          67
+        ],
+        "regions": [
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              552.7,
+              574.6,
+              784.1
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              71.1,
+              574.6,
+              780.0
+            ],
+            "page": 67
+          }
+        ],
+        "retrieval_score": 2.033333333333333,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường\n\nuống và thuốc tiêm không thuộc nhóm insulin\n\nNhóm thuốc: Pioglitazone (TZD) | Cơ chế tác dụng: Hoạt hóa thụ thể PPARγ Tăng nhạy cảm với insulin | Ưu điểm: Dùng đơn độc không gây hạ glucose máu ↓ triglycerides, ↑ HDL-cholesterol | Nhược điểm: Tăng cân Phù/Suy tim Gãy xương K bàng quang",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "325543974995b030c9cbb680e979b81f46051538bed8f97022a17a2bbb773d3c",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          62
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              122.4,
+              316.3,
+              136.7
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              142.4,
+              526.8,
+              233.0
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              239.7,
+              527.0,
+              283.9
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              290.4,
+              527.0,
+              334.8
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              341.3,
+              527.1,
+              415.4
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              422.1,
+              526.5,
+              451.4
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              458.0,
+              526.9,
+              502.2
+            ],
+            "page": 62
+          }
+        ],
+        "retrieval_score": 1.5,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Thiazolidinedione (TZD hay glitazone) Cơ chế tác dụng: Hoạt hóa thụ thể PPARγ, tăng biểu lộ chất chuyên chở glucose loại 1-4 (GLUT1 và GLUT4) giảm nồng độ acid béo trong máu, giảm sản suất glucose tại gan, tăng adiponectin và giảm sự phóng thích resistin từ tế bào mỡ, tăng chuyển hóa tế bào mỡ kém biệt hóa (preadipocytes) thành tế bào mỡ trưởng thành. Tóm lại thuốc làm tăng nhạy cảm với insulin ở tế bào cơ, mỡ và gan. Giảm HbA1c từ 0.5 – 1,4% Hiện nay tại Việt Nam chỉ có pioglitazone còn được sử dụng. Ngoài tác dụng giảm glucose huyết, pioglitazone làm giảm triglycerides 9% và tăng HDL 15%. Khi dùng chung với insulin, liều insulin có thể giảm được khoảng 30-50%. Nhóm TZD không gây hạ glucose máu nếu dùng đơn độc. Thuốc làm phù/tăng cân 3-4%, khi dùng cùng với insulin, có thể tăng cân 10-15% so với mức nền và tăng nguy cơ suy tim. Thuốc cũng làm tăng nguy cơ gãy xương (ở phụ nữ), thiếu máu. Gần đây có mối lo ngại rằng pioglitazone có thể làm tăng nguy cơ ung thư bàng quang. Hiện nay Bộ Tế Việt Nam vẫn cho phép sử dụng pioglitazone, tuy nhiên khi sử dụng pioglitazone cần phải hỏi kỹ BN về tiền sử ung thư, đặc biệt là ung thư bàng quang, kiểm tra nước tiểu tìm hồng cầu trong nước tiểu, nên dùng liều thấp và không nên dùng kéo dài. Thuốc được dùng 1 lần mỗi ngày, không phụ thuộc bữa ăn. Liều khuyến cáo pioglitazone 15-45 mg/ngày. Cần theo dõi chức năng gan trước khi điều trị và định kỳ sau đó. Chống chỉ định: suy tim độ III-IV theo Hiệp Hội Tim New York (NYHA), bệnh gan đang hoạt động, enzyme gan ALT tăng gấp 2,5 giới hạn trên của trị số bình thường.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 4. Thiazolidinedione (TZD hay glitazone)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a822b8e8d0908aaf5ce4daf881e29ea396d358ba67707534b6267e2d07cb22a8",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              472.4,
+              343.5,
+              486.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              492.8,
+              527.1,
+              507.3
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              508.0,
+              292.8,
+              522.3
+            ],
+            "page": 34
+          }
+        ],
+        "retrieval_score": 0.7111111111111111,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6. Quản lý các bệnh đồng mắc và biến chứng: - Điều trị các bệnh phối hợp và các biến chứng nếu có theo hướng dẫn chuyên môn của các bệnh và biến chứng đó",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6. Quản lý các bệnh đồng mắc và biến chứng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "64df7f9143654cd9c9e32e6bad5dca13e90eb2e83e99daffd08bdc33c474394c",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          41
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              383.7,
+              85.9
+            ],
+            "page": 41
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.1,
+              106.5
+            ],
+            "page": 41
+          },
+          {
+            "bbox": [
+              103.1,
+              107.0,
+              527.1,
+              151.4
+            ],
+            "page": 41
+          },
+          {
+            "bbox": [
+              85.1,
+              157.9,
+              527.1,
+              172.4
+            ],
+            "page": 41
+          },
+          {
+            "bbox": [
+              103.1,
+              172.9,
+              524.0,
+              202.3
+            ],
+            "page": 41
+          }
+        ],
+        "retrieval_score": 0.6178571428571429,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Sử dụng thuốc hạ glucose huyết không phải insulin - Các thuốc hạ glucose huyết không phải insulin mà BN đang dùng ở nhà có thể tiếp tục sử dụng trong một số trường hợp: tình trạng BN ổn định, bệnh mắc kèm theo nhẹ - trung bình, ăn uống bình thường, glucose huyết ổn định, chức năng tim, thận bình thường. - Thận trọng với các thuốc hạ glucose huyết có nguy cơ tác dụng phụ cao như sulfonylurea, glinide, ức chế SGLT-2, thiazolidinedion, ức chế alpha- glucosidase.",
+        "title": "PHẦN 5: QUẢN LÝ TĂNG GLUCOSE MÁU Ở BỆNH NHÂN NỘI TRÖ / 4. Sử dụng thuốc hạ glucose huyết không phải insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34,
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              711.3,
+              164.5,
+              725.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              732.2,
+              527.1,
+              746.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              747.3,
+              527.0,
+              776.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.0,
+              85.5
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              121.9,
+              527.1,
+              136.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              136.9,
+              527.1,
+              166.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              172.6,
+              527.1,
+              187.1
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              187.8,
+              527.1,
+              247.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              253.4,
+              527.1,
+              267.9
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              334.2,
+              483.6,
+              348.7
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.3958333333333333,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1.3. Điều trị: a) BN có huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg cần điều trị bằng cách thay đổi lối sống trong thời gian tối đa là 3 tháng. Sau đó nếu vẫn chưa đạt được mục tiêu huyết áp, cần điều trị bằng thuốc hạ huyết áp. b) BN có tăng huyết áp nặng hơn (HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg) vào thời điểm chẩn đoán hay khi theo dõi cần điều trị bằng với thuốc hạ huyết áp kết hợp với thay đổi lối sống. c) Điều trị tăng huyết áp bằng cách thay đổi lối sống bao gồm giảm cân nếu có thừa cân. Dùng chế độ ăn dành cho người tăng huyết áp, bao gồm giảm muối và tăng lượng kali ăn vào; hạn chế uống rượu và tăng hoạt động thể lực. d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể. Nếu BN không dung nạp được nhóm này, có thể dùng nhóm khác thay thế. Không phối hợp ức chế men chuyển với ức chế thụ thể. Chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể ở phụ nữ có thai. e) Thông thường cần phải phối hợp nhiều thuốc hạ huyết áp (nhiều hơn hai thuốc ở liều tối đa) để đạt được mục tiêu huyết áp. Phối hợp thường được khuyến cáo là ức chế men chuyển hoặc ức chế thụ thể phối hợp với lợi tiểu, ức chế men chuyển hoặc ức chế thụ thể phối hợp với thuốc chẹn kênh calci (thí dụ amLodipin). Nếu phối hợp 3 loại thuốc, bắt buộc phải có thuốc lợi tiểu. f) Nên dùng một hay nhiều thuốc hạ huyết áp ở thời điểm trước khi đi ngủ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              324.1,
+              297.0,
+              571.7,
+              732.5
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.3333333333333333,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "8. Người bệnh đến khám lần đầu hoặc ĐTĐ đang quản lý điều trị có diễn biến bất thường cấp tính: - Triệu chứng tăng glucose máu (khát, uống nhiều, tiểu nhiều, gầy sút); Mất nước (da khô, véo da dương tính, môi se, khô niêm mạc miệng. - Glucose máu lúc đói > 16,7 mmol/L (hoặc 300mg/dL) - Rối loạn ý thức không có hạ glucose máu (nghi do tăng áp lực thẩm thấu). - Hạ glucose máu tái diễn, hôn mê hạ glucose máu (sau xử lý cấp cứu). - Có cơn đau thắt ngực mới xuất hiện, triệu chứng của thiếu máu não thoáng qua (TBMMN hồi phục nhanh), hoặc TBMMN thực sự. - Sốt cao có kèm glucose máu tăng cao, sốt kéo dài, ho kéo dài (nghi lao phổi), các bệnh nhiễm trùng nặng (viêm phổi, nhiễm trùng tiết niệu nặng có sốt...) 9. NB đến khám lần đầu hoặc ĐTĐ đang quản lý, diễn biến bất thường, biến chứng: - Loét bàn chân - Đau chân khi đi (nghi viêm tắc TM, ĐM chân), tê bì giảm cảm giác chân. - Phù (nghi do suy thận). - Giảm thị lực tiến triển",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 8. Người bệnh đến khám lần đầu hoặc ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "405be52dc0a0d595b638482106dd8353ed3a85ec5636e5dcf0b330eb713d19b3",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66,
+          67
+        ],
+        "regions": [
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              71.1,
+              574.6,
+              780.0
+            ],
+            "page": 67
+          }
+        ],
+        "retrieval_score": 0.3333333333333333,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường\n\nuống và thuốc tiêm không thuộc nhóm insulin\n\nNhóm thuốc: Ức chế enzym DPP-4 | Cơ chế tác dụng: Ức chế DPP-4 Làm tăng GLP- 1 | Ưu điểm: Dùng đơn độc không gây hạ glucose máu Dung nạp tốt | Nhược điểm: Giảm HbA1c 0,5 – 1% Có thể gây dị ứng, ngứa, nổi mề đay, phù, viêm hầu họng, nhiễm trùng hô hấp trên, đau khớp Chưa biết tính an toàn lâu dài",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5409e1c19c02b410aafb75c08b04653ea995622dcab98f22da356e2b5811ca8b",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              326.3,
+              297.1,
+              475.8
+            ],
+            "page": 17
+          }
+        ],
+        "retrieval_score": 0.3333333333333333,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Đo vòng eo, tính BMI, khám phù 2. Đo HA, bắt mạch ngoại vi, nghe tim (đều hay không? có tiếng thổi động mạch cảnh, động mạch bụng?). 3. Nghe phổi, khám bụng (chú ý tìm xem có gan to không) 4. Khám bàn chân: vết chai, loét, móng chân, cảm giác, mạch mu chân… 5. BN tái khám cần đánh giá sự tuân thủ điều trị.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Đo vòng eo, tính BMI, khám phù",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-031",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16957175098650623,
+        "input_tokens": 153,
+        "output": "{\"high_level\": [\"tác dụng phụ\", \"ung thư\", \"hướng dẫn lâm sàng\", \"chống chỉ định\", \"theo dõi bệnh nhân\"], \"low_level\": [\"pioglitazone\", \"ung thư bàng quang\", \"bladder cancer\", \"tiểu ra máu\", \"hematuria\", \"tiểu buốt\", \"dysuria\", \"tiểu lắt nhắt\", \"frequency\", \"tiểu gấp\", \"urgency\", \"tiểu đêm\", \"nocturia\", \"tiểu khó\", \"hesitancy\", \"tiểu không tự chủ\", \"incontinence\", \"tiểu ra mủ\", \"pyuria\", \"tiểu ra máu\", \"hematuria\", \"tiểu ra máu\", \"hematuria\", \"tiểu ra máu\", \"hematuria\"]}",
+        "output_tokens": 174,
+        "peak_gpu_gib": 57.13694095611572,
+        "reasoning": "off",
+        "seconds": 19.04011813599209,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.138598760639134
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6205893129954347,
+        "input_tokens": 2941,
+        "output_tokens": 279,
+        "peak_gpu_gib": 57.83096694946289,
+        "reasoning": "low",
+        "seconds": 31.03671289299382,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.98935402605026
+      }
+    ],
+    "model_question": "Khi dùng pioglitazone, hướng dẫn yêu cầu hỏi và kiểm tra gì liên quan đến ung thư bàng quang?",
+    "omitted": [],
+    "question": "Khi dùng pioglitazone, hướng dẫn yêu cầu hỏi và kiểm tra gì liên quan đến ung thư bàng quang?",
+    "raw_answer": "Theo hướng dẫn, khi sử dụng pioglitazone cần thực hiện các bước sau liên quan đến ung thư bàng quang:\n\n- **Hỏi kỹ bệnh nhân** về tiền sử ung thư, đặc biệt là ung thư bàng quang.\n- **Kiểm tra nước tiểu** tìm hồng cầu trong nước tiểu.\n- Nên dùng **liều thấp** và **không nên dùng kéo dài**. [2]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about what the guidelines require regarding bladder cancer when using pioglitazone - specifically what to ask and check.\n\nLooking at the provided documents, specifically document [2], it states:\n\n\"Gần đây có mối lo ngại rằng pioglitazone có thể làm tăng nguy cơ ung thư bàng quang. Hiện nay Bộ Tế Việt Nam vẫn cho phép sử dụng pioglitazone, tuy nhiên khi sử dụng pioglitazone cần phải hỏi kỹ BN về tiền sử ung thư, đặc biệt là ung thư bàng quang, kiểm tra nước tiểu tìm hồng cầu trong nước tiểu, nên dùng liều thấp và không nên dùng kéo dài.\"\n\nSo the answer is clear:\n1. Ask the patient carefully about history of cancer, especially bladder cancer\n2. Check urine for red blood cells (hematuria)\n3. Use low dose and avoid prolonged use\n\nThis is directly from document [2].",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "db64b3dc0e4a0029a077e832742371c002a92b94599cc84bf589b67f2336d55d",
+      "325543974995b030c9cbb680e979b81f46051538bed8f97022a17a2bbb773d3c",
+      "a822b8e8d0908aaf5ce4daf881e29ea396d358ba67707534b6267e2d07cb22a8",
+      "64df7f9143654cd9c9e32e6bad5dca13e90eb2e83e99daffd08bdc33c474394c",
+      "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+      "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+      "405be52dc0a0d595b638482106dd8353ed3a85ec5636e5dcf0b330eb713d19b3",
+      "5409e1c19c02b410aafb75c08b04653ea995622dcab98f22da356e2b5811ca8b"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 51.478,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 31.056,
+      "lightrag_keywords": 19.043,
+      "verify": 1.171
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "db64b3dc0e4a0029a077e832742371c002a92b94599cc84bf589b67f2336d55d",
+            "score": 2.033333333333333
+          },
+          {
+            "chunk_id": "325543974995b030c9cbb680e979b81f46051538bed8f97022a17a2bbb773d3c",
+            "score": 1.5
+          },
+          {
+            "chunk_id": "a822b8e8d0908aaf5ce4daf881e29ea396d358ba67707534b6267e2d07cb22a8",
+            "score": 0.7111111111111111
+          },
+          {
+            "chunk_id": "64df7f9143654cd9c9e32e6bad5dca13e90eb2e83e99daffd08bdc33c474394c",
+            "score": 0.6178571428571429
+          },
+          {
+            "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+            "score": 0.3958333333333333
+          },
+          {
+            "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+            "score": 0.3333333333333333
+          },
+          {
+            "chunk_id": "405be52dc0a0d595b638482106dd8353ed3a85ec5636e5dcf0b330eb713d19b3",
+            "score": 0.3333333333333333
+          },
+          {
+            "chunk_id": "5409e1c19c02b410aafb75c08b04653ea995622dcab98f22da356e2b5811ca8b",
+            "score": 0.3333333333333333
+          }
+        ],
+        "query": "Khi dùng pioglitazone, hướng dẫn yêu cầu hỏi và kiểm tra gì liên quan đến ung thư bàng quang?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "tác dụng phụ",
+          "ung thư",
+          "hướng dẫn lâm sàng",
+          "chống chỉ định",
+          "theo dõi bệnh nhân"
+        ],
+        "low_level": [
+          "pioglitazone",
+          "ung thư bàng quang",
+          "bladder cancer",
+          "tiểu ra máu",
+          "hematuria",
+          "tiểu buốt",
+          "dysuria",
+          "tiểu lắt nhắt"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo hướng dẫn, khi sử dụng pioglitazone cần thực hiện các bước sau liên quan đến ung thư bàng quang:\n\n- **Hỏi kỹ bệnh nhân** về tiền sử ung thư, đặc biệt là ung thư bàng quang.\n- **Kiểm tra nước tiểu** tìm hồng cầu trong nước tiểu.\n- Nên dùng **liều thấp** và **không nên dùng kéo dài**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo hướng dẫn, khi sử dụng pioglitazone cần thực hiện các bước sau liên quan đến ung thư bàng quang:",
+          "- **Hỏi kỹ bệnh nhân** về tiền sử ung thư, đặc biệt là ung thư bàng quang.",
+          "- **Kiểm tra nước tiểu** tìm hồng cầu trong nước tiểu.",
+          "- Nên dùng **liều thấp** và **không nên dùng kéo dài**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.8950558304786682,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn, khi sử dụng pioglitazone cần thực hiện các bước sau liên quan đến ung thư bàng quang: Hỏi kỹ bệnh nhân về tiền sử ung thư, đặc biệt là ung thư bàng quang.",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.054273225367069244,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 57,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 911,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 867,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 692,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.8950558304786682,
+              0.05067101866006851,
+              0.054273225367069244
+            ],
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2
+          ],
+          "supporting_units": [
+            [
+              2,
+              10
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 8,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.9641032218933105,
+                0.03033604472875595,
+                0.005560804158449173
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8950558304786682,
+                0.05067101866006851,
+                0.054273225367069244
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8916985988616943,
+                0.0928102508187294,
+                0.015491150319576263
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9448850154876709,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn, khi sử dụng pioglitazone cần thực hiện các bước sau liên quan đến ung thư bàng quang: Kiểm tra nước tiểu tìm hồng cầu trong nước tiểu.",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.17355170845985413,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 57,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 897,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 678,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.6761860847473145,
+              0.15026222169399261,
+              0.17355170845985413
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2
+          ],
+          "supporting_units": [
+            [
+              2,
+              10
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 8,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.9810981750488281,
+                0.008512879721820354,
+                0.010388920083642006
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9623129367828369,
+                0.022804412990808487,
+                0.014882621355354786
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9490774273872375,
+                0.03240054100751877,
+                0.01852199248969555
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9509586691856384,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn, khi sử dụng pioglitazone cần thực hiện các bước sau liên quan đến ung thư bàng quang: Nên dùng liều thấp và không nên dùng kéo dài.",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.2699158787727356,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 60,
+            "kept": 57,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 897,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 678,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.5480067729949951,
+              0.1820773482322693,
+              0.2699158787727356
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2
+          ],
+          "supporting_units": [
+            [
+              2,
+              10
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9509586691856384,
+                0.020424939692020416,
+                0.028616370633244514
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.8693780303001404,
+                0.09203046560287476,
+                0.038591418415308
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8534037470817566,
+                0.10949454456567764,
+                0.037101782858371735
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1,
+        2
+      ],
+      "spans": {
+        "2": [
+          [
+            991,
+            1250
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "cdb6fd071c61f036b96c1b1e02f07818ebce2d08e1f92ac3e958b680e64c5763",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

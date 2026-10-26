@@ -1,0 +1,95 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 355,
+        "output_tokens": 808,
+        "seconds": 87.2316459499998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Cơ quan có thể bị tổn thương hoặc cắt bỏ, dẫn đến các vấn đề về đường huyết.",
+        "name": "pancreas",
+        "type": "bệnh"
+      },
+      {
+        "description": "Viêm tụy, một dạng bệnh lý gây tổn thương tụy.",
+        "name": "pancreatitis",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tiểu đường, có thể là dấu hiệu đầu tiên của ung thư tụy hoặc hậu quả của tổn thương tụy.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Ung thư tụy, có thể biểu hiện ban đầu bằng việc phát triển bệnh tiểu đường.",
+        "name": "pancreatic cancer",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hormone do tụy sản xuất, mức độ sản xuất giảm hoặc mất hoàn toàn dẫn đến tiểu đường.",
+        "name": "insulin",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm người lớn tuổi không có yếu tố nguy cơ tiểu đường nhưng phát triển bệnh.",
+        "name": "older people",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Việc sử dụng insulin bắt buộc khi không còn tụy để kiểm soát đường huyết.",
+        "name": "take insulin",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "inflammation, damage, pancreas",
+        "relation": "Pancreatitis là một dạng bệnh lý gây tổn thương cho tụy.",
+        "source": "pancreatitis",
+        "target": "pancreas"
+      },
+      {
+        "keywords": "first sign, older people, risk factors",
+        "relation": "Diabetes có thể là dấu hiệu đầu tiên của pancreatic cancer ở người lớn tuổi không có yếu tố nguy cơ.",
+        "source": "diabetes",
+        "target": "pancreatic cancer"
+      },
+      {
+        "keywords": "damaged, less insulin, production",
+        "relation": "Tụy bị tổn thương có thể sản xuất ít insulin hơn.",
+        "source": "pancreas",
+        "target": "insulin"
+      },
+      {
+        "keywords": "lead to, cause, diabetes",
+        "relation": "Việc sản xuất ít insulin do tụy tổn thương dẫn đến diabetes.",
+        "source": "insulin",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "without pancreas, can't produce, insulin",
+        "relation": "Khi không có tụy, cơ thể không thể sản xuất insulin.",
+        "source": "pancreas",
+        "target": "insulin"
+      },
+      {
+        "keywords": "develop, diabetes, no insulin",
+        "relation": "Việc không thể sản xuất insulin dẫn đến việc phát triển diabetes.",
+        "source": "insulin",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "have to take, treatment, insulin",
+        "relation": "Bệnh nhân phát triển diabetes do không có tụy sẽ phải dùng insulin.",
+        "source": "diabetes",
+        "target": "take insulin"
+      }
+    ]
+  },
+  "result_sha256": "3212c4aa1065d14a62b7b4fef47a13855e07c5bd376874486804680ee8e15f56",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

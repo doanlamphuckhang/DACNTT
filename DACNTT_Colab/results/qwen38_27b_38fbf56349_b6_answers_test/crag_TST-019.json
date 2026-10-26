@@ -1,0 +1,709 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T04:27:56+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [
+                "polarity_flipped"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 200,
+                  "start": 105,
+                  "text": "Bữa phụ của BN cần cá nhân hóa - BN kiểm soát tốt đường huyết không khuyến cáo chia nhỏ bữa ăn."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Người bệnh đái tháo đường kiểm soát tốt đường huyết không được khuyến cáo chia nhỏ bữa ăn."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1241,
+                  "start": 1168,
+                  "text": "Thông thường, bữa phụ chỉ nên chiếm 10-15% tổng số năng lượng trong ngày."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Bữa phụ thông thường chỉ nên chiếm 10–15% tổng số năng lượng trong ngày."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 1,
+      "claims_supported": 1,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            105,
+            200
+          ],
+          [
+            1168,
+            1241
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "e49b06d9c9e7e4b42b4e66ba3d3dd50f055e6a295818916bf81ddc4a442cab5e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          33,
+          34
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              742.1,
+              241.4,
+              756.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              762.9,
+              279.0,
+              777.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              502.5,
+              85.5
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              451.3,
+              106.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              527.1,
+              127.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              128.0,
+              522.8,
+              142.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              148.7,
+              527.1,
+              163.3
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              163.9,
+              429.2,
+              178.3
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              184.6,
+              527.1,
+              199.1
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              199.8,
+              246.9,
+              214.1
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              220.9,
+              204.7,
+              235.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              241.5,
+              527.1,
+              256.0
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              256.7,
+              214.5,
+              271.0
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              277.4,
+              527.1,
+              291.9
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              292.6,
+              227.0,
+              306.9
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              313.3,
+              527.1,
+              327.8
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              328.5,
+              127.6,
+              342.8
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              349.2,
+              527.1,
+              363.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              364.3,
+              382.6,
+              378.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              399.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              400.2,
+              527.1,
+              429.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              435.9,
+              527.1,
+              450.5
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              451.1,
+              487.9,
+              465.5
+            ],
+            "page": 34
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.2.4. Cách phân bố bữa ăn: a) Cơ cấu bữa ăn cần cá nhân hóa - BN cần duy trì 3 bữa ăn chính trong ngày. Bữa phụ của BN cần cá nhân hóa - BN kiểm soát tốt đường huyết không khuyến cáo chia nhỏ bữa ăn. - Những BN sử dụng thuốc kích thích insulin, tiêm insulin nếu có nguy cơ bị hạ đường huyết vào thời điểm nào trong ngày thì nên có bữa phụ vào thời điểm đó. - BN tập thể dục thể thao cường độ cao nên có bữa phụ trước khi tập luyện, bổ sung thêm trong khi tập luyện nếu thời gian tập luyện kéo dài. - BN có bệnh lý gan, thận nên hỏi bác sĩ hoặc chuyên gia dinh dưỡng để được hướng dẫn bữa phụ hợp lý. b) Sử dụng bữa phụ: - Không sử dụng các thực phẩm tăng đường huyết nhanh trong bữa phụ như: bánh mỳ, khoai nướng, … - BN có thói quen ăn bữa phụ khi đường huyết cao nên lựa chọn dưa chuột (nhiều xơ, nước, ít bột đường) - Nên sử dụng các sản phẩm dành cho BN đái tháo đường như: bánh, sữa, ngũ cốc. - BN thừa cân hoặc đang trong quá trình giảm cân, nếu giữa các bữa ăn có đường huyết thấp nên báo bác sĩ để điều chỉnh cho phù hợp. - Mức năng lượng bữa phụ phải nằm trong tổng mức năng lượng hàng ngày của người bệnh. Nếu dư thừa có thể gây tăng cân, tăng đường huyết. Thông thường, bữa phụ chỉ nên chiếm 10-15% tổng số năng lượng trong ngày. - Thời điểm bữa phụ: bữa phụ vào cuối buổi chiều hoặc trước khi đi ngủ chỉ được thực hiện nếu có nguy cơ hạ đường huyết cuối buổi chiều hoặc nửa đêm.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.4. Cách phân bố bữa ăn:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-019",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.7278432160092052,
+        "input_tokens": 3553,
+        "output": "{\"grades\": {\"1\": \"dung\", \"2\": \"sai\", \"3\": \"sai\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 59,
+        "peak_gpu_gib": 57.98413848876953,
+        "reasoning": "off",
+        "seconds": 7.272345667006448,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.112925691592775
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16684951099159662,
+        "input_tokens": 635,
+        "output_tokens": 197,
+        "peak_gpu_gib": 57.25629138946533,
+        "reasoning": "low",
+        "seconds": 21.512650303004193,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.157402608477739
+      }
+    ],
+    "model_question": "Người đái tháo đường kiểm soát đường huyết tốt có cần chia nhỏ bữa ăn không, và bữa phụ nên chiếm bao nhiêu năng lượng trong ngày?",
+    "omitted": [],
+    "question": "Người đái tháo đường kiểm soát đường huyết tốt có cần chia nhỏ bữa ăn không, và bữa phụ nên chiếm bao nhiêu năng lượng trong ngày?",
+    "raw_answer": "- Người bệnh đái tháo đường **kiểm soát tốt đường huyết không được khuyến cáo chia nhỏ bữa ăn** [1].\n- Bữa phụ thông thường chỉ nên chiếm **10–15% tổng số năng lượng trong ngày** [1].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking two questions:\n1. Whether a diabetes patient with good blood sugar control needs to split meals into smaller portions.\n2. What percentage of daily energy should a snack (bữa phụ) account for.\n\nFrom the provided document [1]:\n- \"BN kiểm soát tốt đường huyết không khuyến cáo chia nhỏ bữa ăn.\" → Patients who control blood sugar well are not recommended to split meals.\n- \"Thông thường, bữa phụ chỉ nên chiếm 10-15% tổng số năng lượng trong ngày.\" → Snacks should typically account for 10-15% of total daily energy.\n\nI'll answer in Vietnamese, citing [1].",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "e49b06d9c9e7e4b42b4e66ba3d3dd50f055e6a295818916bf81ddc4a442cab5e"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 29.074,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.29,
+      "generate": 21.518,
+      "retrieve": 0.012,
+      "verify": 0.186
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "e49b06d9c9e7e4b42b4e66ba3d3dd50f055e6a295818916bf81ddc4a442cab5e",
+            "score": 0.8916226625442505
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8718011379241943
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8689955472946167
+          },
+          {
+            "chunk_id": "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+            "score": 0.8647867441177368
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8644829988479614
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.86358642578125
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.8635724782943726
+          },
+          {
+            "chunk_id": "d0753b67e36ac7cd8bd6c9c61c6a43ef9b7b250e8b98f2fdde84162ab8fedce7",
+            "score": 0.8592934012413025
+          }
+        ],
+        "query": "Người đái tháo đường kiểm soát đường huyết tốt có cần chia nhỏ bữa ăn không, và bữa phụ nên chiếm bao nhiêu năng lượng trong ngày?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "dung",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Người bệnh đái tháo đường **kiểm soát tốt đường huyết không được khuyến cáo chia nhỏ bữa ăn**.\n- Bữa phụ thông thường chỉ nên chiếm **10–15% tổng số năng lượng trong ngày**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Người bệnh đái tháo đường **kiểm soát tốt đường huyết không được khuyến cáo chia nhỏ bữa ăn**.",
+          "- Bữa phụ thông thường chỉ nên chiếm **10–15% tổng số năng lượng trong ngày**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.16332165896892548,
+          "binding": "not_table",
+          "claim": "Người bệnh đái tháo đường kiểm soát tốt đường huyết không được khuyến cáo chia nhỏ bữa ăn.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9244596362113953,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [
+              "polarity_flipped"
+            ],
+            "flags": [
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.9542165398597717,
+              0.0193033330142498,
+              0.026480218395590782
+            ],
+            "relation": "differs",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 13,
+            "kept": 12,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 846,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.01860632933676243,
+              0.05693398416042328,
+              0.9244596362113953
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "polarity_flipped"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9542165398597717,
+                0.0193033330142498,
+                0.026480218395590782
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.16332165896892548,
+                0.32206419110298157,
+                0.5146141052246094
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1570449322462082,
+                0.4885539412498474,
+                0.3544010818004608
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9694597125053406,
+          "binding": "not_table",
+          "claim": "Bữa phụ thông thường chỉ nên chiếm 10–15% tổng số năng lượng trong ngày.",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "restates_unit"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.06494595855474472,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 14,
+            "kept": 13,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 840,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "restated_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.006732270121574402,
+              0.9283217787742615,
+              0.06494595855474472
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              10
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "restates_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9694597125053406,
+                0.014028691686689854,
+                0.016511663794517517
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.6155434846878052,
+                0.34401097893714905,
+                0.04044556990265846
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                9,
+                10
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.007091373670846224,
+                0.9804335236549377,
+                0.012475071474909782
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 1,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            1168,
+            1241
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "be8fccb2c3745aaa9bf44cfc73fdd0137c4b8424510febf38c4d92bb6a78ccaf",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

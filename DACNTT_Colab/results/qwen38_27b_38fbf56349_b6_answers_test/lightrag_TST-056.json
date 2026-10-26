@@ -1,0 +1,429 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T10:14:35+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 1,
+          "end": 501,
+          "origin": "top_unit",
+          "score": 0.8036322593688965,
+          "start": 441,
+          "text": "Tiếp tục duy trì chế độ ăn uống ở người có nguy cơ tim mạch."
+        },
+        {
+          "citation_id": 1,
+          "end": 440,
+          "origin": "top_unit",
+          "score": 0.7985110282897949,
+          "start": 377,
+          "text": "Nếu người bệnh bị thuyên tắc do cục máu đông nên dùng warfarin."
+        },
+        {
+          "citation_id": 2,
+          "end": 353,
+          "origin": "top_unit",
+          "score": 0.7778149843215942,
+          "start": 295,
+          "text": "Do not put a hot water bottle or heating pad on your feet."
+        },
+        {
+          "citation_id": 8,
+          "end": 835,
+          "origin": "top_unit",
+          "score": 0.7769699096679688,
+          "start": 787,
+          "text": "Watch a video about diabetes and kidney disease."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            441,
+            501
+          ],
+          [
+            377,
+            440
+          ]
+        ],
+        "2": [
+          [
+            295,
+            353
+          ]
+        ],
+        "8": [
+          [
+            787,
+            835
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "790b9a3f1ca11944089051d624b2ad4fa9d0885f70aea4e64ad6196ad3407541",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          218
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              324.6,
+              134.6,
+              336.6
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              342.2,
+              484.9,
+              367.9
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              373.8,
+              484.8,
+              399.4
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              405.3,
+              484.9,
+              431.1
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              437.0,
+              484.9,
+              462.7
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              85.0,
+              468.6,
+              385.8,
+              480.6
+            ],
+            "page": 218
+          }
+        ],
+        "retrieval_score": 1.5,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "V. THEO DÕI Vật lý trị liệu để tái sử dụng vùng cơ thể bị tổn thương, giáo dục sức khỏe cho người bệnh để nhận biết các triệu chứng của đột quị tái phát.\nHỏi bệnh sử kỹ để tìm các biến chứng của đột quị như động kinh, hội chứng đau, co cứng cơ, trầm cảm.\nLàm xét nghiệm, đánh giá các yếu tố nguy cơ. Kiểm soát tối ưu glucose huyết, lipid huyết.\nDùng aspirin, hoặc clopidogrel. Nếu người bệnh bị thuyên tắc do cục máu đông nên dùng warfarin.\nTiếp tục duy trì chế độ ăn uống ở người có nguy cơ tim mạch.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / V. THEO DÕI",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "cbc2f0b785684dab0fdef976ea46649f7d19e487e71adb42c79f96754edd77e8",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_foot_care",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0,
+        "source_label": "NIDDK, Chăm sóc bàn chân",
+        "text": "If you have nerve damage from diabetes, you may burn your feet and not know you did. Take the following steps to protect your feet from heat: Wear shoes at the beach and on hot pavement. Put sunscreen on the tops of your feet to prevent sunburn. Keep your feet away from heaters and open fires. Do not put a hot water bottle or heating pad on your feet. Wear socks in bed if your feet get cold. In the winter, wear lined, waterproof boots to keep your feet warm and dry.",
+        "title": "Diabetes & Foot Problems / What can I do to keep my feet healthy? / Protect your feet from hot and cold",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+      },
+      {
+        "chunk_id": "999ec898129d3a0120dbc2b0b4e0aa748c6304a7554fe25aca59136b6b349798",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.6178571428571428,
+        "source_label": "NHLBI, Tăng huyết áp: nguyên nhân và yếu tố nguy cơ",
+        "text": "Research shows that factors such as income, education level, where you live, and the type of job you have, as well as stressors on the job may raise your risk of high blood pressure. Working early or late shifts is one example of a social factor that can raise your risk.",
+        "title": "High Blood Pressure Causes and Risk Factors / What are the risk factors? / Social and economic factors",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/causes"
+      },
+      {
+        "chunk_id": "5e9051e1d04e4334af96ecf8ca8a1b5df166757fb6e246c7474a14222cc12d2e",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.5,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Symptoms of diabetes include increased thirst and urination increased hunger feeling tired blurred vision numbness or tingling in the feet or hands sores that do not heal unexplained weight loss Symptoms of type 2 diabetes often develop slowly—over the course of several years—and can be so mild that you might not even notice them. Many people have no symptoms. Some people do not find out they have the disease until they have diabetes-related health problems, such as blurred vision or heart disease.",
+        "title": "Type 2 Diabetes / What are the symptoms of diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      },
+      {
+        "chunk_id": "3de40806f593716e903860f63d518ba489053106fec00c2ca3090162685b988c",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.375,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Side effects are problems that result from taking a medicine. Some diabetes medicines can cause hypoglycemia, also called low blood glucose, if you don’t balance your medicines with food and activity. Ask your doctor whether your diabetes medicine can cause hypoglycemia or other side effects, such as upset stomach and weight gain. Aim to take your diabetes medicines as your doctor instructs you, to help prevent side effects and diabetes problems.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What should I know about side effects of diabetes medicines?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "4328e567e8d2ddca749d086caa239df3119b74b3db3c543ea83f903901e6b8cf",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.3333333333333333,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "The best way to slow or prevent diabetes-related kidney disease is to try to reach your blood glucose and blood pressure goals. Healthy lifestyle habits and taking your medicines as prescribed can help you achieve these goals and improve your health overall.",
+        "title": "Diabetic Kidney Disease / How can I keep my kidneys healthy if I have diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "chunk_id": "9b00af2c967316c889a8de1cd0591b14af65357a2f7f263812edc77d23e02488",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.3333333333333333,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "Being overweight or having obesity can make it harder to manage your diabetes and raise your risk for many health problems, including heart disease and high blood pressure. If you are overweight, a healthy eating plan with fewer calories and more physical activity often will lower your blood glucose levels and reduce your need for medicines.\n\nExcess belly fat around your waist, even if you are not overweight, can raise your chances of developing heart disease.\n\nYou have excess belly fat if your waist measures\n\nmore than 40 inches and you are a man\n\nmore than 35 inches and you are a woman",
+        "title": "Diabetes, Heart Disease, & Stroke / What else increases my chances of heart disease or stroke if I have diabetes? / Obesity and belly fat",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "cc6dfed947b257d5d04544378b587b15dde4428840e01adfb66dcd080a135f8d",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.3111111111111111,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Diabetic kidney disease is a type of kidney disease caused by diabetes. Diabetes is the leading cause of kidney disease. About 1 out of 3 adults with diabetes has kidney disease.1 The main job of the kidneys is to filter wastes and extra water out of your blood to make urine. Your kidneys also help control blood pressure and make hormones that your body needs to stay healthy. Your kidneys are located in the middle of your back, just below your rib cage. When your kidneys are damaged, they can’t filter blood like they should, which can cause wastes to build up in your body. Kidney damage can also cause other health problems. Kidney damage caused by diabetes usually occurs slowly, over many years. You can take steps to protect your kidneys and to prevent or delay kidney damage. Watch a video about diabetes and kidney disease.",
+        "title": "Diabetic Kidney Disease / What is diabetic kidney disease?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-056",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16993030000594445,
+        "input_tokens": 144,
+        "output": "{\"high_level\": [\"an toàn y tế\", \"chăm sóc da\", \"quản lý bệnh mạn tính\", \"nguy cơ nhiễm trùng\"], \"low_level\": [\"đái tháo đường\", \"diabetes\", \"xăm hình\", \"tattoo\", \"lành thương\", \"wound healing\", \"nhiễm trùng\", \"infection\", \"đường huyết\", \"blood glucose\"]}",
+        "output_tokens": 84,
+        "peak_gpu_gib": 57.13490152359009,
+        "reasoning": "off",
+        "seconds": 9.228942362999078,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.101801343648546
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.4058843219972914,
+        "input_tokens": 1870,
+        "output_tokens": 249,
+        "peak_gpu_gib": 57.56511974334717,
+        "reasoning": "low",
+        "seconds": 27.70289142499678,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.9882314513684
+      }
+    ],
+    "model_question": "Người đái tháo đường có nên xăm hình không, cần lưu ý gì?",
+    "omitted": [],
+    "question": "Người đái tháo đường có nên xăm hình không, cần lưu ý gì?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether people with diabetes should get tattoos and what they need to be careful about.\n\nLet me review the provided documents to see if any of them contain information about tattoos and diabetes.\n\n[1] - About stroke follow-up, physical therapy, glucose/lipid control, aspirin, clopidogrel, warfarin, diet\n[2] - About foot care in diabetes, protecting feet from heat and cold\n[3] - About high blood pressure risk factors (income, education, job type, stressors)\n[4] - About symptoms of diabetes\n[5] - About side effects of diabetes medicines\n[6] - About diabetic kidney disease and keeping kidneys healthy\n[7] - About obesity and belly fat increasing heart disease risk in diabetes\n[8] - About what diabetic kidney disease is\n\nNone of the provided documents contain any information about tattoos and diabetes. The documents cover foot care, kidney disease, heart disease, symptoms, medicines, stroke follow-up, and blood pressure risk factors, but nothing about tattoos.\n\nTherefore, I must respond with: KHÔNG ĐỦ BẰNG CHỨNG",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "790b9a3f1ca11944089051d624b2ad4fa9d0885f70aea4e64ad6196ad3407541",
+      "cbc2f0b785684dab0fdef976ea46649f7d19e487e71adb42c79f96754edd77e8",
+      "999ec898129d3a0120dbc2b0b4e0aa748c6304a7554fe25aca59136b6b349798",
+      "5e9051e1d04e4334af96ecf8ca8a1b5df166757fb6e246c7474a14222cc12d2e",
+      "3de40806f593716e903860f63d518ba489053106fec00c2ca3090162685b988c",
+      "4328e567e8d2ddca749d086caa239df3119b74b3db3c543ea83f903901e6b8cf",
+      "9b00af2c967316c889a8de1cd0591b14af65357a2f7f263812edc77d23e02488",
+      "cc6dfed947b257d5d04544378b587b15dde4428840e01adfb66dcd080a135f8d"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 37.1,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 27.718,
+      "lightrag_keywords": 9.231,
+      "verify": 0.0
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "790b9a3f1ca11944089051d624b2ad4fa9d0885f70aea4e64ad6196ad3407541",
+            "score": 1.5
+          },
+          {
+            "chunk_id": "cbc2f0b785684dab0fdef976ea46649f7d19e487e71adb42c79f96754edd77e8",
+            "score": 1.0
+          },
+          {
+            "chunk_id": "999ec898129d3a0120dbc2b0b4e0aa748c6304a7554fe25aca59136b6b349798",
+            "score": 0.6178571428571428
+          },
+          {
+            "chunk_id": "5e9051e1d04e4334af96ecf8ca8a1b5df166757fb6e246c7474a14222cc12d2e",
+            "score": 0.5
+          },
+          {
+            "chunk_id": "3de40806f593716e903860f63d518ba489053106fec00c2ca3090162685b988c",
+            "score": 0.375
+          },
+          {
+            "chunk_id": "4328e567e8d2ddca749d086caa239df3119b74b3db3c543ea83f903901e6b8cf",
+            "score": 0.3333333333333333
+          },
+          {
+            "chunk_id": "9b00af2c967316c889a8de1cd0591b14af65357a2f7f263812edc77d23e02488",
+            "score": 0.3333333333333333
+          },
+          {
+            "chunk_id": "cc6dfed947b257d5d04544378b587b15dde4428840e01adfb66dcd080a135f8d",
+            "score": 0.3111111111111111
+          }
+        ],
+        "query": "Người đái tháo đường có nên xăm hình không, cần lưu ý gì?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "an toàn y tế",
+          "chăm sóc da",
+          "quản lý bệnh mạn tính",
+          "nguy cơ nhiễm trùng"
+        ],
+        "low_level": [
+          "đái tháo đường",
+          "diabetes",
+          "xăm hình",
+          "tattoo",
+          "lành thương",
+          "wound healing",
+          "nhiễm trùng",
+          "infection"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "7ed9e08215e1558b00d4bdd4ab169e0aaa6500f1bc90cac96fd1bc10fbe6060b",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

@@ -1,0 +1,73 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 309,
+        "output_tokens": 596,
+        "seconds": 65.03035295099835
+      }
+    ],
+    "entities": [
+      {
+        "description": "Mức 3 của bảng phân mức độ hạ glucose huyết",
+        "name": "Hạ đường huyết mức độ nặng",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tiêu chí lâm sàng cho mức 3",
+        "name": "rối loạn ý thức",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tiêu chí lâm sàng cho mức 3",
+        "name": "thay đổi biểu hiện toàn thân",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Yêu cầu xử lý khi có rối loạn ý thức hoặc thay đổi toàn thân",
+        "name": "xử trí cấp cứu",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số xét nghiệm dùng để phân mức độ",
+        "name": "glucose huyết",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "mức 3, tiêu chí, ý thức",
+        "relation": "Hạ đường huyết mức độ nặng được xác định khi BN có rối loạn ý thức",
+        "source": "Hạ đường huyết mức độ nặng",
+        "target": "rối loạn ý thức"
+      },
+      {
+        "keywords": "mức 3, tiêu chí, toàn thân",
+        "relation": "Hạ đường huyết mức độ nặng được xác định khi BN có thay đổi biểu hiện toàn thân",
+        "source": "Hạ đường huyết mức độ nặng",
+        "target": "thay đổi biểu hiện toàn thân"
+      },
+      {
+        "keywords": "cấp cứu, xử trí",
+        "relation": "Rối loạn ý thức cần xử trí cấp cứu",
+        "source": "rối loạn ý thức",
+        "target": "xử trí cấp cứu"
+      },
+      {
+        "keywords": "cấp cứu, xử trí",
+        "relation": "Thay đổi biểu hiện toàn thân cần xử trí cấp cứu",
+        "source": "thay đổi biểu hiện toàn thân",
+        "target": "xử trí cấp cứu"
+      },
+      {
+        "keywords": "phân loại, glucose",
+        "relation": "Hạ đường huyết mức độ nặng là một mức phân loại dựa trên tiêu chí glucose huyết",
+        "source": "Hạ đường huyết mức độ nặng",
+        "target": "glucose huyết"
+      }
+    ]
+  },
+  "result_sha256": "0f24ae7880e3355c64e9fc2e90de832fcee527a16b6b0d351e1a037dfa4a4b5e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

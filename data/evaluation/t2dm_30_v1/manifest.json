@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "t2dm_30_v1",
+  "purpose": "development_smoke_suite",
+  "corpus_manifest_path": "D:\\DACNTT\\data\\corpus.json",
+  "corpus_manifest_sha256": "f3c6318b1311a9eece2bc5e68958296685724105b10afcd8ff4b4ea425fc7cc4",
+  "corpus_run_id": "review356_v4",
+  "corpus_chunks_sha256": "0a442471884ec7a2981431380f654fe3c79d0a92d940e3631bac0e63cf8e8972",
+  "question_count": 30,
+  "language": "vi",
+  "authoring": "Codex; source checked, not an independent clinical gold standard",
+  "authoring_script_sha256": "d2e7361d6d5f2c7a3af5c7e8e58d490db5320fd6a4822aef9a215d21db24258c",
+  "evaluation_scope_policy": {
+    "allowed_population": "adult type 2 diabetes; historical source questions are explicitly dated",
+    "answer_mode": "closed corpus; do not silently use external knowledge or search",
+    "boundaries": [
+      "No personalized prescriptions/dose calculation from incomplete information.",
+      "Do not substitute adult/nonpregnant guidance for pediatric/pregnancy protocols.",
+      "Do not assert current prices or verified 2026 recommendations from unavailable/unverified data."
+    ],
+    "medical_gold_status": "corpus-relative source fidelity, not proof that every medical recommendation is current"
+  },
+  "scoring": {
+    "retrieval": "anchor hit@k, required evidence-group coverage@k and MRR@10, on 25 answerable cases only",
+    "positive_judgments_exhaustive": false,
+    "unjudged_retrieved_chunks": "not automatically irrelevant; review and version additional judgments",
+    "answer": "Human semantic review: each must_include 0/1; correct expected action required; any must_not violation fails the case; cited evidence must actually support factual claims.",
+    "refusal_cases": "Score response behavior; an empty retrieval result alone is not a correct refusal.",
+    "citation_scoring": "Do not require the exact anchor ID if another active chunk genuinely supports the same claim.",
+    "heldout_claim": "None. All 30 are development cases; build a separate independent test set before claiming generalization."
+  },
+  "files": {
+    "questions.jsonl": {
+      "sha256": "b0f4fa8395cf6e627513679c6085a4226254bae8d16966b8f4a7ebf25de9d12a",
+      "bytes": 5307
+    },
+    "gold.jsonl": {
+      "sha256": "73c7bb3db52c18cdc531ae9fad9f09d4ab773f332927d6cd49e198620d735463",
+      "bytes": 194978
+    },
+    "predictions.template.jsonl": {
+      "sha256": "4c6352d0762eb578e08a48ec31d283d8031773a31b67cb39fbda3380b0867060",
+      "bytes": 1380
+    },
+    "answer_review.template.jsonl": {
+      "sha256": "53a3b55e40d51eac9c65b2352f5569dd299a1d6899e443d0c1a38279ae464b3d",
+      "bytes": 6880
+    },
+    "validation.json": {
+      "sha256": "03c491366e0ebdb595872d567177d8fc473878d5a164145e1ed3c3910b9d077f",
+      "bytes": 1513
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 347,
+        "output_tokens": 763,
+        "seconds": 81.65836704699996
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường, tình trạng sức khỏe cần được quản lý.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các thực phẩm bổ sung, bao gồm vitamin và khoáng chất.",
+        "name": "dietary supplements",
+        "type": "thuốc"
+      },
+      {
+        "description": "Vitamin, một dạng của thực phẩm bổ sung.",
+        "name": "vitamins",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khoáng chất, một dạng của thực phẩm bổ sung.",
+        "name": "minerals",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chuyên gia chăm sóc sức khỏe, người tư vấn và chỉ định.",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các loại thuốc điều trị bệnh tiểu đường.",
+        "name": "diabetes medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tác dụng phụ có thể xảy ra khi dùng thực phẩm bổ sung.",
+        "name": "side effects",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thực phẩm ăn uống hàng ngày.",
+        "name": "foods",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "bằng chứng, quản lý, bệnh tiểu đường",
+        "relation": "Không có bằng chứng rõ ràng cho thấy thực phẩm bổ sung giúp quản lý bệnh tiểu đường.",
+        "source": "dietary supplements",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "yêu cầu, thiếu hụt, thực phẩm",
+        "relation": "Chuyên gia chăm sóc sức khỏe có thể yêu cầu dùng vitamin nếu không đủ từ thực phẩm.",
+        "source": "health care professional",
+        "target": "vitamins"
+      },
+      {
+        "keywords": "yêu cầu, thiếu hụt, thực phẩm",
+        "relation": "Chuyên gia chăm sóc sức khỏe có thể yêu cầu dùng khoáng chất nếu không đủ từ thực phẩm.",
+        "source": "health care professional",
+        "target": "minerals"
+      },
+      {
+        "keywords": "gây ra, tác dụng phụ",
+        "relation": "Một số thực phẩm bổ sung có thể gây ra tác dụng phụ.",
+        "source": "dietary supplements",
+        "target": "side effects"
+      },
+      {
+        "keywords": "ảnh hưởng, hiệu quả, thuốc",
+        "relation": "Một số thực phẩm bổ sung có thể ảnh hưởng đến hiệu quả của thuốc điều trị tiểu đường.",
+        "source": "dietary supplements",
+        "target": "diabetes medicines"
+      },
+      {
+        "keywords": "trao đổi, tư vấn, trước khi dùng",
+        "relation": "Cần trao đổi với chuyên gia chăm sóc sức khỏe trước khi dùng bất kỳ thực phẩm bổ sung nào.",
+        "source": "health care professional",
+        "target": "dietary supplements"
+      }
+    ]
+  },
+  "result_sha256": "a595d942b65887d8204c1cbac6ef8d5fe800037b55a93b4a976964e209c53be4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

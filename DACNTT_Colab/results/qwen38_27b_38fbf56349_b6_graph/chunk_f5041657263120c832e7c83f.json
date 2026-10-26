@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 715,
+        "output_tokens": 1440,
+        "seconds": 156.3312791089993
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc có tác dụng làm giảm TG và tăng HDL.",
+        "name": "Nhóm fibrate",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Triglyceride, chỉ số lipid máu cần được kiểm soát.",
+        "name": "TG",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Lipoprotein tỷ trọng cao, được tăng cường bởi nhóm fibrate.",
+        "name": "HDL",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc thuộc nhóm fibrate, liều 600 mg/ngày.",
+        "name": "Gemfibrozil",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc thuộc nhóm fibrate, liều 1000 mg/ngày.",
+        "name": "Clofibrat",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc thuộc nhóm fibrate, liều 145 mg/ngày.",
+        "name": "Fenofibrat",
+        "type": "thuốc"
+      },
+      {
+        "description": "Triệu chứng không mong muốn như đầy hơi, trướng bụng, buồn nôn.",
+        "name": "rối loạn tiêu hóa",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tác dụng phụ trên gan khi dùng fibrate.",
+        "name": "tăng men gan",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng có thể xảy ra khi dùng fibrate.",
+        "name": "sỏi mật",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm thuốc có tương tác với fibrate, nhất là kháng vitamin K.",
+        "name": "thuốc chống đông",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng tăng triglyceride máu, chỉ định điều trị bằng fibrate.",
+        "name": "tăng TG",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm thuốc bao gồm Niacin, vitamin PP, có tác dụng giảm TG, VLDL, LDL và tăng HDL.",
+        "name": "Nhóm acid Nicotinic",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "giảm TG, PPAR alpha, LPL",
+        "relation": "Nhóm fibrate làm giảm TG do kích thích PPAR alpha và tăng thanh thải lipoprotein giàu TG.",
+        "source": "Nhóm fibrate",
+        "target": "TG"
+      },
+      {
+        "keywords": "tăng HDL, apoA-I, apoA-II",
+        "relation": "Nhóm fibrate làm tăng HDL do thúc đẩy trình diện apoA-I và apoA-II.",
+        "source": "Nhóm fibrate",
+        "target": "HDL"
+      },
+      {
+        "keywords": "Gemfibrozil, liều 600 mg/ngày",
+        "relation": "Gemfibrozil là một thuốc thuộc nhóm fibrate với liều 600 mg/ngày.",
+        "source": "Gemfibrozil",
+        "target": "Nhóm fibrate"
+      },
+      {
+        "keywords": "Clofibrat, liều 1000 mg/ngày",
+        "relation": "Clofibrat là một thuốc thuộc nhóm fibrate với liều 1000 mg/ngày.",
+        "source": "Clofibrat",
+        "target": "Nhóm fibrate"
+      },
+      {
+        "keywords": "Fenofibrat, liều 145 mg/ngày",
+        "relation": "Fenofibrat là một thuốc thuộc nhóm fibrate với liều 145 mg/ngày.",
+        "source": "Fenofibrat",
+        "target": "Nhóm fibrate"
+      },
+      {
+        "keywords": "tác dụng phụ, tiêu hóa",
+        "relation": "Nhóm fibrate gây ra các triệu chứng rối loạn tiêu hóa như đầy hơi, trướng bụng, buồn nôn.",
+        "source": "Nhóm fibrate",
+        "target": "rối loạn tiêu hóa"
+      },
+      {
+        "keywords": "tác dụng phụ, gan",
+        "relation": "Nhóm fibrate có thể gây tăng men gan và giảm nhẹ chức năng gan.",
+        "source": "Nhóm fibrate",
+        "target": "tăng men gan"
+      },
+      {
+        "keywords": "tác dụng phụ, mật",
+        "relation": "Nhóm fibrate có thể gây sỏi mật.",
+        "source": "Nhóm fibrate",
+        "target": "sỏi mật"
+      },
+      {
+        "keywords": "tương tác thuốc, kháng vitamin K",
+        "relation": "Nhóm fibrate làm tăng tác dụng của thuốc chống đông, nhất là nhóm kháng vitamin K.",
+        "source": "Nhóm fibrate",
+        "target": "thuốc chống đông"
+      },
+      {
+        "keywords": "chỉ định, điều trị",
+        "relation": "Nhóm fibrate được chỉ định điều trị cho tình trạng tăng TG.",
+        "source": "Nhóm fibrate",
+        "target": "tăng TG"
+      },
+      {
+        "keywords": "giảm TG, ức chế tổng hợp",
+        "relation": "Nhóm acid Nicotinic làm giảm TG do ức chế phân hủy từ tổ chức mỡ và giảm tổng hợp TG ở gan.",
+        "source": "Nhóm acid Nicotinic",
+        "target": "TG"
+      },
+      {
+        "keywords": "tăng HDL, apoA-I",
+        "relation": "Nhóm acid Nicotinic làm tăng HDL do giảm thanh thải apoA-I.",
+        "source": "Nhóm acid Nicotinic",
+        "target": "HDL"
+      }
+    ]
+  },
+  "result_sha256": "13c43177cdd23f7bc583f5ed014e616fc348633c0bf17151b70a661f33b96767",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

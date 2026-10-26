@@ -1,0 +1,95 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 438,
+        "output_tokens": 827,
+        "seconds": 89.23550307999903
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số phản ánh giá trị glucose huyết trung bình trong 3 tháng",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nồng độ glucose huyết trung bình tương quan với HbA1c",
+        "name": "glucose huyết trung bình",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp theo dõi nồng độ glucose huyết tại nhà",
+        "name": "tự đo đường huyết",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời điểm đo đường huyết cụ thể cho bệnh nhân ĐTĐ típ 2",
+        "name": "đo lúc đói",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời điểm đo đường huyết cụ thể cho bệnh nhân ĐTĐ típ 2",
+        "name": "đo sau ăn",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời điểm đo đường huyết cụ thể cho bệnh nhân ĐTĐ típ 2",
+        "name": "đo trước khi đi ngủ",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tương quan, thời gian 3 tháng",
+        "relation": "HbA1c là giá trị glucose huyết trung bình trong 3 tháng",
+        "source": "HbA1c",
+        "target": "glucose huyết trung bình"
+      },
+      {
+        "keywords": "dao động, tham khảo",
+        "relation": "Glucose huyết trung bình dao động rất nhanh nên bảng chỉ có tính tham khảo",
+        "source": "glucose huyết trung bình",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "khuyến cáo, tần suất",
+        "relation": "Bệnh nhân ĐTĐ típ 2 nên tự đo đường huyết nhiều lần trong ngày",
+        "source": "ĐTĐ típ 2",
+        "target": "tự đo đường huyết"
+      },
+      {
+        "keywords": "thời điểm đo",
+        "relation": "Bệnh nhân ĐTĐ típ 2 có thể đo đường huyết lúc đói",
+        "source": "ĐTĐ típ 2",
+        "target": "đo lúc đói"
+      },
+      {
+        "keywords": "thời điểm đo",
+        "relation": "Bệnh nhân ĐTĐ típ 2 có thể đo đường huyết sau ăn",
+        "source": "ĐTĐ típ 2",
+        "target": "đo sau ăn"
+      },
+      {
+        "keywords": "thời điểm đo",
+        "relation": "Bệnh nhân ĐTĐ típ 2 có thể đo đường huyết trước khi đi ngủ",
+        "source": "ĐTĐ típ 2",
+        "target": "đo trước khi đi ngủ"
+      },
+      {
+        "keywords": "mục đích, dao động",
+        "relation": "Tự đo đường huyết giúp biết sự dao động của đường huyết và ảnh hưởng của bữa ăn",
+        "source": "tự đo đường huyết",
+        "target": "glucose huyết trung bình"
+      }
+    ]
+  },
+  "result_sha256": "9ff2da9ef77224ec25990b28787b96907529aa90608a1d67486c53c7d93b6450",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

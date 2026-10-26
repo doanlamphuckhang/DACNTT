@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 338,
+        "output_tokens": 529,
+        "seconds": 57.242184750997694
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý tim mạch liên quan đến mạch vành",
+        "name": "Bệnh lý mạch vành",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường, yếu tố nguy cơ chính",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Triệu chứng điển hình của bệnh lý mạch vành",
+        "name": "Cơn đau thắt ngực",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Biến chứng nặng của bệnh lý mạch vành",
+        "name": "Nhồi máu cơ tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Xét nghiệm điện tâm đồ dùng để phát hiện NMCT cũ",
+        "name": "ECG",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ, tăng gấp 2-3 lần, ĐTĐ",
+        "relation": "Người ĐTĐ có nguy cơ mắc bệnh lý mạch vành tăng gấp 2-3 lần so với người không ĐTĐ",
+        "source": "ĐTĐ",
+        "target": "Bệnh lý mạch vành"
+      },
+      {
+        "keywords": "triệu chứng, đau thắt ngực, điển hình",
+        "relation": "Bệnh lý mạch vành có thể biểu hiện bằng cơn đau thắt ngực điển hình",
+        "source": "Bệnh lý mạch vành",
+        "target": "Cơn đau thắt ngực"
+      },
+      {
+        "keywords": "biến chứng, nhồi máu cơ tim",
+        "relation": "Bệnh lý mạch vành có thể dẫn đến nhồi máu cơ tim",
+        "source": "Bệnh lý mạch vành",
+        "target": "Nhồi máu cơ tim"
+      },
+      {
+        "keywords": "phát hiện, ECG, NMCT cũ",
+        "relation": "Nhồi máu cơ tim có thể được phát hiện tình cờ khi thấy NMCT cũ trên ECG",
+        "source": "Nhồi máu cơ tim",
+        "target": "ECG"
+      }
+    ]
+  },
+  "result_sha256": "1d8184f5f8d156dae53ced141db895b2012b104772cef8366e64021c8713474d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

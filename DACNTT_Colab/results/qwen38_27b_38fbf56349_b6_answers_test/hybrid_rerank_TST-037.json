@@ -1,0 +1,890 @@
+{
+  "result": {
+    "baseline": {
+      "label": "Hybrid RAG + reranker",
+      "name": "hybrid_rerank",
+      "paper": "Gao et al., arXiv:2312.10997 (Advanced RAG); Chen et al., arXiv:2402.03216 (BGE M3)",
+      "retrieval": "rerank",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T07:00:25+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo Bảng 14 (Bộ Y tế 2020), liều dùng của glimepiride mỗi ngày:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 204,
+                  "start": 63,
+                  "text": "Thuốc: Glimepiride | Hàm lượng: 1-2 và 4 mg | Liều mỗi ngày: 1-4 mg/ngày liều thông thường. Liều tối đa 8mg/ngày | Thời gian tác dụng: 24 giờ"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Liều thông thường: 1–4 mg/ngày"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 204,
+                  "start": 63,
+                  "text": "Thuốc: Glimepiride | Hàm lượng: 1-2 và 4 mg | Liều mỗi ngày: 1-4 mg/ngày liều thông thường. Liều tối đa 8mg/ngày | Thời gian tác dụng: 24 giờ"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Liều tối đa: 8 mg/ngày"
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            63,
+            204
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 5.64453125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Glimepiride | Hàm lượng: 1-2 và 4 mg | Liều mỗi ngày: 1-4 mg/ngày liều thông thường. Liều tối đa 8mg/ngày | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 2.68359375,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Glipizide | Hàm lượng: 5-10 mg | Liều mỗi ngày: Viên thường 2,5-40 mg uống 30 phút trước khi ăn 1 hoặc 2 lần/ngày | Thời gian tác dụng: 6-12 giờ\n\nThuốc: Glipizide | Hàm lượng: 2,5-5-10 mg dạng phóng thích chậm | Liều mỗi ngày: Dạng phóng thích chậm 2,5 -10 mg/ngày uống 1 lần. Liều tối đa 20 mg/ngày uống 1 lần | Thời gian tác dụng: Dạng phóng thích chậm 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          60
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              128.4,
+              172.8,
+              142.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              148.9,
+              527.1,
+              253.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              259.6,
+              330.5,
+              273.9
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              526.7,
+              309.8
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              316.3,
+              527.1,
+              330.8
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              331.3,
+              527.1,
+              360.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              367.3,
+              527.1,
+              426.5
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              433.1,
+              312.4,
+              447.5
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              453.8,
+              527.1,
+              468.3
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              469.0,
+              527.1,
+              513.2
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              519.7,
+              527.1,
+              534.2
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              534.8,
+              527.1,
+              609.0
+            ],
+            "page": 60
+          }
+        ],
+        "retrieval_score": 1.921875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Sulfonylurea Cơ chế tác dụng: Nhóm sulfonylurea có chứa nhân sulfonic acid urea, khi thay đổi cấu trúc hóa học sẽ cho ra các loại chế phẩm khác nhau về hoạt tính. Thuốc kích thích tế bào beta tụy tiết insulin. Thuốc gắn vào kênh kali phụ thuộc ATP (KATP) nằm trên màng tế bào beta tụy làm đóng kênh này, do đó làm phân cực màng tế bào. Khi màng tế bào beta phân cực, kênh calci phụ thuộc điện thế sẽ mở ra, calci sẽ đi vào trong tế bào làm phóng thích insulin từ các hạt dự trữ. Thuốc làm giảm HbA1c từ 1 – 1,5%. Các thuốc thế hệ 1 hiện nay không được dùng. Các thuốc thế hệ 2 (như Glyburide/glibenclamide, Gliclazide, Glimepiride, Glipizide) được ưa dùng hơn các thuốc thế hệ 1. a) Glyburide/glibenclamide: Viên 1,25-2,5-5mg. Liều khởi đầu 2,5mg/ngày, liều trung bình thường dùng 5-10 mg/ngày uống 1 lần vào buổi sáng. Không khuyến cáo dùng đến liều 20 mg/ngày vì tác dụng hạ glucose máu không tăng hơn. Glyburide được chuyển hóa ở gan thành chất dẫn xuất kém hoạt tính trừ khi BN có suy thận. Tác dụng sinh học của glyburide kéo dài đến 24 giờ sau khi uống 1 liều vào buổi sáng, do đó nguy cơ hạ glucose máu cao, nhất là ở người già, suy gan, suy thận. Chống chỉ định: suy thận, dị ứng thuốc. b) Glimepiride: Thuốc có các hàm lượng 1mg, 2mg, 4mg. Liều thường được khuyến cáo 1mg-8mg /ngày.Thuốc có tác dụng kéo dài, thời gian bán hủy 5 giờ, do đó có thể uống ngày 1 lần vào buổi sáng. Thuốc được chuyển hóa hoàn toàn ở gan thành chất không còn nhiều hoạt tính. c) Gliclazide: Thuốc có hàm lượng 80mg, tác dụng kéo dài 12 giờ. Liều khởi đầu 40-80mg/ngày. Liều tối đa 320 mg/ngày.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 1. Sulfonylurea",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 1.052734375,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Gliclazide | Hàm lượng: 80 mg | Liều mỗi ngày: 40mg-320 mg viên thường, chia uống 2-3 lần | Thời gian tác dụng: 12 giờ\n\nThuốc: Gliclazide | Hàm lượng: 30-60 mg dạng phóng thích chậm | Liều mỗi ngày: 30-120 mg dạng phóng thích chậm, uống 1 lần/ngày | Thời gian tác dụng: 24 giờ, dạng phóng thích chậm",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          60,
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              534.8,
+              527.1,
+              609.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              615.4,
+              527.1,
+              629.9
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              630.6,
+              527.1,
+              689.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              696.3,
+              455.9,
+              710.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              717.7,
+              135.6,
+              732.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              738.2,
+              527.0,
+              782.4
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              526.7,
+              115.4
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              526.7,
+              151.3
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.12054443359375,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Dạng phóng thích chậm có hàm lượng 30-60mg, liều khuyến cáo tối đa của dạng phóng thích chậm là 120 mg/ngày. Thuốc được chuyển hóa hoàn toàn ở gan thành chất dẫn xuất bất hoạt. Thuốc ít gây hạ glucose máu hơn các loại sulfonylurea khác và được chọn vào danh sách các thuốc thiết yếu để điều trị ĐTĐ của Tổ Chức Y tế Thế giới. d) Glipizide: Thuốc có 2 hàm lượng 5-10mg. Để thuốc phát huy tác dụng tối đa sau ăn, cần uống 30 phút trước khi ăn. Liều khởi đầu 2,5-5mg, liều tối đa có thể dùng là 40 mg/ngày nhưng liều tối đa khuyên dùng là 20mg/ngày. Thuốc được chuyển hóa 90% ở gan, phần còn lại thải qua thận. Chống chỉ định khi có suy gan. Do thời gian bán hủy ngắn, có thể dùng ở người già, suy thận nhẹ. Thuốc cũng có dạng phóng thích chậm với hàm lượng 2,5-5-10mg. Tóm lại: Cơ chế tác dụng chính của sulfonylurea là tăng tiết insulin ở tế bào beta tụy. Do đó tác dụng phụ chính của thuốc là hạ glucose máu và tăng cân. Cần chú ý khi dùng cho BN lớn tuổi vì có nguy cơ hạ glucose máu cao hơn do BN dễ bỏ ăn, ăn kém và có chức năng thận suy giảm. Đa số các thuốc thải qua thận nên cần chú ý giảm liều hay ngưng thuốc khi BN có suy thận. Nếu thuốc được chuyển hóa ở gan, cần ngưng khi có suy tế bào gan. Thuốc được dùng trước ăn 30 phút. Hiệu quả hạ glucose máu tối ưu của thuốc đạt ở liều bằng nửa liều tối đa cho phép. Cần thận trọng khi dùng liều cao hơn vì có thể làm tăng tác dụng phụ.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 1. Sulfonylurea",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68,
+          69
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              47.9,
+              71.1,
+              574.6,
+              544.7
+            ],
+            "page": 69
+          }
+        ],
+        "retrieval_score": -0.5,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Saxagliptin | Hàm lượng: 2,5-5mg | Liều mỗi ngày: 2,5- 5mg/ngày, uống 1 lần Giảm liều đến 2,5 mg/ngày khi độ lọc cầu thận ≤ 50mL/1phút hoặc dùng cùng thuốc ức chế CYP3A4/5 mạnh thí dụ ketoconazole | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68,
+          69
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              47.9,
+              71.1,
+              574.6,
+              544.7
+            ],
+            "page": 69
+          }
+        ],
+        "retrieval_score": -0.68505859375,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Empagliflozin | Hàm lượng: 10-25 mg | Liều mỗi ngày: Liều khởi đầu 10 mg/ngày, có thể tăng lên 25mg/ngày, uống 1 lần Suy gan nặng: Không khuyến cáo | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1bd34cd6d59a48eb6612f0d6a736a1d1aaf83d5e7fb1edcf8d1c97c2b6331bb9",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68,
+          69
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              47.9,
+              71.1,
+              574.6,
+              544.7
+            ],
+            "page": 69
+          }
+        ],
+        "retrieval_score": -0.76025390625,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Dapagliflozin | Hàm lượng: 5-10 mg | Liều mỗi ngày: 10 mg/ngày, uống 1 lần. 5 mg khi có suy gan nặng, nếu dung nạp có thể tăng liều lên 10 mg | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-037",
+    "method": "rerank",
+    "mode": "hybrid_rerank",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.505975177991786,
+        "input_tokens": 2381,
+        "output_tokens": 273,
+        "peak_gpu_gib": 57.692498207092285,
+        "reasoning": "low",
+        "seconds": 30.06742067000596,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.07959492090167
+      }
+    ],
+    "model_question": "Theo Bảng 14 Bộ Y tế 2020, glimepiride có liều thông thường và liều tối đa mỗi ngày là bao nhiêu?",
+    "omitted": [],
+    "question": "Theo Bảng 14 Bộ Y tế 2020, glimepiride có liều thông thường và liều tối đa mỗi ngày là bao nhiêu?",
+    "raw_answer": "Theo Bảng 14 (Bộ Y tế 2020), liều dùng của glimepiride mỗi ngày:\n\n- **Liều thông thường:** 1–4 mg/ngày\n- **Liều tối đa:** 8 mg/ngày [1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about glimepiride's usual dose and maximum dose per day according to Table 14 of the 2020 Ministry of Health guidelines.\n\nLooking at document [1], which is specifically from Table 14 (Bảng 14) of the 2020 Ministry of Health guidelines:\n\n\"Thuốc: Glimepiride | Hàm lượng: 1-2 và 4 mg | Liều mỗi ngày: 1-4 mg/ngày liều thông thường. Liều tối đa 8mg/ngày | Thời gian tác dụng: 24 giờ\"\n\nSo according to Table 14:\n- Usual dose: 1-4 mg/day\n- Maximum dose: 8 mg/day\n\nI should note that document [3] also mentions glimepiride but from a different section (Phụ lục 01), not from Table 14 specifically. The question specifically asks about Table 14, so I'll base my answer on [1].",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+      "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+      "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+      "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+      "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+      "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+      "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+      "1bd34cd6d59a48eb6612f0d6a736a1d1aaf83d5e7fb1edcf8d1c97c2b6331bb9"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 30.352,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 30.077,
+      "rerank": 0.084,
+      "retrieve": 0.015,
+      "verify": 0.048
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+            "score": 0.03076923076923077
+          },
+          {
+            "chunk_id": "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+            "score": 0.030621785881252923
+          },
+          {
+            "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+            "score": 0.03055037313432836
+          },
+          {
+            "chunk_id": "2119f023413544161a7de30c9c44cba2ed9ac46933849d699ca1991e723b9d6b",
+            "score": 0.028850145288501453
+          },
+          {
+            "chunk_id": "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+            "score": 0.028665028665028666
+          },
+          {
+            "chunk_id": "14c38b10989fd934053c53127823d04198ef096ba8339aaff3cbdd97ef2dd4f0",
+            "score": 0.02862400327131466
+          },
+          {
+            "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+            "score": 0.028370221327967807
+          },
+          {
+            "chunk_id": "d46d27000683110ee6e7d2ba7de0dc8379b3777ac98cc8cc7697df7fb1000b2a",
+            "score": 0.027777777777777776
+          },
+          {
+            "chunk_id": "f21a47e93118a3579b8dede451c02a078736992369f0561286bc26ca97e83246",
+            "score": 0.026988636363636364
+          },
+          {
+            "chunk_id": "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+            "score": 0.026875901875901876
+          },
+          {
+            "chunk_id": "1bd34cd6d59a48eb6612f0d6a736a1d1aaf83d5e7fb1edcf8d1c97c2b6331bb9",
+            "score": 0.026742734890354787
+          },
+          {
+            "chunk_id": "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+            "score": 0.02649122807017544
+          },
+          {
+            "chunk_id": "8533297d745936a63c3bc00a2dc6866f456335a98889159cfd309dbd313f0d0f",
+            "score": 0.025694893341952164
+          },
+          {
+            "chunk_id": "1810a29e8ea8a0de99a3f97e55ededf1e75aa139fb97090dccb818dde5d562a5",
+            "score": 0.024961240310077522
+          },
+          {
+            "chunk_id": "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+            "score": 0.024868705591597158
+          },
+          {
+            "chunk_id": "a6d43b9f6f03ca498417d27522e7f430ae8e641f84aed970199c75585f3ab8ee",
+            "score": 0.024696835255841466
+          },
+          {
+            "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+            "score": 0.023690078037904124
+          },
+          {
+            "chunk_id": "325543974995b030c9cbb680e979b81f46051538bed8f97022a17a2bbb773d3c",
+            "score": 0.022347066167290888
+          }
+        ],
+        "query": "Theo Bảng 14 Bộ Y tế 2020, glimepiride có liều thông thường và liều tối đa mỗi ngày là bao nhiêu?",
+        "stage": "retrieve"
+      },
+      {
+        "candidates": 20,
+        "kept": [
+          {
+            "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+            "score": 5.6445
+          },
+          {
+            "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+            "score": 2.6836
+          },
+          {
+            "chunk_id": "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+            "score": 1.9219
+          },
+          {
+            "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+            "score": 1.0527
+          },
+          {
+            "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+            "score": 0.1205
+          },
+          {
+            "chunk_id": "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+            "score": -0.5
+          },
+          {
+            "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+            "score": -0.6851
+          },
+          {
+            "chunk_id": "1bd34cd6d59a48eb6612f0d6a736a1d1aaf83d5e7fb1edcf8d1c97c2b6331bb9",
+            "score": -0.7603
+          }
+        ],
+        "stage": "rerank"
+      }
+    ],
+    "variant": "hybrid_rerank",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Bảng 14 (Bộ Y tế 2020), liều dùng của glimepiride mỗi ngày:\n\n- **Liều thông thường:** 1–4 mg/ngày\n- **Liều tối đa:** 8 mg/ngày",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Bảng 14 (Bộ Y tế 2020), liều dùng của glimepiride mỗi ngày:",
+          "- **Liều thông thường:** 1–4 mg/ngày",
+          "- **Liều tối đa:** 8 mg/ngày"
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9648348689079285,
+          "binding": "bound",
+          "claim": "Theo Bảng 14 (Bộ Y tế 2020), liều dùng của glimepiride mỗi ngày: Liều thông thường: 1–4 mg/ngày",
+          "flags": [
+            "value_not_restated"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.018800675868988037,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 1,
+            "kept": 1,
+            "limit": 512,
+            "omitted": []
+          },
+          "rule": "bound_row_requires_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "value_not_restated"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.9648348689079285,
+              0.016364410519599915,
+              0.018800675868988037
+            ],
+            "unit_index": 1
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "value_not_restated"
+              ],
+              "kind": "bound_row",
+              "probs": [
+                0.9648348689079285,
+                0.016364410519599915,
+                0.018800675868988037
+              ],
+              "unit_index": 1
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.7500592470169067,
+          "binding": "bound",
+          "claim": "Theo Bảng 14 (Bộ Y tế 2020), liều dùng của glimepiride mỗi ngày: Liều tối đa: 8 mg/ngày",
+          "flags": [
+            "restates_row"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.22609063982963562,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 1,
+            "kept": 1,
+            "limit": 512,
+            "omitted": []
+          },
+          "rule": "restated_bound_row",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "restates_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.7500592470169067,
+              0.023850128054618835,
+              0.22609063982963562
+            ],
+            "unit_index": 1
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "restates_row"
+              ],
+              "kind": "bound_row",
+              "probs": [
+                0.7500592470169067,
+                0.023850128054618835,
+                0.22609063982963562
+              ],
+              "unit_index": 1
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            63,
+            204
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "feca9a856279bcf1190c3a7111ff31a0da4d14afd73625307bb077dd9743007c",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

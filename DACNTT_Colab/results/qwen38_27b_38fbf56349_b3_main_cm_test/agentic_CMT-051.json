@@ -1,0 +1,573 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T18:11:46+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 1,
+          "end": 136,
+          "origin": "top_unit",
+          "score": 0.8803869485855103,
+          "start": 3,
+          "text": "Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng máy đo huyết áp tự động 24 giờ (Holter huyết áp)."
+        },
+        {
+          "citation_id": 2,
+          "end": 100,
+          "origin": "top_unit",
+          "score": 0.875881016254425,
+          "start": 3,
+          "text": "Sử dụng huyết áp kế thủy ngân, huyết áp kế đồng hồ hoặc huyết áp kế điện tử (loại đo ở cánh tay)."
+        },
+        {
+          "citation_id": 2,
+          "end": 405,
+          "origin": "top_unit",
+          "score": 0.8756992816925049,
+          "start": 331,
+          "text": "Đặt máy ở vị trí để đảm bảo máy hoặc mốc 0 của thang đo ngang mức với tim."
+        },
+        {
+          "citation_id": 6,
+          "end": 291,
+          "origin": "top_unit",
+          "score": 0.856101393699646,
+          "start": 160,
+          "text": "Đối với người cao tuổi hoặc có bệnh đái tháo đường, nên đo thêm huyết áp tư thế đứng nhằm xác định có hạ huyết áp tư thế hay không."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            3,
+            136
+          ]
+        ],
+        "2": [
+          [
+            3,
+            100
+          ],
+          [
+            331,
+            405
+          ]
+        ],
+        "6": [
+          [
+            160,
+            291
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              573.0,
+              556.8,
+              604.6
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "9. Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng máy đo huyết áp tự động 24 giờ (Holter huyết áp).",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 9. Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              285.4,
+              558.5,
+              365.2
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.03200204813108039,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4. Sử dụng huyết áp kế thủy ngân, huyết áp kế đồng hồ hoặc huyết áp kế điện tử (loại đo ở cánh tay). Các thiết bị đo cần được kiểm chuẩn định kỳ. Bề dài bao đo (nằm trong băng quấn) tối thiểu bằng 80% chu vi cánh tay, bề rộng tối thiểu bằng 40% chu vi cánh tay. Quấn băng quấn đủ chặt, bờ dưới của bao đo ở trên nếp lằn khuỷu 2cm. Đặt máy ở vị trí để đảm bảo máy hoặc mốc 0 của thang đo ngang mức với tim.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4. Sử dụng huyết áp kế thủy ngân, huyết áp kế đồng hồ hoặc huyết áp kế điện tử (loại đo",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              246.2,
+              541.2,
+              290.5
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.030017921146953404,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "3. HA có thể đo thủ công sử dụng HA kế thủy ngân hay HA kế đồng hồ, hoặc đo tự động sử dụng HA kế điện tử. Các thiết bị đo cần được kiểm chuẩn định kỳ ( 6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 3. HA có thể đo thủ công sử dụng HA kế thủy ngân hay HA kế đồng hồ, hoặc đo",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              480.4,
+              552.8,
+              512.1
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.029957522915269395,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "7. Lần đo đầu tiên, cần đo huyết áp ở cả hai cánh tay, tay nào có chỉ số huyết áp cao hơn sẽ dùng để theo dõi huyết áp về sau.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 7. Lần đo đầu tiên, cần đo huyết áp ở cả hai cánh tay, tay nào có chỉ số huyết áp cao hơn",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              518.4,
+              541.2,
+              637.5
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.02967032967032967,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "6. Nên đo HA ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút. Nếu số đo HA giữa 2 lần đo chênh nhau >10mmHg, cần đo lại thêm một vài lần, sau khi đã nghỉ thêm trên 5 phút. Giá trị HA ghi nhận là trung bình của hai lần đo cuối cùng. Với người có rối loạn nhịp tim như rung nhĩ, cần đo thêm một vài lần và đo thủ công sử dụng ống nghe để tăng độ chính xác. Nếu chưa bao giờ đo HA, cần đo HA ở cả hai cánh tay, tay nào có con số HA cao hơn sẽ dùng để theo dõi HA về sau. Ghi lại số đo HA theo đơn vị mmHg dưới dạng HA tâm thu/HA tâm trương (ví dụ 126/82 mmHg), không làm tròn số quá hàng đơn vị và thông báo kết quả cho người được đo.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Nên đo HA ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút. Nếu số đo HA",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "f6b87eb7ad660c23a4fd8d02e7768bffbda80c6c584ea3892f129df8abe04f02",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              214.9,
+              558.2,
+              278.8
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.028612012987012988,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "3. Tư thế đo chuẩn: người được đo huyết áp ngồi ghế tựa, cánh tay duỗi thẳng trên bàn, nếp khuỷu ngang mức với tim. Ngoài ra, có thể đo ở các tư thế nằm, đứng. Đối với người cao tuổi hoặc có bệnh đái tháo đường, nên đo thêm huyết áp tư thế đứng nhằm xác định có hạ huyết áp tư thế hay không.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 3. Tư thế đo chuẩn: người được đo huyết áp ngồi ghế tựa, cánh tay duỗi thẳng trên bàn,",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Video about the importance of getting your blood pressure checked regularly and understanding what your numbers mean so you can better manage your heart disease risk.\n\nYour provider will measure your blood pressure to see if you have higher-than-normal blood pressure. A blood pressure measurement is easy and painless and can be done in the provider’s office or clinic or at home. The provider uses a gauge, stethoscope, or electronic sensor and a blood pressure cuff to measure your blood pressure.\n\nPrepare for the test by following a few simple steps:\n\nDo not exercise, drink coffee, or smoke cigarettes for 30 minutes before the test.\n\nGo to the bathroom before the test.\n\nFor at least 5 minutes before the test, sit in a chair and relax.\n\nMake sure your feet are flat on the floor.\n\nDo not talk while you are relaxing or during the test.\n\nUncover your arm for the cuff.\n\nRest your arm on a table so it is supported and at the level of your heart.\n\nEven if you do prepare, your blood pressure reading may not be accurate if:\n\nYou are excited or nervous. “White coat hypertension” refers to blood pressure readings that are higher in a provider’s office than readings at home or in a pharmacy. To detect this type of high blood pressure, your provider may review readings from the office and from other places.\n\nYour blood pressure tends to be lower when measured at a provider’s office. Sometimes those with elevated blood pressure levels may show lower readings when taken at a provider’s office. This is called “masked high blood pressure.” When this happens, your provider will have difficulty detecting high blood pressure. Your provider can recognize this type of high blood pressure by looking at readings taken at the office and at home, especially at night.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Getting ready for a blood pressure measurement",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "8258f6f002f05e9e8994d7b04c34598b6a7d6413a12beed192525c96dd996ddb",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03177805800756621,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "The wrong blood pressure cuff was used. Your readings can be different if the cuff is too small or too big. It is important for your provider to use the correct pressure cuff for your sex and age.\n\nYou can also take your blood pressure at home or at a pharmacy. The Self-Measured Blood Pressure Fact Sheet has more information about how to measure your blood pressure outside of a provider’s office. If you take your own blood pressure at home, use an approved home blood pressure device to make sure the readings are correct.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Getting ready for a blood pressure measurement",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-051",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16409763100091368,
+        "input_tokens": 316,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11117744445801,
+        "reasoning": "off",
+        "seconds": 0.8289190979994601,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.444732443605202
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.5427675539976917,
+        "input_tokens": 2591,
+        "output_tokens": 510,
+        "peak_gpu_gib": 56.67883777618408,
+        "reasoning": "low",
+        "seconds": 55.32877173999805,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.217627356641877
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16319613000086974,
+        "input_tokens": 123,
+        "output": "{\"vi\": \"độ chính xác đồng hồ thông minh đo huyết áp theo dõi tăng huyết áp tại nhà\", \"en\": \"accuracy of smartwatches measuring blood pressure for home hypertension monitoring\"}",
+        "output_tokens": 41,
+        "peak_gpu_gib": 56.06310033798218,
+        "reasoning": "off",
+        "seconds": 4.440836437999678,
+        "stage": "rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.23249495279046
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.5486923939970438,
+        "input_tokens": 2685,
+        "output_tokens": 390,
+        "peak_gpu_gib": 56.70157861709595,
+        "reasoning": "low",
+        "seconds": 42.51160506099768,
+        "stage": "answer_revision",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.173965542830231
+      }
+    ],
+    "model_question": "Đồng hồ thông minh đo huyết áp có đủ chính xác để theo dõi tăng huyết áp tại nhà không?",
+    "omitted": [],
+    "question": "Đồng hồ thông minh đo huyết áp có đủ chính xác để theo dõi tăng huyết áp tại nhà không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether smartwatches are accurate enough to monitor hypertension at home.\n\nLet me review the provided documents:\n\n[1] - Mentions home automatic blood pressure monitors or 24-hour Holter for suspected cases.\n[2] - Mentions mercury, aneroid, or electronic sphygmomanometers (cuff-type for arm). Mentions cuff size requirements.\n[3] - Mentions manual (mercury, aneroid) or automatic electronic sphygmomanometers. Mentions calibration every 6 months to 1 year.\n[4] - About measuring on both arms first time.\n[5] - About measuring at least twice, 1-2 minutes apart, how to handle discrepancies, irregular heart rhythms, recording format.\n[6] - About proper position for measurement.\n[7] - NHLBI: preparation for BP measurement, mentions \"gauge, stethoscope, or electronic sensor and a blood pressure cuff.\" Also mentions \"If you take your own blood pressure at home, use an approved home blood pressure device to make sure the readings are correct.\"\n[8] - NHLBI: mentions correct cuff size, and \"If you take your own blood pressure at home, use an approved home blood pressure device to make sure the readings are correct.\"\n\nNone of the documents specifically mention smartwatches (đồng hồ thông minh). The documents mention:\n- Huyết áp kế thủy ngân (mercury sphygmomanometer)\n- Huyết áp kế đồng hồ (aneroid sphygmomanometer)\n- Huyết áp kế điện tử (electronic sphygmomanometer) - loại đo ở cánh tay\n- Máy đo tự động tại nhà (home automatic monitor)\n- Máy đo huyết áp tự động 24 giờ (24-hour Holter)\n\nThe NHLBI source mentions \"an approved home blood pressure device\" but doesn't specify what type.\n\nThe question is specifically about \"đồng hồ thông minh\" (smartwatches). None of the provided documents mention smartwatches or wearable devices for blood pressure measurement. The documents only discuss traditional sphygmomanometers (mercury, aneroid, electronic cuff-type) and home automatic monitors/Holter.\n\nSince the documents do not provide evidence about smartwatches specifically, I should state that there is insufficient evidence from the provided documents to answer this question.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+      "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+      "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+      "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+      "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+      "f6b87eb7ad660c23a4fd8d02e7768bffbda80c6c584ea3892f129df8abe04f02",
+      "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+      "8258f6f002f05e9e8994d7b04c34598b6a7d6413a12beed192525c96dd996ddb"
+    ],
+    "review_state": "abstain",
+    "revision": {
+      "accepted": false,
+      "added_documents": [
+        "32b9b2b40187a87de0c8cd148787347550ed37bdb5b8d397b009a5e5b16eb0d7"
+      ],
+      "after": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "initial_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "policy": "claim_quote_revision",
+      "reason": "no_supported_claim",
+      "revised_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "trigger": "abstained"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 103.445,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 55.341,
+      "retrieve": 0.015,
+      "revise": 47.046,
+      "route": 0.832,
+      "verify": 0.001,
+      "verify_revision": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+            "score": 0.030017921146953404
+          },
+          {
+            "chunk_id": "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+            "score": 0.029957522915269395
+          },
+          {
+            "chunk_id": "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+            "score": 0.02967032967032967
+          },
+          {
+            "chunk_id": "f6b87eb7ad660c23a4fd8d02e7768bffbda80c6c584ea3892f129df8abe04f02",
+            "score": 0.028612012987012988
+          },
+          {
+            "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "8258f6f002f05e9e8994d7b04c34598b6a7d6413a12beed192525c96dd996ddb",
+            "score": 0.03177805800756621
+          }
+        ],
+        "query": "Đồng hồ thông minh đo huyết áp có đủ chính xác để theo dõi tăng huyết áp tại nhà không?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+            "score": 0.03021353930031804
+          },
+          {
+            "chunk_id": "e33ef6f85d23ed3c9b60708901d741ed3a669d00a50483703034eeb48e27f2cb",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+            "score": 0.030090497737556562
+          },
+          {
+            "chunk_id": "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+            "score": 0.029513888888888888
+          },
+          {
+            "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+            "score": 0.03177805800756621
+          }
+        ],
+        "language": "vi",
+        "query": "độ chính xác đồng hồ thông minh đo huyết áp theo dõi tăng huyết áp tại nhà",
+        "stage": "rewrite"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "8258f6f002f05e9e8994d7b04c34598b6a7d6413a12beed192525c96dd996ddb",
+            "score": 0.03225806451612903
+          },
+          {
+            "chunk_id": "32b9b2b40187a87de0c8cd148787347550ed37bdb5b8d397b009a5e5b16eb0d7",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "6362b7f930d329533947e389610447b320b1114d17adf9a417e623094bd98923",
+            "score": 0.029857397504456328
+          },
+          {
+            "chunk_id": "d3f4a5b52f7a5d6ba98cac37706d2cdfec979b0fe5caa0079267af2706c1bcda",
+            "score": 0.028985507246376812
+          },
+          {
+            "chunk_id": "7b3d51d45dc69d74e2c74484f24da298a3df9dfef0cb2dcc53edf09e10f61bf3",
+            "score": 0.028958333333333336
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.02758751902587519
+          },
+          {
+            "chunk_id": "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+            "score": 0.027346637102734665
+          }
+        ],
+        "language": "en",
+        "query": "accuracy of smartwatches measuring blood pressure for home hypertension monitoring",
+        "stage": "rewrite"
+      },
+      {
+        "accepted": false,
+        "reason": "no_supported_claim",
+        "stage": "revise"
+      },
+      {
+        "skipped": "no_answer",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "ddf28b3bcec0f67aa218e0a80c93d0156e8a993e1276909f97dbc3e6596f1939",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

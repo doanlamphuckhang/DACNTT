@@ -1,0 +1,117 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 369,
+        "output_tokens": 1018,
+        "seconds": 109.92063426799723
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tăng huyết áp, bệnh được đề cập trong các trường hợp chuyển tuyến.",
+        "name": "THA",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường, bệnh được đề cập trong các trường hợp chuyển tuyến.",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Xét nghiệm lần đầu hoặc định kỳ.",
+        "name": "XN",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Cơ sở y tế tuyến cơ sở tiếp nhận bệnh nhân chuyển về.",
+        "name": "trạm y tế xã",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Cơ sở y tế tuyến cao hơn thực hiện chuyển bệnh nhân về.",
+        "name": "tuyến trên",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Trạng thái bệnh được kiểm soát tốt.",
+        "name": "kiểm soát ổn định",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Kế hoạch điều trị mang lại kết quả tốt.",
+        "name": "phác đồ hiệu quả",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mục đích cần đạt được trong quá trình điều trị.",
+        "name": "mục tiêu điều trị",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các loại thuốc có sẵn tại cơ sở y tế tuyến xã.",
+        "name": "thuốc sẵn có tại trạm y tế xã",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chuyển tuyến, xét nghiệm, định kỳ",
+        "relation": "THA được chuyển lên để làm XN lần đầu tiên hoặc theo định kỳ",
+        "source": "THA",
+        "target": "XN"
+      },
+      {
+        "keywords": "kết quả bình thường, chuyển về",
+        "relation": "Nếu XN không thấy bất thường, bệnh nhân được chuyển về trạm y tế xã",
+        "source": "XN",
+        "target": "trạm y tế xã"
+      },
+      {
+        "keywords": "kiểm soát, ổn định",
+        "relation": "Các trường hợp THA đã được kiểm soát ổn định ở tuyến trên",
+        "source": "THA",
+        "target": "kiểm soát ổn định"
+      },
+      {
+        "keywords": "kiểm soát, ổn định",
+        "relation": "Các trường hợp ĐTĐ đã được kiểm soát ổn định ở tuyến trên",
+        "source": "ĐTĐ",
+        "target": "kiểm soát ổn định"
+      },
+      {
+        "keywords": "phác đồ, hiệu quả",
+        "relation": "Việc kiểm soát ổn định dựa trên một phác đồ hiệu quả",
+        "source": "kiểm soát ổn định",
+        "target": "phác đồ hiệu quả"
+      },
+      {
+        "keywords": "đạt mục tiêu, điều trị",
+        "relation": "Phác đồ hiệu quả giúp đạt mục tiêu điều trị",
+        "source": "phác đồ hiệu quả",
+        "target": "mục tiêu điều trị"
+      },
+      {
+        "keywords": "thuốc sẵn có, cơ sở",
+        "relation": "Mục tiêu điều trị được đạt trên cơ sở các thuốc sẵn có tại trạm y tế xã",
+        "source": "mục tiêu điều trị",
+        "target": "thuốc sẵn có tại trạm y tế xã"
+      },
+      {
+        "keywords": "chuyển về, quản lý",
+        "relation": "THA đạt mục tiêu điều trị với thuốc sẵn có được chuyển về trạm y tế xã",
+        "source": "THA",
+        "target": "trạm y tế xã"
+      },
+      {
+        "keywords": "chuyển về, quản lý",
+        "relation": "ĐTĐ đạt mục tiêu điều trị với thuốc sẵn có được chuyển về trạm y tế xã",
+        "source": "ĐTĐ",
+        "target": "trạm y tế xã"
+      }
+    ]
+  },
+  "result_sha256": "9dc4b71000c6752ed84cda4858fd8cee9fea8cc5e2baa3f4e4b99a1c4f2d3373",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

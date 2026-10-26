@@ -1,0 +1,110 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 730,
+        "output_tokens": 979,
+        "seconds": 105.91262444500171
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biện pháp giảm lượng muối tiêu thụ hàng ngày",
+        "name": "Giảm muối",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tăng huyết áp",
+        "name": "THA",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tim mạch và mạch máu não",
+        "name": "TBMMN",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số khối cơ thể lý tưởng",
+        "name": "BMI = 22",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Kiểm soát cân nặng qua ăn uống và vận động",
+        "name": "Duy trì cân nặng lý tưởng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Ngưỡng chỉ số đường huyết khuyến nghị cho người bệnh ĐTĐ",
+        "name": "Chỉ số đường huyết thấp (<55%)",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Vận động thể chất đều đặn",
+        "name": "Hoạt động thể lực",
+        "type": "lối sống"
+      },
+      {
+        "description": "Mức độ hoạt động thể lực tối thiểu khuyến nghị",
+        "name": "≥ 30 phút/ngày x 5 ngày/tuần",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khuyến nghị về lượng rau quả cần ăn mỗi ngày",
+        "name": "Ăn đủ 5 đơn vị chuẩn (400g)/ngày",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "muối, phòng chống, THA",
+        "relation": "Giảm một nửa lượng muối ăn hàng ngày giúp phòng, chống bệnh THA",
+        "source": "Giảm muối",
+        "target": "THA"
+      },
+      {
+        "keywords": "muối, phòng chống, TBMMN",
+        "relation": "Giảm một nửa lượng muối ăn hàng ngày giúp phòng, chống bệnh TBMMN",
+        "source": "Giảm muối",
+        "target": "TBMMN"
+      },
+      {
+        "keywords": "muối, phòng chống, ĐTĐ",
+        "relation": "Giảm một nửa lượng muối ăn hàng ngày giúp phòng, chống bệnh ĐTĐ",
+        "source": "Giảm muối",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "cân nặng, BMI, lý tưởng",
+        "relation": "Cân nặng lý tưởng được xác định khi BMI = 22",
+        "source": "Duy trì cân nặng lý tưởng",
+        "target": "BMI = 22"
+      },
+      {
+        "keywords": "ĐTĐ, dinh dưỡng, chỉ số đường huyết",
+        "relation": "Người bệnh ĐTĐ nên sử dụng thực phẩm có chỉ số đường huyết thấp (<55%)",
+        "source": "ĐTĐ",
+        "target": "Chỉ số đường huyết thấp (<55%)"
+      },
+      {
+        "keywords": "ĐTĐ, rau quả, dinh dưỡng",
+        "relation": "Người bệnh ĐTĐ cần bảo đảm ăn đủ 5 đơn vị chuẩn rau quả (400g)/ngày",
+        "source": "ĐTĐ",
+        "target": "Ăn đủ 5 đơn vị chuẩn (400g)/ngày"
+      },
+      {
+        "keywords": "vận động, thời gian, tần suất",
+        "relation": "Cần bảo đảm hoạt động thể lực mức độ vừa tối thiểu ≥ 30 phút/ngày x 5 ngày/tuần",
+        "source": "Hoạt động thể lực",
+        "target": "≥ 30 phút/ngày x 5 ngày/tuần"
+      }
+    ]
+  },
+  "result_sha256": "c44a0fa0597b7643bd0f0d938b7a3e991d3262f991f2875154e5d9081ea4b269",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

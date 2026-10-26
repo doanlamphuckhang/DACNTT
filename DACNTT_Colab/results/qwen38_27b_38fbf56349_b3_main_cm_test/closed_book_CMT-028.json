@@ -1,0 +1,689 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T16:39:34+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "no_same_language_evidence",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo NHLBI, huyết áp 180/120 mmHg hoặc cao hơn được xem là khủng hoảng tăng huyết áp."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nếu không có triệu chứng kèm theo, cần ngồi nghỉ khoảng 5 phút rồi đo lại huyết áp."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "no_same_language_evidence",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nếu lần đo thứ hai vẫn từ 180/120 mmHg trở lên mà vẫn không có triệu chứng, cần liên hệ bác sĩ hoặc nhân viên y tế trong vài giờ tới."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Không nên tự ý đổi thuốc hay tăng liều thuốc đang dùng."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Khi có kèm theo các triệu chứng tổn thương cơ quan đích như đau ngực, khó thở, đau lưng, thay đổi thị lực, nói khó, yếu hoặc tê mặt, tay, chân, co giật, lú lẫn, đau đầu dữ dội, thì đây là cấp cứu tăng huyết áp."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "115"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Trong trường hợp có triệu chứng tổn thương cơ quan, phải gọi cấp cứu 115 hoặc đến ngay phòng cấp cứu để được xử lý bằng thuốc chích đường tĩnh mạch."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 6,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 6,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "14dc504b4c3c63473a03ba36e60542875675b0744f4b47ac47595fc97396e079",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_symptoms",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.011471366162441677,
+        "source_label": "NHLBI, Tăng huyết áp: triệu chứng",
+        "text": "It is important to check your blood pressure readings regularly and to know your numbers. That’s because high blood pressure usually does not cause symptoms until it has also caused serious problems. Blood pressure above 180/120 mm HG is too high and requires medical attention, especially if you have symptoms. Blood pressure this high can damage your organs.\n\nIf your blood pressure is 180/120 but you don’t have symptoms, wait 5 minutes and check your blood pressure again. If it is still high, call your healthcare provider who may recommend starting a medicine or changing your dose.\n\nIf the second measurement is also high and if you have any of these symptoms, call 9-1-1:\n\nA sudden, severe headache\n\nDifficulty breathing\n\nSudden, severe pain in your abdomen, chest, or back\n\nNumbness or weakness\n\nA sudden change in vision\n\nProblems talking\n\nDo not wait to see if your pressure comes down on its own.\n\nThis video shows how high blood pressure damages your artery walls over time and can lead to life-threatening health problems. Medical Animation Copyright © Nucleus Medical Media, All rights reserved.\n\nUndiagnosed or uncontrolled high blood pressure can lead to serious health problems such as:\n\nAneurysm\n\nStroke\n\nChronic kidney disease\n\nEye damage\n\nHeart attack\n\nHeart failure\n\nAtherosclerosis ( plaque buildup in your arteries )\n\nVascular dementia",
+        "title": "High Blood Pressure Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/symptoms"
+      },
+      {
+        "chunk_id": "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.011465786094294625,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Your blood pressure reading is made up of two numbers, the top, systolic , number and the bottom, diastolic , number. These numbers measure pressure in mm HG (millimeters of mercury). To learn more about systolic and diastolic pressure, visit How the Heart Works. For most adults, a healthy blood pressure is less than 120/80 mm Hg. Your blood pressure is considered high when you have consistent systolic readings of 130 mm Hg or higher or diastolic readings of 80 mm Hg or higher.\n\nTalk to your provider if your blood pressure readings are consistently higher than 120/80 mm Hg.\n\nNHLBI-supported research has shown that systolic blood pressure higher than 120 mm Hg can cause harm to health over time, including organ damage. Readings above 180/120 mm Hg are dangerously high and require immediate medical attention.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / What the numbers mean",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "cc9e241d7e6180fb6c15cc603bbb00dc464259b49f5bf820ef30aeb8a49d7189",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.011441974884865128,
+        "source_label": "NHLBI, Sống chung với tăng huyết áp",
+        "text": "Readings above 180/120 mm HG are dangerously high and require immediate medical attention. Blood pressure this high can damage your organs.\n\nCall 9-1-1 if you experience:\n\nA sudden, severe headache\n\nDifficulty breathing\n\nA sudden, severe pain in your abdomen, chest, or back\n\nNumbness or weakness\n\nA sudden change in vision\n\nProblems talking\n\nHigh blood pressure can lead to heart attack, stroke, cardiac arrest, or other dangerous symptoms and conditions. Call 9-1-1 if you suspect this is happening to you or someone else.",
+        "title": "High Blood Pressure Living With High Blood Pressure / When to call your provider; when to call 9-1-1",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with"
+      },
+      {
+        "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.010105798981934325,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Blood Pressure Levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.010085241351967488,
+        "source_label": "NHLBI, Tăng huyết áp: tổng quan",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure What Is High Blood Pressure? / Blood pressure levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+      },
+      {
+        "chunk_id": "6362b7f930d329533947e389610447b320b1114d17adf9a417e623094bd98923",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0061749571183533445,
+        "source_label": "NHLBI, Tăng huyết áp: tổng quan",
+        "text": "High blood pressure, or hypertension, is a common condition that occurs when your blood pressure—the force of the blood on the walls of your arteries—is often too high. Medical Animation Copyright © Nucleus Medical Media, All rights reserved.\n\nHalf of all American adults have high blood pressure, also known as hypertension. Many don’t even know it. High blood pressure develops when blood flows through your arteries at higher-than-normal pressures.\n\nBlood pressures are written as two numbers separated by a slash like this: 120/80 mm Hg. You can say this as “120 over 80 millimeters of mercury” or just as “120 over 80.” The first number is your systolic pressure — that’s the force of the blood flow when blood is pumped out of the heart. The second number is your diastolic pressure, which is measured between heartbeats when the heart is filling with blood.\n\nYour blood pressure changes throughout the day based on your activities. A healthy systolic blood pressure is less than 120 mm Hg. A healthy diastolic pressure is less than 80 mm Hg. Your blood pressure is high when you have consistent systolic readings of 130 mm Hg or higher, or diastolic readings of 80 mm Hg or higher.",
+        "title": "High Blood Pressure What Is High Blood Pressure?",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+      },
+      {
+        "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005760874063651037,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To treat unhealthy blood cholesterol levels, your healthcare provider may recommend heart- healthy lifestyle changes and prescribe medicines. If a medical condition or medicine is causing your blood cholesterol problem, your provider may treat that condition or change your medicine or its dose.\n\nTalk with your provider about your cholesterol levels, your risk of developing heart disease, other medical conditions you have, and your lifestyle. You can learn about the benefits and side effects of medicines for lowering your blood cholesterol. Together, you can set up a treatment plan that will work for you.\n\nThe NHLBI leads and sponsors many studies on blood cholesterol and related conditions. Find clinical trials and observational studies for you or your loved one.",
+        "title": "Blood Cholesterol Treatment",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0052194960346704355,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "If you have high blood pressure, your provider may recommend that you adopt a heart-healthy lifestyle to help lower and control high blood pressure.\n\nChoose heart-healthy foods such as those in the DASH eating plan. NHLBI-funded research has shown that DASH combined with a low-salt eating plan can be as effective as medicines in lowering high blood pressure. Living With the DASH Eating Plan and Tips to Reduce Salt and Sodium offer more information.\n\nAvoid or limit alcohol. Talk to your provider about how much alcohol you drink. You may need to limit it or stop drinking. Resources and support are available at the Alcohol Treatment Navigator from the National Institute on Alcohol Abuse and Alcoholism.\n\nGet regular physical activity. There are many health benefits to getting the recommended amount of physical activity each week. Studies have shown that physical activity can help lower and control high blood pressure levels. Even a small amount of physical activity may help, like walking for 10 minutes each day. Reducing the amount of time you sit each day can also help you achieve your blood pressure goal. Before starting any exercise program, ask your provider what level of activity is right for you.\n\nAim for a healthy weight. If you are an adult who is living with overweight or obesity, losing 5% to 10% of your weight over 6 months can improve your health. Even losing just 3% to 5% of your weight can improve blood pressure.\n\nQuit smoking. The Tips to Quit Smoking Fact Sheet has information about how to quit smoking. For free help and support to quit smoking, you can call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nManage stress. Learning how to manage stress and cope with problems can improve your mental and physical health. Relaxation techniques, talking to a counselor, and finding a support group can all help.",
+        "title": "High Blood Pressure Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-028",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16811496900118073,
+        "input_tokens": 331,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.116039752960205,
+        "reasoning": "off",
+        "seconds": 0.8121376119997876,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.619228929397043
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1652656179976475,
+        "input_tokens": 270,
+        "output_tokens": 503,
+        "peak_gpu_gib": 56.10076713562012,
+        "reasoning": "low",
+        "seconds": 54.01669485000093,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.311935900498572
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16379148699707002,
+        "input_tokens": 261,
+        "output": "{\n  \"translations\": [\n    \"According to NHLBI, blood pressure of 180/120 mmHg or higher is considered a hypertensive crisis.\",\n    \"If there are no accompanying symptoms, one needs to sit and rest for about 5 minutes and then measure blood pressure again.\",\n    \"If the second measurement is still from 180/120 mmHg or above and there are still no symptoms, one needs to contact a doctor or healthcare worker within the next few hours.\",\n    \"One should not arbitrarily change medication or increase the dose of the medication being used.\"\n  ]\n}",
+        "output_tokens": 134,
+        "peak_gpu_gib": 56.09872913360596,
+        "reasoning": "off",
+        "seconds": 14.374006066998845,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.32238370955258
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16463078300148482,
+        "input_tokens": 290,
+        "output": "{\n  \"translations\": [\n    \"Theo NHLBI, huyết áp 180/120 mmHg hoặc cao hơn được coi là một cuộc khủng hoảng tăng huyết áp.\",\n    \"Nếu không có các triệu chứng kèm theo, một người cần ngồi và nghỉ ngơi trong khoảng 5 phút và sau đó đo huyết áp lại.\",\n    \"Nếu lần đo thứ hai vẫn từ 180/120 mmHg trở lên và vẫn không có triệu chứng, một người cần liên hệ với bác sĩ hoặc nhân viên y tế trong vài giờ tới.\",\n    \"Một người không nên tự ý thay đổi thuốc hoặc tăng liều của thuốc đang sử dụng.\"\n  ]\n}",
+        "output_tokens": 147,
+        "peak_gpu_gib": 56.10529327392578,
+        "reasoning": "off",
+        "seconds": 15.527703901003406,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.466950228906722
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1650315370025055,
+        "input_tokens": 252,
+        "output": "{\n  \"translations\": [\n    \"When accompanied by symptoms of target organ damage such as chest pain, shortness of breath, back pain, visual changes, difficulty speaking, weakness or numbness of the face, hands, or legs, seizures, confusion, severe headache, this is a hypertensive emergency.\",\n    \"In the case of symptoms of organ damage, one must call emergency 115 or go immediately to the emergency room to be treated with intravenous injection drugs.\"\n  ]\n}",
+        "output_tokens": 106,
+        "peak_gpu_gib": 56.095226764678955,
+        "reasoning": "off",
+        "seconds": 11.365384291999362,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.326565409197688
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16278636700008065,
+        "input_tokens": 266,
+        "output": "{\n  \"translations\": [\n    \"Khi đi kèm với các triệu chứng tổn thương cơ quan đích như đau ngực, khó thở, đau lưng, thay đổi thị lực, khó nói, yếu hoặc tê liệt mặt, tay hoặc chân, co giật, lú lẫn, đau đầu dữ dội, đây là một trường hợp cấp cứu tăng huyết áp.\",\n    \"Trong trường hợp có các triệu chứng tổn thương cơ quan, phải gọi cấp cứu 115 hoặc đến ngay phòng cấp cứu để được điều trị bằng thuốc tiêm tĩnh mạch.\"\n  ]\n}",
+        "output_tokens": 118,
+        "peak_gpu_gib": 56.09986066818237,
+        "reasoning": "off",
+        "seconds": 12.640192576996924,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.335300809794672
+      }
+    ],
+    "model_question": "Theo NHLBI, nếu đo huyết áp 180/120 mmHg mà không có triệu chứng thì nên làm gì, và khi nào phải gọi cấp cứu?",
+    "omitted": [],
+    "question": "Theo NHLBI, nếu đo huyết áp 180/120 mmHg mà không có triệu chứng thì nên làm gì, và khi nào phải gọi cấp cứu?",
+    "raw_answer": "- Theo NHLBI, huyết áp 180/120 mmHg hoặc cao hơn được xem là khủng hoảng tăng huyết áp.\n- Nếu không có triệu chứng kèm theo, cần ngồi nghỉ khoảng 5 phút rồi đo lại huyết áp.\n- Nếu lần đo thứ hai vẫn từ 180/120 mmHg trở lên mà vẫn không có triệu chứng, cần liên hệ bác sĩ hoặc nhân viên y tế trong vài giờ tới.\n- Không nên tự ý đổi thuốc hay tăng liều thuốc đang dùng.\n- Khi có kèm theo các triệu chứng tổn thương cơ quan đích như đau ngực, khó thở, đau lưng, thay đổi thị lực, nói khó, yếu hoặc tê mặt, tay, chân, co giật, lú lẫn, đau đầu dữ dội, thì đây là cấp cứu tăng huyết áp.\n- Trong trường hợp có triệu chứng tổn thương cơ quan, phải gọi cấp cứu 115 hoặc đến ngay phòng cấp cứu để được xử lý bằng thuốc chích đường tĩnh mạch.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about NHLBI guidelines for a blood pressure reading of 180/120 mmHg without symptoms (asymptomatic) — what to do, and when to call emergency services.\n\nLet me recall the NHLBI guidelines on hypertension:\n\n- A blood pressure of 180/120 mmHg or higher is considered a hypertensive crisis.\n- If the reading is 180/120 or higher but there are NO symptoms (asymptomatic), the recommendation is:\n  - Retake the blood pressure after resting for about 5 minutes.\n  - If the second reading is still 180/120 or higher, contact a healthcare provider within a few hours (not immediately).\n- If the reading is 180/120 or higher AND there ARE symptoms of organ damage (such as chest pain, shortness of breath, back pain, change in vision, difficulty speaking, weakness/numbness of face/arm/leg, seizure, confusion, severe headache), this is a hypertensive emergency and one should call 911 or go to the emergency room immediately.\n\nLet me structure the answer clearly in Vietnamese, following the formatting rules: plain text, bullet points with \"- \", no bold, no headings, no tables, each sentence one idea with subject, one line per sentence.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "14dc504b4c3c63473a03ba36e60542875675b0744f4b47ac47595fc97396e079",
+      "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+      "cc9e241d7e6180fb6c15cc603bbb00dc464259b49f5bf820ef30aeb8a49d7189",
+      "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+      "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+      "6362b7f930d329533947e389610447b320b1114d17adf9a417e623094bd98923",
+      "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+      "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 110.956,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 54.02,
+      "retrieve": 0.016,
+      "route": 0.815,
+      "verify": 56.005
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "14dc504b4c3c63473a03ba36e60542875675b0744f4b47ac47595fc97396e079",
+            "score": 0.011471366162441677
+          },
+          {
+            "chunk_id": "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+            "score": 0.011465786094294625
+          },
+          {
+            "chunk_id": "cc9e241d7e6180fb6c15cc603bbb00dc464259b49f5bf820ef30aeb8a49d7189",
+            "score": 0.011441974884865128
+          },
+          {
+            "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+            "score": 0.010105798981934325
+          },
+          {
+            "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+            "score": 0.010085241351967488
+          },
+          {
+            "chunk_id": "6362b7f930d329533947e389610447b320b1114d17adf9a417e623094bd98923",
+            "score": 0.0061749571183533445
+          },
+          {
+            "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+            "score": 0.005760874063651037
+          },
+          {
+            "chunk_id": "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075",
+            "score": 0.0052194960346704355
+          }
+        ],
+        "query": "Theo NHLBI, nếu đo huyết áp 180/120 mmHg mà không có triệu chứng thì nên làm gì, và khi nào phải gọi cấp cứu?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Theo NHLBI, huyết áp 180/120 mmHg hoặc cao hơn được xem là khủng hoảng tăng huyết áp.\n- Nếu không có triệu chứng kèm theo, cần ngồi nghỉ khoảng 5 phút rồi đo lại huyết áp.\n- Nếu lần đo thứ hai vẫn từ 180/120 mmHg trở lên mà vẫn không có triệu chứng, cần liên hệ bác sĩ hoặc nhân viên y tế trong vài giờ tới.\n- Không nên tự ý đổi thuốc hay tăng liều thuốc đang dùng.\n- Khi có kèm theo các triệu chứng tổn thương cơ quan đích như đau ngực, khó thở, đau lưng, thay đổi thị lực, nói khó, yếu hoặc tê mặt, tay, chân, co giật, lú lẫn, đau đầu dữ dội, thì đây là cấp cứu tăng huyết áp.\n- Trong trường hợp có triệu chứng tổn thương cơ quan, phải gọi cấp cứu 115 hoặc đến ngay phòng cấp cứu để được xử lý bằng thuốc chích đường tĩnh mạch.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "115"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "- Theo NHLBI, huyết áp 180/120 mmHg hoặc cao hơn được xem là khủng hoảng tăng huyết áp.",
+          "- Nếu không có triệu chứng kèm theo, cần ngồi nghỉ khoảng 5 phút rồi đo lại huyết áp.",
+          "- Nếu lần đo thứ hai vẫn từ 180/120 mmHg trở lên mà vẫn không có triệu chứng, cần liên hệ bác sĩ hoặc nhân viên y tế trong vài giờ tới.",
+          "- Không nên tự ý đổi thuốc hay tăng liều thuốc đang dùng.",
+          "- Khi có kèm theo các triệu chứng tổn thương cơ quan đích như đau ngực, khó thở, đau lưng, thay đổi thị lực, nói khó, yếu hoặc tê mặt, tay, chân, co giật, lú lẫn, đau đầu dữ dội, thì đây là cấp cứu tăng huyết áp.",
+          "- Trong trường hợp có triệu chứng tổn thương cơ quan, phải gọi cấp cứu 115 hoặc đến ngay phòng cấp cứu để được xử lý bằng thuốc chích đường tĩnh mạch."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Theo NHLBI, huyết áp 180/120 mmHg hoặc cao hơn được xem là khủng hoảng tăng huyết áp.",
+          "failure": "no_same_language_evidence",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "no_same_language_evidence",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Theo NHLBI, huyết áp 180/120 mmHg hoặc cao hơn được coi là một cuộc khủng hoảng tăng huyết áp.",
+            "binding": "unbound",
+            "english": "According to NHLBI, blood pressure of 180/120 mmHg or higher is considered a hypertensive crisis.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Nếu không có triệu chứng kèm theo, cần ngồi nghỉ khoảng 5 phút rồi đo lại huyết áp.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Nếu không có các triệu chứng kèm theo, một người cần ngồi và nghỉ ngơi trong khoảng 5 phút và sau đó đo huyết áp lại.",
+            "binding": "not_table",
+            "english": "If there are no accompanying symptoms, one needs to sit and rest for about 5 minutes and then measure blood pressure again.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Nếu lần đo thứ hai vẫn từ 180/120 mmHg trở lên mà vẫn không có triệu chứng, cần liên hệ bác sĩ hoặc nhân viên y tế trong vài giờ tới.",
+          "failure": "no_same_language_evidence",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "no_same_language_evidence",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Nếu lần đo thứ hai vẫn từ 180/120 mmHg trở lên và vẫn không có triệu chứng, một người cần liên hệ với bác sĩ hoặc nhân viên y tế trong vài giờ tới.",
+            "binding": "unbound",
+            "english": "If the second measurement is still from 180/120 mmHg or above and there are still no symptoms, one needs to contact a doctor or healthcare worker within the next few hours.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Không nên tự ý đổi thuốc hay tăng liều thuốc đang dùng.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Một người không nên tự ý thay đổi thuốc hoặc tăng liều của thuốc đang sử dụng.",
+            "binding": "not_table",
+            "english": "One should not arbitrarily change medication or increase the dose of the medication being used.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Khi có kèm theo các triệu chứng tổn thương cơ quan đích như đau ngực, khó thở, đau lưng, thay đổi thị lực, nói khó, yếu hoặc tê mặt, tay, chân, co giật, lú lẫn, đau đầu dữ dội, thì đây là cấp cứu tăng huyết áp.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Khi đi kèm với các triệu chứng tổn thương cơ quan đích như đau ngực, khó thở, đau lưng, thay đổi thị lực, khó nói, yếu hoặc tê liệt mặt, tay hoặc chân, co giật, lú lẫn, đau đầu dữ dội, đây là một trường hợp cấp cứu tăng huyết áp.",
+            "binding": "not_table",
+            "english": "When accompanied by symptoms of target organ damage such as chest pain, shortness of breath, back pain, visual changes, difficulty speaking, weakness or numbness of the face, hands, or legs, seizures, confusion, severe headache, this is a hypertensive emergency.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Trong trường hợp có triệu chứng tổn thương cơ quan, phải gọi cấp cứu 115 hoặc đến ngay phòng cấp cứu để được xử lý bằng thuốc chích đường tĩnh mạch.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "115"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Trong trường hợp có các triệu chứng tổn thương cơ quan, phải gọi cấp cứu 115 hoặc đến ngay phòng cấp cứu để được điều trị bằng thuốc tiêm tĩnh mạch.",
+            "binding": "not_table",
+            "english": "In the case of symptoms of organ damage, one must call emergency 115 or go immediately to the emergency room to be treated with intravenous injection drugs.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 4,
+        "no_same_language_evidence": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "927371a3254aee3501fce544791f165f5e9d20557d0c1f402912874323a286da",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

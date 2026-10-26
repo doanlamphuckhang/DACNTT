@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 349,
+        "output_tokens": 593,
+        "seconds": 64.11410629999955
+      }
+    ],
+    "entities": [
+      {
+        "description": "Ngưỡng chỉ số HbA1c từ 7,0% trở lên",
+        "name": "HbA1c ≥ 7,0%",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đo đường huyết liên tục (continuous glucose monitoring)",
+        "name": "CGM",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm bệnh nhân mắc bệnh đái tháo đường",
+        "name": "BN đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh nhân nhập viện do bệnh cấp tính cần theo dõi sát",
+        "name": "BN đang nằm viện điều trị vì bệnh cấp tính",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh nhân có nhu cầu cải thiện việc kiểm soát bệnh",
+        "name": "BN có mong muốn quản lý bệnh ĐTĐ tốt hơn",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số nồng độ glucose trong máu cần được theo dõi",
+        "name": "đường huyết",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chỉ định, HbA1c, điều kiện sử dụng",
+        "relation": "Chỉ định đo CGM cho bất kỳ bệnh nhân nào có HbA1c ≥ 7,0% và có điều kiện sử dụng",
+        "source": "BN đái tháo đường",
+        "target": "CGM"
+      },
+      {
+        "keywords": "nằm viện, bệnh cấp tính, theo dõi sát",
+        "relation": "Chỉ định đo CGM để theo dõi sát đường huyết",
+        "source": "BN đang nằm viện điều trị vì bệnh cấp tính",
+        "target": "CGM"
+      },
+      {
+        "keywords": "mong muốn, quản lý bệnh, cải thiện",
+        "relation": "Chỉ định đo CGM cho những bệnh nhân này",
+        "source": "BN có mong muốn quản lý bệnh ĐTĐ tốt hơn",
+        "target": "CGM"
+      },
+      {
+        "keywords": "theo dõi, liên tục, glucose",
+        "relation": "Là phương pháp dùng để theo dõi đường huyết",
+        "source": "CGM",
+        "target": "đường huyết"
+      }
+    ]
+  },
+  "result_sha256": "329d03d83c4e366919711780a5f91c7de35ae77cc62173fb1c42ae900f3fe4f3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

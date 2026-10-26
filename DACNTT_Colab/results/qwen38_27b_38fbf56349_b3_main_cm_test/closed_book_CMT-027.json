@@ -1,0 +1,458 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T16:36:09+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "2017"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "no_same_language_evidence",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo phân loại của NHLBI (cùng với ACC/AHA 2017), huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm \"tăng nhẹ\" (Elevated)."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "no_same_language_evidence",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Tăng huyết áp giai đoạn 1 được xác định khi huyết áp tâm thu từ 130-139 mmHg hoặc huyết áp tâm trương từ 80-89 mmHg."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.01813008130081301,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Blood Pressure Levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.018000642880102863,
+        "source_label": "NHLBI, Tăng huyết áp: tổng quan",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure What Is High Blood Pressure? / Blood pressure levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+      },
+      {
+        "chunk_id": "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.011644997173544376,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Your blood pressure reading is made up of two numbers, the top, systolic , number and the bottom, diastolic , number. These numbers measure pressure in mm HG (millimeters of mercury). To learn more about systolic and diastolic pressure, visit How the Heart Works. For most adults, a healthy blood pressure is less than 120/80 mm Hg. Your blood pressure is considered high when you have consistent systolic readings of 130 mm Hg or higher or diastolic readings of 80 mm Hg or higher.\n\nTalk to your provider if your blood pressure readings are consistently higher than 120/80 mm Hg.\n\nNHLBI-supported research has shown that systolic blood pressure higher than 120 mm Hg can cause harm to health over time, including organ damage. Readings above 180/120 mm Hg are dangerously high and require immediate medical attention.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / What the numbers mean",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "6362b7f930d329533947e389610447b320b1114d17adf9a417e623094bd98923",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.008159578702427972,
+        "source_label": "NHLBI, Tăng huyết áp: tổng quan",
+        "text": "High blood pressure, or hypertension, is a common condition that occurs when your blood pressure—the force of the blood on the walls of your arteries—is often too high. Medical Animation Copyright © Nucleus Medical Media, All rights reserved.\n\nHalf of all American adults have high blood pressure, also known as hypertension. Many don’t even know it. High blood pressure develops when blood flows through your arteries at higher-than-normal pressures.\n\nBlood pressures are written as two numbers separated by a slash like this: 120/80 mm Hg. You can say this as “120 over 80 millimeters of mercury” or just as “120 over 80.” The first number is your systolic pressure — that’s the force of the blood flow when blood is pumped out of the heart. The second number is your diastolic pressure, which is measured between heartbeats when the heart is filling with blood.\n\nYour blood pressure changes throughout the day based on your activities. A healthy systolic blood pressure is less than 120 mm Hg. A healthy diastolic pressure is less than 80 mm Hg. Your blood pressure is high when you have consistent systolic readings of 130 mm Hg or higher, or diastolic readings of 80 mm Hg or higher.",
+        "title": "High Blood Pressure What Is High Blood Pressure?",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+      },
+      {
+        "chunk_id": "14dc504b4c3c63473a03ba36e60542875675b0744f4b47ac47595fc97396e079",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_symptoms",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.006745381745381746,
+        "source_label": "NHLBI, Tăng huyết áp: triệu chứng",
+        "text": "It is important to check your blood pressure readings regularly and to know your numbers. That’s because high blood pressure usually does not cause symptoms until it has also caused serious problems. Blood pressure above 180/120 mm HG is too high and requires medical attention, especially if you have symptoms. Blood pressure this high can damage your organs.\n\nIf your blood pressure is 180/120 but you don’t have symptoms, wait 5 minutes and check your blood pressure again. If it is still high, call your healthcare provider who may recommend starting a medicine or changing your dose.\n\nIf the second measurement is also high and if you have any of these symptoms, call 9-1-1:\n\nA sudden, severe headache\n\nDifficulty breathing\n\nSudden, severe pain in your abdomen, chest, or back\n\nNumbness or weakness\n\nA sudden change in vision\n\nProblems talking\n\nDo not wait to see if your pressure comes down on its own.\n\nThis video shows how high blood pressure damages your artery walls over time and can lead to life-threatening health problems. Medical Animation Copyright © Nucleus Medical Media, All rights reserved.\n\nUndiagnosed or uncontrolled high blood pressure can lead to serious health problems such as:\n\nAneurysm\n\nStroke\n\nChronic kidney disease\n\nEye damage\n\nHeart attack\n\nHeart failure\n\nAtherosclerosis ( plaque buildup in your arteries )\n\nVascular dementia",
+        "title": "High Blood Pressure Symptoms",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/symptoms"
+      },
+      {
+        "chunk_id": "cc9e241d7e6180fb6c15cc603bbb00dc464259b49f5bf820ef30aeb8a49d7189",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.006239141494130408,
+        "source_label": "NHLBI, Sống chung với tăng huyết áp",
+        "text": "Readings above 180/120 mm HG are dangerously high and require immediate medical attention. Blood pressure this high can damage your organs.\n\nCall 9-1-1 if you experience:\n\nA sudden, severe headache\n\nDifficulty breathing\n\nA sudden, severe pain in your abdomen, chest, or back\n\nNumbness or weakness\n\nA sudden change in vision\n\nProblems talking\n\nHigh blood pressure can lead to heart attack, stroke, cardiac arrest, or other dangerous symptoms and conditions. Call 9-1-1 if you suspect this is happening to you or someone else.",
+        "title": "High Blood Pressure Living With High Blood Pressure / When to call your provider; when to call 9-1-1",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with"
+      },
+      {
+        "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005731116450219906,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To treat unhealthy blood cholesterol levels, your healthcare provider may recommend heart- healthy lifestyle changes and prescribe medicines. If a medical condition or medicine is causing your blood cholesterol problem, your provider may treat that condition or change your medicine or its dose.\n\nTalk with your provider about your cholesterol levels, your risk of developing heart disease, other medical conditions you have, and your lifestyle. You can learn about the benefits and side effects of medicines for lowering your blood cholesterol. Together, you can set up a treatment plan that will work for you.\n\nThe NHLBI leads and sponsors many studies on blood cholesterol and related conditions. Find clinical trials and observational studies for you or your loved one.",
+        "title": "Blood Cholesterol Treatment",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005641061902404915,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To help you lower your LDL cholesterol level, your healthcare provider may talk to you about adopting a healthy lifestyle:\n\nChoose heart-healthy foods. The Therapeutic Lifestyle Changes and DASH eating plans can help you lower your “bad” LDL cholesterol. These plans encourage:\n\nLimiting saturated fats found in fatty cuts of meats, dairy products, and desserts\n\nEating whole grains, fruits, and vegetables rather than refined carbohydrates such as sweets and other high-sugar foods\n\nEating a variety of nuts\n\nPreparing foods with little or no salt\n\nGet regular physical activity. Studies have shown that physical activity can lower LDL cholesterol and triglycerides and raise your “good” HDL cholesterol. For example, resistance training among postmenopausal women may decrease total cholesterol, LDL cholesterol, and triglycerides. Before starting any exercise program, ask your provider what level of physical activity is right for you.\n\nAim for a healthy weight. Research has shown that adults with overweight and obesity can lower “bad” LDL cholesterol and raise “good” HDL cholesterol by losing only 3% to 5% of their weight.\n\nManage stress. Research has shown that chronic stress can sometimes increase LDL cholesterol levels and decrease HDL cholesterol levels.\n\nQuit smoking. Visit Smoking and Your Heart and the NHLBI’s Your Guide to a Healthy Heart. Although these resources focus on heart health, they include basic information about how to quit smoking. For free help and support to quit smoking, you may call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nGet enough good quality sleep. Getting 7 to 9 hours of sleep a day lowers your risk for high “bad” cholesterol (LDL) and total cholesterol.\n\nLimit alcohol. Visit the National Institute on Alcohol Abuse and Alcoholism for resources on support and treatment to stop drinking.",
+        "title": "Blood Cholesterol Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-027",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1661089789995458,
+        "input_tokens": 344,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11897945404053,
+        "reasoning": "off",
+        "seconds": 0.8185430240009737,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.551780168847513
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17089096600102494,
+        "input_tokens": 283,
+        "output_tokens": 451,
+        "peak_gpu_gib": 56.10371017456055,
+        "reasoning": "low",
+        "seconds": 48.601693694999994,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.279512002817253
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16466393399969093,
+        "input_tokens": 254,
+        "output": "{\n  \"translations\": [\n    \"According to the NHLBI classification (along with ACC/AHA 2017), systolic blood pressure 120-129 mmHg and diastolic below 80 mmHg are classified into the \\\"elevated\\\" (Elevated) group.\",\n    \"Stage 1 hypertension is defined when systolic blood pressure from 130-139 mmHg or diastolic blood pressure from 80-89 mmHg.\"\n  ]\n}",
+        "output_tokens": 114,
+        "peak_gpu_gib": 56.09567975997925,
+        "reasoning": "off",
+        "seconds": 12.202221886000189,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.342560811059672
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16362699199817143,
+        "input_tokens": 274,
+        "output": "{\n  \"translations\": [\n    \"Theo phân loại của NHLBI (cùng với ACC/AHA 2017), huyết áp tâm thu 120-129 mmHg và huyết áp tâm trương dưới 80 mmHg được phân loại vào nhóm \\\"tăng\\\" (Elevated).\",\n    \"Tăng huyết áp giai đoạn 1 được định nghĩa khi huyết áp tâm thu từ 130-139 mmHg hoặc huyết áp tâm trương từ 80-89 mmHg.\"\n  ]\n}",
+        "output_tokens": 120,
+        "peak_gpu_gib": 56.10167217254639,
+        "reasoning": "off",
+        "seconds": 12.811374758999591,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.366676274589793
+      }
+    ],
+    "model_question": "Theo NHLBI, huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm nào, và từ mức nào thì được coi là tăng huyết áp giai đoạn 1?",
+    "omitted": [],
+    "question": "Theo NHLBI, huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm nào, và từ mức nào thì được coi là tăng huyết áp giai đoạn 1?",
+    "raw_answer": "- Theo phân loại của NHLBI (cùng với ACC/AHA 2017), huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm \"tăng nhẹ\" (Elevated).\n- Tăng huyết áp giai đoạn 1 được xác định khi huyết áp tâm thu từ 130-139 mmHg hoặc huyết áp tâm trương từ 80-89 mmHg.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about NHLBI (National Heart, Lung, and Blood Institute) blood pressure classification. Specifically:\n1. What category does systolic 120-129 mmHg and diastolic <80 mmHg fall into?\n2. At what level is Stage 1 Hypertension considered?\n\nBased on the 2017 ACC/AHA guidelines (which are aligned with NHLBI):\n- Normal: SBP <120 and DBP <80\n- Elevated: SBP 120-129 and DBP <80\n- Stage 1 Hypertension: SBP 130-139 or DBP 80-89\n- Stage 2 Hypertension: SBP ≥140 or DBP ≥90\n\nSo:\n- 120-129 mmHg systolic and <80 mmHg diastolic = \"Elevated\" (Tăng huyết áp chưa / Tăng huyết áp mức cao - in Vietnamese this is often translated as \"Tăng huyết áp chưa\" or \"Áp huyết tăng nhẹ\" or \"Elevated\"). In Vietnamese medical context, this is commonly called \"Tăng huyết áp chưa\" or \"Áp huyết tăng cao\" (Elevated).\n- Stage 1 Hypertension starts at SBP 130-139 or DBP 80-89.\n\nLet me write this in Vietnamese, following the format rules: no bold, no headers, no tables, plain text with bullet points if needed, each sentence on one line with full subject.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+      "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+      "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+      "6362b7f930d329533947e389610447b320b1114d17adf9a417e623094bd98923",
+      "14dc504b4c3c63473a03ba36e60542875675b0744f4b47ac47595fc97396e079",
+      "cc9e241d7e6180fb6c15cc603bbb00dc464259b49f5bf820ef30aeb8a49d7189",
+      "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+      "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 74.603,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 48.605,
+      "retrieve": 0.017,
+      "route": 0.822,
+      "verify": 25.049
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+            "score": 0.01813008130081301
+          },
+          {
+            "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+            "score": 0.018000642880102863
+          },
+          {
+            "chunk_id": "df39db36ba3c269b78cea0938d376f517e86eec44b444e5b1ad357612408f7c0",
+            "score": 0.011644997173544376
+          },
+          {
+            "chunk_id": "6362b7f930d329533947e389610447b320b1114d17adf9a417e623094bd98923",
+            "score": 0.008159578702427972
+          },
+          {
+            "chunk_id": "14dc504b4c3c63473a03ba36e60542875675b0744f4b47ac47595fc97396e079",
+            "score": 0.006745381745381746
+          },
+          {
+            "chunk_id": "cc9e241d7e6180fb6c15cc603bbb00dc464259b49f5bf820ef30aeb8a49d7189",
+            "score": 0.006239141494130408
+          },
+          {
+            "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+            "score": 0.005731116450219906
+          },
+          {
+            "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+            "score": 0.005641061902404915
+          }
+        ],
+        "query": "Theo NHLBI, huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm nào, và từ mức nào thì được coi là tăng huyết áp giai đoạn 1?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Theo phân loại của NHLBI (cùng với ACC/AHA 2017), huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm \"tăng nhẹ\" (Elevated).\n- Tăng huyết áp giai đoạn 1 được xác định khi huyết áp tâm thu từ 130-139 mmHg hoặc huyết áp tâm trương từ 80-89 mmHg.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "2017"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "- Theo phân loại của NHLBI (cùng với ACC/AHA 2017), huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm \"tăng nhẹ\" (Elevated).",
+          "- Tăng huyết áp giai đoạn 1 được xác định khi huyết áp tâm thu từ 130-139 mmHg hoặc huyết áp tâm trương từ 80-89 mmHg."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Theo phân loại của NHLBI (cùng với ACC/AHA 2017), huyết áp tâm thu 120-129 mmHg và tâm trương dưới 80 mmHg được xếp vào nhóm \"tăng nhẹ\" (Elevated).",
+          "failure": "no_same_language_evidence",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "2017"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "no_same_language_evidence",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Theo phân loại của NHLBI (cùng với ACC/AHA 2017), huyết áp tâm thu 120-129 mmHg và huyết áp tâm trương dưới 80 mmHg được phân loại vào nhóm \"tăng\" (Elevated).",
+            "binding": "unbound",
+            "english": "According to the NHLBI classification (along with ACC/AHA 2017), systolic blood pressure 120-129 mmHg and diastolic below 80 mmHg are classified into the \"elevated\" (Elevated) group.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Tăng huyết áp giai đoạn 1 được xác định khi huyết áp tâm thu từ 130-139 mmHg hoặc huyết áp tâm trương từ 80-89 mmHg.",
+          "failure": "no_same_language_evidence",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "no_same_language_evidence",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Tăng huyết áp giai đoạn 1 được định nghĩa khi huyết áp tâm thu từ 130-139 mmHg hoặc huyết áp tâm trương từ 80-89 mmHg.",
+            "binding": "unbound",
+            "english": "Stage 1 hypertension is defined when systolic blood pressure from 130-139 mmHg or diastolic blood pressure from 80-89 mmHg.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "no_same_language_evidence": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "df208de88713239b448d3ad6be4cd75fe293f2ef4cbe077c21aec9d9f05a8c6d",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 458,
+        "output_tokens": 901,
+        "seconds": 97.35622633899766
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao cần được kiểm soát.",
+        "name": "High Blood Pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tim mạch, một biến chứng có thể xảy ra nếu không kiểm soát huyết áp.",
+        "name": "heart disease",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các thay đổi lối sống lành mạnh giúp kiểm soát huyết áp.",
+        "name": "healthy lifestyle changes",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thuốc dùng hàng ngày để điều trị huyết áp cao.",
+        "name": "medicine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số sức khỏe cần được theo dõi và kiểm soát.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ứng dụng công nghệ hỗ trợ theo dõi và ghi lại huyết áp.",
+        "name": "apps for monitoring and tracking your blood pressure",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tin nhắn nhắc nhở uống thuốc và tái khám.",
+        "name": "text messages",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các cuộc kiểm tra sức khỏe định kỳ và xét nghiệm y tế.",
+        "name": "regular medical checkups and tests",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Phương pháp tự đo huyết áp tại nhà hoặc nơi khác.",
+        "name": "Self-Measured Blood Pressure",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "kiểm soát, lối sống, huyết áp",
+        "relation": "Giúp kiểm soát huyết áp.",
+        "source": "healthy lifestyle changes",
+        "target": "High Blood Pressure"
+      },
+      {
+        "keywords": "ngăn ngừa, bệnh tim, lối sống",
+        "relation": "Giúp ngăn ngừa bệnh tim.",
+        "source": "healthy lifestyle changes",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "uống thuốc, hàng ngày, điều trị",
+        "relation": "Được dùng hàng ngày để kiểm soát tình trạng.",
+        "source": "medicine",
+        "target": "High Blood Pressure"
+      },
+      {
+        "keywords": "theo dõi, ứng dụng, công nghệ",
+        "relation": "Dùng để theo dõi và ghi lại chỉ số.",
+        "source": "apps for monitoring and tracking your blood pressure",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "nhắc nhở, uống thuốc, tin nhắn",
+        "relation": "Nhắc nhở uống thuốc hàng ngày.",
+        "source": "text messages",
+        "target": "medicine"
+      },
+      {
+        "keywords": "tái khám, mua thuốc, thông báo",
+        "relation": "Thông báo khi đến lúc mua lại đơn thuốc.",
+        "source": "text messages",
+        "target": "medicine"
+      },
+      {
+        "keywords": "kiểm tra định kỳ, theo dõi, y tế",
+        "relation": "Được khuyến nghị để theo dõi tiến triển bệnh.",
+        "source": "regular medical checkups and tests",
+        "target": "High Blood Pressure"
+      },
+      {
+        "keywords": "tự đo, tại nhà, thiết bị",
+        "relation": "Là phương pháp đo chỉ số tại nhà hoặc nơi khác.",
+        "source": "Self-Measured Blood Pressure",
+        "target": "blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "84261f556ed6b1dfbb5efba8781ceebf07737d59db71aab2b242e52bc9ae952d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

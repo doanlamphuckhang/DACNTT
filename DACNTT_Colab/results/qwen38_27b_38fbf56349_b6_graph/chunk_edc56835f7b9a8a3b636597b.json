@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 401,
+        "output_tokens": 908,
+        "seconds": 97.88403035800002
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý cấp tính liên quan đến đường huyết cao",
+        "name": "Tăng đường huyết cấp cứu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng chuyển hóa đi kèm với tăng đường huyết",
+        "name": "Nhiễm toan ketone",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số đo nồng độ glucose trong máu",
+        "name": "Đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đo độ acid-base của máu",
+        "name": "pH",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đánh giá cân bằng điện giải",
+        "name": "Khoảng trống anion",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đo nồng độ ion bicarbonate trong máu",
+        "name": "Bicarbonate",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng tăng áp lực thẩm thấu máu",
+        "name": "Tăng áp lực thẩm thấu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số đo áp lực thẩm thấu của huyết tương",
+        "name": "Áp lực thẩm thấu máu",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "khỏi bệnh, tiêu chuẩn lâm sàng",
+        "relation": "Tăng đường huyết cấp cứu được coi là khỏi nếu hết nhiễm toan ketone",
+        "source": "Tăng đường huyết cấp cứu",
+        "target": "Nhiễm toan ketone"
+      },
+      {
+        "keywords": "ngưỡng đường huyết, tiêu chuẩn khỏi",
+        "relation": "Hết nhiễm toan ketone yêu cầu đường huyết < 200mg/dL (11 mmol/L)",
+        "source": "Nhiễm toan ketone",
+        "target": "Đường huyết"
+      },
+      {
+        "keywords": "ngưỡng pH, tiêu chuẩn khỏi",
+        "relation": "Hết nhiễm toan ketone yêu cầu pH > 7,3 (ít nhất 2/3 tiêu chuẩn)",
+        "source": "Nhiễm toan ketone",
+        "target": "pH"
+      },
+      {
+        "keywords": "ngưỡng anion gap, tiêu chuẩn khỏi",
+        "relation": "Hết nhiễm toan ketone yêu cầu khoảng trống anion < 12 (ít nhất 2/3 tiêu chuẩn)",
+        "source": "Nhiễm toan ketone",
+        "target": "Khoảng trống anion"
+      },
+      {
+        "keywords": "ngưỡng bicarbonate, tiêu chuẩn khỏi",
+        "relation": "Hết nhiễm toan ketone yêu cầu bicarbonate ≥ 15 (ít nhất 2/3 tiêu chuẩn)",
+        "source": "Nhiễm toan ketone",
+        "target": "Bicarbonate"
+      },
+      {
+        "keywords": "khỏi bệnh, tiêu chuẩn lâm sàng",
+        "relation": "Tăng đường huyết cấp cứu được coi là khỏi nếu hết tăng áp lực thẩm thấu",
+        "source": "Tăng đường huyết cấp cứu",
+        "target": "Tăng áp lực thẩm thấu"
+      },
+      {
+        "keywords": "ngưỡng áp lực thẩm thấu, tiêu chuẩn khỏi",
+        "relation": "Hết tăng áp lực thẩm thấu khi áp lực thẩm thấu máu giảm xuống dưới 315 mOsmol/kg",
+        "source": "Tăng áp lực thẩm thấu",
+        "target": "Áp lực thẩm thấu máu"
+      }
+    ]
+  },
+  "result_sha256": "c2ba7933ada67cb89a190240af8091c585c9a8731f81cb4efcd7a5e497e74b0e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 600,
+        "output_tokens": 1385,
+        "seconds": 150.15641851599503
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc phổ biến nhất để điều trị cholesterol máu cao, giảm sản xuất cholesterol ở gan.",
+        "name": "Statins",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng cholesterol trong máu cao.",
+        "name": "high blood cholesterol",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhồi máu cơ tim, rủi ro được giảm bởi statins.",
+        "name": "heart attack",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đột quỵ, rủi ro được giảm bởi statins.",
+        "name": "stroke",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đái tháo đường, rủi ro có thể tăng khi dùng statins.",
+        "name": "diabetes",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Xét nghiệm men gan, có thể cho kết quả bất thường khi dùng statins.",
+        "name": "liver enzymes tests",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Bệnh tăng cholesterol máu gia đình.",
+        "name": "familial hypercholesterolemia",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc chặn hấp thu cholesterol, dùng khi statins gây tác dụng phụ hoặc không đủ hiệu quả.",
+        "name": "Ezetimibe",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc giúp giảm LDL cholesterol bằng cách ngăn hấp thu acid mật.",
+        "name": "Bile acid sequestrants",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tiêu chảy, tác dụng phụ có thể xảy ra khi dùng Bile acid sequestrants.",
+        "name": "diarrhea",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mức triglyceride trong máu, có thể tăng khi dùng Bile acid sequestrants.",
+        "name": "blood triglyceride level",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thay đổi lối sống, có thể không đủ để giảm LDL nếu không kết hợp thuốc.",
+        "name": "lifestyle changes",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, cholesterol máu cao",
+        "relation": "Statins là thuốc phổ biến nhất dùng để điều trị high blood cholesterol.",
+        "source": "Statins",
+        "target": "high blood cholesterol"
+      },
+      {
+        "keywords": "giảm nguy cơ, nhồi máu cơ tim",
+        "relation": "Statins làm giảm nguy cơ heart attack ở người có LDL cao.",
+        "source": "Statins",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "giảm nguy cơ, đột quỵ",
+        "relation": "Statins làm giảm nguy cơ stroke ở người có LDL cao.",
+        "source": "Statins",
+        "target": "stroke"
+      },
+      {
+        "keywords": "tăng nguy cơ, đái tháo đường",
+        "relation": "Statins có thể làm tăng nguy cơ diabetes, chủ yếu ở người có nguy cơ cao sẵn.",
+        "source": "Statins",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "kết quả bất thường, men gan",
+        "relation": "Statins có thể gây kết quả bất thường trên liver enzymes tests.",
+        "source": "Statins",
+        "target": "liver enzymes tests"
+      },
+      {
+        "keywords": "điều trị, tăng cholesterol gia đình",
+        "relation": "Ezetimibe được dùng để điều trị familial hypercholesterolemia.",
+        "source": "Ezetimibe",
+        "target": "familial hypercholesterolemia"
+      },
+      {
+        "keywords": "thay thế, tác dụng phụ",
+        "relation": "Ezetimibe có thể được dùng nếu Statins gây tác dụng phụ hoặc không đủ hiệu quả.",
+        "source": "Ezetimibe",
+        "target": "Statins"
+      },
+      {
+        "keywords": "kê đơn, thay thế",
+        "relation": "Bile acid sequestrants có thể được kê đơn nếu không dùng được Statins hoặc Statins không đủ hiệu quả.",
+        "source": "Bile acid sequestrants",
+        "target": "high blood cholesterol"
+      },
+      {
+        "keywords": "gây ra, tiêu chảy",
+        "relation": "Bile acid sequestrants có thể gây ra diarrhea.",
+        "source": "Bile acid sequestrants",
+        "target": "diarrhea"
+      },
+      {
+        "keywords": "làm tăng, triglyceride",
+        "relation": "Bile acid sequestrants có thể làm tăng blood triglyceride level.",
+        "source": "Bile acid sequestrants",
+        "target": "blood triglyceride level"
+      },
+      {
+        "keywords": "không đủ hiệu quả, LDL",
+        "relation": "Lifestyle changes có thể không đủ để giảm LDL nếu không kết hợp với thuốc.",
+        "source": "lifestyle changes",
+        "target": "high blood cholesterol"
+      },
+      {
+        "keywords": "hiếm gặp, thương tổn gan",
+        "relation": "Thương tổn gan thực sự là cực kỳ hiếm dù Statins có thể ảnh hưởng đến liver enzymes tests.",
+        "source": "Statins",
+        "target": "liver enzymes tests"
+      }
+    ]
+  },
+  "result_sha256": "57efd9a2c8268609bd945832f6864d478832473ddb4168f280a59eacf39c600a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

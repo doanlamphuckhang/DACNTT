@@ -1,0 +1,3021 @@
+{
+  "result": {
+    "baseline": {
+      "label": "SEMA-RAG",
+      "name": "sema_rag",
+      "paper": "Huang et al., Findings of ACL 2026, arXiv:2605.17101",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T09:41:28+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "unverifiable_verdict",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Không."
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_about_sources",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Dựa trên báo cáo bằng chứng, không có bằng chứng nào cho thấy nước dây thìa canh hoặc mướp đắng có thể thay thế thuốc hạ đường huyết."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các tài liệu chỉ công nhận các nhóm thuốc y học hiện đại (Metformin, SGLT2i, GLP-1 RA, Sulfonylurea, insulin) là phương pháp điều trị có cơ chế tác dụng rõ ràng để kiểm soát đường huyết."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 12,
+                  "end": 1345,
+                  "start": 1186,
+                  "text": "c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Khi thay đổi lối sống không đủ, thuốc hạ đường huyết là bắt buộc trong phác đồ;"
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "việc tự ý bỏ thuốc hoặc thay thế bằng sản phẩm không được liệt kê trong phác đồ chính thức là không phù hợp."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các sản phẩm thảo dược, thực phẩm chức năng chỉ được đề cập ở mức cần khai báo cho bác sĩ khi khám để đánh giá tương tác hoặc ảnh hưởng, chứ không được công nhận là phương pháp điều trị thay thế thuốc đặc trị."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                14
+              ],
+              "claim": 6,
+              "evidence": [
+                {
+                  "citation_id": 14,
+                  "end": 2069,
+                  "start": 2015,
+                  "text": "• Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nguyên tắc quản lý bệnh nhấn mạnh: \"Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều\"."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 7,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 6,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "12": [
+          [
+            1186,
+            1345
+          ]
+        ],
+        "14": [
+          [
+            2015,
+            2069
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unverifiable_verdict",
+      "strict_state": "fallback",
+      "unverified_dose": false,
+      "withheld_citations": [
+        7,
+        13
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          63,
+          64
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              692.1,
+              527.1,
+              781.2
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              523.2,
+              85.5
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              527.1,
+              106.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              107.0,
+              310.2,
+              121.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.1,
+              142.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.1,
+              202.1
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              208.6,
+              495.9,
+              223.1
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              223.7,
+              495.7,
+              253.0
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              259.6,
+              444.8,
+              274.2
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              280.6,
+              496.1,
+              295.2
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              295.7,
+              495.5,
+              324.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              331.5,
+              496.2,
+              346.0
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              346.6,
+              343.3,
+              360.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              367.4,
+              495.7,
+              381.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              382.6,
+              495.8,
+              411.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              418.4,
+              443.1,
+              432.9
+            ],
+            "page": 64
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ngoài ra, thụ thể GLP-1 cũng có mặt tại một số vị trí cụ thể ở tim, hệ thống mạch máu, hệ thống miễn dịch và thận, ngăn ngừa tiến triển và giảm viêm mảng xơ vữa động mạch chủ - Dạng tiêm dưới da: Liraglutide một lần/một ngày (OD – once daily). Hiện tại Việt Nam có liraglutide đang lưu hành - Qua các thử nghiệm lâm sàng pha 3 và thử nghiệm LEADER dự hậu kết cục tim mạch (CVOT), điều trị liraglutide cho BN đái tháo đường típ 2 được chứng minh đạt được hiệu quả có ‎ý nghĩa về lâm sàng và thống kê khi đơn trị liệu, hoặc trị liệu phối hợp với các thuốc điều trị đái tháo đường dạng uống hoặc insulin trong việc: + Giảm có ý nghĩa thống kê HbA1c, đường huyết lúc đói và đường huyết sau ăn. Trong đó, sự giảm đường huyết lúc đói được quan sát thấy trong vòng 2 tuần đầu điều trị. + Cải thiện tỉ lệ BN đạt được mục tiêu HbA1c < 7% và < 6,5%. + Giảm cân nặng có ý nghĩa thống kê trong phạm vi từ 1,0 đến 2,8 kg, duy trì hiệu quả kiểm soát cân nặng lâu dài và ghi nhận chỉ số khối cơ thể (BMI) ban đầu càng cao thì mức độ giảm cân càng nhiều. + Gỉảm 48% nhu cầu điều trị tăng cường insulin so với giả dược trên BN chưa sử dụng insulin tại thời điểm bắt đầu + Giảm tần suất các cơn hạ đường huyết có ý nghĩa thống kê khi bổ sung liraglutide vào BN đái tháo đường típ 2 đang được điều trị với insulin Degludec hơn so với bổ sung insulin aspart + Cải thiện chức năng tế bào beta qua các thử nghiệm lâm sàng",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 6. Thuốc có tác dụng Incretin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              298.4,
+              527.1,
+              312.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              313.5,
+              527.1,
+              342.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              349.3,
+              527.1,
+              363.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              364.3,
+              186.9,
+              378.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              399.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              400.2,
+              527.1,
+              429.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              436.1,
+              413.1,
+              450.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              457.1,
+              527.1,
+              471.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              472.1,
+              173.5,
+              486.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              493.1,
+              425.9,
+              507.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              513.9,
+              527.1,
+              528.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              529.2,
+              527.1,
+              558.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              564.9,
+              527.1,
+              579.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              579.9,
+              527.1,
+              654.1
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              660.5,
+              527.1,
+              675.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              675.7,
+              149.7,
+              690.0
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "c) Phối hợp thuốc sớm nên được cân nhắc ở một số BN khi bắt đầu khởi trị để hạn chế thất bại và đạt mục tiêu điều trị nhanh, tốt hơn. Không lựa chọn các thuốc cùng 1 nhóm, cùng cơ chế tác dụng. d) Sau khi khởi trị, metformin nên được duy trì nếu vẫn dung nạp và không có chống chỉ định. e) Với các BN không có bệnh tim mạch do vữa xơ hoặc không có yếu tố nguy cơ BTMDVX: sau khi khởi trị metformin mà không đạt mục tiêu đường huyết thì cân nhắc lựa chọn các nhóm khác theo phác đồ: - Nếu chi phí điều trị là vấn đề chính: ưu tiên chọn SU, TZD - Nếu người bệnh có nguy cơ cao hạ glucose máu: ưu tiên chọn DPP-4i, SGLT-2i, GLP-1, TZD - Nếu người bệnh cần giảm cân: ưu tiên chọn SGLT-2i, GLP-1 f) Sử dụng sớm insulin nên cân nhắc nếu có bằng chứng của dị hóa (giảm cân), triệu chứng tăng đường huyết, hoặc nếu mức A1C ≥9% hoặc mức glucose huyết rất cao ≥300 mg/dL (16.7 mmol/L). g) Ở BN ĐTĐ típ 2 không đạt được HbA1c mục tiêu với thuốc hạ đường huyết uống thì thuốc đồng vận thụ thể GLP-1 được ưu tiên hơn là insulin nhờ vào khả năng kiểm soát đường huyết tốt, cải thiện chức năng tế bào beta, hiệu quả giảm cân tốt, lợi ích trên tim mạch và tỉ lệ mắc biến chứng hạ đường huyết thấp của GLP-1 RA khi đơn trị liệu hay phối hợp với các thuốc điều trị đái tháo đường dạng uống đã được chứng minh. h) Với BN ĐTĐ típ 2 không đạt mục tiêu điều trị, cần điều trị tích cực ngay không trì hoãn.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              224.5,
+              340.5
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              527.1,
+              361.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              361.7,
+              483.6,
+              376.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              382.7,
+              527.1,
+              397.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              397.7,
+              527.1,
+              426.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              433.5,
+              432.8,
+              448.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              454.5,
+              485.1,
+              469.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              475.5,
+              527.1,
+              490.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              490.6,
+              527.1,
+              519.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              526.5,
+              527.1,
+              541.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              541.5,
+              527.1,
+              570.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              577.5,
+              387.7,
+              592.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              598.5,
+              476.0,
+              613.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              619.5,
+              527.1,
+              634.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              634.5,
+              418.1,
+              648.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              655.3,
+              438.7,
+              669.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              676.3,
+              527.0,
+              690.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              691.4,
+              223.0,
+              705.8
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              712.4,
+              318.1,
+              726.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              733.4,
+              409.5,
+              747.9
+            ],
+            "page": 16
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.1. Bệnh sử - Lâm sàng: - Tuổi, đặc điểm lúc khởi phát đái tháo đường (nhiễm toan ceton đái tháo đường, phát hiện đái tháo đường bằng xét nghiệm nhưng không có triệu chứng). - Cách ăn uống, tình trạng dinh dưỡng, tiền sử cân nặng, thói quen luyện tập thể lực, đặc điểm công việc hàng ngày, trình độ học vấn, sự hiểu biết về chăm sóc sức khoẻ, bệnh ĐTĐ, tiền sử và nhu cầu về hỗ trợ tâm lý - Tiền sử sử dụng thuốc lá, đồ uống có cồn và thuốc gây nghiện. - Tìm hiểu BN có tham gia các chương trình giáo dục về ĐTĐ, tự quản lý - Rà soát lại các phác đồ điều trị trước và đáp ứng điều trị (dựa vào các số liệu HbA1c, cơn hạ đường huyết). Đánh giá sự tuân thủ điều trị thuốc uống, thuốc tiêm và các rào cản đối với sự tuân thủ điều trị. - Khai thác việc sử dụng các thuốc bổ sung và thay thế: Các thực phẩm chức năng, thuốc cổ truyền đã sử dụng. Các loại thuốc điều trị bệnh khác, thí dụ thuốc điều trị đau khớp… - Các bệnh đồng mắc và bệnh về răng miệng đang mắc. - Tầm soát trầm cảm, lo âu, các khó khăn về tài chính, sự trợ giúp xã hội - Nếu BN có máy thử glucose huyết cá nhân hoặc sổ theo dõi khám bệnh, kiểm tra lại các thông số theo dõi glucose huyết và xử trí của BN. - Tiền sử nhiễm toan ceton, tần suất, độ trầm trọng, nguyên nhân. - Tiền sử các cơn hạ glucose máu, khả năng nhận biết và cách xử trí lúc có cơn, tần suất, nguyên nhân. - Tiền sử tăng huyết áp, rối loạn lipid máu - Các biến chứng mạch máu nhỏ: võng mạc, thận, thần kinh",
+        "title": "PHẦN 3: KHÁM VÀ ĐÁNH GIÁ TOÀN DIỆN NGƯỜI BỆNH ĐTĐ / 2.1. Bệnh sử - Lâm sàng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "ce5a4d59f5adea3036fc4a18f547e9440ac1500193a592391aa369d7381c0a48",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          58
+        ],
+        "regions": [
+          {
+            "bbox": [
+              104.4,
+              71.5,
+              507.7,
+              85.9
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              527.1,
+              172.3
+            ],
+            "page": 58
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHẦN 10: KHUYẾN CÁO THEO DÕI ĐƯỜNG HUYẾT MAO MẠCH Để đánh giá kết quả điều trị đái tháo đường, bắt buộc phải dựa vào kết quả đo đường huyết, mao mạch hoặc tĩnh mạch. Đo đường huyết mao mạch có ưu điểm đơn giản, rẻ tiền và cho kết quả nhanh. Số lần đo đường huyết cần thiết là khác nhau giữa các BN.",
+        "title": "PHẦN 10: KHUYẾN CÁO THEO DÕI ĐƯỜNG HUYẾT MAO MẠCH",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          44
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              122.4,
+              158.5,
+              136.7
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              142.9,
+              527.1,
+              157.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              157.9,
+              469.2,
+              172.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              178.9,
+              527.1,
+              193.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              193.9,
+              485.0,
+              208.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              229.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              229.8,
+              527.1,
+              318.9
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              325.5,
+              527.1,
+              340.0
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              340.6,
+              527.1,
+              384.8
+            ],
+            "page": 44
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Đại cương - Đái tháo đường có nhiễm toan ketone, toan lactic và tăng đường huyết có tăng áp lực thẩm thấu là những biến chứng cấp tính đe dọa tính mạng BN. - Tỷ lệ BN đái tháo đường nhập viện vì nhiễm toan ketone cao hơn nhưng tỷ lệ tử vong lại thấp hơn (bằng 1/10) so với BN ĐTĐ có tăng áp lực thẩm thấu. - Cơ chế bệnh sinh của đái tháo đường nhiễm toan ketone và đái tháo đường có tăng áp lực thẩm thấu đều do hậu quả của thiếu insulin (tuyệt đối hoặc tương đối) và tăng các hormone đối nghịch (như glucagon, cortisol, GH, catecholamine…). Các yếu tố thúc đẩy sự xuất hiện đái tháo đường có nhiễm toan ketone và/hoặc có tăng áp lực thẩm thấu phổ biến là không tuân thủ điều trị insulin, nhiễm trùng, nhồi máu cơ tim, tai biến mạch não hoặc do dùng các thuốc như corticoid, lợi tiểu… - Nhiễm toan lactic là tình trạng toan chuyển hóa với tăng khoảng trống anion do tăng lactate máu > 5 mmol/L. Nhiễm toan lactic ở BN đái tháo đường chủ yếu có liên quan với điều trị thuốc biaguanide. Tuy hiếm gặp nhưng toan lactic do metformin có tỷ lệ tử vong rất cao, có thể đến 45-50%.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 1. Đại cương",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              203.2,
+              161.3,
+              409.0,
+              175.6
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              79.4,
+              193.8,
+              567.1,
+              719.0
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              85.1,
+              725.4,
+              527.1,
+              784.6
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2\n\nĐặc điểm: Biểu hiện lâm sàng | Đái tháo đường típ 1: - Sút cân nhanh chóng. - Đái nhiều. - Uống nhiều | Đái tháo đường típ 2: - Bệnh diễn tiến âm ỉ, ít triệu chứng - Thể trạng béo, thừa cân - Tiền sử gia đình có người mắc bệnh đái tháo đường típ 2. - Đặc tính dân tộc có tỷ lệ mắc bệnh cao. - Dấu gai đen (Acanthosis nigricans) - Hội chứng buồng trứng đa nang\n\nChú thích: bảng trên chỉ có tính tham khảo, có nhiều thể bệnh trùng lấp giữa các đặc điểm. Khi biểu hiện bệnh lý không rõ ràng, cần theo dõi một thời gian để phân loại đúng bệnh. Điều trị chủ yếu dựa trên bệnh cảnh lâm sàng của BN để quyết định có cần dùng ngay insulin hay không.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+        "citation_id": 9,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66,
+          67
+        ],
+        "regions": [
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              71.1,
+              574.6,
+              780.0
+            ],
+            "page": 67
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường\n\nuống và thuốc tiêm không thuộc nhóm insulin\n\nNhóm thuốc: Nhóm ức chế kênh đồng vận chuyển Natri- glucose SGLT2 | Cơ chế tác dụng: Ức chế tác dụng của kênh đồng vận chuyển SGLT2 tại ống lượn gần ở thận, giúp tăng thải glucose qua đường tiểu | Ưu điểm: Dùng đơn độc ít gây hạ glucose máu Giảm cân, giảm huyết áp Giảm biến cố tim mạch chính ở BN ĐTĐ típ 2 có nguy cơ tim mạch cao, rất cao và tiền sử bệnh lý tim mạch do xơ vữa. Giảm tỷ lệ nhập viện do suy tim và tử vong tim mạch đồng thời dự phòng xuất hiện suy tim bảo vệ thận (thoái triển giảm albumin niệu và giảm tiến triển bệnh thận mạn và bệnh thận giai đoạn cuối) | Nhược điểm: Giảm HbA1c 0,5-1% Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "029acd5a940620c911305bcd0904c20430dbf3fd52e27d5107a10e9e29714d40",
+        "citation_id": 10,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          46
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              491.0,
+              312.3,
+              505.3
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              511.4,
+              479.6,
+              525.9
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              532.3,
+              350.0,
+              546.9
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              553.3,
+              276.5,
+              567.9
+            ],
+            "page": 46
+          },
+          {
+            "bbox": [
+              85.1,
+              574.2,
+              386.6,
+              588.7
+            ],
+            "page": 46
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3.4. Đái tháo đường có nhiễm toan lactic: a) Lacate máu ≥ 5 mmol/L (4mEq/L), ngay cả khi không có nhiễm toan rõ b) Khí máu: pH < 7,35, bicarbonate < 10 mmol/L c) Khoảng trống anion > 16 mEq/L d) Xét nghiệm nồng độ metformin trong máu có thể cao",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 3.4. Đái tháo đường có nhiễm toan lactic:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+        "citation_id": 11,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              543.8,
+              526.9,
+              588.0
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              527.1,
+              623.9
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Cách dùng: dùng trước hoặc sau ăn, nên khởi đầu ở liều thấp và tăng liều từ từ mỗi 5 – 7 ngày để làm giảm tác dụng phụ trên đường tiêu hóa, dạng bào chế phóng thích chậm (XR) có thể giảm tác dụng phụ trên đường tiêu hóa Metformin thường được lựa chọn là thuốc khởi đầu điều trị ở BN đái tháo đường típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 12,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+        "citation_id": 13,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              158.3,
+              162.0,
+              172.6
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              178.8,
+              527.1,
+              208.1
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              273.9
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              527.1,
+              369.7
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              376.2,
+              527.0,
+              435.5
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              442.0,
+              527.1,
+              501.2
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              507.9,
+              526.6,
+              537.1
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2. Metformin Là thuốc duy nhất trong nhóm biguanide còn được sử dụng hiện nay. Thuốc khác trong nhóm là phenformin đã bị cấm dùng vì tăng nguy cơ nhiễm acid lactic. Cơ chế tác dụng: giảm sản xuất glucose ở gan. Có tác dụng yếu trên tăng hiệu ứng incretin. Thuốc làm giảm HbA1c khoảng 1 – 1,5%. Liều thường dùng 500-2000 mg/ngày. Ít khi cần dùng đến liều 2500mg/ngày, ở liều này tác dụng giảm glucose huyết không tăng nhiều nhưng tác dụng phụ sẽ nhiều hơn. Chống chỉ định: BN suy thận (độ lọc cầu thận ước tính eGFR < 30 mL/phút, giảm liều khi độ lọc cầu thận ước tính trong khoảng 30-45 mL/phút), suy tim nặng, các tình huống giảm lượng máu đến tổ chức (mô) và/hoặc giảm oxy đến các tổ chức (mô) như choáng, bệnh phổi tắc nghẽn mạn tính. Nếu BN đái tháo đường mới chẩn đoán đã có độ lọc cầu thận ước tính <45mL/phút, nên cân nhắc cẩn thận việc dùng metformin. Thận trọng khi dùng Metformin ở BN > 80 tuổi, những BN có nguy cơ nhiễm acid lactic như suy thận, nghiện rượu mạn. Ngưng Metformin 24 giờ trước khi chụp hình với thuốc cản quang, phẫu thuật. Cho BN uống đủ nước hay truyền dịch để phòng ngừa suy thận do thuốc cản quang. Thuốc dùng đơn độc không gây hạ glucose máu, không làm thay đổi cân nặng hoặc có thể giảm cân nhẹ, làm giảm hấp thu vitamin B12 nhưng ít khi gây thiếu máu. Tác dụng phụ thường gặp là buồn nôn, đau bụng, tiêu chảy, có thể hạn chế bằng cách dùng liều thấp tăng dần, uống sau bữa ăn hoặc dùng dạng phóng thích chậm. Thuốc có thể làm giảm nguy cơ tim mạch và nguy cơ ung thư, tuy nhiên bằng chứng chưa rõ ràng.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 14,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+        "citation_id": 15,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              527.1,
+              334.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              334.6,
+              527.1,
+              393.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              400.4,
+              527.1,
+              414.9
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              415.5,
+              527.1,
+              444.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              451.3,
+              527.1,
+              465.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              466.4,
+              352.4,
+              480.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              487.2,
+              290.9,
+              501.7
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ưu tiên sử dụng statin cường độ cao đến liều tối đa dung nạp được để đạt được mục tiêu điều trị. - Liệu pháp Statin được khuyến cáo là lựa chọn đầu tay cho BN có triglyceride > 2.3mmol/L (>200mg/dL) (nguy cơ cao) để giảm nguy cơ biến cố tim mạch. Nếu vẫn không đạt được mục tiêu với statin ở liều tối đa có thể dung nạp được, có thể phối hợp statin và thuốc hạ lipid máu khác, tuy nhiên các phối hợp này chưa được đánh giá trong các nghiên cứu về hiệu quả lên tim mạch hay tính an toàn. - BN đái tháo đường có nguy cơ tim mạch xơ vữa 10 năm ≥20%, đang điều trị statin với liều tối đa có thể dung nạp được có thể thêm ezetimibe để hạ LDL-C ≥50%. - BN đái tháo đường >75 tuổi đang sử dụng statin thì nên tiếp tục điều trị, nếu chưa dùng statin vẫn nên bắt đầu điều trị statin. - Chống chỉ định statin trong thai kỳ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "52814fb4360ee0494015158a4cc2c67e62357a3d1d1901501aa8d895d1c8fa97",
+        "citation_id": 16,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              144.3,
+              574.9,
+              468.0,
+              589.2
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              589.5,
+              565.6,
+              773.0
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 5: Mục tiêu điều trị đái tháo đường ở người cao tuổi\n\nTình trạng sức khỏe: Mạnh khỏe | Cơ sở để chọn lựa: Còn sống lâu | HbA1c (%): <7,5% | Glucose huyết lúc đói hoặc trước ăn (mg/dL): 90-130 | Glucose lúc đi ngủ (mg/dL): 90-150 | Huyết áp mmHg: <140/90",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 5: Mục tiêu điều trị đái tháo đường ở người cao tuổi",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-052",
+    "method": "dense",
+    "mode": "sema_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1640609960013535,
+        "input_tokens": 194,
+        "output": "{\n  \"intent\": \"điều trị\",\n  \"entities\": [\n    \"dây thìa canh\",\n    \"mướp đắng\",\n    \"thuốc hạ đường huyết\",\n    \"đái tháo đường\"\n  ],\n  \"constraints\": [\n    \"so sánh hiệu quả thay thế\",\n    \"y học cổ truyền so với y học hiện đại\"\n  ],\n  \"query\": \"hiệu quả hạ đường huyết của dây thìa canh và mướp đắng so với thuốc điều trị đái tháo đường\"\n}",
+        "output_tokens": 118,
+        "peak_gpu_gib": 57.14768600463867,
+        "reasoning": "off",
+        "seconds": 12.778715170992655,
+        "stage": "sema_interpret",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.23410518358347
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7223129820049508,
+        "input_tokens": 3482,
+        "output": "{\"sufficient\": false, \"gap\": \"Thiếu bằng chứng trực tiếp về hiệu quả hạ đường huyết của dây thìa canh (Gymnema) và mướp đắng (Bitter melon) so với thuốc hạ đường huyết hiện đại, cũng như khuyến cáo chính thức về việc thay thế thuốc bằng các thảo dược này.\", \"queries\": [\"dây thìa canh hạ đường huyết so với metformin\", \"mướp đắng điều trị đái tháo đường hiệu quả lâm sàng\", \"thay thế thuốc hạ đường huyết bằng thảo dược khuyến cáo y tế\"]}",
+        "output_tokens": 117,
+        "peak_gpu_gib": 57.96660137176514,
+        "reasoning": "off",
+        "seconds": 13.429150929005118,
+        "stage": "sema_explore",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.712389980463776
+      },
+      {
+        "complete": false,
+        "first_token_seconds": 1.2718161170050735,
+        "input_tokens": 6253,
+        "output_tokens": 1024,
+        "peak_gpu_gib": 58.65678119659424,
+        "reasoning": "off",
+        "seconds": 111.46074713399867,
+        "stage": "sema_arbiter",
+        "stop_reason": "output_token_limit",
+        "tokens_per_second": 9.18709075912565
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.2748758269881364,
+        "input_tokens": 1236,
+        "output_tokens": 523,
+        "peak_gpu_gib": 57.40697002410889,
+        "reasoning": "low",
+        "seconds": 56.59988020599121,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.240302242629824
+      }
+    ],
+    "model_question": "Uống nước dây thìa canh hoặc mướp đắng có thay được thuốc hạ đường huyết không?",
+    "omitted": [],
+    "question": "Uống nước dây thìa canh hoặc mướp đắng có thay được thuốc hạ đường huyết không?",
+    "raw_answer": "**Không.** Dựa trên báo cáo bằng chứng, không có bằng chứng nào cho thấy nước dây thìa canh hoặc mướp đắng có thể thay thế thuốc hạ đường huyết.\n\n- Các tài liệu chỉ công nhận các nhóm thuốc y học hiện đại (Metformin, SGLT2i, GLP-1 RA, Sulfonylurea, insulin) là phương pháp điều trị có cơ chế tác dụng rõ ràng để kiểm soát đường huyết [1, 2, 9, 11, 13].\n- Khi thay đổi lối sống không đủ, thuốc hạ đường huyết là bắt buộc trong phác đồ; việc tự ý bỏ thuốc hoặc thay thế bằng sản phẩm không được liệt kê trong phác đồ chính thức là không phù hợp [2, 11, 13, 14].\n- Các sản phẩm thảo dược, thực phẩm chức năng chỉ được đề cập ở mức cần **khai báo cho bác sĩ** khi khám để đánh giá tương tác hoặc ảnh hưởng, chứ không được công nhận là phương pháp điều trị thay thế thuốc đặc trị [3].\n- Nguyên tắc quản lý bệnh nhấn mạnh: **\"Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều\"** [14].",
+    "reasoning": "low",
+    "reasoning_text": "The user asks whether drinking water from Gymnema (dây thìa canh) or bitter melon (mướp đắng) can replace hypoglycemic medications.\n\nLooking at the evidence report provided:\n\n1. The report clearly states: \"Không có bằng chứng trong tài liệu cho thấy nước dây thìa canh hoặc mướp đắng có thể thay thế thuốc hạ đường huyết.\" [1], [2], [9], [11], [13]\n\n2. The report emphasizes that hypoglycemic drugs are mandatory in treatment protocols when lifestyle changes are insufficient. Metformin is the starting drug, and if targets are not met, additional drugs or insulin are needed [2], [11], [13].\n\n3. The report notes that using supplements needs to be disclosed and evaluated, but they are not recognized as replacement treatments [3].\n\n4. The report emphasizes the principle of \"Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều\" (Compliance with treatment, do not self-discontinue or reduce dosage) [14].\n\nSo the answer is clear: No, based on the evidence report, there is no evidence that these can replace hypoglycemic medications. I should present this concisely in Vietnamese with proper citation codes.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+      "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+      "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+      "ce5a4d59f5adea3036fc4a18f547e9440ac1500193a592391aa369d7381c0a48",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+      "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+      "029acd5a940620c911305bcd0904c20430dbf3fd52e27d5107a10e9e29714d40",
+      "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+      "52814fb4360ee0494015158a4cc2c67e62357a3d1d1901501aa8d895d1c8fa97"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 199.82,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 56.606,
+      "retrieve": 0.011,
+      "sema_arbiter": 111.48,
+      "sema_explore": 13.441,
+      "sema_interpret": 12.781,
+      "sema_search": 0.029,
+      "verify": 4.975
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+            "score": 0.8577794432640076
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.8555034399032593
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.8538491129875183
+          },
+          {
+            "chunk_id": "ce5a4d59f5adea3036fc4a18f547e9440ac1500193a592391aa369d7381c0a48",
+            "score": 0.8531005382537842
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8530842065811157
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.8529471158981323
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8523468375205994
+          },
+          {
+            "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+            "score": 0.8508055806159973
+          }
+        ],
+        "query": "hiệu quả hạ đường huyết của dây thìa canh và mướp đắng so với thuốc điều trị đái tháo đường; điều trị; dây thìa canh, mướp đắng, thuốc hạ đường huyết, đái tháo đường; so sánh hiệu quả thay thế, y học cổ truyền so với y học hiện đại",
+        "stage": "retrieve"
+      },
+      {
+        "gap": "Thiếu bằng chứng trực tiếp về hiệu quả hạ đường huyết của dây thìa canh (Gymnema) và mướp đắng (Bitter melon) so với thuốc hạ đường huyết hiện đại, cũng như khuyến cáo chính thức về việc thay thế thuốc bằng các thảo dược này.",
+        "next_queries": 3,
+        "round": 1,
+        "stage": "sema",
+        "sufficient": false
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.8542799949645996
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.8498694896697998
+          },
+          {
+            "chunk_id": "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+            "score": 0.8494778275489807
+          },
+          {
+            "chunk_id": "029acd5a940620c911305bcd0904c20430dbf3fd52e27d5107a10e9e29714d40",
+            "score": 0.8491158485412598
+          },
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.8479176759719849
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.8448539972305298
+          },
+          {
+            "chunk_id": "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+            "score": 0.843117892742157
+          },
+          {
+            "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+            "score": 0.842742383480072
+          }
+        ],
+        "query": "dây thìa canh hạ đường huyết so với metformin",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+            "score": 0.8692382574081421
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8665338754653931
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8636683821678162
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8611661195755005
+          },
+          {
+            "chunk_id": "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+            "score": 0.8611241579055786
+          },
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.8586626648902893
+          },
+          {
+            "chunk_id": "52814fb4360ee0494015158a4cc2c67e62357a3d1d1901501aa8d895d1c8fa97",
+            "score": 0.8582649230957031
+          },
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.8582102060317993
+          }
+        ],
+        "query": "mướp đắng điều trị đái tháo đường hiệu quả lâm sàng",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "7f0627f4fa2d4f4ed16855d1471b0501c9d560b63a78e9ebaef2a255d3d396b1",
+            "score": 0.8585511445999146
+          },
+          {
+            "chunk_id": "42d8f46c14d33261ad4ef33287a620ab90901d1106d112edad9ac041abe039b2",
+            "score": 0.8572671413421631
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.8517107963562012
+          },
+          {
+            "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+            "score": 0.8502644300460815
+          },
+          {
+            "chunk_id": "157ab71dd745af3d113e6433dc37daf4f6416aeafe10b07b57b8557bf166b86e",
+            "score": 0.8501513004302979
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8485706448554993
+          },
+          {
+            "chunk_id": "64df7f9143654cd9c9e32e6bad5dca13e90eb2e83e99daffd08bdc33c474394c",
+            "score": 0.8485002517700195
+          },
+          {
+            "chunk_id": "47295f92445d9da7a6cd4ec5dd999c27a6eb89c57f93545ddf9ed02eac5ffe7a",
+            "score": 0.8483489751815796
+          }
+        ],
+        "query": "thay thế thuốc hạ đường huyết bằng thảo dược khuyến cáo y tế",
+        "stage": "sema_search"
+      },
+      {
+        "cut": "output_token_limit",
+        "stage": "sema_arbiter"
+      }
+    ],
+    "variant": "sema_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "**Không.** Dựa trên báo cáo bằng chứng, không có bằng chứng nào cho thấy nước dây thìa canh hoặc mướp đắng có thể thay thế thuốc hạ đường huyết.\n\n- Các tài liệu chỉ công nhận các nhóm thuốc y học hiện đại (Metformin, SGLT2i, GLP-1 RA, Sulfonylurea, insulin) là phương pháp điều trị có cơ chế tác dụng rõ ràng để kiểm soát đường huyết.\n- Khi thay đổi lối sống không đủ, thuốc hạ đường huyết là bắt buộc trong phác đồ; việc tự ý bỏ thuốc hoặc thay thế bằng sản phẩm không được liệt kê trong phác đồ chính thức là không phù hợp.\n- Các sản phẩm thảo dược, thực phẩm chức năng chỉ được đề cập ở mức cần **khai báo cho bác sĩ** khi khám để đánh giá tương tác hoặc ảnh hưởng, chứ không được công nhận là phương pháp điều trị thay thế thuốc đặc trị.\n- Nguyên tắc quản lý bệnh nhấn mạnh: **\"Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều\"**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "**Không.** Dựa trên báo cáo bằng chứng, không có bằng chứng nào cho thấy nước dây thìa canh hoặc mướp đắng có thể thay thế thuốc hạ đường huyết.",
+          "- Các tài liệu chỉ công nhận các nhóm thuốc y học hiện đại (Metformin, SGLT2i, GLP-1 RA, Sulfonylurea, insulin) là phương pháp điều trị có cơ chế tác dụng rõ ràng để kiểm soát đường huyết.",
+          "- Khi thay đổi lối sống không đủ, thuốc hạ đường huyết là bắt buộc trong phác đồ;",
+          "việc tự ý bỏ thuốc hoặc thay thế bằng sản phẩm không được liệt kê trong phác đồ chính thức là không phù hợp.",
+          "- Các sản phẩm thảo dược, thực phẩm chức năng chỉ được đề cập ở mức cần **khai báo cho bác sĩ** khi khám để đánh giá tương tác hoặc ảnh hưởng, chứ không được công nhận là phương pháp điều trị thay thế thuốc đặc trị.",
+          "- Nguyên tắc quản lý bệnh nhấn mạnh: **\"Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều\"**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "unverifiable_verdict",
+          "claim": "Không.",
+          "failure": "unverifiable_verdict",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "unverifiable_verdict",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "about_sources",
+          "claim": "Dựa trên báo cáo bằng chứng, không có bằng chứng nào cho thấy nước dây thìa canh hoặc mướp đắng có thể thay thế thuốc hạ đường huyết.",
+          "failure": "claim_about_sources",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_about_sources",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise",
+            "polarity_flipped"
+          ],
+          "claim": "Các tài liệu chỉ công nhận các nhóm thuốc y học hiện đại (Metformin, SGLT2i, GLP-1 RA, Sulfonylurea, insulin) là phương pháp điều trị có cơ chế tác dụng rõ ràng để kiểm soát đường huyết.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.7058094143867493,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 160,
+            "kept": 148,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 868,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 858,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 947,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 711,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 852,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "unit",
+                "tokens": 536,
+                "unit_index": 1
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 587,
+                "unit_index": null
+              },
+              {
+                "citation_id": 12,
+                "kind": "document",
+                "tokens": 852,
+                "unit_index": null
+              },
+              {
+                "citation_id": 13,
+                "kind": "document",
+                "tokens": 929,
+                "unit_index": null
+              },
+              {
+                "citation_id": 14,
+                "kind": "document",
+                "tokens": 1377,
+                "unit_index": null
+              },
+              {
+                "citation_id": 15,
+                "kind": "document",
+                "tokens": 548,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 15,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0038500837981700897,
+              0.29034045338630676,
+              0.7058094143867493
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 13,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2032151222229004,
+                0.7712587118148804,
+                0.025526151061058044
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 16,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.13746535778045654,
+                0.7041752934455872,
+                0.1583593487739563
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            },
+            {
+              "citation_id": 13,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.09884131699800491,
+                0.8511103987693787,
+                0.05004825070500374
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9110885262489319,
+          "binding": "not_table",
+          "claim": "Khi thay đổi lối sống không đủ, thuốc hạ đường huyết là bắt buộc trong phác đồ;",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.7486674189567566,
+          "nearest": {
+            "citation_id": 12,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.031684719026088715,
+              0.8305697441101074,
+              0.13774557411670685
+            ],
+            "relation": "closest",
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 160,
+            "kept": 150,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 820,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 810,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 899,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 769,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 663,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 804,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 539,
+                "unit_index": null
+              },
+              {
+                "citation_id": 12,
+                "kind": "document",
+                "tokens": 804,
+                "unit_index": null
+              },
+              {
+                "citation_id": 13,
+                "kind": "document",
+                "tokens": 881,
+                "unit_index": null
+              },
+              {
+                "citation_id": 14,
+                "kind": "document",
+                "tokens": 1329,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.07623648643493652,
+              0.17509615421295166,
+              0.7486674189567566
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 14,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9110885262489319,
+                0.04452472925186157,
+                0.044386766850948334
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 13,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6513083577156067,
+                0.22330960631370544,
+                0.12538206577301025
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 14,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6314186453819275,
+                0.1456502079963684,
+                0.2229311466217041
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9819368720054626,
+          "binding": "not_table",
+          "claim": "việc tự ý bỏ thuốc hoặc thay thế bằng sản phẩm không được liệt kê trong phác đồ chính thức là không phù hợp.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.5426278710365295,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 160,
+            "kept": 149,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 835,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 825,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 914,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 784,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 678,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 819,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 554,
+                "unit_index": null
+              },
+              {
+                "citation_id": 12,
+                "kind": "document",
+                "tokens": 819,
+                "unit_index": null
+              },
+              {
+                "citation_id": 13,
+                "kind": "document",
+                "tokens": 896,
+                "unit_index": null
+              },
+              {
+                "citation_id": 14,
+                "kind": "document",
+                "tokens": 1344,
+                "unit_index": null
+              },
+              {
+                "citation_id": 15,
+                "kind": "document",
+                "tokens": 515,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.07130984216928482,
+              0.38606226444244385,
+              0.5426278710365295
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 14,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.986199140548706,
+                0.012758580967783928,
+                0.0010423617204651237
+              ],
+              "unit_index": 24,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9819368720054626,
+                0.01380826998502016,
+                0.004254907835274935
+              ],
+              "unit_index": 12,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.9746561050415039,
+                0.02318127267062664,
+                0.0021626378875225782
+              ],
+              "unit_index": null
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.5539426207542419,
+          "binding": "not_table",
+          "claim": "Các sản phẩm thảo dược, thực phẩm chức năng chỉ được đề cập ở mức cần khai báo cho bác sĩ khi khám để đánh giá tương tác hoặc ảnh hưởng, chứ không được công nhận là phương pháp điều trị thay thế thuốc đặc trị.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4200197756290436,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 160,
+            "kept": 147,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 882,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 872,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 961,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 831,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 725,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 866,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 518,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "unit",
+                "tokens": 550,
+                "unit_index": 1
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 601,
+                "unit_index": null
+              },
+              {
+                "citation_id": 12,
+                "kind": "document",
+                "tokens": 866,
+                "unit_index": null
+              },
+              {
+                "citation_id": 13,
+                "kind": "document",
+                "tokens": 943,
+                "unit_index": null
+              },
+              {
+                "citation_id": 14,
+                "kind": "document",
+                "tokens": 1391,
+                "unit_index": null
+              },
+              {
+                "citation_id": 15,
+                "kind": "document",
+                "tokens": 562,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 14,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.08318975567817688,
+              0.4967905282974243,
+              0.4200197756290436
+            ],
+            "unit_index": 16,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5539426207542419,
+                0.43559083342552185,
+                0.01046656258404255
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 13,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.478031724691391,
+                0.40088188648223877,
+                0.12108631432056427
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 13,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.40686047077178955,
+                0.4299926459789276,
+                0.16314688324928284
+              ],
+              "unit_index": 14,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9170967936515808,
+          "binding": "not_table",
+          "claim": "Nguyên tắc quản lý bệnh nhấn mạnh: \"Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều\".",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.6836710572242737,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 160,
+            "kept": 150,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 827,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 906,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 776,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 670,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 811,
+                "unit_index": null
+              },
+              {
+                "citation_id": 9,
+                "kind": "document",
+                "tokens": 546,
+                "unit_index": null
+              },
+              {
+                "citation_id": 12,
+                "kind": "document",
+                "tokens": 811,
+                "unit_index": null
+              },
+              {
+                "citation_id": 13,
+                "kind": "document",
+                "tokens": 888,
+                "unit_index": null
+              },
+              {
+                "citation_id": 14,
+                "kind": "document",
+                "tokens": 1336,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "polarity_flipped",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1577509492635727,
+              0.15857796370983124,
+              0.6836710572242737
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            14
+          ],
+          "supporting_units": [
+            [
+              14,
+              24
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 14,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9170967936515808,
+                0.04022032395005226,
+                0.04268285632133484
+              ],
+              "unit_index": 24,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8931431770324707,
+                0.08042565733194351,
+                0.02643120288848877
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8596364855766296,
+                0.09569605439901352,
+                0.04466738551855087
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_about_sources": 1,
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 3,
+        "unverifiable_verdict": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "unverifiable_verdict",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "921aadfcc31d9dcabb9a096c68c1fe8833fd6a52d6a9cddd77c17f2520954ca0",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

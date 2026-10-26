@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 620,
+        "output_tokens": 1411,
+        "seconds": 151.50296340799832
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc có tác dụng hạ glucose máu mạnh nhất, không có giới hạn liều và HbA1c.",
+        "name": "Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin thường, được sử dụng để truyền tĩnh mạch trong trường hợp cấp cứu.",
+        "name": "Regular insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm insulin tác dụng trung bình hoặc dài, liều khởi đầu 0,1 – 0,2 đơn vị/kg.",
+        "name": "Insulin nền",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin thường tiêm 2 lần/ngày, một số loại analog tiêm 3 lần/ngày.",
+        "name": "Insulin trộn sẵn",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 1, có thể điều trị chỉ bằng insulin.",
+        "name": "ĐTĐ típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2, có thể điều trị chỉ bằng insulin nếu thiếu hụt nặng.",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng cấp cứu cần dùng Regular insulin truyền tĩnh mạch.",
+        "name": "Hôn mê do nhiễm ceton acid",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng cấp cứu cần dùng Regular insulin truyền tĩnh mạch.",
+        "name": "Tăng áp lực thẩm thấu máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Cách dùng insulin thông thường, vị trí ở bụng, cánh tay, đùi.",
+        "name": "Tiêm dưới da",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cách dùng Regular insulin trong trường hợp cấp cứu.",
+        "name": "Truyền tĩnh mạch",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Liều 0,1 – 0,2 đơn vị/kg cân nặng khi phối hợp với thuốc viên.",
+        "name": "Liều khởi đầu insulin nền",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Liều 0,25 – 0,5 đơn vị/kg cân nặng/ngày cho bệnh nhân thiếu hụt insulin nặng.",
+        "name": "Liều khởi đầu insulin đơn trị",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạ đường huyết, hiệu quả",
+        "relation": "Insulin có tác dụng hạ glucose máu mạnh nhất",
+        "source": "Insulin",
+        "target": "Glucose máu"
+      },
+      {
+        "keywords": "đường dùng, vị trí tiêm",
+        "relation": "Insulin chỉ được tiêm dưới da ngoại trừ trường hợp cấp cứu",
+        "source": "Insulin",
+        "target": "Tiêm dưới da"
+      },
+      {
+        "keywords": "cấp cứu, đường tĩnh mạch",
+        "relation": "Regular insulin được sử dụng để truyền tĩnh mạch trong trường hợp cấp cứu",
+        "source": "Regular insulin",
+        "target": "Truyền tĩnh mạch"
+      },
+      {
+        "keywords": "DKA, cấp cứu",
+        "relation": "Regular insulin được dùng trong hôn mê do nhiễm ceton acid",
+        "source": "Regular insulin",
+        "target": "Hôn mê do nhiễm ceton acid"
+      },
+      {
+        "keywords": "HHS, cấp cứu",
+        "relation": "Regular insulin được dùng trong tăng áp lực thẩm thấu máu",
+        "source": "Regular insulin",
+        "target": "Tăng áp lực thẩm thấu máu"
+      },
+      {
+        "keywords": "liều lượng, phối hợp thuốc viên",
+        "relation": "Liều khởi đầu của insulin nền là 0,1 – 0,2 đơn vị/kg cân nặng",
+        "source": "Insulin nền",
+        "target": "Liều khởi đầu insulin nền"
+      },
+      {
+        "keywords": "điều trị, thiếu hụt insulin",
+        "relation": "Insulin dùng để điều trị ĐTĐ típ 1",
+        "source": "Insulin",
+        "target": "ĐTĐ típ 1"
+      },
+      {
+        "keywords": "điều trị, thiếu hụt insulin",
+        "relation": "Insulin dùng để điều trị ĐTĐ típ 2 có biểu hiện thiếu hụt insulin nặng",
+        "source": "Insulin",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "liều lượng, đơn trị",
+        "relation": "Liều khởi đầu khi điều trị chỉ bằng insulin là 0,25 – 0,5 đơn vị/kg cân nặng/ngày",
+        "source": "Insulin",
+        "target": "Liều khởi đầu insulin đơn trị"
+      },
+      {
+        "keywords": "tần suất, lịch tiêm",
+        "relation": "Insulin trộn sẵn thường tiêm 2 lần/ngày vào bữa sáng và chiều",
+        "source": "Insulin trộn sẵn",
+        "target": "Tiêm dưới da"
+      },
+      {
+        "keywords": "theo dõi, điều chỉnh liều",
+        "relation": "Liều insulin được điều chỉnh mỗi 3-4 ngày",
+        "source": "Insulin",
+        "target": "Liều khởi đầu insulin nền"
+      },
+      {
+        "keywords": "mục tiêu điều trị, hiệu quả",
+        "relation": "Không có giới hạn trong việc giảm HbA1c",
+        "source": "Insulin",
+        "target": "HbA1c"
+      }
+    ]
+  },
+  "result_sha256": "5fcd0362bc3e8714b2cb8dc6d18413b2ebc3252b2a2ade53158c3b83dc05e4df",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

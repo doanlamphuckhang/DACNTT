@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 444,
+        "output_tokens": 844,
+        "seconds": 91.01141099400047
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh nhân nằm viện tại các khoa thường",
+        "name": "BN nội trú",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thủ thuật đo đường huyết qua mao mạch",
+        "name": "đo đường huyết mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp bất thường",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng nhiễm trùng nghiêm trọng",
+        "name": "nhiễm trùng nặng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm thuốc corticoid",
+        "name": "Corticoid",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thủ thuật phẫu thuật",
+        "name": "phẫu thuật",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các dấu hiệu lâm sàng của hạ đường huyết",
+        "name": "triệu chứng hạ đường huyết",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ĐTĐ típ 2, tần suất đo, chỉ định",
+        "relation": "BN nội trú bị ĐTĐ típ 2 không dùng thuốc được chỉ định đo đường huyết mao mạch 1-2 lần/ngày",
+        "source": "BN nội trú",
+        "target": "đo đường huyết mao mạch"
+      },
+      {
+        "keywords": "triệu chứng, đo thêm, hạ đường huyết",
+        "relation": "Cần đo thêm đường huyết mao mạch khi có triệu chứng hạ đường huyết",
+        "source": "đo đường huyết mao mạch",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "tần suất tăng, điều kiện, 4 lần/ngày",
+        "relation": "Nếu BN tiến triển nặng, có nhiễm trùng nặng, dùng Corticoid hoặc phẫu thuật, cần đo đường huyết mao mạch ít nhất 4 lần/ngày",
+        "source": "BN nội trú",
+        "target": "đo đường huyết mao mạch"
+      },
+      {
+        "keywords": "chỉ định, tần suất, nhiễm trùng",
+        "relation": "Nhiễm trùng nặng là chỉ định để tăng tần suất đo đường huyết mao mạch lên ít nhất 4 lần/ngày",
+        "source": "nhiễm trùng nặng",
+        "target": "đo đường huyết mao mạch"
+      },
+      {
+        "keywords": "chỉ định, tần suất, thuốc",
+        "relation": "Việc dùng Corticoid là chỉ định để tăng tần suất đo đường huyết mao mạch lên ít nhất 4 lần/ngày",
+        "source": "Corticoid",
+        "target": "đo đường huyết mao mạch"
+      },
+      {
+        "keywords": "chỉ định, tần suất, thủ thuật",
+        "relation": "Việc phải phẫu thuật là chỉ định để tăng tần suất đo đường huyết mao mạch lên ít nhất 4 lần/ngày",
+        "source": "phẫu thuật",
+        "target": "đo đường huyết mao mạch"
+      }
+    ]
+  },
+  "result_sha256": "d31e7b98c859a765cbad6ac9e9348202b1ccef83734da4e2100d4b377fc425c5",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

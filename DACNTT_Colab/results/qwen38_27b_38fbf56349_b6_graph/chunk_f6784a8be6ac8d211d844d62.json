@@ -1,0 +1,114 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 468,
+        "output_tokens": 1191,
+        "seconds": 128.65526408299775
+      }
+    ],
+    "entities": [
+      {
+        "description": "Danh mục huyết áp bình thường",
+        "name": "Normal",
+        "type": "bệnh"
+      },
+      {
+        "description": "Danh mục huyết áp tăng nhẹ",
+        "name": "Elevated",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tăng huyết áp giai đoạn 1",
+        "name": "High Blood Pressure Stage 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tăng huyết áp giai đoạn 2",
+        "name": "High Blood Pressure Stage 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Cơn tăng huyết áp cấp cứu",
+        "name": "Hypertensive Crisis",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Huyết áp tâm thu",
+        "name": "Systolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Huyết áp tâm trương",
+        "name": "Diastolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ngưỡng huyết áp cho danh mục Normal",
+        "name": "Less than 120 systolic pressure AND Less than 80 diastolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ngưỡng huyết áp cho danh mục Elevated",
+        "name": "120 to 129 systolic pressure AND Less than 80 diastolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ngưỡng huyết áp cho danh mục High Blood Pressure Stage 1",
+        "name": "130 to 139 systolic pressure OR 80 to 89 diastolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ngưỡng huyết áp cho danh mục High Blood Pressure Stage 2",
+        "name": "140 or higher systolic pressure OR 90 or higher diastolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ngưỡng huyết áp cho danh mục Hypertensive Crisis",
+        "name": "Higher than 180 systolic pressure OR Higher than 120 diastolic pressure",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "huyết áp bình thường, ngưỡng chẩn đoán",
+        "relation": "Được xác định bởi huyết áp tâm thu dưới 120 mm Hg VÀ huyết áp tâm trương dưới 80 mm Hg",
+        "source": "Normal",
+        "target": "Less than 120 systolic pressure AND Less than 80 diastolic pressure"
+      },
+      {
+        "keywords": "huyết áp tăng nhẹ, ngưỡng chẩn đoán",
+        "relation": "Được xác định bởi huyết áp tâm thu từ 120 đến 129 mm Hg VÀ huyết áp tâm trương dưới 80 mm Hg",
+        "source": "Elevated",
+        "target": "120 to 129 systolic pressure AND Less than 80 diastolic pressure"
+      },
+      {
+        "keywords": "tăng huyết áp giai đoạn 1, ngưỡng chẩn đoán",
+        "relation": "Được xác định bởi huyết áp tâm thu từ 130 đến 139 mm Hg HOẶC huyết áp tâm trương từ 80 đến 89 mm Hg",
+        "source": "High Blood Pressure Stage 1",
+        "target": "130 to 139 systolic pressure OR 80 to 89 diastolic pressure"
+      },
+      {
+        "keywords": "tăng huyết áp giai đoạn 2, ngưỡng chẩn đoán",
+        "relation": "Được xác định bởi huyết áp tâm thu từ 140 mm Hg trở lên HOẶC huyết áp tâm trương từ 90 mm Hg trở lên",
+        "source": "High Blood Pressure Stage 2",
+        "target": "140 or higher systolic pressure OR 90 or higher diastolic pressure"
+      },
+      {
+        "keywords": "cơn tăng huyết áp, ngưỡng nguy hiểm",
+        "relation": "Được xác định bởi huyết áp tâm thu cao hơn 180 mm Hg HOẶC huyết áp tâm trương cao hơn 120 mm Hg",
+        "source": "Hypertensive Crisis",
+        "target": "Higher than 180 systolic pressure OR Higher than 120 diastolic pressure"
+      },
+      {
+        "keywords": "hành động khẩn cấp, chỉ định y tế",
+        "relation": "Yêu cầu liên hệ ngay với nhà cung cấp dịch vụ y tế",
+        "source": "Hypertensive Crisis",
+        "target": "Contact your provider immediately"
+      }
+    ]
+  },
+  "result_sha256": "809eb388a4cff5b5e4939304e5c945c1f521de98f75be53e5650ef5506b05fd2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

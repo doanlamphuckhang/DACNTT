@@ -1,0 +1,106 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 382,
+        "output_tokens": 912,
+        "seconds": 98.38733832599974
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biến chứng thần kinh xảy ra ở bệnh nhân đái tháo đường",
+        "name": "biến chứng thần kinh do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Phương pháp khám lâm sàng để đánh giá cảm giác",
+        "name": "khám cảm giác đau và cảm giác nhiệt",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Loại biến chứng thần kinh cụ thể liên quan đến sợi trục nhỏ",
+        "name": "biến chứng thần kinh sợi trục nhỏ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Công cụ/test đơn giản dùng để chẩn đoán",
+        "name": "Monofilament 10g",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Công cụ/test đơn giản dùng để chẩn đoán",
+        "name": "rung âm thoa 128 Hz",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Loại biến chứng thần kinh cụ thể liên quan đến sợi trục lớn",
+        "name": "biến chứng thần kinh sợi trục lớn",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Khả năng cảm giác cần được đánh giá",
+        "name": "cảm giác bảo vệ",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Biến chứng thần kinh tự chủ ở bệnh nhân đái tháo đường",
+        "name": "biến chứng thần kinh tự chủ do ĐTĐ",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, cảm giác, sợi trục nhỏ",
+        "relation": "được dùng để chẩn đoán",
+        "source": "khám cảm giác đau và cảm giác nhiệt",
+        "target": "biến chứng thần kinh sợi trục nhỏ"
+      },
+      {
+        "keywords": "chẩn đoán, monofilament, sợi trục lớn",
+        "relation": "được dùng để chẩn đoán",
+        "source": "Monofilament 10g",
+        "target": "biến chứng thần kinh sợi trục lớn"
+      },
+      {
+        "keywords": "chẩn đoán, rung, sợi trục lớn",
+        "relation": "được dùng để chẩn đoán",
+        "source": "rung âm thoa 128 Hz",
+        "target": "biến chứng thần kinh sợi trục lớn"
+      },
+      {
+        "keywords": "chẩn đoán, cảm giác bảo vệ",
+        "relation": "được dùng để chẩn đoán",
+        "source": "Monofilament 10g",
+        "target": "cảm giác bảo vệ"
+      },
+      {
+        "keywords": "chẩn đoán, cảm giác bảo vệ",
+        "relation": "được dùng để chẩn đoán",
+        "source": "rung âm thoa 128 Hz",
+        "target": "cảm giác bảo vệ"
+      },
+      {
+        "keywords": "phân loại, biến chứng thần kinh",
+        "relation": "bao gồm",
+        "source": "biến chứng thần kinh do ĐTĐ",
+        "target": "biến chứng thần kinh sợi trục nhỏ"
+      },
+      {
+        "keywords": "phân loại, biến chứng thần kinh",
+        "relation": "bao gồm",
+        "source": "biến chứng thần kinh do ĐTĐ",
+        "target": "biến chứng thần kinh sợi trục lớn"
+      },
+      {
+        "keywords": "phân loại, biến chứng thần kinh",
+        "relation": "bao gồm",
+        "source": "biến chứng thần kinh do ĐTĐ",
+        "target": "biến chứng thần kinh tự chủ do ĐTĐ"
+      }
+    ]
+  },
+  "result_sha256": "16187487344fc5461b0ce3303a47a609aa6f27d87d0e83bb18b46ce2c4bfcc75",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

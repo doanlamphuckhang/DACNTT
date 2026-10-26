@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 304,
+        "output_tokens": 540,
+        "seconds": 58.486905990001105
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý được chẩn đoán cho người bệnh.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Kế hoạch điều trị cần được tiếp tục.",
+        "name": "treatment plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Việc chăm sóc và theo dõi định kỳ.",
+        "name": "regular follow-up care",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hành động tự theo dõi tình trạng bệnh tại nhà.",
+        "name": "monitor your condition at home",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nhà cung cấp dịch vụ y tế (bác sĩ) chịu trách nhiệm điều chỉnh phác đồ.",
+        "name": "healthcare provider",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các loại thuốc được sử dụng trong kế hoạch điều trị.",
+        "name": "medicines",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, tiếp tục điều trị",
+        "relation": "Người bị chẩn đoán high blood pressure cần tiếp tục treatment plan.",
+        "source": "high blood pressure",
+        "target": "treatment plan"
+      },
+      {
+        "keywords": "theo dõi định kỳ, chăm sóc",
+        "relation": "Người bệnh high blood pressure cần regular follow-up care.",
+        "source": "high blood pressure",
+        "target": "regular follow-up care"
+      },
+      {
+        "keywords": "tự theo dõi, tại nhà",
+        "relation": "Người bệnh high blood pressure nên học cách monitor your condition at home.",
+        "source": "high blood pressure",
+        "target": "monitor your condition at home"
+      },
+      {
+        "keywords": "điều chỉnh thuốc, phác đồ",
+        "relation": "Healthcare provider có thể thay đổi hoặc thêm medicines vào treatment plan theo thời gian.",
+        "source": "healthcare provider",
+        "target": "medicines"
+      }
+    ]
+  },
+  "result_sha256": "f0e59993db1cd10d5b0f6ccf0ade17445a10d6d26d183c17dea073eff72c52e5",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

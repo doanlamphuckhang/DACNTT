@@ -1,0 +1,753 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T16:06:07+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 213,
+                  "start": 107,
+                  "text": "Các thiết bị đo cần được kiểm chuẩn định kỳ ( 6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo Bộ Y tế 2019, các thiết bị đo cần được kiểm chuẩn định kỳ (6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            107,
+            213
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              246.2,
+              541.2,
+              290.5
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.031054405392392875,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "3. HA có thể đo thủ công sử dụng HA kế thủy ngân hay HA kế đồng hồ, hoặc đo tự động sử dụng HA kế điện tử. Các thiết bị đo cần được kiểm chuẩn định kỳ ( 6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 3. HA có thể đo thủ công sử dụng HA kế thủy ngân hay HA kế đồng hồ, hoặc đo",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              518.4,
+              541.2,
+              637.5
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.028782894736842105,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "6. Nên đo HA ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút. Nếu số đo HA giữa 2 lần đo chênh nhau >10mmHg, cần đo lại thêm một vài lần, sau khi đã nghỉ thêm trên 5 phút. Giá trị HA ghi nhận là trung bình của hai lần đo cuối cùng. Với người có rối loạn nhịp tim như rung nhĩ, cần đo thêm một vài lần và đo thủ công sử dụng ống nghe để tăng độ chính xác. Nếu chưa bao giờ đo HA, cần đo HA ở cả hai cánh tay, tay nào có con số HA cao hơn sẽ dùng để theo dõi HA về sau. Ghi lại số đo HA theo đơn vị mmHg dưới dạng HA tâm thu/HA tâm trương (ví dụ 126/82 mmHg), không làm tròn số quá hàng đơn vị và thông báo kết quả cho người được đo.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Nên đo HA ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút. Nếu số đo HA",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "7001e860d6ea65ffd0987ca1b1bbeabbfd2d8767896b809fa12d1fed73281a09",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              58.2,
+              541.4,
+              126.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              76.6,
+              127.1,
+              541.8,
+              159.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              76.6,
+              192.8,
+              541.8,
+              225.2
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              72.0,
+              225.7,
+              541.4,
+              258.1
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              72.0,
+              258.7,
+              541.4,
+              341.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              72.0,
+              345.2,
+              502.4,
+              431.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.028438886647841874,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Phụ lục 2.1: QUY TRÌNH XÉT NGHIỆM ĐƯỜNG MÁU MAO MẠCH 1. Chỉ định a) Số lần đo đường máu mao mạch (ĐMMM) trong ngày, trong tuần, thời điểm đo được bác sỹ chỉ định dựa trên tình trạng bệnh và bệnh lý của người bệnh. - Các trường hợp bệnh nhân (BN) đang điều trị với Insulin, đang điều chỉnh liều thuốc nhiều lần trong ngày (thường trước các bữa ăn và sau các bữa ăn 1 hoặc 2 giờ). - Các trường hợp đang dùng ổn định các thuốc viên hạ đường máu: có thể thử đường máu 2 - 3 lần trong tuần vào trước, sau các giờ ăn và trước giờ đi ngủ. b) Các thời điểm khác: Người bệnh ĐTĐ có thể thử bất kể khi nào có các triệu chứng bất thường như: khát nhiều, tiểu nhiều, đói, bủn rủn tay chân, vã mồ hôi hoặc trước và sau khi luyện tập thể lực. 2. Chống chỉ định: Không có chống chỉ định tuyệt đối về thử ĐMMM. 3. Chuẩn bị a) Chuẩn bị người bệnh.\n- Kiểm tra họ tên người bệnh, giờ chỉ định thử đường máu. - Thông báo, hướng dẫn, giải thích để người bệnh hợp tác. - Đề nghị BN rửa sạch và lau khô tay hoặc sát trùng bằng bông cồn rồi để khô. - Để người bệnh ở tư thế thích hợp (ngồi hoặc nằm). b) Chuẩn bị dụng cụ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Phụ lục 2.1: QUY TRÌNH XÉT NGHIỆM ĐƯỜNG MÁU MAO MẠCH",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              58.4,
+              240.7,
+              85.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              86.0,
+              240.8,
+              140.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              141.0,
+              240.8,
+              264.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              265.2,
+              568.7,
+              319.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              320.4,
+              569.2,
+              347.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              348.0,
+              569.2,
+              375.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              375.6,
+              569.0,
+              416.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              95.4,
+              417.0,
+              306.8,
+              430.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.024313186813186814,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "B. Nguyên tắc điều trị 1. THA, ĐTĐ cần điều trị đúng và đủ hàng ngày; quản lý và theo dõi đều, điều trị lâu dài, chỉnh liều định kỳ. 2. Mục tiêu điều trị THA, ĐTĐ nhằm ngăn ngừa hoặc làm chậm tiến triển các biến chứng của THA, ĐTĐ trên cơ quan đích, nghĩa là cần đạt “huyết áp, đường huyết mục tiêu” và giảm tối đa “nguy cơ tổn thương cơ quan đích”, 3. Cần khởi trị sớm, tích cực để nhanh chóng đạt HA, đường huyết mục tiêu trong vòng 1- 3 tháng. 4. Chiến lược điều trị luôn bao gồm biện pháp thay đổi lối sống kết hợp thuốc hạ HA, hạ đường máu khi có chỉ định. 5. Tiếp tục duy trì lâu dài phác đồ điều trị khi đã đạt HA, đường huyết mục tiêu, cũng như cần theo dõi chặt để định kỳ chỉnh thuốc. 6. Kiểm soát đồng thời các yếu tố nguy cơ tim mạch khác như rối loạn lipid máu, chống đông... để tăng tối đa hiệu quả dự phòng tổn thương cơ quan đích và giảm thiểu nguy cơ tim mạch tổng thể. 7. Dùng thuốc hạ HA nhóm UCMC/UCTT nếu ĐTĐ có biến chứng thận (có protein niệu). 8. Chú ý cá thể hoá điều trị trên cơ sở đánh giá toàn diện HA, đường huyết, bộ lipid máu, hiệu quả/giá thành và khả năng tuân thủ điều trị.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / B. Nguyên tắc điều trị",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "d658b001dcceb7ad9b20ce5d25e4ad4b5a5e846b8baf3ea028fdd7d053ea6093",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              150.6,
+              541.2,
+              239.7
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.02420289855072464,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "2. Đo HA có thể tiến hành ở các tư thế ngồi ghế tựa (tư thế tiêu chuẩn) hoặc nằm lưng đặt giường. Tư thế đứng thẳng (đo vào thời điểm 1 phút hoặc 3 phút sau khi đứng dậy từ vị trí ngồi) dùng để phát hiện hạ HA tư thế, nhất là ở người cao tuổi, ĐTĐ hoặc có các bệnh lý dễ gây hạ HA tư thế. Khi đo HA cần đảm bảo người được đo thả lỏng, tránh co cứng cơ: nếu ở tư thế ngồi, thì ghế cần có tựa, tay duỗi thẳng thoải mái trên bàn, nếp khuỷu ngang mức với tim, không bắt chéo chân.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 2. Đo HA có thể tiến hành ở các tư thế ngồi ghế tựa (tư thế tiêu chuẩn) hoặc nằm",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "39d8f2ac0f87e1d47a1e32ae9c7c729506f6c91e7630547559fff48de2d99164",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              76.7,
+              57.6,
+              541.2,
+              72.2
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              72.0,
+              72.8,
+              521.0,
+              158.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              76.7,
+              162.3,
+              541.2,
+              176.8
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              72.0,
+              225.4,
+              541.2,
+              311.5
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              72.0,
+              312.1,
+              541.2,
+              413.5
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.022352647352647352,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "h) Bước 8: Đợi máy hiện kết quả (từ 5- 45 giây), đọc kết quả, thông báo kết quả cho BN, dặn dò BN những điều cần thiết (ăn ngay nếu đường máu thấp…). i) Bước 9: Bỏ ngay kim và que thử đã sử dụng vào hộp đựng rác thải y tế phù hợp. j) Bước 10: Thu dọn dụng cụ, rửa tay. 5. Đánh giá kết quả, ghi kết quả a) Đánh giá kết quả:\n- Mục tiêu của kết quả ĐMMM còn tùy thuộc vào từng bệnh nhân cụ thể. Theo phải kiểm soát chặt chẽ hơn. + Trước ăn: < 5,3 mmol/L. + Sau ăn 1h: < 7,8 mmol/L. + Sau ăn 2h: < 6,7 mmol/L. b) Báo bác sỹ và kịp thời xử trí khi kết quả đường máu bất thường quá cao (HI) hoặc quá thấp (LO). c) Ghi phiếu điều dưỡng - Ngày, giờ đo đường máu mao mạch - Ghi kết quả vào sổ theo dõi đường máu hoặc phiếu theo dõi- chăm sóc hoặc hồ sơ quản lý bệnh nhân. 6. Các nguyên nhân làm kết quả không chính xác và cách xử trí.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Phụ lục 2.1: QUY TRÌNH XÉT NGHIỆM ĐƯỜNG MÁU MAO MẠCH",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "10ec95c78cf3f5200a2a3eac4d3357e5a6d2b5609240656f959f458af000d85c",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          31
+        ],
+        "regions": [
+          {
+            "bbox": [
+              75.7,
+              695.5,
+              417.3,
+              709.8
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              75.7,
+              716.0,
+              181.6,
+              730.3
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              75.7,
+              737.0,
+              565.2,
+              766.2
+            ],
+            "page": 31
+          }
+        ],
+        "retrieval_score": 0.020887228130688894,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Bước 5. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao Chuyển tuyến trên.\nNếu glucose máu đạt mục tiêu điều trị cũng phải định kỳ chuyển tuyến trên để BN được đánh giá tổng thể, ít nhất 1 lần/năm.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Bước 5. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "6705562afe9b02b41466e301d1e1fc61a44c2e986e129fb53e3ecfd59c7a7303",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          23
+        ],
+        "regions": [
+          {
+            "bbox": [
+              71.9,
+              680.5,
+              413.5,
+              694.8
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              71.9,
+              701.1,
+              177.8,
+              715.5
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              71.9,
+              722.0,
+              561.3,
+              751.7
+            ],
+            "page": 23
+          }
+        ],
+        "retrieval_score": 0.020645645645645645,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Bước 5. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao Chuyển tuyến trên.\nNếu glucose máu đạt mục tiêu điều trị cũng phải định kỳ chuyển tuyến trên để BN được đánh giá tổng thể, ít nhất 1 lần/năm.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Bước 5. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-014",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16723752799953218,
+        "input_tokens": 319,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11185550689697,
+        "reasoning": "off",
+        "seconds": 0.8214159259987355,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.521870319824766
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6479858309976407,
+        "input_tokens": 3142,
+        "output_tokens": 140,
+        "peak_gpu_gib": 56.81673812866211,
+        "reasoning": "low",
+        "seconds": 15.5668146349999,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.99349052986272
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2019, thiết bị đo huyết áp cần được kiểm chuẩn bao lâu một lần?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2019, thiết bị đo huyết áp cần được kiểm chuẩn bao lâu một lần?",
+    "raw_answer": "Theo Bộ Y tế 2019, các thiết bị đo cần được kiểm chuẩn định kỳ (6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA. [1]",
+    "reasoning": "low",
+    "reasoning_text": "The user asks about how often blood pressure measuring devices need to be calibrated according to the 2019 Ministry of Health guideline.\n\nLooking at source [1]: \"Các thiết bị đo cần được kiểm chuẩn định kỳ ( 6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA.\"\n\nThis directly answers the question. I need to quote this sentence in full, keeping all clauses, conditions, and numbers.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+      "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+      "7001e860d6ea65ffd0987ca1b1bbeabbfd2d8767896b809fa12d1fed73281a09",
+      "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+      "d658b001dcceb7ad9b20ce5d25e4ad4b5a5e846b8baf3ea028fdd7d053ea6093",
+      "39d8f2ac0f87e1d47a1e32ae9c7c729506f6c91e7630547559fff48de2d99164",
+      "10ec95c78cf3f5200a2a3eac4d3357e5a6d2b5609240656f959f458af000d85c",
+      "6705562afe9b02b41466e301d1e1fc61a44c2e986e129fb53e3ecfd59c7a7303"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 17.08,
+    "source_usage": {
+      "retrieved_by_language": {
+        "vi": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 1
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 15.581,
+      "retrieve": 0.015,
+      "route": 0.824,
+      "verify": 0.501
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+            "score": 0.031054405392392875
+          },
+          {
+            "chunk_id": "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+            "score": 0.028782894736842105
+          },
+          {
+            "chunk_id": "7001e860d6ea65ffd0987ca1b1bbeabbfd2d8767896b809fa12d1fed73281a09",
+            "score": 0.028438886647841874
+          },
+          {
+            "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+            "score": 0.024313186813186814
+          },
+          {
+            "chunk_id": "d658b001dcceb7ad9b20ce5d25e4ad4b5a5e846b8baf3ea028fdd7d053ea6093",
+            "score": 0.02420289855072464
+          },
+          {
+            "chunk_id": "39d8f2ac0f87e1d47a1e32ae9c7c729506f6c91e7630547559fff48de2d99164",
+            "score": 0.022352647352647352
+          },
+          {
+            "chunk_id": "10ec95c78cf3f5200a2a3eac4d3357e5a6d2b5609240656f959f458af000d85c",
+            "score": 0.020887228130688894
+          },
+          {
+            "chunk_id": "6705562afe9b02b41466e301d1e1fc61a44c2e986e129fb53e3ecfd59c7a7303",
+            "score": 0.020645645645645645
+          }
+        ],
+        "query": "Theo Bộ Y tế 2019, thiết bị đo huyết áp cần được kiểm chuẩn bao lâu một lần?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Bộ Y tế 2019, các thiết bị đo cần được kiểm chuẩn định kỳ (6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Bộ Y tế 2019, các thiết bị đo cần được kiểm chuẩn định kỳ (6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.916145384311676,
+          "binding": "not_table",
+          "claim": "Theo Bộ Y tế 2019, các thiết bị đo cần được kiểm chuẩn định kỳ (6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA.",
+          "flags": [
+            "comparator_mismatch",
+            "copies_unit",
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.06781015545129776,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 61,
+            "kept": 57,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 563,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 767,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 748,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 636,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "copied_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "number_not_in_premise",
+              "unit_mismatch",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0057020061649382114,
+              0.9264878630638123,
+              0.06781015545129776
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.916145384311676,
+                0.05182447284460068,
+                0.032030221074819565
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.916145384311676,
+                0.05182447284460068,
+                0.032030221074819565
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "copies_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9133680462837219,
+                0.054355230182409286,
+                0.032276712357997894
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0
+      ],
+      "spans": {
+        "1": [
+          [
+            107,
+            213
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "991ad988d340ad9c87c64f83517226260433fbf33891dbec468e8789ca12b492",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 362,
+        "output_tokens": 578,
+        "seconds": 62.73829178799497
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thủ tục đo huyết áp",
+        "name": "đo HA",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Yêu cầu về trạng thái nghỉ ngơi trước khi đo",
+        "name": "nghỉ ngơi trong phòng yên tĩnh",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chất kích thích cần tránh",
+        "name": "cà phê",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hành vi cần tránh trước khi đo",
+        "name": "hút thuốc",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chất kích thích cần tránh",
+        "name": "rượu bia",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hành vi cần tránh trong khi đo",
+        "name": "nói chuyện",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chuẩn bị, thời gian, yên tĩnh",
+        "relation": "Cần thực hiện ít nhất 5-10 phút trước khi đo HA",
+        "source": "nghỉ ngơi trong phòng yên tĩnh",
+        "target": "đo HA"
+      },
+      {
+        "keywords": "chất kích thích, hạn chế, thời gian",
+        "relation": "Không dùng trong vòng 2 giờ trước khi đo HA",
+        "source": "cà phê",
+        "target": "đo HA"
+      },
+      {
+        "keywords": "chất kích thích, hạn chế, thời gian",
+        "relation": "Không thực hiện trong vòng 2 giờ trước khi đo HA",
+        "source": "hút thuốc",
+        "target": "đo HA"
+      },
+      {
+        "keywords": "chất kích thích, hạn chế, thời gian",
+        "relation": "Không dùng trong vòng 2 giờ trước khi đo HA",
+        "source": "rượu bia",
+        "target": "đo HA"
+      },
+      {
+        "keywords": "yêu cầu, trong quá trình đo",
+        "relation": "Không thực hiện trong khi đang đo HA",
+        "source": "nói chuyện",
+        "target": "đo HA"
+      }
+    ]
+  },
+  "result_sha256": "3338f52ed7f629f254090eac07d0875e5a29e8f1e4b0b59159bb446645bf7945",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

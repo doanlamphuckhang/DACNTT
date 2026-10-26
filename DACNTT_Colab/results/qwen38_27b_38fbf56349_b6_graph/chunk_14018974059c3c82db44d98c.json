@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 697,
+        "output_tokens": 1374,
+        "seconds": 148.90869171600207
+      }
+    ],
+    "entities": [
+      {
+        "description": "Loại đột quỵ ít gặp hơn ở người ĐTĐ so với người không ĐTĐ.",
+        "name": "Đột quị do xuất huyết",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường, nhóm người bệnh có nguy cơ và biểu hiện đặc thù.",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng đường huyết cao, liên hệ với dự hậu xấu.",
+        "name": "Glucose huyết tăng cao",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các biểu hiện như tê yếu, nói khó, rối loạn thị giác, chóng mặt.",
+        "name": "Triệu chứng thần kinh",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các triệu chứng thường đi kèm với đột quỵ xuất huyết.",
+        "name": "Nhức đầu, buồn ói, ói mửa",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hình ảnh cộng hưởng từ não, có độ nhạy và chuyên biệt tốt hơn CT.",
+        "name": "MRI não",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chụp hình cắt lớp điện toán, dùng để đánh giá tổn thương não.",
+        "name": "CT",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm tìm cục máu đông, mảng xơ vữa và bệnh nền tảng.",
+        "name": "Siêu âm động mạch cảnh",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Đánh giá tình trạng bệnh và yếu tố thuận lợi của đột quỵ.",
+        "name": "Xét nghiệm máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp, có thể gây triệu chứng thần kinh định vị ở người ĐTĐ.",
+        "name": "Hạ glucose huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh lý nền ở người ĐTĐ, liên quan đến nguy cơ đột quỵ.",
+        "name": "Xơ vữa động mạch",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chuyên gia cần tham vấn khi chỉ định xét nghiệm hình ảnh học.",
+        "name": "Bác sĩ chuyên khoa thần kinh",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đột quỵ, đái tháo đường, tần suất",
+        "relation": "Đột quị do xuất huyết ít gặp ở người ĐTĐ hơn người không ĐTĐ",
+        "source": "Đột quị do xuất huyết",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "đường huyết, tiên lượng, đột quỵ",
+        "relation": "Glucose huyết tăng cao liên hệ với dự hậu xấu ở người đột quỵ",
+        "source": "Glucose huyết tăng cao",
+        "target": "Đột quị do xuất huyết"
+      },
+      {
+        "keywords": "triệu chứng, đau đầu, nôn",
+        "relation": "Đột quị xuất huyết thường đi kèm với nhức đầu, buồn ói, ói mửa",
+        "source": "Đột quị do xuất huyết",
+        "target": "Nhức đầu, buồn ói, ói mửa"
+      },
+      {
+        "keywords": "hạ đường huyết, thần kinh, ĐTĐ",
+        "relation": "Ở người ĐTĐ có xơ vữa động mạch, cơn hạ glucose huyết có thể gây ra triệu chứng thần kinh định vị",
+        "source": "Hạ glucose huyết",
+        "target": "Triệu chứng thần kinh"
+      },
+      {
+        "keywords": "chẩn đoán hình ảnh, độ nhạy, độ chuyên biệt",
+        "relation": "MRI não có độ nhạy và độ chuyên biệt tốt hơn CT",
+        "source": "MRI não",
+        "target": "CT"
+      },
+      {
+        "keywords": "siêu âm, xơ vữa, cục máu đông",
+        "relation": "Siêu âm động mạch cảnh dùng để tìm cục máu đông, mảng xơ vữa và bệnh nền tảng",
+        "source": "Siêu âm động mạch cảnh",
+        "target": "Xơ vữa động mạch"
+      },
+      {
+        "keywords": "xét nghiệm máu, đường huyết, yếu tố nguy cơ",
+        "relation": "Xét nghiệm máu bao gồm đo glucose huyết để đánh giá yếu tố thuận lợi của đột quỵ",
+        "source": "Xét nghiệm máu",
+        "target": "Glucose huyết tăng cao"
+      },
+      {
+        "keywords": "chuyên khoa, chỉ định, hình ảnh học",
+        "relation": "Cần ý kiến của bác sĩ chuyên khoa thần kinh nhất là khi chỉ định các xét nghiệm hình ảnh học như MRI",
+        "source": "Bác sĩ chuyên khoa thần kinh",
+        "target": "MRI não"
+      },
+      {
+        "keywords": "triệu chứng, khởi phát đột ngột",
+        "relation": "Các triệu chứng thần kinh thường xuất hiện đột ngột trong đột quỵ",
+        "source": "Triệu chứng thần kinh",
+        "target": "Đột quị do xuất huyết"
+      },
+      {
+        "keywords": "ĐTĐ, xơ vữa, biến chứng",
+        "relation": "Người bệnh ĐTĐ có thể có xơ vữa động mạch làm tăng nguy cơ biến chứng thần kinh khi hạ đường huyết",
+        "source": "ĐTĐ",
+        "target": "Xơ vữa động mạch"
+      }
+    ]
+  },
+  "result_sha256": "450cde7463902f8bf2180486c565018adf66cd944183b37824e1e935c271b57e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

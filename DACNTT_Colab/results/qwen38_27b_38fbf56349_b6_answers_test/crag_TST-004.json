@@ -1,0 +1,799 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T02:27:06+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 576,
+                  "start": 421,
+                  "text": "d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L)."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L) kết hợp với triệu chứng kinh điển của tăng glucose huyết hoặc cơn tăng glucose huyết cấp thì đạt tiêu chí chẩn đoán đái tháo đường."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 781,
+                  "start": 577,
+                  "text": "Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Đối với tiêu chí này, chỉ cần một lần xét nghiệm duy nhất."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            421,
+            576
+          ],
+          [
+            577,
+            781
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-004",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.5365603479949641,
+        "input_tokens": 2611,
+        "output": "{\"grades\": {\"1\": \"dung\", \"2\": \"sai\", \"3\": \"sai\", \"4\": \"mo_ho\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 60,
+        "peak_gpu_gib": 57.74895143508911,
+        "reasoning": "off",
+        "seconds": 7.192257759998029,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.342303905417378
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.24244791900127893,
+        "input_tokens": 1033,
+        "output_tokens": 250,
+        "peak_gpu_gib": 57.356629371643066,
+        "reasoning": "low",
+        "seconds": 27.84755447900534,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.97744899605021
+      }
+    ],
+    "model_question": "Người có triệu chứng kinh điển của tăng glucose huyết thì glucose huyết tương bất kỳ từ mức nào là đạt tiêu chí chẩn đoán, và cần làm xét nghiệm mấy lần?",
+    "omitted": [],
+    "question": "Người có triệu chứng kinh điển của tăng glucose huyết thì glucose huyết tương bất kỳ từ mức nào là đạt tiêu chí chẩn đoán, và cần làm xét nghiệm mấy lần?",
+    "raw_answer": "- Glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L) kết hợp với triệu chứng kinh điển của tăng glucose huyết hoặc cơn tăng glucose huyết cấp thì đạt tiêu chí chẩn đoán đái tháo đường [1].\n- Đối với tiêu chí này, chỉ cần **một lần xét nghiệm duy nhất** [1].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the diagnostic criteria for diabetes mellitus in a patient with classic symptoms of hyperglycemia. Specifically, they want to know:\n1. What level of random plasma glucose meets the diagnostic criterion?\n2. How many times do they need to do the test?\n\nFrom document [1]:\n- Criterion d: \"BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L)\"\n- And: \"riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất\"\n\nSo the answer is:\n- Random plasma glucose ≥ 200 mg/dL (11.1 mmol/L)\n- Only one test is needed",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 35.649,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.206,
+      "generate": 27.854,
+      "retrieve": 0.012,
+      "verify": 0.415
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.8887823224067688
+          },
+          {
+            "chunk_id": "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+            "score": 0.8716446161270142
+          },
+          {
+            "chunk_id": "bc2639d4be841421881417e858fe1990aae5d55e75d9e148d7b74766ef56a7b9",
+            "score": 0.8712900876998901
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8671960830688477
+          },
+          {
+            "chunk_id": "bd91decfc2ef78bb48fb11f3060dbd455e524040181d74afe32839f318d7a0ec",
+            "score": 0.8660637736320496
+          },
+          {
+            "chunk_id": "35528be1a919aa4d4ab9b127aa814014d563494a8d7657c8bf826e761b268937",
+            "score": 0.8647624850273132
+          },
+          {
+            "chunk_id": "10ec95c78cf3f5200a2a3eac4d3357e5a6d2b5609240656f959f458af000d85c",
+            "score": 0.8644247055053711
+          },
+          {
+            "chunk_id": "6705562afe9b02b41466e301d1e1fc61a44c2e986e129fb53e3ecfd59c7a7303",
+            "score": 0.8644247055053711
+          }
+        ],
+        "query": "Người có triệu chứng kinh điển của tăng glucose huyết thì glucose huyết tương bất kỳ từ mức nào là đạt tiêu chí chẩn đoán, và cần làm xét nghiệm mấy lần?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "dung",
+          "sai",
+          "sai",
+          "mo_ho",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L) kết hợp với triệu chứng kinh điển của tăng glucose huyết hoặc cơn tăng glucose huyết cấp thì đạt tiêu chí chẩn đoán đái tháo đường.\n- Đối với tiêu chí này, chỉ cần **một lần xét nghiệm duy nhất**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L) kết hợp với triệu chứng kinh điển của tăng glucose huyết hoặc cơn tăng glucose huyết cấp thì đạt tiêu chí chẩn đoán đái tháo đường.",
+          "- Đối với tiêu chí này, chỉ cần **một lần xét nghiệm duy nhất**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.8476119637489319,
+          "binding": "not_table",
+          "claim": "Glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L) kết hợp với triệu chứng kinh điển của tăng glucose huyết hoặc cơn tăng glucose huyết cấp thì đạt tiêu chí chẩn đoán đái tháo đường.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.3345264494419098,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.8476119637489319,
+              0.14110399782657623,
+              0.011283986270427704
+            ],
+            "relation": "closest",
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 26,
+            "kept": 24,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 871,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 827,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.25708693265914917,
+              0.40838655829429626,
+              0.3345264494419098
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8476119637489319,
+                0.14110399782657623,
+                0.011283986270427704
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "comparator_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.690833568572998,
+                0.27954423427581787,
+                0.029622280970215797
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.671273946762085,
+                0.2427835315465927,
+                0.08594252914190292
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.8706180453300476,
+          "binding": "not_table",
+          "claim": "Đối với tiêu chí này, chỉ cần một lần xét nghiệm duy nhất.",
+          "contradicted_elsewhere": [
+            2
+          ],
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.9827682375907898,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 25,
+            "kept": 23,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 804,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 760,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.0018434944795444608,
+              0.015388180501759052,
+              0.9827682375907898
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              7
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8706180453300476,
+                0.023774603381752968,
+                0.10560735315084457
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.19882680475711823,
+                0.3904475271701813,
+                0.4107256531715393
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.07463595271110535,
+                0.4348416030406952,
+                0.49052244424819946
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 1,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            577,
+            781
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "3501652f81a037e85ae6d3de5dfd3c1b51c90361e33696dbdce3bdbfdd7630fc",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

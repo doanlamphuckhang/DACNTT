@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 420,
+        "output_tokens": 799,
+        "seconds": 85.86328082199998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hành động cắt móng chân thẳng hàng sau khi rửa và lau khô.",
+        "name": "tên móng chân",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng móng chân mọc vào trong da.",
+        "name": "móng mọc vào da",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng vô tình cắt vào da khi cắt móng.",
+        "name": "cắt da",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chuyên gia y tế được khuyến nghị cắt móng khi người bệnh gặp khó khăn.",
+        "name": "bác sĩ chân",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nguy cơ xảy ra khi sử dụng dụng cụ cắt móng chung tại tiệm.",
+        "name": "nhiễm trùng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Dụng cụ cá nhân nên mang theo khi đi làm móng để phòng tránh rủi ro.",
+        "name": "dụng cụ cắt móng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Dấu hiệu móng chân bất thường cần sự can thiệp của bác sĩ.",
+        "name": "móng dày hoặc vàng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hình dạng móng bất thường có thể dẫn đến mọc vào da.",
+        "name": "móng cong",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cắt móng, phòng ngừa, an toàn",
+        "relation": "Cắt móng thẳng hàng giúp ngăn ngừa việc cắt vào da.",
+        "source": "tên móng chân",
+        "target": "cắt da"
+      },
+      {
+        "keywords": "cắt móng, phòng ngừa, biến chứng",
+        "relation": "Cắt móng thẳng hàng giúp ngăn móng mọc vào da.",
+        "source": "tên móng chân",
+        "target": "móng mọc vào da"
+      },
+      {
+        "keywords": "chuyên môn, hạn chế vận động, thị giác",
+        "relation": "Bác sĩ chân nên cắt móng nếu người bệnh không nhìn thấy, cảm nhận hoặc với tới được chân.",
+        "source": "bác sĩ chân",
+        "target": "tên móng chân"
+      },
+      {
+        "keywords": "chuyên môn, dấu hiệu bệnh lý",
+        "relation": "Bác sĩ chân nên cắt móng nếu móng dày hoặc vàng.",
+        "source": "bác sĩ chân",
+        "target": "móng dày hoặc vàng"
+      },
+      {
+        "keywords": "chuyên môn, biến dạng móng",
+        "relation": "Bác sĩ chân nên cắt móng nếu móng cong và mọc vào da.",
+        "source": "bác sĩ chân",
+        "target": "móng cong"
+      },
+      {
+        "keywords": "vệ sinh, phòng ngừa, tiệm làm móng",
+        "relation": "Mang theo dụng cụ cắt móng riêng khi đi tiệm giúp ngăn ngừa nhiễm trùng.",
+        "source": "dụng cụ cắt móng",
+        "target": "nhiễm trùng"
+      }
+    ]
+  },
+  "result_sha256": "992e163f0804341fc28cfb0794cdc166a4647d4df8b2e81a663bddf86fa8ffd4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

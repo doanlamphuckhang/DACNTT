@@ -1,0 +1,126 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 496,
+        "output_tokens": 1299,
+        "seconds": 141.52569645499898
+      }
+    ],
+    "entities": [
+      {
+        "description": "Phương pháp đo huyết áp sử dụng máy tự động, cần xác định vị trí động mạch để điều chỉnh băng quấn.",
+        "name": "đo HA tự động",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Phương pháp đo huyết áp bằng tay, sử dụng ống nghe và bơm hơi thủ công.",
+        "name": "đo HA thủ công",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cấu trúc giải phẫu cần xác định vị trí đập rõ nhất để đặt băng quấn hoặc ống nghe.",
+        "name": "động mạch",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Dụng cụ quấn quanh cánh tay khi đo huyết áp, cần điều chỉnh vị trí tương ứng với động mạch.",
+        "name": "băng quấn",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Dụng cụ dùng để nghe tiếng đập mạch khi đo huyết áp thủ công.",
+        "name": "ống nghe",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số huyết áp tâm thu, tương ứng với số đo khi xuất hiện tiếng đập đầu tiên (pha I Korotkoff).",
+        "name": "HA tâm thu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp tâm trương, tương ứng với số đo khi mất hẳn tiếng đập (pha V Korotkoff).",
+        "name": "HA tâm trương",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tiếng đập đầu tiên nghe được bằng ống nghe, đánh dấu mức huyết áp tâm thu.",
+        "name": "pha I của Korotkoff",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Thời điểm mất hẳn tiếng đập nghe được bằng ống nghe, đánh dấu mức huyết áp tâm trương.",
+        "name": "pha V của Korotkoff",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mức áp suất bơm thêm sau khi không còn sờ thấy mạch đập trong quy trình đo thủ công.",
+        "name": "30mmHg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tốc độ xả hơi khuyến nghị khi đo huyết áp thủ công.",
+        "name": "2-5 mmHg/nhịp đập",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mốc giải phẫu dùng để đảm bảo vị trí đồng hồ kế hoặc mốc 0 của HA kế thủy ngân ngang bằng.",
+        "name": "tim",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đo HA tự động, băng quấn, động mạch",
+        "relation": "Cần xác định vị trí động mạch để điều chỉnh vị trí băng quấn khi đo HA tự động.",
+        "source": "đo HA tự động",
+        "target": "băng quấn"
+      },
+      {
+        "keywords": "đo HA thủ công, ống nghe, động mạch",
+        "relation": "Cần xác định vị trí động mạch để đặt ống nghe khi đo HA thủ công.",
+        "source": "đo HA thủ công",
+        "target": "ống nghe"
+      },
+      {
+        "keywords": "đo HA thủ công, bơm hơi, 30mmHg",
+        "relation": "Người đo bơm thêm 30mmHg sau khi không còn sờ thấy mạch đập.",
+        "source": "đo HA thủ công",
+        "target": "30mmHg"
+      },
+      {
+        "keywords": "đo HA thủ công, xả hơi, tốc độ",
+        "relation": "Xả hơi với tốc độ 2-5 mmHg/nhịp đập khi đo thủ công.",
+        "source": "đo HA thủ công",
+        "target": "2-5 mmHg/nhịp đập"
+      },
+      {
+        "keywords": "HA tâm thu, pha I Korotkoff, tiếng đập đầu tiên",
+        "relation": "HA tâm thu tương ứng với số đo HA lúc xuất hiện tiếng đập đầu tiên (pha I của Korotkoff).",
+        "source": "HA tâm thu",
+        "target": "pha I của Korotkoff"
+      },
+      {
+        "keywords": "HA tâm trương, pha V Korotkoff, mất tiếng đập",
+        "relation": "HA tâm trương tương ứng với số đo HA lúc mất hẳn tiếng đập (pha V của Korotkoff).",
+        "source": "HA tâm trương",
+        "target": "pha V của Korotkoff"
+      },
+      {
+        "keywords": "đo HA tự động, vị trí tim, tư thế đo",
+        "relation": "Vị trí đồng hồ kế phải ngang với vị trí của tim dù tư thế đo là ngồi, nằm hay đứng.",
+        "source": "đo HA tự động",
+        "target": "tim"
+      },
+      {
+        "keywords": "đo HA thủ công, HA kế thủy ngân, vị trí tim",
+        "relation": "Mốc 0 của HA kế thủy ngân phải ngang với vị trí của tim dù tư thế đo là ngồi, nằm hay đứng.",
+        "source": "đo HA thủ công",
+        "target": "tim"
+      }
+    ]
+  },
+  "result_sha256": "aaa09b06edbcb0ac04c6737641e2cbcd377a41f27f1196ee8fd79b53718c6ff9",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

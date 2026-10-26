@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 394,
+        "output_tokens": 566,
+        "seconds": 61.19914293600232
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 1",
+        "name": "Đái tháo đường típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "Đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc insulin",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Biện pháp thay đổi lối sống",
+        "name": "thay đổi lối sống",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thuốc viên điều trị đái tháo đường",
+        "name": "thuốc viên",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng lâm sàng của bệnh nhân",
+        "name": "bệnh cảnh lâm sàng",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, bắt buộc, insulin",
+        "relation": "Điều trị bắt buộc dùng insulin",
+        "source": "Đái tháo đường típ 1",
+        "target": "insulin"
+      },
+      {
+        "keywords": "điều trị, lối sống",
+        "relation": "Điều trị bao gồm thay đổi lối sống",
+        "source": "Đái tháo đường típ 2",
+        "target": "thay đổi lối sống"
+      },
+      {
+        "keywords": "điều trị, thuốc viên",
+        "relation": "Điều trị bao gồm dùng thuốc viên",
+        "source": "Đái tháo đường típ 2",
+        "target": "thuốc viên"
+      },
+      {
+        "keywords": "điều trị, insulin",
+        "relation": "Điều trị có thể dùng insulin",
+        "source": "Đái tháo đường típ 2",
+        "target": "insulin"
+      },
+      {
+        "keywords": "quyết định, dùng insulin, lâm sàng",
+        "relation": "Quyết định có cần dùng ngay insulin hay không dựa trên bệnh cảnh lâm sàng",
+        "source": "bệnh cảnh lâm sàng",
+        "target": "insulin"
+      }
+    ]
+  },
+  "result_sha256": "136d324e82ff3e862b180aa080b69f34f31643662cc371c8874b679452c30415",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

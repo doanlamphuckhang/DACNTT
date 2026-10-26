@@ -1,0 +1,116 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 529,
+        "output_tokens": 1034,
+        "seconds": 111.07555686400156
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường type 2, có thể được phòng ngừa hoặc trì hoãn.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các yếu tố nguy cơ dẫn đến bệnh tiểu đường type 2.",
+        "name": "risk factors",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng thừa cân, một yếu tố cần can thiệp để giảm nguy cơ.",
+        "name": "overweight",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hành động giảm cân, cụ thể là giảm 5-7% cân nặng hiện tại.",
+        "name": "lose weight",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hoạt động thể chất, ví dụ như đi bộ, tối thiểu 30 phút mỗi ngày.",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chế độ ăn uống lành mạnh, bao gồm khẩu phần nhỏ hơn và ít chất béo.",
+        "name": "healthy foods",
+        "type": "lối sống"
+      },
+      {
+        "description": "Đồ uống có đường, nên được thay thế bằng nước.",
+        "name": "sweetened beverages",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nước, được khuyến nghị uống thay cho đồ uống có đường.",
+        "name": "water",
+        "type": "lối sống"
+      },
+      {
+        "description": "Những thay đổi lối sống lâu dài để phòng ngừa bệnh.",
+        "name": "lifestyle changes",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chương trình nghiên cứu do NIH tài trợ về phòng ngừa tiểu đường.",
+        "name": "Diabetes Prevention Program",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ, bệnh tiểu đường",
+        "relation": "Có các yếu tố nguy cơ cho bệnh tiểu đường type 2.",
+        "source": "risk factors",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "giảm cân, phòng ngừa, 5-7%",
+        "relation": "Giảm 5 đến 7% cân nặng hiện tại có thể ngăn ngừa hoặc trì hoãn bệnh tiểu đường.",
+        "source": "lose weight",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "thừa cân, giảm cân",
+        "relation": "Nếu thừa cân, cần giảm cân và duy trì để giảm nguy cơ.",
+        "source": "overweight",
+        "target": "lose weight"
+      },
+      {
+        "keywords": "hoạt động thể chất, 30 phút, 5 ngày/tuần",
+        "relation": "Thực hiện ít nhất 30 phút hoạt động thể chất 5 ngày/tuần giúp giảm nguy cơ.",
+        "source": "physical activity",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "ăn uống, calo, giảm cân",
+        "relation": "Ăn các thực phẩm lành mạnh và khẩu phần nhỏ hơn giúp giảm lượng calo và hỗ trợ giảm cân.",
+        "source": "healthy foods",
+        "target": "lose weight"
+      },
+      {
+        "keywords": "nước, đồ uống có đường",
+        "relation": "Nên uống nước thay vì đồ uống có đường.",
+        "source": "water",
+        "target": "sweetened beverages"
+      },
+      {
+        "keywords": "lối sống, phòng ngừa, lâu dài",
+        "relation": "Thay đổi lối sống lâu dài là cơ hội tốt nhất để phòng ngừa bệnh tiểu đường type 2.",
+        "source": "lifestyle changes",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "nghiên cứu, NIH, phòng ngừa",
+        "relation": "Nghiên cứu từ chương trình này cho thấy các bước để giảm nguy cơ phát triển bệnh.",
+        "source": "Diabetes Prevention Program",
+        "target": "type 2 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "6f986adb02a8fd27d63ea2a91bb6bdd6dcae5019f2d7dc955c99b7850ae13ae3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

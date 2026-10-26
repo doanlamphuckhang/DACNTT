@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 638,
+        "output_tokens": 1501,
+        "seconds": 161.22520270899986
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hình thức phổ biến nhất của bệnh tiểu đường, xảy ra khi tuyến tụy không sản xuất đủ insulin hoặc cơ thể gặp khó khăn trong việc sử dụng insulin.",
+        "name": "Type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng các tế bào cơ, mỡ và gan không phản ứng tốt với insulin.",
+        "name": "insulin resistance",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mức đường trong máu tăng lên khi không có đủ insulin để cân bằng.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng mức đường trong máu cao hơn bình thường nhưng chưa đủ để chẩn đoán là tiểu đường type 2.",
+        "name": "prediabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Yếu tố nguy cơ làm tăng khả năng phát triển bệnh tiểu đường type 2.",
+        "name": "overweight",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Yếu tố nguy cơ làm tăng khả năng phát triển bệnh tiểu đường type 2.",
+        "name": "obesity",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm tuổi có nguy cơ cao hơn, mặc dù trẻ em và thanh thiếu niên cũng có thể mắc bệnh.",
+        "name": "age 35 or older",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tiền sử gia đình mắc bệnh tiểu đường type 2 là yếu tố nguy cơ không thể thay đổi.",
+        "name": "family history of type 2 diabetes",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thiếu hoạt động thể chất do công việc ngồi lâu hoặc khó di chuyển làm tăng nguy cơ mắc bệnh.",
+        "name": "not physically active",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hút thuốc lá, thuốc điện tử hoặc tiếp xúc khói thuốc thụ động làm tăng nguy cơ mắc bệnh.",
+        "name": "smoke",
+        "type": "lối sống"
+      },
+      {
+        "description": "Loại tiểu đường phát triển trong thai kỳ, tiền sử mắc bệnh này làm tăng nguy cơ mắc type 2.",
+        "name": "gestational diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp giúp ngăn ngừa hoặc trì hoãn bệnh tiểu đường type 2.",
+        "name": "maintaining a healthy weight",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguyên nhân, cơ chế bệnh sinh",
+        "relation": "Type 2 diabetes phát triển khi cơ thể gặp khó khăn trong việc sử dụng insulin, một tình trạng gọi là insulin resistance.",
+        "source": "Type 2 diabetes",
+        "target": "insulin resistance"
+      },
+      {
+        "keywords": "hậu quả, sinh lý bệnh",
+        "relation": "Khi không có đủ insulin để cân bằng, blood glucose levels bắt đầu tăng lên.",
+        "source": "insulin resistance",
+        "target": "blood glucose levels"
+      },
+      {
+        "keywords": "định nghĩa, giai đoạn tiền bệnh",
+        "relation": "Prediabetes là tình trạng blood glucose levels cao hơn bình thường nhưng chưa đủ để chẩn đoán là type 2 diabetes.",
+        "source": "prediabetes",
+        "target": "blood glucose levels"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, béo phì",
+        "relation": "Người có overweight có khả năng phát triển Type 2 diabetes cao hơn.",
+        "source": "overweight",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, béo phì",
+        "relation": "Người có obesity có khả năng phát triển Type 2 diabetes cao hơn.",
+        "source": "obesity",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, tuổi tác",
+        "relation": "Người ở độ tuổi 35 trở lên có nguy cơ phát triển Type 2 diabetes cao hơn, mặc dù trẻ em cũng có thể mắc.",
+        "source": "age 35 or older",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "yếu tố di truyền, tiền sử gia đình",
+        "relation": "Người có family history of type 2 diabetes có nguy cơ phát triển bệnh cao hơn.",
+        "source": "family history of type 2 diabetes",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "yếu tố lối sống, thiếu vận động",
+        "relation": "Người không hoạt động thể chất có nguy cơ phát triển Type 2 diabetes cao hơn.",
+        "source": "not physically active",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "yếu tố lối sống, thuốc lá",
+        "relation": "Người hút thuốc hoặc tiếp xúc khói thuốc có nguy cơ phát triển Type 2 diabetes cao hơn.",
+        "source": "smoke",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, thai kỳ",
+        "relation": "Tiền sử mắc gestational diabetes làm tăng nguy cơ phát triển Type 2 diabetes.",
+        "source": "gestational diabetes",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "phòng ngừa, biện pháp can thiệp",
+        "relation": "Duy trì cân nặng khỏe mạnh có thể giúp ngăn ngừa hoặc trì hoãn Type 2 diabetes.",
+        "source": "maintaining a healthy weight",
+        "target": "Type 2 diabetes"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, tiến triển bệnh",
+        "relation": "Người có prediabetes có nguy cơ phát triển Type 2 diabetes cao hơn.",
+        "source": "prediabetes",
+        "target": "Type 2 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "5404f645754ab0263007ce42200ab53e0f36bad01119f99ebf7fda4d63517357",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

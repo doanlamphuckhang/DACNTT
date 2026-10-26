@@ -1,0 +1,105 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 360,
+        "output_tokens": 883,
+        "seconds": 95.85391454199998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nền chính được đề cập trong hướng dẫn",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng thận liên quan đến đái tháo đường",
+        "name": "biến chứng thận do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng bệnh lý thận mạn tính",
+        "name": "bệnh thận mạn",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng cụ thể của bệnh thận mạn",
+        "name": "Rối loạn điện giải",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Phương pháp đánh giá lâm sàng",
+        "name": "Khám lâm sàng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Xét nghiệm cận lâm sàng",
+        "name": "điện tâm đồ",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm cận lâm sàng",
+        "name": "điện giải đồ",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số được loại trừ khỏi bảng này",
+        "name": "ACR",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số được loại trừ khỏi bảng này",
+        "name": "độ thanh lọc cầu thận ước tính",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng, đái tháo đường",
+        "relation": "Biến chứng thận do ĐTĐ là biến chứng của bệnh ĐTĐ típ 2",
+        "source": "biến chứng thận do ĐTĐ",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "biến chứng, thận mạn",
+        "relation": "Rối loạn điện giải là biến chứng của bệnh thận mạn",
+        "source": "Rối loạn điện giải",
+        "target": "bệnh thận mạn"
+      },
+      {
+        "keywords": "đánh giá, lâm sàng",
+        "relation": "Khám lâm sàng được dùng để đánh giá Rối loạn điện giải",
+        "source": "Khám lâm sàng",
+        "target": "Rối loạn điện giải"
+      },
+      {
+        "keywords": "đánh giá, cận lâm sàng",
+        "relation": "Điện tâm đồ được dùng để đánh giá Rối loạn điện giải",
+        "source": "điện tâm đồ",
+        "target": "Rối loạn điện giải"
+      },
+      {
+        "keywords": "đánh giá, cận lâm sàng",
+        "relation": "Điện giải đồ được dùng để đánh giá Rối loạn điện giải",
+        "source": "điện giải đồ",
+        "target": "Rối loạn điện giải"
+      },
+      {
+        "keywords": "loại trừ, xét nghiệm",
+        "relation": "ACR không nằm trong các xét nghiệm đánh giá bổ sung ngoài ACR và độ thanh lọc cầu thận ước tính",
+        "source": "ACR",
+        "target": "biến chứng thận do ĐTĐ"
+      },
+      {
+        "keywords": "loại trừ, chỉ số",
+        "relation": "Độ thanh lọc cầu thận ước tính không nằm trong các xét nghiệm đánh giá bổ sung ngoài ACR và độ thanh lọc cầu thận ước tính",
+        "source": "độ thanh lọc cầu thận ước tính",
+        "target": "biến chứng thận do ĐTĐ"
+      }
+    ]
+  },
+  "result_sha256": "3892940fef082265cc3c5fef77b6ae3f18c6332b9102d94e4a507bdb5c823ee8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

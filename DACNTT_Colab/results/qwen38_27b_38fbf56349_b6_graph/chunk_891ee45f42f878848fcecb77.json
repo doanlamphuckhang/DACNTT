@@ -1,0 +1,40 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 311,
+        "output_tokens": 273,
+        "seconds": 29.469446425999195
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được khuyến cáo trong bảng 2 cho người bệnh đái tháo đường",
+        "name": "Siêu âm tim, Doppler mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm đối tượng áp dụng các xét nghiệm trong bảng 2",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "lần đầu, xét nghiệm, đái tháo đường",
+        "relation": "Xét nghiệm được thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "Siêu âm tim, Doppler mạch",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, tùy tình trạng, xét nghiệm",
+        "relation": "Tần suất tái khám xét nghiệm tùy thuộc vào tình trạng người bệnh",
+        "source": "Siêu âm tim, Doppler mạch",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "17c0ffe1c724eec8189c32f94fb2f252c9832fa95c086678f4db316ee42f5354",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

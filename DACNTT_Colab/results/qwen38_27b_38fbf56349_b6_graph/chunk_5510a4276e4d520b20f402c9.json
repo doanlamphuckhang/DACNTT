@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 362,
+        "output_tokens": 762,
+        "seconds": 82.68839334699805
+      }
+    ],
+    "entities": [
+      {
+        "description": "Loại insulin được liệt kê trong bảng sinh khả dụng",
+        "name": "Insulin glargine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thời gian khởi đầu tác dụng của Insulin glargine",
+        "name": "30-60 phút",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đặc điểm đỉnh tác dụng của Insulin glargine",
+        "name": "Không đỉnh",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời gian kéo dài tác dụng của Insulin glargine",
+        "name": "24 giờ",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố cá nhân ảnh hưởng đến thời gian tác dụng của insulin",
+        "name": "cơ địa BN",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Yếu tố kỹ thuật ảnh hưởng đến thời gian tác dụng của insulin",
+        "name": "vị trí tiêm chích",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nguồn gốc dữ liệu cho các thông số thời gian tác dụng",
+        "name": "thử nghiệm lâm sàng",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "khởi đầu tác dụng, insulin",
+        "relation": "Insulin glargine có thời gian khởi đầu tác dụng là 30-60 phút",
+        "source": "Insulin glargine",
+        "target": "30-60 phút"
+      },
+      {
+        "keywords": "đỉnh tác dụng, insulin",
+        "relation": "Insulin glargine có đặc điểm không có đỉnh tác dụng",
+        "source": "Insulin glargine",
+        "target": "Không đỉnh"
+      },
+      {
+        "keywords": "thời gian tác dụng, insulin",
+        "relation": "Insulin glargine có thời gian kéo dài tác dụng là 24 giờ",
+        "source": "Insulin glargine",
+        "target": "24 giờ"
+      },
+      {
+        "keywords": "biến đổi, cá nhân hóa",
+        "relation": "Thời gian tác dụng của Insulin glargine có thể thay đổi tùy cơ địa BN",
+        "source": "cơ địa BN",
+        "target": "Insulin glargine"
+      },
+      {
+        "keywords": "kỹ thuật tiêm, biến đổi",
+        "relation": "Thời gian tác dụng của Insulin glargine có thể thay đổi tùy vị trí tiêm chích",
+        "source": "vị trí tiêm chích",
+        "target": "Insulin glargine"
+      },
+      {
+        "keywords": "dữ liệu, nguồn gốc",
+        "relation": "Các thông số thời gian tác dụng của Insulin glargine dựa vào kết quả của các thử nghiệm lâm sàng",
+        "source": "thử nghiệm lâm sàng",
+        "target": "Insulin glargine"
+      }
+    ]
+  },
+  "result_sha256": "8a4fe7c3b7a296ae32fdb7f2c610b26e8f07fe58382d8b58af6fdaaee69a711d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

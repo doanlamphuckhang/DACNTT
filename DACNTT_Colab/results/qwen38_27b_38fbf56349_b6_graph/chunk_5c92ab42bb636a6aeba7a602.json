@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 369,
+        "output_tokens": 501,
+        "seconds": 54.68541766000271
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tiền sử gia đình có bệnh tim mạch",
+        "name": "Family history of heart disease",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh tim mạch",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhồi máu cơ tim",
+        "name": "heart attack",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đái tháo đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đột quỵ",
+        "name": "stroke",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các bước bảo vệ bản thân khỏi bệnh tim",
+        "name": "protect yourself from heart disease",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "risk factor, family history",
+        "relation": "Family history of heart disease may add to chances of developing heart disease",
+        "source": "Family history of heart disease",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "age 50, double chance, risk",
+        "relation": "Having a family member with heart attack before age 50 doubles chance of developing heart disease",
+        "source": "heart attack",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "diabetes, prevention, importance",
+        "relation": "If you have diabetes, it is important to take steps to protect yourself from heart disease",
+        "source": "diabetes",
+        "target": "protect yourself from heart disease"
+      },
+      {
+        "keywords": "diabetes, stroke risk, prevention",
+        "relation": "If you have diabetes, it is important to decrease chances of having a stroke",
+        "source": "diabetes",
+        "target": "stroke"
+      }
+    ]
+  },
+  "result_sha256": "aa7a95c3d7617f58d55b7db28348e1fcba0beeac148b903dd9e9faf43b413783",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

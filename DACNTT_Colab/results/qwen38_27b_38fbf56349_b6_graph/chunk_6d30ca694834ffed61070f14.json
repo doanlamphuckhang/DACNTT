@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 382,
+        "output_tokens": 876,
+        "seconds": 93.83379971199997
+      }
+    ],
+    "entities": [
+      {
+        "description": "Body part requiring regular examination and care.",
+        "name": "feet",
+        "type": "biological_structure"
+      },
+      {
+        "description": "Routine appointment with a medical professional.",
+        "name": "health care visit",
+        "type": "medical_event"
+      },
+      {
+        "description": "Thorough examination of the feet, including feeling and pulses.",
+        "name": "foot exam",
+        "type": "medical_procedure"
+      },
+      {
+        "description": "A condition affecting blood flow to the limbs.",
+        "name": "peripheral artery disease",
+        "type": "disease"
+      },
+      {
+        "description": "Open sores on the feet.",
+        "name": "foot ulcers",
+        "type": "complication"
+      },
+      {
+        "description": "Surgical removal of a body part, specifically mentioned in the context of feet.",
+        "name": "amputation",
+        "type": "complication"
+      },
+      {
+        "description": "Reduced or absent sensation in the feet.",
+        "name": "loss of feeling",
+        "type": "symptom"
+      },
+      {
+        "description": "Alterations in the structural form of the feet.",
+        "name": "changes in the shape of your feet",
+        "type": "symptom"
+      },
+      {
+        "description": "Methods and practices to maintain foot health.",
+        "name": "foot care",
+        "type": "treatment"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "routine check, patient action",
+        "relation": "Patients should ask their health care team to check their feet at each visit.",
+        "source": "health care visit",
+        "target": "feet"
+      },
+      {
+        "keywords": "examination components, pulses, sensation",
+        "relation": "A thorough foot exam includes a check of the feeling and pulses in the feet.",
+        "source": "foot exam",
+        "target": "feet"
+      },
+      {
+        "keywords": "risk factor, frequency",
+        "relation": "Patients with peripheral artery disease should get a thorough foot exam at each health care visit.",
+        "source": "peripheral artery disease",
+        "target": "foot exam"
+      },
+      {
+        "keywords": "history, frequency",
+        "relation": "Patients who had foot ulcers in the past should get a thorough foot exam at each health care visit.",
+        "source": "foot ulcers",
+        "target": "foot exam"
+      },
+      {
+        "keywords": "history, frequency",
+        "relation": "Patients who had an amputation in the past should get a thorough foot exam at each health care visit.",
+        "source": "amputation",
+        "target": "foot exam"
+      },
+      {
+        "keywords": "symptom, frequency",
+        "relation": "Patients with loss of feeling in their feet should get a thorough foot exam at each health care visit.",
+        "source": "loss of feeling",
+        "target": "foot exam"
+      },
+      {
+        "keywords": "symptom, frequency",
+        "relation": "Patients with changes in the shape of their feet should get a thorough foot exam at each health care visit.",
+        "source": "changes in the shape of your feet",
+        "target": "foot exam"
+      },
+      {
+        "keywords": "education, self-management",
+        "relation": "The health care team should show patients how to care for their feet.",
+        "source": "health care team",
+        "target": "foot care"
+      }
+    ]
+  },
+  "result_sha256": "30deb22921d3937a780a27d06abda8f83571bd365c3f90546bf4bd99e5e92d54",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

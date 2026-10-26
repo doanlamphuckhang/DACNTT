@@ -1,0 +1,99 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 423,
+        "output_tokens": 813,
+        "seconds": 88.24775269899692
+      }
+    ],
+    "entities": [
+      {
+        "description": "Quá trình điều trị cần được theo dõi định kỳ",
+        "name": "treatment",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các loại thuốc được kê đơn, cần dùng đều đặn",
+        "name": "medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Các xét nghiệm máu để kiểm tra hiệu quả điều trị",
+        "name": "blood tests",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm thuốc hạ cholesterol",
+        "name": "statin",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Bảng lipid máu được chỉ định sau khi dùng statin",
+        "name": "lipid panel",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Mức cholesterol trong máu cần duy trì ở mức khỏe mạnh",
+        "name": "cholesterol levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các dấu hiệu của biến chứng cần báo cho bác sĩ",
+        "name": "symptoms of complications",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Huyết áp cần được theo dõi",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đường huyết cần được theo dõi",
+        "name": "blood sugar",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tuân thủ điều trị, dùng thuốc",
+        "relation": "Cần dùng thuốc đều đặn theo chỉ định và không tự ý thay đổi liều lượng",
+        "source": "treatment",
+        "target": "medicines"
+      },
+      {
+        "keywords": "theo dõi hiệu quả thuốc, thời gian xét nghiệm",
+        "relation": "Nếu bắt đầu dùng statin, bác sĩ có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng",
+        "source": "statin",
+        "target": "lipid panel"
+      },
+      {
+        "keywords": "tần suất xét nghiệm, duy trì chỉ số",
+        "relation": "Xét nghiệm lặp lại mỗi 3 đến 12 tháng để đảm bảo mức cholesterol duy trì ở mức khỏe mạnh",
+        "source": "lipid panel",
+        "target": "cholesterol levels"
+      },
+      {
+        "keywords": "biến chứng, liên hệ y tế",
+        "relation": "Cần gọi cho nhà cung cấp dịch vụ y tế nếu có bất kỳ triệu chứng nào của biến chứng",
+        "source": "symptoms of complications",
+        "target": "treatment"
+      },
+      {
+        "keywords": "huyết áp, liên hệ y tế",
+        "relation": "Cần gọi cho nhà cung cấp dịch vụ y tế nếu có vấn đề về huyết áp",
+        "source": "blood pressure",
+        "target": "treatment"
+      },
+      {
+        "keywords": "đường huyết, liên hệ y tế",
+        "relation": "Cần gọi cho nhà cung cấp dịch vụ y tế nếu có vấn đề về đường huyết",
+        "source": "blood sugar",
+        "target": "treatment"
+      }
+    ]
+  },
+  "result_sha256": "37dae98f8e65c8ae8520044b59ddf9b8bd50f12b2b2a381a96d7ba381107c7b2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

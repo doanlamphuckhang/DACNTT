@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 651,
+        "output_tokens": 1145,
+        "seconds": 123.77663199699964
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp cần được ngăn ngừa và xử trí.",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thuốc điều trị đái tháo đường, cần điều chỉnh liều trước tập.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm dinh dưỡng cần bổ sung để ngăn ngừa hoặc xử trí hạ đường huyết.",
+        "name": "carbohydrate",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bệnh lý đái tháo đường loại 1, có nguy cơ tăng đường huyết khi tập nếu có ceton.",
+        "name": "đái tháo đường típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số phản ánh tình trạng nhiễm toan ceton, chống chỉ định tập thể dục nếu có.",
+        "name": "ceton",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh lý đái tháo đường loại 2, lợi ích từ tập thể dục được ghi nhận rõ.",
+        "name": "đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hình thức vận động thuận tiện, không tốn chi phí, được khuyến cáo.",
+        "name": "đi bộ",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hình thức luyện tập như kéo dây thun, nâng tạ, nên tập 2-3 lần/tuần.",
+        "name": "tập kháng lực",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số cần kiểm soát, được cải thiện nhờ chương trình luyện tập.",
+        "name": "đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số được giảm và duy trì nhờ tập thể dục.",
+        "name": "cân nặng",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ngăn ngừa, liều lượng, tập thể lực",
+        "relation": "Cần giảm liều insulin trước tập để ngăn ngừa hạ đường huyết.",
+        "source": "insulin",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "dinh dưỡng, phòng ngừa, tập thể lực",
+        "relation": "Ăn thêm carbohydrate trước và trong khi tập giúp ngăn ngừa hạ đường huyết.",
+        "source": "carbohydrate",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "chống chỉ định, nhiễm toan, an toàn",
+        "relation": "Nếu có ceton và đường huyết cao do ngưng insulin, không nên thể dục.",
+        "source": "đái tháo đường típ 1",
+        "target": "ceton"
+      },
+      {
+        "keywords": "kiểm soát, hiệu quả, luyện tập",
+        "relation": "Chương trình luyện tập thể lực có hiệu quả cải thiện kiểm soát đường huyết.",
+        "source": "đái tháo đường típ 2",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "giảm cân, duy trì, lợi ích",
+        "relation": "Luyện tập thể lực giúp giảm và duy trì cân nặng.",
+        "source": "đái tháo đường típ 2",
+        "target": "cân nặng"
+      },
+      {
+        "keywords": "phù hợp, chi phí, thời gian",
+        "relation": "Đi bộ là hình thức vận động thuận tiện và dễ áp dụng cho bệnh nhân.",
+        "source": "đi bộ",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "tần suất, thời lượng, khuyến cáo",
+        "relation": "Đi bộ tổng cộng 150 phút mỗi tuần giúp cải thiện kiểm soát đường huyết.",
+        "source": "đi bộ",
+        "target": "đường huyết"
+      },
+      {
+        "keywords": "tần suất, nâng tạ, kéo dây thun",
+        "relation": "Nên tập kháng lực 2-3 lần mỗi tuần cho bệnh nhân đái tháo đường típ 2.",
+        "source": "tập kháng lực",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "giảm liều, thuốc uống, hỗ trợ điều trị",
+        "relation": "Luyện tập thể lực giúp giảm nhu cầu sử dụng insulin.",
+        "source": "đái tháo đường típ 2",
+        "target": "insulin"
+      }
+    ]
+  },
+  "result_sha256": "9d6d6bc115a4b476786b694fd17e64f259ddbee30b0ff43d5677be4449e943ff",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

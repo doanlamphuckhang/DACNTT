@@ -1,0 +1,1143 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T19:25:13+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm tầm soát biến chứng thận hiệu quả nhất là định lượng tỷ lệ albumin/creatinine nước tiểu (ACR) trong mẫu nước tiểu bất kỳ, kết hợp với đánh giá tốc độ lọc cầu thận ước tính (eGFR)."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Bệnh thận do đái tháo đường được định nghĩa khi có albumin niệu bền vững với ACR từ 30 mg/g trở lên (tương đương 3 mg/mmol) duy trì trong ít nhất 3 tháng, hoặc eGFR dưới 60 ml/phút/1,73 m² duy trì trong ít nhất 3 tháng, sau khi đã loại trừ nguyên nhân thận khác."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường không có triệu chứng rõ ràng cho đến khi bệnh đã tiến triển nặng."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "translation_not_equivalent",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n1. Cần tầm soát biến chứng thận cho người bệnh ĐTĐ típ 1 sau 5 năm và người bệnh ĐTĐ típ 2 ngay khi chẩn đoán. Tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất. Tầm soát và đánh giá lại tối thiểu 6-12 tháng một lần. BN có tỷ số A/C > 30mg/g và/hoặc eGFR < 60mL/ph/1,73m2 da được định nghĩa là bệnh thận do ĐTĐ và theo dõi sát hơn (mỗi 6 tháng)",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.030158730158730156,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.0293236301369863,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n2. Kiểm soát đường huyết chặt chẽ là nền tảng để phòng ngừa và làm chậm biến chứng thận do ĐTĐ. Metformin là thuốc lựa chọn đầu tay trừ khi có chống chỉ định (eGFR < 30mL/ph/1,73m2 da). Ức chế SGLT-2 được chỉ định là thuốc hàng thứ nhì khi có tỷ số A/C > 30 mg/g. Nếu có nguy cơ cao tim mạch kèm theo, đồng vận thụ thể GLP-1 được xem xét chỉ định.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              215.7,
+              87.1
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              95.5,
+              527.1,
+              110.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              110.6,
+              369.1,
+              125.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              131.3,
+              527.1,
+              145.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              146.5,
+              486.2,
+              160.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              167.2,
+              527.1,
+              181.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              182.4,
+              232.7,
+              196.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              203.2,
+              527.1,
+              217.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              218.3,
+              527.1,
+              262.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              269.0,
+              527.1,
+              283.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              284.1,
+              527.1,
+              313.4
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              87.7,
+              320.4,
+              524.3,
+              334.8
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.02674825174825175,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Biến chứng thận: a) Ít nhất mỗi năm một lần đánh giá albumin niệu và mức lọc cầu thận ở tất cả các BN ĐTĐ típ 2, không kể đang điều trị như thế nào b) BN có albumin niệu > 30 mg/g creatinine và/ hoặc mức lọc cầu thận eGFR< 60 mL/phút/1,73m2 cần đánh giá hai lần một năm nhằm định hướng điều trị c) Cần tối ưu kiểm soát đường huyết để giảm nguy cơ hoặc làm chậm quá trình tiến triển bệnh thận mạn d) Bênh nhân ĐTĐ típ 2 mắc kèm bệnh thận do ĐTĐ, cân nhắc sử dụng Ức chế SGLT2 ở BN có độ lọc cầu thận ≥30 mL/phút/1,73m2 và albumin niệu >30 mg/g creatinine, đặc biệt ở những BN có albumin niệu ≥300 mg/g creatinine, để giảm nguy cơ tiến triển bệnh thận mạn và biến cố tim mạch hoặc cả hai. e) BN có bệnh thận mạn có gia tăng nguy cơ gặp biến cố tim mạch, sử dụng GLP-1 RA có thể giảm nguy cơ tiến triển almumin niệu và biến cố tim mạch hoặc cả hai. Bảng 8. Các xét nghiệm đánh giá và theo dõi biểu hiện của biến chứng thận do",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.2. Biến chứng thận:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              180.4,
+              146.8,
+              431.7,
+              161.1
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              188.3,
+              527.1,
+              262.4
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              269.1,
+              527.1,
+              432.9
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.026387470207694927,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC Bệnh đái tháo đường là bệnh rối loạn chuyển hóa, có đặc điểm tăng glucose huyết mạn tính do khiếm khuyết về tiết insulin, về tác động của insulin, hoặc cả hai. Tăng glucose mạn tính trong thời gian dài gây nên những rối loạn chuyển hóa carbohydrate, protide, lipide, gây tổn thương ở nhiều cơ quan khác nhau, đặc biệt ở tim và mạch máu, thận, mắt, thần kinh. Theo Liên đoàn Đái tháo đường Quốc tế (IDF), năm 2019 toàn thế giới có 463 triệu người (trong độ tuổi 20-79) bị bệnh đái tháo đường (ĐTĐ), dự kiến sẽ đạt 578 triệu người vào năm 2030 và 700 triệu người vào năm 2045. Ước tính hơn 4 triệu người trong độ tuổi từ 20-79 đã tử vong vì các nguyên nhân liên quan đến ĐTĐ trong năm 2019. Bên cạnh đó, cùng với việc tăng sử dụng thực phẩm không thích hợp, ít hoặc không hoạt động thể lực ở trẻ em, bệnh ĐTĐ típ 2 đang có xu hướng tăng ở cả trẻ em, trở thành vấn đề sức khỏe cộng đồng nghiêm trọng. Bệnh ĐTĐ gây nên nhiều biến chứng nguy hiểm, là nguyên nhân hàng đầu gây bệnh tim mạch, mù lòa, suy thận, và cắt cụt chi.",
+        "title": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": 0.025448143405889884,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e15f8a00bae1f1007d9cb5cc3a19c3e19119bd87e13eac924d374bbe8c0dfd26",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Most people with diabetic kidney disease do not have symptoms. The only way to know if you have diabetic kidney disease is to get your kidneys checked. Health care professionals use blood and urine tests to check for diabetic kidney disease. Your health care professional will check your urine for albumin and will also do a blood test to see how well your kidneys are filtering your blood. You should get tested every year for kidney disease if you have type 2 diabetes have had type 1 diabetes for more than 5 years Health care professionals use blood and urine tests to check for kidney disease.",
+        "title": "Diabetic Kidney Disease / How can I tell if I have diabetic kidney disease?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03125,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Blood pressure is the force of your blood against the wall of your blood vessels. High blood pressure makes your heart work too hard. It can cause heart attack, stroke, and kidney disease. Your health care team will also work with you to help you set and reach your blood pressure goal. The blood pressure goal for most people with diabetes is below 140/90 mm Hg. Ask your health care team what your goal should be. Protect your kidneys by keeping your blood pressure under control. Medicines that lower blood pressure can also help slow kidney damage. Two types of blood pressure medicines, ACE inhibitors and ARBs, play a special role in protecting your kidneys. Each has been found to slow kidney damage in people with diabetes who have high blood pressure and DKD. The names of these medicines end in –pril or –sartan. ACE inhibitors and ARBs are not safe for women who are pregnant.",
+        "title": "Diabetic Kidney Disease / How can I keep my kidneys healthy if I have diabetes? / Control your blood pressure",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "MLT-015",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16618710300099337,
+        "input_tokens": 356,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.12169599533081,
+        "reasoning": "off",
+        "seconds": 0.8219160520020523,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.51668486452984
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16628699700231664,
+        "input_tokens": 295,
+        "output_tokens": 680,
+        "peak_gpu_gib": 56.1064248085022,
+        "reasoning": "low",
+        "seconds": 73.4513677349969,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.257826245705223
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16888246899907244,
+        "input_tokens": 338,
+        "output": "{\n  \"translations\": [\n    \"According to the 2020 Ministry of Health guidelines, the most effective test for screening renal complications is quantifying the urine albumin/creatinine ratio (ACR) in a random urine sample, combined with assessment of estimated glomerular filtration rate (eGFR).\",\n    \"Diabetic kidney disease is defined when there is persistent albuminuria with ACR from 30 mg/g or more (equivalent to 3 mg/mmol) maintained for at least 3 months, or eGFR below 60 ml/min/1.73 m² maintained for at least 3 months, after excluding other renal causes.\",\n    \"The NIDDK page states that most people with diabetic kidney disease do not have clear symptoms until the disease has progressed severely.\"\n  ]\n}",
+        "output_tokens": 179,
+        "peak_gpu_gib": 56.11762285232544,
+        "reasoning": "off",
+        "seconds": 19.365966314995603,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.243019278691781
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16699257199798012,
+        "input_tokens": 337,
+        "output": "{\n  \"translations\": [\n    \"Theo hướng dẫn của Bộ Y tế năm 2020, xét nghiệm hiệu quả nhất để sàng lọc các biến chứng thận là định lượng tỷ lệ albumin/creatinine trong nước tiểu (ACR) trong một mẫu nước tiểu ngẫu nhiên, kết hợp với đánh giá tốc độ lọc cầu thận ước tính (eGFR).\",\n    \"Bệnh thận do đái tháo đường được định nghĩa khi có tình trạng albumin niệu dai dẳng với ACR từ 30 mg/g trở lên (tương đương 3 mg/mmol) duy trì trong ít nhất 3 tháng, hoặc eGFR dưới 60 ml/phút/1,73 m² duy trì trong ít nhất 3 tháng, sau khi loại trừ các nguyên nhân thận khác.\",\n    \"Trang NIDDK nêu rằng hầu hết những người mắc bệnh thận do đái tháo đường không có triệu chứng rõ ràng cho đến khi bệnh đã tiến triển nặng.\"\n  ]\n}",
+        "output_tokens": 214,
+        "peak_gpu_gib": 56.11739778518677,
+        "reasoning": "off",
+        "seconds": 23.012927103001857,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.29912127397672
+      }
+    ],
+    "model_question": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm nào tầm soát biến chứng thận hiệu quả nhất và ngưỡng nào thì được định nghĩa là bệnh thận do đái tháo đường; trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường có triệu chứng không?",
+    "omitted": [],
+    "question": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm nào tầm soát biến chứng thận hiệu quả nhất và ngưỡng nào thì được định nghĩa là bệnh thận do đái tháo đường; trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường có triệu chứng không?",
+    "raw_answer": "- Theo hướng dẫn Bộ Y tế 2020, xét nghiệm tầm soát biến chứng thận hiệu quả nhất là định lượng tỷ lệ albumin/creatinine nước tiểu (ACR) trong mẫu nước tiểu bất kỳ, kết hợp với đánh giá tốc độ lọc cầu thận ước tính (eGFR).\n- Bệnh thận do đái tháo đường được định nghĩa khi có albumin niệu bền vững với ACR từ 30 mg/g trở lên (tương đương 3 mg/mmol) duy trì trong ít nhất 3 tháng, hoặc eGFR dưới 60 ml/phút/1,73 m² duy trì trong ít nhất 3 tháng, sau khi đã loại trừ nguyên nhân thận khác.\n- Trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường không có triệu chứng rõ ràng cho đến khi bệnh đã tiến triển nặng.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking three things:\n1. According to the Vietnamese Ministry of Health 2020 guidelines, which test is most effective for screening renal complications in type 2 diabetes?\n2. What threshold defines diabetic kidney disease (diabetic nephropathy)?\n3. According to NIDDK, do most people with diabetic kidney disease have symptoms?\n\nLet me think about each:\n\n1. The most effective test for screening renal complications in diabetes is the measurement of albumin-to-creatinine ratio (ACR) in a spot urine sample, or equivalently, the estimation of albuminuria. The Vietnamese Ministry of Health 2020 guidelines (Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2) recommend screening for nephropathy using urine albumin-to-creatinine ratio (A/C ratio) and estimated glomerular filtration rate (eGFR). The ACR (albumin/creatinine ratio) in spot urine is the recommended screening test.\n\n2. Diabetic kidney disease (diabetic nephropathy) is defined by persistent albuminuria. The threshold is:\n- Microalbuminuria: ACR 30-300 mg/g (or 3-30 mg/mmol)\n- Macroalbuminuria: ACR >300 mg/g (or >30 mg/mmol)\nDiabetic nephropathy is typically defined as ACR ≥30 mg/g (or ≥3 mg/mmol) persistently over at least 3 months, or eGFR <60 ml/min/1.73m2 persistently.\n\nActually, let me be more precise. Diabetic kidney disease is generally defined as:\n- Persistent albuminuria (ACR ≥30 mg/g) for at least 3 months, AND/OR\n- Decreased eGFR (<60 ml/min/1.73m²) for at least 3 months\nin a patient with diabetes, after excluding other causes of kidney disease.\n\n3. According to NIDDK (National Institute of Diabetes and Digestive and Kidney Diseases), most people with diabetic kidney disease do NOT have noticeable symptoms until the disease has progressed significantly. They state that most people with diabetes-related kidney disease do not have symptoms until it has reached a serious stage.\n\nLet me formulate the answer clearly.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+      "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+      "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "e15f8a00bae1f1007d9cb5cc3a19c3e19119bd87e13eac924d374bbe8c0dfd26",
+      "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 118.816,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 73.455,
+      "retrieve": 0.016,
+      "route": 0.825,
+      "verify": 44.371
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+            "score": 0.0293236301369863
+          },
+          {
+            "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+            "score": 0.02674825174825175
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": 0.026387470207694927
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.025448143405889884
+          },
+          {
+            "chunk_id": "e15f8a00bae1f1007d9cb5cc3a19c3e19119bd87e13eac924d374bbe8c0dfd26",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.03125
+          }
+        ],
+        "query": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm nào tầm soát biến chứng thận hiệu quả nhất và ngưỡng nào thì được định nghĩa là bệnh thận do đái tháo đường; trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường có triệu chứng không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Theo hướng dẫn Bộ Y tế 2020, xét nghiệm tầm soát biến chứng thận hiệu quả nhất là định lượng tỷ lệ albumin/creatinine nước tiểu (ACR) trong mẫu nước tiểu bất kỳ, kết hợp với đánh giá tốc độ lọc cầu thận ước tính (eGFR).\n- Bệnh thận do đái tháo đường được định nghĩa khi có albumin niệu bền vững với ACR từ 30 mg/g trở lên (tương đương 3 mg/mmol) duy trì trong ít nhất 3 tháng, hoặc eGFR dưới 60 ml/phút/1,73 m² duy trì trong ít nhất 3 tháng, sau khi đã loại trừ nguyên nhân thận khác.\n- Trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường không có triệu chứng rõ ràng cho đến khi bệnh đã tiến triển nặng.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Theo hướng dẫn Bộ Y tế 2020, xét nghiệm tầm soát biến chứng thận hiệu quả nhất là định lượng tỷ lệ albumin/creatinine nước tiểu (ACR) trong mẫu nước tiểu bất kỳ, kết hợp với đánh giá tốc độ lọc cầu thận ước tính (eGFR).",
+          "- Bệnh thận do đái tháo đường được định nghĩa khi có albumin niệu bền vững với ACR từ 30 mg/g trở lên (tương đương 3 mg/mmol) duy trì trong ít nhất 3 tháng, hoặc eGFR dưới 60 ml/phút/1,73 m² duy trì trong ít nhất 3 tháng, sau khi đã loại trừ nguyên nhân thận khác.",
+          "- Trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường không có triệu chứng rõ ràng cho đến khi bệnh đã tiến triển nặng."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.5055475234985352,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm tầm soát biến chứng thận hiệu quả nhất là định lượng tỷ lệ albumin/creatinine nước tiểu (ACR) trong mẫu nước tiểu bất kỳ, kết hợp với đánh giá tốc độ lọc cầu thận ước tính (eGFR).",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9791906476020813,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1400,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 677,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 682,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 884,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0005162124871276319,
+              0.020293185487389565,
+              0.9791906476020813
+            ],
+            "unit_index": 23,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5055475234985352,
+                0.3686937093734741,
+                0.1257588118314743
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.47823476791381836,
+                0.2673400044441223,
+                0.2544252872467041
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.02677239663898945,
+                0.9583396911621094,
+                0.014887896366417408
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo hướng dẫn của Bộ Y tế năm 2020, xét nghiệm hiệu quả nhất để sàng lọc các biến chứng thận là định lượng tỷ lệ albumin/creatinine trong nước tiểu (ACR) trong một mẫu nước tiểu ngẫu nhiên, kết hợp với đánh giá tốc độ lọc cầu thận ước tính (eGFR).",
+            "binding": "not_table",
+            "english": "According to the 2020 Ministry of Health guidelines, the most effective test for screening renal complications is quantifying the urine albumin/creatinine ratio (ACR) in a random urine sample, combined with assessment of estimated glomerular filtration rate (eGFR).",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Bệnh thận do đái tháo đường được định nghĩa khi có albumin niệu bền vững với ACR từ 30 mg/g trở lên (tương đương 3 mg/mmol) duy trì trong ít nhất 3 tháng, hoặc eGFR dưới 60 ml/phút/1,73 m² duy trì trong ít nhất 3 tháng, sau khi đã loại trừ nguyên nhân thận khác.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.40239420533180237,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1408,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 685,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 690,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 892,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "comparator_mismatch",
+              "unit_mismatch",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.13057327270507812,
+              0.46703261137008667,
+              0.40239420533180237
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2571444511413574,
+                0.7075992822647095,
+                0.035256266593933105
+              ],
+              "unit_index": 22,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.21787294745445251,
+                0.704525351524353,
+                0.07760169357061386
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2090788632631302,
+                0.7722132802009583,
+                0.01870783232152462
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh thận do đái tháo đường được định nghĩa khi có tình trạng albumin niệu dai dẳng với ACR từ 30 mg/g trở lên (tương đương 3 mg/mmol) duy trì trong ít nhất 3 tháng, hoặc eGFR dưới 60 ml/phút/1,73 m² duy trì trong ít nhất 3 tháng, sau khi loại trừ các nguyên nhân thận khác.",
+            "binding": "not_table",
+            "english": "Diabetic kidney disease is defined when there is persistent albuminuria with ACR from 30 mg/g or more (equivalent to 3 mg/mmol) maintained for at least 3 months, or eGFR below 60 ml/min/1.73 m² maintained for at least 3 months, after excluding other renal causes.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.18300141394138336,
+          "binding": "not_table",
+          "claim": "Trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường không có triệu chứng rõ ràng cho đến khi bệnh đã tiến triển nặng.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.01883103884756565,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1350,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 627,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 632,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 834,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.022972652688622475,
+              0.9581962823867798,
+              0.01883103884756565
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.18300141394138336,
+                0.8136129379272461,
+                0.0033856467343866825
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1383000612258911,
+                0.8453279733657837,
+                0.016371950507164
+              ],
+              "unit_index": 20,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05941510200500488,
+                0.9261348247528076,
+                0.014450103044509888
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Trang NIDDK nêu rằng hầu hết những người mắc bệnh thận do đái tháo đường không có triệu chứng rõ ràng cho đến khi bệnh đã tiến triển nặng.",
+            "binding": "not_table",
+            "english": "The NIDDK page states that most people with diabetic kidney disease do not have clear symptoms until the disease has progressed severely.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 2,
+        "translation_not_equivalent": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "translation_not_equivalent",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "d7b9ec68f70224715740c70d2f3db4d2f4fa0d25d9f9543180ead216a02785ad",
+  "run_key": "5c651d502c73f46fba97437954bab6cad1636241b94910151b7c61455e480b07"
+}

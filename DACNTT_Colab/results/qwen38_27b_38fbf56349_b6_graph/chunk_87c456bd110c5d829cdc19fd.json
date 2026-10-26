@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 389,
+        "output_tokens": 969,
+        "seconds": 104.94873742100026
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc viên hạ glucose máu đường uống",
+        "name": "Ức chế enzyme α- glucosidase",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp, không xảy ra khi dùng đơn độc",
+        "name": "hạ glucose máu",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chỉ số đường huyết sau bữa ăn, có xu hướng giảm",
+        "name": "Glucose huyết sau ăn",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm tác dụng phụ bao gồm sình bụng, đầy hơi, tiêu phân lỏng",
+        "name": "Rối loạn tiêu hóa",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Triệu chứng rối loạn tiêu hóa cụ thể",
+        "name": "sình bụng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng rối loạn tiêu hóa cụ thể",
+        "name": "đầy hơi",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng rối loạn tiêu hóa cụ thể",
+        "name": "tiêu phân lỏng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chỉ số hemoglobin glycosylated, giảm 0,5 – 0.8%",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Quá trình bị làm chậm bởi cơ chế tác dụng của thuốc",
+        "name": "hấp thu carbohydrate ở ruột",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cơ chế tác dụng, đường ruột, carbohydrate",
+        "relation": "Làm chậm hấp thu carbohydrate ở ruột",
+        "source": "Ức chế enzyme α- glucosidase",
+        "target": "hấp thu carbohydrate ở ruột"
+      },
+      {
+        "keywords": "ưu điểm, dùng đơn độc, an toàn",
+        "relation": "Dùng đơn độc không gây hạ glucose máu",
+        "source": "Ức chế enzyme α- glucosidase",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "ưu điểm, tác dụng tại chỗ, sau ăn",
+        "relation": "Tác dụng tại chỗ làm giảm Glucose huyết sau ăn",
+        "source": "Ức chế enzyme α- glucosidase",
+        "target": "Glucose huyết sau ăn"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Gây rối loạn tiêu hóa như một nhược điểm",
+        "source": "Ức chế enzyme α- glucosidase",
+        "target": "Rối loạn tiêu hóa"
+      },
+      {
+        "keywords": "triệu chứng cụ thể, tiêu hóa",
+        "relation": "Bao gồm triệu chứng sình bụng",
+        "source": "Rối loạn tiêu hóa",
+        "target": "sình bụng"
+      },
+      {
+        "keywords": "triệu chứng cụ thể, tiêu hóa",
+        "relation": "Bao gồm triệu chứng đầy hơi",
+        "source": "Rối loạn tiêu hóa",
+        "target": "đầy hơi"
+      },
+      {
+        "keywords": "triệu chứng cụ thể, tiêu hóa",
+        "relation": "Bao gồm triệu chứng tiêu phân lỏng",
+        "source": "Rối loạn tiêu hóa",
+        "target": "tiêu phân lỏng"
+      },
+      {
+        "keywords": "hiệu quả điều trị, mức giảm, chỉ số",
+        "relation": "Giảm HbA1c từ 0,5 – 0.8%",
+        "source": "Ức chế enzyme α- glucosidase",
+        "target": "HbA1c"
+      }
+    ]
+  },
+  "result_sha256": "e47edeb0de172eb91ffee01b2367f60407382bd8c2b9ef9c4955341f629b93d1",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

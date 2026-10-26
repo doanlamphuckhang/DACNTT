@@ -1,0 +1,25 @@
+{
+  "state": "finished",
+  "pid": 35392,
+  "creation_time_100ns": 134371272789083758,
+  "cwd": "D:\\DACNTT",
+  "executable": "C:\\Users\\phuck\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+  "command_sha256": "f7bd72bf7bcb05245ef07a161b2e6835e81e72490f0cf357cbfb0d282114449f",
+  "runner_sha256": "04b4efbd6452d09f201ea37a33096e9b3e3461efbacb815c36438b69152ee6bf",
+  "memory_limit_bytes": 1073741824,
+  "job_membership_verified": true,
+  "log": "D:\\DACNTT\\outputs\\presentation_no_benchmark_20261022\\guard\\20261022-142118-36452\\stdout.log",
+  "stop_file": "D:\\DACNTT\\outputs\\presentation_no_benchmark_20261022\\guard\\20261022-142118-36452\\stop.request",
+  "memory": {
+    "total": 34029125632,
+    "available": 14321684480,
+    "used_fraction": 0.5791345145074105,
+    "commit": 27205275648,
+    "commit_limit": 36176609280
+  },
+  "active_processes": 0,
+  "seconds_since_output": 3,
+  "stop_reason": null,
+  "exit_code": 0,
+  "peak_job_memory_bytes": 918626304
+}

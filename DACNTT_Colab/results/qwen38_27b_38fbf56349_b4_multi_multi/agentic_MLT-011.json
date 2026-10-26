@@ -1,0 +1,1601 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": {
+      "accepted": false,
+      "additions": [],
+      "before": {
+        "conflict": 0,
+        "supported": 3,
+        "unconfirmed": 0
+      },
+      "dropped_parts": [],
+      "parts": [],
+      "policy": "missing_part_quotes",
+      "reason": "no_missing_parts",
+      "refused_additions": []
+    },
+    "created_utc": "2026-10-25T19:12:37+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                8
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 8,
+                  "end": 172,
+                  "start": 45,
+                  "text": "Loại insulin: Insulin glargine | Khởi đầu tác dụng: 30-60 phút | Đỉnh tác dụng: Không đỉnh | Thời gian kéo dài tác dụng: 24 giờ"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Insulin glargine kéo dài tác dụng 24 giờ."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 661,
+                  "start": 617,
+                  "text": "Thuốc không được trộn lẫn với human insulin."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Thuốc không được trộn lẫn với human insulin."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                2
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 409,
+                  "start": 242,
+                  "text": "Bên cạnh đó, Degludec cho phép linh hoạt về thời gian sử dụng (không bắt buộc phải tiệm cùng thời điểm trong ngày, chỉ cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm)."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Insulin Degludec cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            617,
+            661
+          ]
+        ],
+        "2": [
+          [
+            242,
+            409
+          ]
+        ],
+        "8": [
+          [
+            45,
+            172
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          71
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              527.1,
+              145.3
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              152.1,
+              281.2,
+              166.6
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              172.8,
+              527.1,
+              261.9
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              334.3,
+              527.0,
+              528.1
+            ],
+            "page": 71
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Sau khi tiêm dưới da, thuốc bắt dầu tác dụng sau 2-4 giờ, đỉnh tác dụng sau 6-7 giờ và thời gian kéo dài khoảng 10-20 giờ. Thường cần tiêm 2 lần một ngày để đạt hiệu quả kéo dài. c) Insulin tác dụng chậm, kéo dài: Insulin glargine: Asparagine ở vị trí A21 được thay thế bằng glycine và 2 phân tử asparagine được gắn thêm vào đầu tận carboxyl của chuỗi B. Insulin glargine là dung dịch trong, pH acid. Khi tiêm dưới da, thuốc sẽ lắng đọng thành các phân tử nhỏ được phóng thích từ từ vào máu. Thuốc kéo dài tác dụng 24 giờ, không có đỉnh cao rõ rệt trong máu, khi tiêm 1 lần trong ngày sẽ tạo một nồng độ insulin nền. Thuốc không được trộn lẫn với human insulin. Insulin analog detemir: threonine ở vị trí B30 được lấy đi và chuỗi acid béo C14 (tetradecanoic acid) được gắn với lysine ở vị trí B29 bằng phản ứng acyl hóa. Thuốc kéo dài tác dụng 24 giờ và có thể tiêm dưới da 1-2 lần/ngày để tạo nồng độ insulin nền. Thuốc sử dụng được cho phụ nữ có thai. Insulin Degludec: là insulin analog, threonine ở vị trí B30 bị cắt bỏ và lysine ở vị trí B29 được gắn kết với hexdecanoic acid thông qua gamma-L-glutamyl. Trong dịch chứa có phenol và kẽm, insulin Degludec ở dạng dihexamer, nhưng khi tiêm dưới da, chúng kết hợp thành những chuỗi multihexamer rất lớn, gồm hàng ngàn dihexamer. Các chuỗi này phân tán rất chậm ở mô dưới ra và các phân tử insulin monomer được phóng thích từ từ vào máu với nồng độ ổn định. Thời gian bán hủy của thuốc là 25 giờ. Thuốc bắt đầu tác dụng 30-90 phút sau khi tiêm dưới da và kéo dài tác dụng hơn 42 giờ.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4141d1c72ff258c1c8c6cf612981ff6247ab4a23c3677fe48f017c2cac434573",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          71,
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              334.3,
+              527.0,
+              528.1
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              533.0,
+              236.7,
+              549.4
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              558.1,
+              527.1,
+              616.7
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              623.2,
+              328.9,
+              637.7
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              644.1,
+              457.8,
+              658.6
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              665.1,
+              410.0,
+              679.6
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              686.0,
+              322.3,
+              700.5
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              707.0,
+              395.6,
+              721.5
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              733.3,
+              516.4,
+              773.1
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              395.6,
+              85.5
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Trạng thái ổn định đạt được sau 2 – 3 ngày dùng thuốc và tác dụng làm giảm glucose của insulin Degludec ở trạng thái ổn định cho thấy sự biến đổi về hệ số biến thiên từ ngày này qua ngày khác thấp hơn 4 lần khi so với insulin glargine U 100. Bên cạnh đó, Degludec cho phép linh hoạt về thời gian sử dụng (không bắt buộc phải tiệm cùng thời điểm trong ngày, chỉ cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm). d) Insulin trộn, hỗn hợp5: Insulin trộn sẵn gồm 2 loại tác dụng nhanh và tác dụng dài trong một lọ hoặc một bút tiêm. Thuốc sẽ có 2 đỉnh tác dụng, insulin tác dụng nhanh để chuyển hóa carbohydrat trong bữa ăn và insulin tác dụng dài để tạo nồng độ insulin nền giữa các bữa ăn. Hiện có các loại: - 70% insulin isophane/30% insulin hòa tan - 70% insulin aspart kết tinh với protamin/30% insulin aspart hòa tan - 50% Insulin Aspart Protamine/50% Insulin Aspart hòa tan - 70% insulin Degludec/30% insulin aspart - 75% NPL(neutral protamine lispro)/25% Insulin Lispro 5 Thuật ngữ insulin trộn, hỗn hợp có ý nghĩa tương đương với insulin trộn trước, insulin trộn sẵn, insulin 2 pha hay premix - 50% NPL(neutral protamine lispro)/50% Insulin Lispro",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d46d27000683110ee6e7d2ba7de0dc8379b3777ac98cc8cc7697df7fb1000b2a",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              310.6,
+              527.9,
+              339.8
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              346.3,
+              422.2,
+              360.8
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              367.4,
+              527.1,
+              381.9
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              121.1,
+              382.5,
+              527.1,
+              411.7
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              418.3,
+              527.1,
+              432.8
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              121.1,
+              433.4,
+              373.8,
+              447.7
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              454.2,
+              527.1,
+              468.7
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              121.1,
+              469.2,
+              498.8,
+              483.6
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              490.6,
+              282.2,
+              504.9
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              511.1,
+              412.9,
+              525.6
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              532.1,
+              527.1,
+              546.6
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              121.1,
+              547.2,
+              335.2,
+              561.5
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              568.1,
+              527.1,
+              582.6
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              121.1,
+              583.2,
+              527.1,
+              687.1
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.0315136476426799,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Nếu tiêm glargine, detemir hoặc Degludec nên tiêm vào giờ cố định mỗi ngày vào buổi sáng, hoặc buổi tối - Điều trị insulin nền- trước ăn (hoặc nền-nhanh) (basal-plus) + Tiêm 1 mũi insulin nền và các mũi insulin tác dụng nhanh trước bữa ăn (1-3 bữa), khởi đầu 04 đơn vị, hoặc 0,1 đơn vị/kg cân nặng hay 10% liều insulin nền. + Điều chỉnh liều: tăng liều 10 – 15% hay tăng 1 – 2 đơn vị mỗi 1 hoặc 2 lần mỗi tuần cho đến khi đạt mục tiêu đường huyết. + Hạ đường huyết: xác định nguyên nhân hạ đường huyết, nếu không có nguyên nhân rõ ràng, giảm liều insulin 2 – 4 đơn vị hay giảm 10 – 20%. * Điều trị với insulin hỗn hợp: - BN cũng có thể khởi đầu điều trị với insulin trộn, hỗn hợp: + Insulin hỗn hợp gồm 2 thành phần: insulin nhanh và insulin bán chậm, hoặc chậm, với tỷ lệ trộn 30/70; 50/50; 25/75. + Đối với BN đái tháo đường típ 2 chưa sử dụng insulin: BN có thể khởi trị với insulin hỗn hợp, liều dùng theo thông tin kê đơn được Bộ Y tế phê duyệt, ví dụ insulin gồm 70% Insulin Aspart Protamine/30% Insulin Aspart hòa tan 1 lần hoặc 2 lần mỗi ngày. Nếu khởi trị 1 lần/ngày: liều dùng là 12 đơn vị vào bữa ăn tối (bữa ăn chiều). Nếu khởi trị 2 lần/ngày: liều khởi đầu khuyến cáo là 6 đơn vị vào bữa sáng và 6 đơn vị vào bữa tối (bữa ăn chiều). Trong trường hợp khởi trị với 70% insulin Degludec / 30% insulin Aspart hòa tan, liều được khuyến cáo là 10 đơn vị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "2ed937a0d327ec87970680f8bb10f68f1b9e717adeaf9306da7bac69744f059f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          70
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.2,
+              249.2,
+              148.7
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              154.7,
+              527.1,
+              169.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              169.9,
+              527.1,
+              244.0
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              250.5,
+              527.1,
+              265.0
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              265.6,
+              527.1,
+              294.9
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              301.3,
+              526.9,
+              315.8
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              316.5,
+              527.1,
+              345.7
+            ],
+            "page": 70
+          }
+        ],
+        "retrieval_score": 0.03125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Theo cấu trúc phân tử: - Insulin người4/human insulin/insulin thường/regular insulin: được tổng hợp bằng phương pháp tái tổ hợp DNA, rất tinh khiết, ít gây dị ứng và đề kháng do tự miễn và loạn dưỡng mô mỡ tại chỗ tiêm. Thuốc cũng có thể bảo quản ở nhiệt độ phòng <30 độ C và có thể mang theo khi đi du lịch miễn là tránh nhiệt độ rất nóng hoặc rất lạnh. Human insulin hiện có tại Việt Nam gồm insulin thường (regular insulin) và NPH (Neutral Protamine Hagedorn). - Insulin analog được tổng hợp bằng kỹ thuật tái tổ hợp DNA, nhưng có thay đổi cấu trúc bằng cách thay thế một vài acid amin hoặc gắn thêm chuỗi polypeptide để thay đổi dược tính. - Ví dụ về một số insulin analog gồm insulin tác dụng nhanh như Aspart, Lispro, Glulisine và loại tác dụng kéo dài như Detemir, Glargine. Hiện nay, insulin Degludec tác dụng dài đã được cấp phép lưu hành ở Việt Nam.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.1. Theo cấu trúc phân tử:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          73
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              400.9,
+              223.6,
+              415.4
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              421.5,
+              527.1,
+              436.1
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              436.6,
+              201.3,
+              450.9
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              457.4,
+              267.8,
+              471.9
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              478.3,
+              527.1,
+              492.8
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              493.5,
+              527.1,
+              522.8
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              529.2,
+              527.1,
+              543.7
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              544.4,
+              527.1,
+              573.6
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              580.1,
+              527.0,
+              594.6
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              595.2,
+              527.1,
+              624.5
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              631.0,
+              527.1,
+              645.5
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              646.0,
+              527.1,
+              705.3
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              711.6,
+              527.1,
+              726.2
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              726.8,
+              487.1,
+              741.2
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              747.6,
+              301.0,
+              762.2
+            ],
+            "page": 73
+          }
+        ],
+        "retrieval_score": 0.03057889822595705,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6. Cách sử dụng insulin - Insulin là thuốc có tác dụng hạ glucose máu mạnh nhất. Không có giới hạn trong việc giảm HbA1c. - Không có giới hạn liều insulin. - Insulin chỉ được tiêm dưới da (ngoại trừ trường hợp cấp cứu), vị trí tiêm là ở bụng, phần trên cánh tay, đùi. Insulin được hấp thu thay đổi tùy tình trạng BN vị trí tiêm. - Trường hợp cấp cứu hôn mê do nhiễm ceton acid, tăng áp lực thẩm thấu máu, lúc phẫu thuật, Regular insulin (Insulin thường) được sử dụng để truyền tĩnh mạch. - Dùng phối hợp với thuốc viên: liều khởi đầu của insulin nền (dùng insulin tác dụng trung bình hay tác dụng dài) là 0,1 – 0,2 đơn vị/kg cân nặng, tiêm dưới da vào buổi tối trước khi đi ngủ hoặc vào một giờ nhất định trong ngày. - Điều trị chỉ bằng insulin (ĐTĐ típ 1- ĐTĐ típ 2) có biểu hiện thiếu hụt insulin nặng: liều khởi đầu insulin là: 0,25 – 0,5 đơn vị/kg cân nặng/ngày. Tổng liều Insulin chia thành 1/2 -1/3 dùng cho insulin nền (Degludec, Glargine, Detemir hoặc NPH), phần còn lại chia tiêm trước 3 bữa ăn sáng, trưa, chiều (Aspart, Lispro, Glulisine, hoặc Regular insulin). - Có thể dùng insulin trộn sẵn, thường insulin trộn sẵn tiêm 2 lần/ngày vào bữa ăn sáng và chiều. Một số Insulin trộn sẵn loại analog có thể tiêm 3 lần/ngày. - Điều chỉnh liều insulin mỗi 3-4 ngày.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 6. Cách sử dụng insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          70,
+          71
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              352.5,
+              244.0,
+              367.0
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              373.5,
+              273.6,
+              388.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              394.1,
+              527.1,
+              408.6
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              527.1,
+              453.5
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              459.8,
+              527.1,
+              474.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              475.0,
+              331.0,
+              489.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              495.8,
+              433.5,
+              510.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              452.7,
+              531.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              537.7,
+              527.1,
+              552.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              552.8,
+              322.5,
+              567.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              573.8,
+              527.1,
+              647.9
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              654.6,
+              527.0,
+              683.8
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              690.6,
+              331.8,
+              705.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              733.3,
+              519.2,
+              773.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              527.1,
+              145.3
+            ],
+            "page": 71
+          }
+        ],
+        "retrieval_score": 0.03007688828584351,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Theo cơ chế tác dụng: a) Insulin tác dụng nhanh, ngắn: - Insulin người (regular insulin) là loại tinh thể insulin zinc hòa tan, tác dụng 30 phút sau khi tiêm dưới da, và kéo dài 5- 7 giờ với liều thường dùng, liều càng cao thời gian tác dụng càng kéo dài. Thuốc có thể truyền tĩnh mạch khi điều trị cấp cứu hôn mê do nhiễm ceton acid, tăng áp lực thẩm thấu máu, khi phẫu thuật. - Insulin analog tác dụng nhanh, ngắn. Hiện tại có 3 loại insulin analog tác dụng nhanh, ngắn là: Aspart, Lispro và Glulisine - Insulin Aspart: Thay thế proline ở vị trí B28 bằng aspartic acid - Insulin Lispro: proline ở vị trí B28 đổi chỗ với lysine ở vị trí B29 - Insulin Glulisine: Asparagine ở vị trí B3 được thay thế bằng lysine và lysine ở vị trí B29 được thay thế bằng glutamic acid. 03 loại insulin này ít có khuynh hướng tạo thành hexamer so với human insulin. Sau khi tiêm dưới da, thuốc phân ly nhanh thành monomer và được hấp thu, đạt đỉnh tác dụng sau 1 giờ. Sự thay đổi cấu trúc này không ảnh hưởng đến việc gắn vào thụ thể insulin, ngoài ra thời gian kéo dài tác dụng khoảng 4 giờ, không thay đổi theo liều dùng. Do tác dụng nhanh của insulin analog, BN cần lưu ý có đủ lượng carbohydrat trong phần đầu của bữa ăn. b) Insulin tác dụng trung bình, trung gian: 4 Insulin người hay còn có các thuật ngữ khác tương đương trong điều trị là human insulin, insulin thường, regular insulin NPH (Neutral Protamine Hagedorn hoặc Isophane Insulin): thuốc có tác dụng kéo dài nhờ phối hợp 2 phần insulin zinc hòa tan với 1 phần protamine zinc insulin.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "359f0de25808ae5279577b6cc355264fdd22e1e9a9ffe1d3f28a3677a3a9cdc5",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 0.029273504273504274,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin degludec | Khởi đầu tác dụng: 30-90 phút | Đỉnh tác dụng: Không đỉnh | Thời gian kéo dài tác dụng: 42 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 0.028850145288501453,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin glargine | Khởi đầu tác dụng: 30-60 phút | Đỉnh tác dụng: Không đỉnh | Thời gian kéo dài tác dụng: 24 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "MLT-011",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16723780000029365,
+        "input_tokens": 342,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.118529319763184,
+        "reasoning": "off",
+        "seconds": 0.8173392610005976,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.56437508144477
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7936497129994677,
+        "input_tokens": 3857,
+        "output_tokens": 303,
+        "peak_gpu_gib": 56.99468517303467,
+        "reasoning": "low",
+        "seconds": 33.593891508000524,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.019496890612965
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.19798334799997974,
+        "input_tokens": 839,
+        "output": "{\"edits\": [{\"claim\": \"Y1\", \"action\": \"quote\", \"source\": \"S1\", \"text\": \"\"}]}",
+        "output_tokens": 31,
+        "peak_gpu_gib": 56.24273872375488,
+        "reasoning": "off",
+        "seconds": 3.472873668997636,
+        "stage": "revise",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.926325272565249
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16422376799891936,
+        "input_tokens": 317,
+        "output": "{\"missing\": []}",
+        "output_tokens": 6,
+        "peak_gpu_gib": 56.111403465270996,
+        "reasoning": "off",
+        "seconds": 0.6986694029983482,
+        "stage": "cover_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.587752625563574
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2020, insulin glargine kéo dài tác dụng bao lâu và có được trộn lẫn với human insulin không, còn insulin Degludec cần cách nhau tối thiểu bao lâu giữa các lần tiêm?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2020, insulin glargine kéo dài tác dụng bao lâu và có được trộn lẫn với human insulin không, còn insulin Degludec cần cách nhau tối thiểu bao lâu giữa các lần tiêm?",
+    "raw_answer": "Insulin glargine kéo dài tác dụng 24 giờ [8].\nThuốc không được trộn lẫn với human insulin [1].\nInsulin Degludec cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm [2].",
+    "reasoning": "low",
+    "reasoning_text": "The user asks three specific questions about insulin glargine and insulin Degludec according to the 2020 Ministry of Health guidelines:\n1. How long does insulin glargine last?\n2. Can insulin glargine be mixed with human insulin?\n3. What is the minimum time between injections of insulin Degludec?\n\nLet me find the evidence:\n\n1. Insulin glargine duration:\n- Source [1]: \"Thuốc kéo dài tác dụng 24 giờ\"\n- Source [8] (Bảng 15): \"Thời gian kéo dài tác dụng: 24 giờ\"\n\n2. Can insulin glargine be mixed with human insulin?\n- Source [1]: \"Thuốc không được trộn lẫn với human insulin.\"\n\n3. Minimum time between injections of insulin Degludec:\n- Source [2]: \"chỉ cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm\"\n\nNow I'll write the answer following the formatting rules:\n- Each point on one line\n- Full sentences with subject\n- Quote directly from the Vietnamese source where possible\n- End each sentence with citation code",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+      "4141d1c72ff258c1c8c6cf612981ff6247ab4a23c3677fe48f017c2cac434573",
+      "d46d27000683110ee6e7d2ba7de0dc8379b3777ac98cc8cc7697df7fb1000b2a",
+      "2ed937a0d327ec87970680f8bb10f68f1b9e717adeaf9306da7bac69744f059f",
+      "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+      "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+      "359f0de25808ae5279577b6cc355264fdd22e1e9a9ffe1d3f28a3677a3a9cdc5",
+      "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8"
+    ],
+    "review_state": "verified_answer",
+    "revision": {
+      "accepted": true,
+      "added_documents": [],
+      "after": {
+        "conflict": 0,
+        "supported": 3,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 1
+      },
+      "edits": [
+        {
+          "action": "quote",
+          "citations": [
+            1
+          ],
+          "claim": 1,
+          "label": "Y1",
+          "quoted": "Thuốc không được trộn lẫn với human insulin.",
+          "sources": [
+            "S1"
+          ],
+          "text": ""
+        }
+      ],
+      "initial_answer": "Insulin glargine kéo dài tác dụng 24 giờ [1, 8].\nInsulin glargine không được trộn lẫn với human insulin [1].\nInsulin Degludec cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm [2].",
+      "policy": "claim_quote_revision",
+      "reason": "improved",
+      "refused_edits": [],
+      "revised_answer": "Insulin glargine kéo dài tác dụng 24 giờ [8].\nThuốc không được trộn lẫn với human insulin [1].\nInsulin Degludec cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm [2].",
+      "targets": [
+        1
+      ],
+      "trigger": "failed_claims"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 41.417,
+    "source_usage": {
+      "retrieved_by_language": {
+        "vi": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 3
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "cover": 0.702,
+      "generate": 33.61,
+      "retrieve": 0.016,
+      "revise": 3.603,
+      "route": 0.82,
+      "verify": 1.196,
+      "verify_revision": 1.189
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "4141d1c72ff258c1c8c6cf612981ff6247ab4a23c3677fe48f017c2cac434573",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "d46d27000683110ee6e7d2ba7de0dc8379b3777ac98cc8cc7697df7fb1000b2a",
+            "score": 0.0315136476426799
+          },
+          {
+            "chunk_id": "2ed937a0d327ec87970680f8bb10f68f1b9e717adeaf9306da7bac69744f059f",
+            "score": 0.03125
+          },
+          {
+            "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+            "score": 0.03057889822595705
+          },
+          {
+            "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+            "score": 0.03007688828584351
+          },
+          {
+            "chunk_id": "359f0de25808ae5279577b6cc355264fdd22e1e9a9ffe1d3f28a3677a3a9cdc5",
+            "score": 0.029273504273504274
+          },
+          {
+            "chunk_id": "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8",
+            "score": 0.028850145288501453
+          }
+        ],
+        "query": "Theo Bộ Y tế 2020, insulin glargine kéo dài tác dụng bao lâu và có được trộn lẫn với human insulin không, còn insulin Degludec cần cách nhau tối thiểu bao lâu giữa các lần tiêm?",
+        "stage": "retrieve"
+      },
+      {
+        "claim": 1,
+        "hits": [
+          {
+            "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "4141d1c72ff258c1c8c6cf612981ff6247ab4a23c3677fe48f017c2cac434573",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "2ed937a0d327ec87970680f8bb10f68f1b9e717adeaf9306da7bac69744f059f",
+            "score": 0.03177805800756621
+          },
+          {
+            "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+            "score": 0.03149801587301587
+          }
+        ],
+        "query": "Insulin glargine không được trộn lẫn với human insulin.",
+        "stage": "claim_search"
+      },
+      {
+        "accepted": true,
+        "edits": 1,
+        "reason": "improved",
+        "refused": 0,
+        "stage": "revise"
+      },
+      {
+        "accepted": false,
+        "reason": "no_missing_parts",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Insulin glargine kéo dài tác dụng 24 giờ.\nThuốc không được trộn lẫn với human insulin.\nInsulin Degludec cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Insulin glargine kéo dài tác dụng 24 giờ.",
+          "Thuốc không được trộn lẫn với human insulin.",
+          "Insulin Degludec cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.971137285232544,
+          "binding": "not_table",
+          "claim": "Insulin glargine kéo dài tác dụng 24 giờ.",
+          "contradicted_elsewhere": [
+            1,
+            6,
+            7
+          ],
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.932748556137085,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 79,
+            "kept": 74,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 788,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 584,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 751,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 682,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 720,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "names_other_drug"
+            ],
+            "kind": "document",
+            "probs": [
+              0.031862370669841766,
+              0.03538908064365387,
+              0.932748556137085
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [
+            8
+          ],
+          "supporting_units": [
+            [
+              8,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.971137285232544,
+                0.022305486723780632,
+                0.006557221058756113
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 8,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.9616621732711792,
+                0.020459767431020737,
+                0.01787807047367096
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "name_not_in_premise"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9508671760559082,
+                0.03759319707751274,
+                0.011539745144546032
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.846093475818634,
+          "binding": "not_table",
+          "claim": "Thuốc không được trộn lẫn với human insulin.",
+          "contradicted_elsewhere": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "flags": [
+            "copies_unit",
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.9714910984039307,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 77,
+            "kept": 72,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 786,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 582,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 749,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 680,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 718,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "copied_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.01360771618783474,
+              0.014901154674589634,
+              0.9714910984039307
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              6
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "copies_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.846093475818634,
+                0.06670553982257843,
+                0.08720102906227112
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.380544513463974,
+                0.3879587650299072,
+                0.23149673640727997
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2541624903678894,
+                0.30401360988616943,
+                0.44182389974594116
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9872920513153076,
+          "binding": "not_table",
+          "claim": "Insulin Degludec cần đảm bảo tối thiểu 08 giờ giữa các lần tiêm.",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.7392003536224365,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 78,
+            "kept": 73,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 801,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 597,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 764,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 695,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 733,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0695209875702858,
+              0.1912786066532135,
+              0.7392003536224365
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2
+          ],
+          "supporting_units": [
+            [
+              2,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9872920513153076,
+                0.010127687826752663,
+                0.0025801637675613165
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9785075187683105,
+                0.01928119920194149,
+                0.0022113288287073374
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8320550322532654,
+                0.08029141277074814,
+                0.08765354752540588
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1,
+        2
+      ],
+      "spans": {
+        "1": [
+          [
+            617,
+            661
+          ]
+        ],
+        "2": [
+          [
+            242,
+            409
+          ]
+        ],
+        "8": [
+          [
+            45,
+            172
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "5e6113268dd8f7a2e5ec15a8173a5f2d8e80d0ae140848e7805156a47f29372a",
+  "run_key": "5c651d502c73f46fba97437954bab6cad1636241b94910151b7c61455e480b07"
+}

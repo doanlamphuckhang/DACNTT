@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 357,
+        "output_tokens": 468,
+        "seconds": 51.221255716001906
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc ức chế hấp thụ TC tại ruột",
+        "name": "Ezetimibe",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số lipid máu bị giảm bởi Ezetimibe",
+        "name": "LDL-c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số lipid máu được tăng bởi Ezetimibe",
+        "name": "HDL-c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tác dụng phụ có thể gặp khi dùng Ezetimibe",
+        "name": "tăng men gan",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng bệnh lý là chỉ định dùng Ezetimibe",
+        "name": "tăng LDL-c",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ức chế hấp thụ, lipid",
+        "relation": "Ezetimibe làm giảm LDL-c",
+        "source": "Ezetimibe",
+        "target": "LDL-c"
+      },
+      {
+        "keywords": "ức chế hấp thụ, lipid",
+        "relation": "Ezetimibe làm tăng HDL-c",
+        "source": "Ezetimibe",
+        "target": "HDL-c"
+      },
+      {
+        "keywords": "tác dụng phụ, gan",
+        "relation": "Ezetimibe có thể gây tăng men gan",
+        "source": "Ezetimibe",
+        "target": "tăng men gan"
+      },
+      {
+        "keywords": "chỉ định, điều trị",
+        "relation": "Ezetimibe được chỉ định cho bệnh tăng LDL-c",
+        "source": "Ezetimibe",
+        "target": "tăng LDL-c"
+      }
+    ]
+  },
+  "result_sha256": "ad140ee42d4dc3bc1c42db727abd342909d18375eef263ea736bfc5a30d036d6",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

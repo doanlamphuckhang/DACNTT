@@ -1,0 +1,112 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 408,
+        "output_tokens": 1023,
+        "seconds": 109.82266963500024
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số đường huyết cần kiểm tra trước, trong và sau hoạt động thể chất.",
+        "name": "blood glucose level",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hoạt động thể chất giúp quản lý đái tháo đường nhưng có thể làm giảm đường huyết.",
+        "name": "physical activity",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp, có thể kéo dài hàng giờ hoặc vài ngày sau hoạt động thể chất.",
+        "name": "low blood glucose",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thuốc điều trị đái tháo đường làm tăng nguy cơ hạ đường huyết.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc điều trị đái tháo đường khác làm tăng nguy cơ hạ đường huyết.",
+        "name": "sulfonylureas",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Các loại thuốc điều trị đái tháo đường nói chung.",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Carbohydrate cần ăn trước, trong hoặc sau hoạt động thể chất để phòng ngừa hạ đường huyết.",
+        "name": "carbs",
+        "type": "lối sống"
+      },
+      {
+        "description": "Vòng tay cảnh báo y tế giúp người khác biết cách hỗ trợ khi cần.",
+        "name": "medical alert bracelet",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đường huyết, hoạt động thể chất, giảm",
+        "relation": "Physical activity often lowers the level of glucose in your blood.",
+        "source": "physical activity",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "hạ đường huyết, kéo dài, sau hoạt động",
+        "relation": "Low blood glucose levels may last for hours or days after physical activity.",
+        "source": "low blood glucose",
+        "target": "physical activity"
+      },
+      {
+        "keywords": "insulin, nguy cơ, hạ đường huyết",
+        "relation": "You are most likely to have low blood glucose if you take insulin.",
+        "source": "insulin",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "sulfonylureas, nguy cơ, hạ đường huyết",
+        "relation": "You are most likely to have low blood glucose if you take sulfonylureas.",
+        "source": "sulfonylureas",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "thuốc đái tháo đường, nguy cơ, hạ đường huyết",
+        "relation": "You are most likely to have low blood glucose if you take some other diabetes medicines.",
+        "source": "diabetes medicines",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "carbs, phòng ngừa, hạ đường huyết",
+        "relation": "Ask your health care professional if you should eat carbs before, during, or after physical activity to prevent low blood glucose.",
+        "source": "carbs",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "insulin, liều lượng, hoạt động thể chất",
+        "relation": "Ask your health care professional if you should take less insulin before, during, or after physical activity.",
+        "source": "insulin",
+        "target": "physical activity"
+      },
+      {
+        "keywords": "hạ đường huyết, cấp cứu y tế, khẩn cấp",
+        "relation": "Low blood glucose can be a serious medical emergency that must be treated right away.",
+        "source": "low blood glucose",
+        "target": "medical emergency"
+      },
+      {
+        "keywords": "vòng tay cảnh báo, hỗ trợ, hạ đường huyết",
+        "relation": "Use a medical alert bracelet to let other people know what to do if you need help with low blood glucose.",
+        "source": "medical alert bracelet",
+        "target": "low blood glucose"
+      }
+    ]
+  },
+  "result_sha256": "9dca86c456abe5803349b20007a7350018173eacff13de73ba445832f8468b1e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

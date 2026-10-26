@@ -1,0 +1,93 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 414,
+        "output_tokens": 796,
+        "seconds": 86.70951573400089
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nền chính được đề cập trong hướng dẫn",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng thận liên quan đến đái tháo đường",
+        "name": "biến chứng thận do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biện pháp nền tảng để phòng ngừa và làm chậm biến chứng",
+        "name": "Kiểm soát đường huyết chặt chẽ",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thuốc lựa chọn đầu tay",
+        "name": "Metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Ngưỡng chống chỉ định cho Metformin",
+        "name": "eGFR < 30mL/ph/1,73m2 da",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm thuốc hàng thứ nhì",
+        "name": "Ức chế SGLT-2",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Điều kiện chỉ định cho ức chế SGLT-2",
+        "name": "tỷ số A/C > 30 mg/g",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân có nguy cơ tim mạch cao",
+        "name": "nguy cơ cao tim mạch",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm thuốc được xem xét chỉ định",
+        "name": "đồng vận thụ thể GLP-1",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ĐTĐ típ 2, phòng ngừa, làm chậm",
+        "relation": "là nền tảng để phòng ngừa và làm chậm",
+        "source": "Kiểm soát đường huyết chặt chẽ",
+        "target": "biến chứng thận do ĐTĐ"
+      },
+      {
+        "keywords": "ĐTĐ típ 2, lựa chọn đầu tay",
+        "relation": "là thuốc lựa chọn đầu tay trừ khi có chống chỉ định",
+        "source": "Metformin",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "chống chỉ định, eGFR",
+        "relation": "có chống chỉ định khi",
+        "source": "Metformin",
+        "target": "eGFR < 30mL/ph/1,73m2 da"
+      },
+      {
+        "keywords": "SGLT-2, A/C, hàng thứ nhì",
+        "relation": "được chỉ định là thuốc hàng thứ nhì khi có",
+        "source": "Ức chế SGLT-2",
+        "target": "tỷ số A/C > 30 mg/g"
+      },
+      {
+        "keywords": "GLP-1, tim mạch, xem xét",
+        "relation": "được xem xét chỉ định nếu có",
+        "source": "đồng vận thụ thể GLP-1",
+        "target": "nguy cơ cao tim mạch"
+      }
+    ]
+  },
+  "result_sha256": "e5f90b4b8993a51ef0fbdcfd9f64ac4c97cec4d5c16646f494df34f539428690",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

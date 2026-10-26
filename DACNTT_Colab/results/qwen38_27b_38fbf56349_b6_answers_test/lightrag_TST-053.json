@@ -1,0 +1,738 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T09:48:45+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 1,
+          "end": 488,
+          "origin": "top_unit",
+          "score": 0.8766427040100098,
+          "start": 0,
+          "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định);"
+        },
+        {
+          "citation_id": 7,
+          "end": 52,
+          "origin": "top_unit",
+          "score": 0.8569174408912659,
+          "start": 0,
+          "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường"
+        },
+        {
+          "citation_id": 2,
+          "end": 804,
+          "origin": "top_unit",
+          "score": 0.8559616804122925,
+          "start": 355,
+          "text": "b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp."
+        },
+        {
+          "citation_id": 4,
+          "end": 234,
+          "origin": "top_unit",
+          "score": 0.8527538180351257,
+          "start": 145,
+          "text": "Metformin là thuốc lựa chọn đầu tay trừ khi có chống chỉ định (eGFR < 30mL/ph/1,73m2 da)."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            0,
+            488
+          ]
+        ],
+        "2": [
+          [
+            355,
+            804
+          ]
+        ],
+        "4": [
+          [
+            145,
+            234
+          ]
+        ],
+        "7": [
+          [
+            0,
+            52
+          ]
+        ]
+      },
+      "state": "abstain",
+      "withheld_citations": [
+        5
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              133.1,
+              71.5,
+              482.4,
+              85.9
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              228.2,
+              92.4,
+              384.1,
+              106.7
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              134.0,
+              527.1,
+              223.0
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 2.596125116713352,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định); và insulin là điều trị hàng thứ ba. Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "title": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          24,
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              199.5,
+              681.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              687.9,
+              527.1,
+              702.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              703.1,
+              527.1,
+              762.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              527.1,
+              136.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              137.0,
+              527.1,
+              226.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              232.6,
+              530.4,
+              247.2
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              527.1,
+              291.9
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 1.2678571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.2. Lựa chọn cụ thể a) Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2 cùng với thay đổi lối sống (bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực). Có thể kết hợp thay đổi lối sống và metformin ngay từ đầu. Thay đổi lối sống đơn thuần chỉ thực hiện ở những BN mới chẩn đoán, chưa có biến chứng mạn và mức đường huyết gần bình thường. b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). - Đối tượng mắc kèm suy tim hoặc bệnh thận mạn: cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim và/hoặc tiến triển bệnh thận mạn. Nếu SGLT-2i không dung nạp hoặc chống chỉ định hoặc eGFR không phù hợp thì bổ sung GLP-1 RA đã được chứng minh lợi ích trên tim mạch.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 1.2678571428571428,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 1.1428571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n2. Kiểm soát đường huyết chặt chẽ là nền tảng để phòng ngừa và làm chậm biến chứng thận do ĐTĐ. Metformin là thuốc lựa chọn đầu tay trừ khi có chống chỉ định (eGFR < 30mL/ph/1,73m2 da). Ức chế SGLT-2 được chỉ định là thuốc hàng thứ nhì khi có tỷ số A/C > 30 mg/g. Nếu có nguy cơ cao tim mạch kèm theo, đồng vận thụ thể GLP-1 được xem xét chỉ định.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              244.7,
+              524.7,
+              540.9
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 1.1428571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2\n\nSTT: 1 | Tên thuốc: Metformin | Đường dùng: Uống | Dạng bào chế: Viên | Hàm lượng, nồng độ: 500 mg, 850 mg",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              445.2,
+              527.1,
+              519.3
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              525.9,
+              527.1,
+              540.4
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              540.9,
+              527.1,
+              674.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              681.3,
+              527.1,
+              695.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              696.5,
+              527.1,
+              770.6
+            ],
+            "page": 65
+          }
+        ],
+        "retrieval_score": 1.1428571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Các nghiên cứu cho thấy các thuốc nhóm ức chế SGLT2 (canagliflozin, dapagliflozin và empagliflozin) có khả năng làm giảm biến cố tim mạch lớn ở những BN ĐTĐ típ 2 đã có bệnh lý tim mạch do xơ vữa hoặc có nguy cơ tim mạch cao/ rất cao. Empagliflozin được chỉ định làm giảm nguy cơ tử vong tim mạch ở BN trưởng thành ĐTĐ típ 2 và có sẵn bệnh lý tim mạch. - Tác dụng trên suy tim: Kết quả các thử nghiệm dự hậu tim mạch (CVOTs) ghi nhận các thuốc ức chế SGLT2 ngăn ngừa tái nhập viện do suy tim trên phổ rộng BN ĐTĐ típ 2. Hướng dẫn phòng ngừa bệnh lý tim mạch tiên phát của ACC/AHA cập nhật dữ liệu từ nghiên cứu DECLARE (dapagliflozin) đã khuyến cáo mức độ IIb cho việc sử dụng thuốc Ức chế SGLT2 để dự phòng bệnh lý tim mạch tiên phát ở BN ĐTĐ típ 2 sau khi điều trị với metformin. Đặc biệt nghiên cứu DAPA-HF cho thấy trên nền điều trị chuẩn, dapagliflozin làm giảm tỷ lệ suy tim nặng lên, giảm tử vong do nguyên nhân tim mạch và tử vong do mọi nguyên nhân ở các BN suy tim phân suất tống máu giảm, có hoặc không có mắc kèm ĐTĐ típ 2. - Tác dụng trên thận: Các nghiên cứu CREDENCE (canagliflozin), EMPA-REG OUTCOME (empagliflozin), và DECLARE-TIMI 58 (dapagliflozin) chứng minh rằng các thuốc ức chế SGLT2 có tác dụng bảo vệ thận ( giảm albumin niệu và giảm tiến triển của bệnh thận mạn, giảm tử vong do bệnh thận), độc lập với tác dụng kiểm soát đường huyết ở các BN ĐTĐ típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a179ddc0c999b148d4448f3cbabf868a90c30d71bdc9ff1689e2e1d239431c5d",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 1.1428571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: ALT | Lần đầu: x | Tái khám: Xét nghiệm mỗi lần khám",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              233.1,
+              268.4,
+              247.4
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              253.6,
+              527.1,
+              327.7
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              334.3,
+              526.9,
+              378.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              459.3
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              466.0,
+              526.8,
+              495.2
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          }
+        ],
+        "retrieval_score": 1.1428571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "8. Các loại thuốc viên phối hợp Do bản chất đa dạng của cơ chế bệnh sinh ĐTĐ típ 2, việc phối hợp thuốc trong điều trị sẽ mang lại hiệu quả giảm glucose huyết tốt hơn, đồng thời giảm tác dụng phụ khi tăng liều một loại thuốc đến tối đa. Nguyên tắc phối hợp là không phối hợp 2 loại thuốc trong cùng 1 nhóm, thí dụ không phối hợp gliclazide với glimepiride. Nên phối hợp các thuốc có cơ chế tác dụng bổ sung để hiệp đồng tác dụng. Ngoài ra viên thuốc phối hợp 2 nhóm thuốc sẽ giúp cho số viên thuốc cần sử dụng ít hơn, làm tăng tính tuân thủ dùng thuốc của BN. Bất lợi của viên thuốc phối hợp là không thể chỉnh liều 1 loại thuốc. Việt Nam hiện có các thuốc viên phối hợp Glyburide/ Metformin, Glimepiride/ Metformin, Linagliptin/Metformin, Sitagliptin/ Metformin, Vildagliptin/ Metformin, Saxagliptin/Metformin dạng phóng thích chậm. Pioglitazone/Metformin, Empagliflozin/Metformin và Dapagliflozin/ Metformin dạng phóng thích chậm (XR). Metformin dạng phóng thích chậm (XR) giúp chỉ phải uống thuốc một lần/ ngày và giúp giảm tác dụng phụ trên đường tiêu hóa. Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường uống và thuốc tiêm không thuộc nhóm insulin",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 8. Các loại thuốc viên phối hợp",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-053",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16886964699369855,
+        "input_tokens": 147,
+        "output": "{\"high_level\": [\"hiến máu\", \"đái tháo đường típ 2\", \"chống chỉ định hiến máu\", \"sử dụng thuốc\"], \"low_level\": [\"metformin\", \"đái tháo đường típ 2 (type 2 diabetes)\"]}",
+        "output_tokens": 57,
+        "peak_gpu_gib": 57.13558340072632,
+        "reasoning": "off",
+        "seconds": 6.213928582001245,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.172940958011896
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7428259699954651,
+        "input_tokens": 3559,
+        "output_tokens": 265,
+        "peak_gpu_gib": 57.98549509048462,
+        "reasoning": "low",
+        "seconds": 29.759100146999117,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.904839148058796
+      }
+    ],
+    "model_question": "Người đái tháo đường típ 2 đang dùng metformin có được hiến máu không?",
+    "omitted": [],
+    "question": "Người đái tháo đường típ 2 đang dùng metformin có được hiến máu không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether a person with type 2 diabetes who is currently taking metformin can donate blood.\n\nLet me review the provided documents to see if any of them contain information about blood donation eligibility for people with type 2 diabetes or for people taking metformin.\n\nLooking through all the documents:\n- [1] talks about essential medications for type 2 diabetes treatment\n- [2] talks about specific treatment choices for type 2 diabetes\n- [3] talks about management of diabetes at community health stations, including hypoglycemia treatment and lifestyle advice\n- [4] talks about renal complications of diabetes\n- [5] is a table of essential medications\n- [6] talks about SGLT2 inhibitors and their effects on cardiovascular and renal outcomes\n- [7] talks about lab tests for diabetic patients\n- [8] talks about combined pill medications\n\nNone of these documents contain any information about blood donation eligibility for people with type 2 diabetes or for people taking metformin. The documents are all about diagnosis, treatment, and management of type 2 diabetes.\n\nTherefore, I should respond with \"KHÔNG ĐỦ BẰNG CHỨNG\" as instructed.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+      "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+      "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+      "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+      "a179ddc0c999b148d4448f3cbabf868a90c30d71bdc9ff1689e2e1d239431c5d",
+      "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 36.249,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 29.782,
+      "lightrag_keywords": 6.216,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 2.596125116713352
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 1.2678571428571428
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 1.2678571428571428
+          },
+          {
+            "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+            "score": 1.1428571428571428
+          },
+          {
+            "chunk_id": "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+            "score": 1.1428571428571428
+          },
+          {
+            "chunk_id": "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+            "score": 1.1428571428571428
+          },
+          {
+            "chunk_id": "a179ddc0c999b148d4448f3cbabf868a90c30d71bdc9ff1689e2e1d239431c5d",
+            "score": 1.1428571428571428
+          },
+          {
+            "chunk_id": "ae58c9c5959e243d9338cf9af2bd79454af19ffd44f9664849592c20c339c1f5",
+            "score": 1.1428571428571428
+          }
+        ],
+        "query": "Người đái tháo đường típ 2 đang dùng metformin có được hiến máu không?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "hiến máu",
+          "đái tháo đường típ 2",
+          "chống chỉ định hiến máu",
+          "sử dụng thuốc"
+        ],
+        "low_level": [
+          "metformin",
+          "đái tháo đường típ 2 (type 2 diabetes)"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "11e317bfe677619ceec8c6224daf4a36520fdb8146545aa58d802cc6cfa3dbdd",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

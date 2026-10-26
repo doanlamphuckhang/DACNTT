@@ -1,0 +1,84 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 352,
+        "output_tokens": 684,
+        "seconds": 73.97058793500037
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý tim mạch cần được phòng ngừa và điều trị.",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các biện pháp can thiệp vào thói quen sinh hoạt để phòng bệnh.",
+        "name": "biện pháp tích cực thay đổi lối sống",
+        "type": "lối sống"
+      },
+      {
+        "description": "Đối tượng áp dụng các biện pháp phòng ngừa.",
+        "name": "người trưởng thành",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Hoạt động nâng cao nhận thức và hiểu biết về bệnh.",
+        "name": "giáo dục truyền thông",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các hậu quả sức khỏe do bệnh gây ra.",
+        "name": "biến chứng của tăng huyết áp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các yếu tố làm tăng nguy cơ mắc bệnh tim mạch.",
+        "name": "yếu tố nguy cơ tim mạch khác",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phòng bệnh, lối sống, phòng ngừa",
+        "relation": "là những biện pháp để phòng ngừa",
+        "source": "biện pháp tích cực thay đổi lối sống",
+        "target": "tăng huyết áp"
+      },
+      {
+        "keywords": "đối tượng, người trưởng thành",
+        "relation": "áp dụng cho đối tượng này",
+        "source": "biện pháp tích cực thay đổi lối sống",
+        "target": "người trưởng thành"
+      },
+      {
+        "keywords": "giáo dục, nhận thức, hiểu biết",
+        "relation": "nâng cao nhận thức và hiểu biết về bệnh",
+        "source": "giáo dục truyền thông",
+        "target": "tăng huyết áp"
+      },
+      {
+        "keywords": "biến chứng, nhận thức",
+        "relation": "nâng cao nhận thức về các biến chứng",
+        "source": "giáo dục truyền thông",
+        "target": "biến chứng của tăng huyết áp"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, tim mạch",
+        "relation": "nâng cao nhận thức về các yếu tố nguy cơ",
+        "source": "giáo dục truyền thông",
+        "target": "yếu tố nguy cơ tim mạch khác"
+      },
+      {
+        "keywords": "phối hợp, can thiệp",
+        "relation": "phối hợp với",
+        "source": "biện pháp tích cực thay đổi lối sống",
+        "target": "giáo dục truyền thông"
+      }
+    ]
+  },
+  "result_sha256": "65663e1b58415d43d2349c834190af0c62319802a4da4fdc2da9d732adc36fcf",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

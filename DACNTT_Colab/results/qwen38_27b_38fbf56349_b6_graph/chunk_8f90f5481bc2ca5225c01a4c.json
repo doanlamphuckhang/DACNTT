@@ -1,0 +1,95 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 395,
+        "output_tokens": 798,
+        "seconds": 85.83570938199773
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 1",
+        "name": "Đái tháo đường típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "Đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng nhiễm ceton",
+        "name": "Nhiễm ceton",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chỉ số ceton trong máu tăng cao",
+        "name": "Tăng ceton trong máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Xét nghiệm phát hiện ceton trong nước tiểu",
+        "name": "Ceton trong nước tiểu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thuốc insulin",
+        "name": "Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Cơ sở để quyết định điều trị",
+        "name": "Bệnh cảnh lâm sàng",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phân biệt, dương tính, ceton",
+        "relation": "Đái tháo đường típ 1 có kết quả dương tính với nhiễm ceton",
+        "source": "Đái tháo đường típ 1",
+        "target": "Nhiễm ceton"
+      },
+      {
+        "keywords": "phân biệt, âm tính, ceton",
+        "relation": "Đái tháo đường típ 2 thường không có nhiễm ceton",
+        "source": "Đái tháo đường típ 2",
+        "target": "Nhiễm ceton"
+      },
+      {
+        "keywords": "chỉ số, máu, dương tính",
+        "relation": "Đái tháo đường típ 1 có tăng ceton trong máu",
+        "source": "Đái tháo đường típ 1",
+        "target": "Tăng ceton trong máu"
+      },
+      {
+        "keywords": "chỉ số, máu, âm tính",
+        "relation": "Đái tháo đường típ 2 thường không có tăng ceton trong máu",
+        "source": "Đái tháo đường típ 2",
+        "target": "Tăng ceton trong máu"
+      },
+      {
+        "keywords": "xét nghiệm, nước tiểu, dương tính",
+        "relation": "Đái tháo đường típ 1 có ceton trong nước tiểu",
+        "source": "Đái tháo đường típ 1",
+        "target": "Ceton trong nước tiểu"
+      },
+      {
+        "keywords": "xét nghiệm, nước tiểu, âm tính",
+        "relation": "Đái tháo đường típ 2 thường không có ceton trong nước tiểu",
+        "source": "Đái tháo đường típ 2",
+        "target": "Ceton trong nước tiểu"
+      },
+      {
+        "keywords": "điều trị, quyết định, insulin",
+        "relation": "Bệnh cảnh lâm sàng quyết định có cần dùng ngay insulin hay không",
+        "source": "Bệnh cảnh lâm sàng",
+        "target": "Insulin"
+      }
+    ]
+  },
+  "result_sha256": "c9eb9fe8d2539a9125686d67315084b23f619c2fe0adbfe65815d556e0185830",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

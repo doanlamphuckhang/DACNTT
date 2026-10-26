@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 320,
+        "output_tokens": 718,
+        "seconds": 77.70495695099817
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số huyết áp có thể bị ảnh hưởng bởi một số loại thuốc.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm thuốc chống trầm cảm có thể làm tăng huyết áp.",
+        "name": "Antidepressants",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc giảm nghẹt mũi có thể làm tăng huyết áp.",
+        "name": "decongestants",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Viên uống tránh thai hormone có thể làm tăng huyết áp.",
+        "name": "hormonal birth control pills",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc chống viêm không steroid có thể làm tăng huyết áp.",
+        "name": "non-steroidal anti-inflammatory drugs",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc thuộc nhóm NSAID, có thể làm tăng huyết áp.",
+        "name": "aspirin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc thuộc nhóm NSAID, có thể làm tăng huyết áp.",
+        "name": "ibuprofen",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "thuốc, huyết áp, tác dụng phụ",
+        "relation": "Antidepressants có thể làm tăng huyết áp",
+        "source": "Antidepressants",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "thuốc, huyết áp, nghẹt mũi",
+        "relation": "Decongestants có thể làm tăng huyết áp",
+        "source": "decongestants",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "thuốc, huyết áp, tránh thai",
+        "relation": "Hormonal birth control pills có thể làm tăng huyết áp",
+        "source": "hormonal birth control pills",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "thuốc, huyết áp, chống viêm",
+        "relation": "Non-steroidal anti-inflammatory drugs có thể làm tăng huyết áp",
+        "source": "non-steroidal anti-inflammatory drugs",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "phân loại, thuốc",
+        "relation": "Aspirin là một ví dụ của non-steroidal anti-inflammatory drugs",
+        "source": "aspirin",
+        "target": "non-steroidal anti-inflammatory drugs"
+      },
+      {
+        "keywords": "phân loại, thuốc",
+        "relation": "Ibuprofen là một ví dụ của non-steroidal anti-inflammatory drugs",
+        "source": "ibuprofen",
+        "target": "non-steroidal anti-inflammatory drugs"
+      }
+    ]
+  },
+  "result_sha256": "00115ed955769f0a237a5214a634fdf247cec76f0091c2bcaf05849410f6176d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

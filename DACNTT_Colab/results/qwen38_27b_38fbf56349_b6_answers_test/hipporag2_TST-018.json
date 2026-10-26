@@ -1,0 +1,1827 @@
+{
+  "result": {
+    "baseline": {
+      "label": "HippoRAG 2",
+      "name": "hipporag2",
+      "paper": "Gutierrez et al., ICML 2025, arXiv:2502.14802",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T04:21:10+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Không, người đái tháo đường không nên uống nước ép trái cây thay cho ăn trái cây nguyên miếng. Theo hướng dẫn:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nên ăn trái cây nguyên múi, nguyên miếng, không nên ăn nước ép trái cây."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Lý do: quá trình chế biến ép làm mất chất xơ, khiến đường bị hấp thu nhanh hơn → gây tăng đường huyết nhanh."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Ngoài ra, cần lưu ý thêm:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [
+                "comparator_mismatch"
+              ],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Nên chọn trái cây có chỉ số đường huyết thấp (ổi, lê, táo, cam) và ăn vừa phải trái cây có đường huyết trung bình (chuối, đu đủ)."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 1,
+      "claims_supported": 2,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false,
+      "withheld_citations": [
+        1,
+        3
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.0017619280130026793,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b4682518135ecc208109dab6771524d81df9a09ff3ee0e2926877dd3676ffea3",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          38,
+          42
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              93.5,
+              177.1,
+              108.1
+            ],
+            "page": 38
+          },
+          {
+            "bbox": [
+              72.0,
+              108.7,
+              177.1,
+              242.6
+            ],
+            "page": 38
+          },
+          {
+            "bbox": [
+              72.0,
+              243.2,
+              177.1,
+              272.5
+            ],
+            "page": 38
+          },
+          {
+            "bbox": [
+              90.0,
+              273.1,
+              140.2,
+              287.5
+            ],
+            "page": 38
+          },
+          {
+            "bbox": [
+              72.0,
+              58.2,
+              129.5,
+              87.5
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              48.8,
+              157.6,
+              119.2,
+              205.7
+            ],
+            "page": 42
+          }
+        ],
+        "retrieval_score": 0.0017454081405012633,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1) Nhóm thức ăn giàu chất bột đường bao gồm nhóm ngũ cốc, sữa và trái cây. 2) Nhóm rau (cung cấp chất xơ, vitamin và muối khoáng) 3) Nhóm cung cấp chất đạm. 4) Nhóm cung cấp chất béo.\nThực đơn mẫu Cách tính nhu cầu năng lượng",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1) Nhóm thức ăn",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5b9a56af17f463e8003920659c42c02832a9ad783490e2cbcc597b40d97c1bd3",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          31,
+          32
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              595.6,
+              224.2,
+              610.1
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              616.3,
+              526.9,
+              630.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              631.4,
+              396.4,
+              645.7
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              652.3,
+              527.1,
+              666.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              667.4,
+              289.8,
+              681.7
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              85.1,
+              688.7,
+              200.0,
+              703.0
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              730.1,
+              521.9,
+              744.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              751.1,
+              527.1,
+              765.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              766.3,
+              160.8,
+              780.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              71.1,
+              476.6,
+              85.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              92.1,
+              509.3,
+              106.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              113.1,
+              527.0,
+              127.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              128.2,
+              364.0,
+              142.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              149.0,
+              350.7,
+              163.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              170.0,
+              380.0,
+              184.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              191.0,
+              305.2,
+              205.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              212.2,
+              224.2,
+              226.7
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              233.0,
+              520.7,
+              247.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              254.0,
+              527.1,
+              268.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              269.1,
+              233.6,
+              283.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              305.1,
+              170.8,
+              319.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              325.9,
+              463.5,
+              340.4
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              347.3,
+              214.4,
+              361.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              368.1,
+              169.6,
+              382.6
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              388.8,
+              450.5,
+              403.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              409.8,
+              346.5,
+              424.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              431.0,
+              157.2,
+              445.5
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              451.8,
+              263.0,
+              466.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              472.8,
+              527.1,
+              487.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              487.8,
+              382.5,
+              502.2
+            ],
+            "page": 32
+          }
+        ],
+        "retrieval_score": 0.0014708792056607465,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Lựa chọn thực phẩm: + Hạn chế sử dụng các thực phẩm tăng đường huyết nhanh như: Khoai lang nướng, bánh mỳ, bột dong, đường kính, mật ong, … + Nên sử dụng các thực phẩm tăng đường huyết trung bình-thấp, tăng cường sử dụng rau xanh (xem bảng 3). b) Chất béo (Lipid): + Nguồn gốc động vật như: thịt mỡ, mỡ cá, bơ, sữa, phomat, lòng đỏ trứng gà. + Nguồn gốc thực vật như: dầu thực vật, lạc, vừng,đậu tương, cùi dừa, hạt dẻ, sôcôla. + Chất béo bão hòa có nhiều trong thực phẩm có nguồn gốc động vật. + Chất béo không bão hòa có nhiều trong thực phẩm có nguồn gốc thực vật. + Chất bột đường và chất đạm trong cơ thể có thể chuyển thành acid béo no nhưng không thể tổng hợp acid béo không no. - Nhu cầu: 20 - 25% tổng năng lượng, trong đó: + Chất béo bão hòa nên dưới 10% tổng năng lượng + Cholesterol nên dưới 300mg/ngày. - Lựa chọn thực phẩm: + Chọn thực phẩm có ít chất béo bão hòa như: cá, thịt nạc, đậu phụ, lạc, vừng. + Tránh ăn các thức ăn: thịt mỡ, nội tạng động vật, dầu cọ, dầu dừa, hoặc các thực ăn chiên rán kỹ. + Chọn các dầu thực vật thay thế cho mỡ động vật: dầu đậu nành, dầu hướng dương… + Không nên sử dụng lại dầu đã sử dụng ở nhiệt độ cao: xào, rán… c) Chất đạm (Protein): - Nguồn gốc: + Nguồn gốc động vật: Thịt, cá, trứng, sữa, tôm, cua, ốc, hến, … + Nguồn thực vật: đậu đỗ, lạc, vừng, gạo, … - Nhu cầu: + 15 – 20% tổng năng lượng + Khuyến cáo mức cung cấp Protein là 1g-1,2g/kg cân nặng/ ngày đối với BN ĐTĐ không có Proteine niệu, không có suy thận.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              133.1,
+              71.5,
+              482.4,
+              85.9
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              228.2,
+              92.4,
+              384.1,
+              106.7
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              134.0,
+              527.1,
+              223.0
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 0.0014510725454080589,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định); và insulin là điều trị hàng thứ ba. Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "title": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4b6a6f1db1d5d9f80ff361e0ad49436b0e4c5479ef633c90feac0bc162f2c3da",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          31
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              281.1,
+              163.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              85.1,
+              170.3,
+              244.2,
+              184.6
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              85.1,
+              191.0,
+              169.6,
+              205.5
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              211.7,
+              462.5,
+              226.3
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              232.8,
+              475.9,
+              247.3
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              450.5,
+              268.3
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              85.1,
+              275.0,
+              157.2,
+              289.5
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              295.8,
+              452.4,
+              310.3
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              316.8,
+              275.3,
+              331.3
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              85.1,
+              337.6,
+              278.9,
+              352.2
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              358.6,
+              527.1,
+              373.2
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              373.7,
+              502.5,
+              388.1
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              394.7,
+              527.1,
+              409.2
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              409.7,
+              345.7,
+              424.1
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              85.1,
+              430.8,
+              333.4,
+              445.3
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              451.5,
+              527.1,
+              466.1
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              466.6,
+              301.2,
+              480.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              121.1,
+              502.6,
+              255.2,
+              516.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              103.1,
+              523.4,
+              408.9,
+              537.9
+            ],
+            "page": 31
+          }
+        ],
+        "retrieval_score": 0.0014058914082074997,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.2.3. Nguồn cung cấp năng lượng: a) Chất bột đường (Glucid): - Nguồn gốc: + Ngũ cốc và các sản phẩm chế biến: Gạo, bún, phở, ngô, bánh mỳ + Khoai củ: Khoai tây, khoai lang, khoai sọ, sắn, dong, từ, miến dong + Hoa quả: chuối tây, chuối tiêu, lê, nho, mận, …. (xem bảng 1) - Nhu cầu: + Lượng Glucid ăn vào nên chiếm 50 – 60% tổng số năng lượng. + Tối thiểu: 130g Glucid/ngày. - Khuyến cáo lựa chọn thực phẩm: + Bữa ăn nên sử dụng các thực phẩm chứa nhiều chất xơ như rau, đậu, các loại ngũ cốc nguyên hạt như gạo lứt/gạo lật, khoai củ, bánh mỳ đen, hoa quả. + Nên hạn chế các thức ăn chứa nhiều đường như bánh kẹo, mứt sấy khô, mật ong, hoa quả ngọt như mít, đu đủ, xoài, … - Chỉ số tăng đường huyết thực phẩm là gì? + Các loại thực ăn mặc dù có lượng Glucid như nhau nhưng sau khi ăn sẽ làm tăng mức đường huyết khác nhau. + Khả năng làm tăng đường huyết sau ăn khi ăn được gọi là chỉ số đường huyết của loại thức ăn đó + Phân loại các loại thức ăn có chỉ số tăng đường huyết :",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "80d2b30872f8b67f3aef3f30983f37dca6f0b5ff4a81abf3afc6015541a3200f",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0013415062987149461,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Taking insulin or other diabetes medicines is often part of treating diabetes. In addition to making healthy food and beverage choices, getting physical activity, getting enough sleep, and managing stress, medicines can help you manage the disease. Some other treatment options are also available.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "790b9a3f1ca11944089051d624b2ad4fa9d0885f70aea4e64ad6196ad3407541",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          218
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              324.6,
+              134.6,
+              336.6
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              342.2,
+              484.9,
+              367.9
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              373.8,
+              484.8,
+              399.4
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              405.3,
+              484.9,
+              431.1
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              437.0,
+              484.9,
+              462.7
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              85.0,
+              468.6,
+              385.8,
+              480.6
+            ],
+            "page": 218
+          }
+        ],
+        "retrieval_score": 0.0013287481116009147,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "V. THEO DÕI Vật lý trị liệu để tái sử dụng vùng cơ thể bị tổn thương, giáo dục sức khỏe cho người bệnh để nhận biết các triệu chứng của đột quị tái phát.\nHỏi bệnh sử kỹ để tìm các biến chứng của đột quị như động kinh, hội chứng đau, co cứng cơ, trầm cảm.\nLàm xét nghiệm, đánh giá các yếu tố nguy cơ. Kiểm soát tối ưu glucose huyết, lipid huyết.\nDùng aspirin, hoặc clopidogrel. Nếu người bệnh bị thuyên tắc do cục máu đông nên dùng warfarin.\nTiếp tục duy trì chế độ ăn uống ở người có nguy cơ tim mạch.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / V. THEO DÕI",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "aedc22b7c260746a8eec1dec10f2b5b54dbe49ef690b46a580495d5cc6276a96",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          259,
+          260
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              594.1,
+              153.7,
+              606.1
+            ],
+            "page": 259
+          },
+          {
+            "bbox": [
+              85.0,
+              614.4,
+              341.0,
+              626.6
+            ],
+            "page": 259
+          },
+          {
+            "bbox": [
+              56.6,
+              635.1,
+              484.9,
+              674.8
+            ],
+            "page": 259
+          },
+          {
+            "bbox": [
+              56.6,
+              59.1,
+              484.9,
+              98.8
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              85.0,
+              107.4,
+              195.2,
+              119.6
+            ],
+            "page": 260
+          },
+          {
+            "bbox": [
+              85.0,
+              128.1,
+              448.4,
+              140.2
+            ],
+            "page": 260
+          }
+        ],
+        "retrieval_score": 0.001251878940997946,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "3. Chế độ tiết thực - Hạn chế năng lượng nhất là những người béo phì.\n- Hạn chế mỡ chứa nhiều acid béo bão hòa như mỡ trong thịt heo, thịt bò, thịt cừu…, giảm cholesterol có trong lòng đỏ trứng, bơ, tôm… Tăng lượng acid béo không bão hòa có trong các loại thực vật như dầu đậu nành, dầu ô liu, dầu bắp, trong mỡ cá… - Khẩu phần ăn có sự cân đối giữa glucid, lipid và protid. Tránh dùng nhiều glucid (năng lượng do glucid cung cấp khoảng 50% năng lượng của phần ăn, lipid khoảng 30% và protid khoảng 20%).\n- Hạn chế bia - rượu.\n- Bổ sung chất xơ, vitamin, yếu tố vi lượng từ các loại rau, củ và hoa quả.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 3. Chế độ tiết thực",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-018",
+    "method": "graph",
+    "mode": "hipporag2",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.18714686699968297,
+        "input_tokens": 287,
+        "output": "{\"facts\": [\"F1\", \"F2\", \"F4\", \"F5\"]}",
+        "output_tokens": 20,
+        "peak_gpu_gib": 57.170198917388916,
+        "reasoning": "off",
+        "seconds": 2.2806220179991215,
+        "stage": "hipporag_filter",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.769537363998081
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.5252691279965802,
+        "input_tokens": 2511,
+        "output_tokens": 330,
+        "peak_gpu_gib": 57.72485160827637,
+        "reasoning": "low",
+        "seconds": 36.7953397329984,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.96852705789948
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16591323199827457,
+        "input_tokens": 226,
+        "output": "{\n  \"translations\": [\n    \"In addition, it should be noted: Do not eat fruit exceeding 20% of daily energy levels.\",\n    \"In addition, it should be noted: Should choose fruits with a low glycemic index (guava, pear, apple, orange) and eat in moderation fruits with a medium glycemic index (banana, papaya).\"\n  ]\n}",
+        "output_tokens": 85,
+        "peak_gpu_gib": 57.15492820739746,
+        "reasoning": "off",
+        "seconds": 9.338420278996637,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.102181895922635
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16470717799529666,
+        "input_tokens": 245,
+        "output": "{\n  \"translations\": [\n    \"Ngoài ra, cần lưu ý: Không ăn trái cây vượt quá 20% mức năng lượng hàng ngày.\",\n    \"Ngoài ra, cần lưu ý: Nên chọn trái cây có chỉ số đường huyết thấp (mãng cầu, lê, táo, cam) và ăn vừa phải trái cây có chỉ số đường huyết trung bình (chuối, đu đủ).\"\n  ]\n}",
+        "output_tokens": 92,
+        "peak_gpu_gib": 57.15922737121582,
+        "reasoning": "off",
+        "seconds": 10.03831140499824,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.164888026306068
+      }
+    ],
+    "model_question": "Người đái tháo đường uống nước ép trái cây thay cho ăn trái cây nguyên miếng thì có tốt hơn không?",
+    "omitted": [],
+    "question": "Người đái tháo đường uống nước ép trái cây thay cho ăn trái cây nguyên miếng thì có tốt hơn không?",
+    "raw_answer": "Không, người đái tháo đường **không nên** uống nước ép trái cây thay cho ăn trái cây nguyên miếng. Theo hướng dẫn:\n\n- Nên ăn trái cây **nguyên múi, nguyên miếng**, không nên ăn nước ép trái cây.\n- Lý do: quá trình chế biến ép làm **mất chất xơ**, khiến đường bị **hấp thu nhanh hơn** → gây tăng đường huyết nhanh. [1]\n\nNgoài ra, cần lưu ý thêm:\n- Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày. [1]\n- Nên chọn trái cây có chỉ số đường huyết thấp (ổi, lê, táo, cam) và ăn vừa phải trái cây có đường huyết trung bình (chuối, đu đủ). [1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether it's better for a diabetic person to drink fruit juice instead of eating whole fruits.\n\nLooking at the provided documents, in document [1], there's a clear statement about this:\n\n\"Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn.\"\n\nThis translates to: \"When eating fruits, you should eat them whole (whole segments, whole pieces), not as fruit juice, because during the processing the fiber is lost, so sugar is absorbed faster.\"\n\nSo the answer is clear: No, it's not better. In fact, it's the opposite - whole fruits are recommended over fruit juice for diabetic patients because the fiber in whole fruits slows down sugar absorption.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "b4682518135ecc208109dab6771524d81df9a09ff3ee0e2926877dd3676ffea3",
+      "5b9a56af17f463e8003920659c42c02832a9ad783490e2cbcc597b40d97c1bd3",
+      "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+      "4b6a6f1db1d5d9f80ff361e0ad49436b0e4c5479ef633c90feac0bc162f2c3da",
+      "80d2b30872f8b67f3aef3f30983f37dca6f0b5ff4a81abf3afc6015541a3200f",
+      "790b9a3f1ca11944089051d624b2ad4fa9d0885f70aea4e64ad6196ad3407541",
+      "aedc22b7c260746a8eec1dec10f2b5b54dbe49ef690b46a580495d5cc6276a96"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 60.467,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 36.806,
+      "hipporag_filter": 2.284,
+      "verify": 21.172
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.0017619280130026793
+          },
+          {
+            "chunk_id": "b4682518135ecc208109dab6771524d81df9a09ff3ee0e2926877dd3676ffea3",
+            "score": 0.0017454081405012633
+          },
+          {
+            "chunk_id": "5b9a56af17f463e8003920659c42c02832a9ad783490e2cbcc597b40d97c1bd3",
+            "score": 0.0014708792056607465
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.0014510725454080589
+          },
+          {
+            "chunk_id": "4b6a6f1db1d5d9f80ff361e0ad49436b0e4c5479ef633c90feac0bc162f2c3da",
+            "score": 0.0014058914082074997
+          },
+          {
+            "chunk_id": "80d2b30872f8b67f3aef3f30983f37dca6f0b5ff4a81abf3afc6015541a3200f",
+            "score": 0.0013415062987149461
+          },
+          {
+            "chunk_id": "790b9a3f1ca11944089051d624b2ad4fa9d0885f70aea4e64ad6196ad3407541",
+            "score": 0.0013287481116009147
+          },
+          {
+            "chunk_id": "aedc22b7c260746a8eec1dec10f2b5b54dbe49ef690b46a580495d5cc6276a96",
+            "score": 0.001251878940997946
+          }
+        ],
+        "query": "Người đái tháo đường uống nước ép trái cây thay cho ăn trái cây nguyên miếng thì có tốt hơn không?",
+        "stage": "retrieve"
+      },
+      {
+        "candidates": 5,
+        "facts": 4,
+        "stage": "hipporag"
+      }
+    ],
+    "variant": "hipporag2",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Không, người đái tháo đường **không nên** uống nước ép trái cây thay cho ăn trái cây nguyên miếng. Theo hướng dẫn:\n\n- Nên ăn trái cây **nguyên múi, nguyên miếng**, không nên ăn nước ép trái cây.\n- Lý do: quá trình chế biến ép làm **mất chất xơ**, khiến đường bị **hấp thu nhanh hơn** → gây tăng đường huyết nhanh.\n\nNgoài ra, cần lưu ý thêm:\n- Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày.\n- Nên chọn trái cây có chỉ số đường huyết thấp (ổi, lê, táo, cam) và ăn vừa phải trái cây có đường huyết trung bình (chuối, đu đủ).",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Không, người đái tháo đường **không nên** uống nước ép trái cây thay cho ăn trái cây nguyên miếng.",
+          "Theo hướng dẫn:",
+          "- Nên ăn trái cây **nguyên múi, nguyên miếng**, không nên ăn nước ép trái cây.",
+          "- Lý do: quá trình chế biến ép làm **mất chất xơ**, khiến đường bị **hấp thu nhanh hơn** → gây tăng đường huyết nhanh.",
+          "Ngoài ra, cần lưu ý thêm:",
+          "- Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày.",
+          "- Nên chọn trái cây có chỉ số đường huyết thấp (ổi, lê, táo, cam) và ăn vừa phải trái cây có đường huyết trung bình (chuối, đu đủ)."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9311047196388245,
+          "binding": "not_table",
+          "claim": "Không, người đái tháo đường không nên uống nước ép trái cây thay cho ăn trái cây nguyên miếng. Theo hướng dẫn: Nên ăn trái cây nguyên múi, nguyên miếng, không nên ăn nước ép trái cây.",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.44356849789619446,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 67,
+            "kept": 64,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 841,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 908,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 652,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.42201748490333557,
+              0.13441401720046997,
+              0.44356849789619446
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              12
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9311047196388245,
+                0.026592137292027473,
+                0.04230315610766411
+              ],
+              "unit_index": 12,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9224264621734619,
+                0.0302767101675272,
+                0.0472969189286232
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9204811453819275,
+                0.03361137583851814,
+                0.04590749740600586
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9066421985626221,
+          "binding": "not_table",
+          "claim": "Không, người đái tháo đường không nên uống nước ép trái cây thay cho ăn trái cây nguyên miếng. Theo hướng dẫn: Lý do: quá trình chế biến ép làm mất chất xơ, khiến đường bị hấp thu nhanh hơn → gây tăng đường huyết nhanh.",
+          "contradicted_elsewhere": [
+            3
+          ],
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.882728636264801,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 67,
+            "kept": 64,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 861,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 928,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 672,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.030032949522137642,
+              0.08723850548267365,
+              0.882728636264801
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              12
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9066421985626221,
+                0.06002765893936157,
+                0.03333017975091934
+              ],
+              "unit_index": 12,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3200424313545227,
+                0.30868658423423767,
+                0.3712709844112396
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.15931403636932373,
+                0.3971475064754486,
+                0.44353845715522766
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.7250434160232544,
+          "binding": "not_table",
+          "claim": "Ngoài ra, cần lưu ý thêm: Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.03516210988163948,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [
+              "comparator_mismatch"
+            ],
+            "flags": [
+              "comparator_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.06043903902173042,
+              0.9333016872406006,
+              0.006259276531636715
+            ],
+            "relation": "differs",
+            "unit_index": 11,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 68,
+            "kept": 65,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 804,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 871,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 615,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.01664520427584648,
+              0.9481927156448364,
+              0.03516210988163948
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.7250434160232544,
+                0.26245084404945374,
+                0.012505710124969482
+              ],
+              "unit_index": 13,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.6883113384246826,
+                0.30272698402404785,
+                0.00896165706217289
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                12,
+                13
+              ]
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "comparator_mismatch"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06043903902173042,
+                0.9333016872406006,
+                0.006259276531636715
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Ngoài ra, cần lưu ý: Không ăn trái cây vượt quá 20% mức năng lượng hàng ngày.",
+            "binding": "not_table",
+            "english": "In addition, it should be noted: Do not eat fruit exceeding 20% of daily energy levels.",
+            "failures": [
+              "comparisons_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9353616833686829,
+          "binding": "not_table",
+          "claim": "Ngoài ra, cần lưu ý thêm: Nên chọn trái cây có chỉ số đường huyết thấp (ổi, lê, táo, cam) và ăn vừa phải trái cây có đường huyết trung bình (chuối, đu đủ).",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.05667031183838844,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.019441617652773857,
+              0.9717168211936951,
+              0.008841597475111485
+            ],
+            "relation": "closest",
+            "unit_index": 14,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 67,
+            "kept": 64,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 843,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 910,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 654,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.09007006883621216,
+              0.8532596230506897,
+              0.05667031183838844
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9353616833686829,
+                0.06236756965517998,
+                0.0022708228789269924
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.39082691073417664,
+                0.6013043522834778,
+                0.007868804968893528
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3131295442581177,
+                0.6829829812049866,
+                0.0038874614983797073
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Ngoài ra, cần lưu ý: Nên chọn trái cây có chỉ số đường huyết thấp (mãng cầu, lê, táo, cam) và ăn vừa phải trái cây có chỉ số đường huyết trung bình (chuối, đu đủ).",
+            "binding": "not_table",
+            "english": "In addition, it should be noted: Should choose fruits with a low glycemic index (guava, pear, apple, orange) and eat in moderation fruits with a medium glycemic index (banana, papaya).",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1,
+        "translation_not_equivalent": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 2,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            885,
+            1032
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "1129066240e7376ad58bf3bd1c3ac1087fbd06a357955bd6185c43a5683f3fbe",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

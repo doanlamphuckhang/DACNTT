@@ -1,0 +1,61 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 416,
+        "output_tokens": 499,
+        "seconds": 53.93121545300528
+      }
+    ],
+    "entities": [
+      {
+        "description": "Lượng rượu tương đương trong 1 suất tiêu chuẩn",
+        "name": "14 gam rượu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đồ uống có cồn, 1 lon 330 ml chứa khoảng 14 gam rượu",
+        "name": "bia",
+        "type": "lối sống"
+      },
+      {
+        "description": "Đồ uống có cồn 12 độ, 120 ml chứa 14 gam rượu",
+        "name": "rượu vang đỏ",
+        "type": "lối sống"
+      },
+      {
+        "description": "Đồ uống không cồn nhưng ảnh hưởng đến lipid máu nếu dùng quá nhiều",
+        "name": "nước trái cây",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chỉ số lipid trong máu có thể tăng do uống nhiều nước trái cây",
+        "name": "triglycerid máu",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "bia, 330 ml, 4-5 độ, 14 gam",
+        "relation": "1 lon bia 330 ml có 4-5 độ cồn chứa khoảng 14 gam rượu",
+        "source": "bia",
+        "target": "14 gam rượu"
+      },
+      {
+        "keywords": "rượu vang đỏ, 120 ml, 12 độ, 14 gam",
+        "relation": "120 ml rượu vang đỏ 12 độ cồn chứa 14 gam rượu",
+        "source": "rượu vang đỏ",
+        "target": "14 gam rượu"
+      },
+      {
+        "keywords": "nước trái cây, triglycerid máu, tăng",
+        "relation": "Uống quá nhiều nước trái cây sẽ làm tăng triglycerid máu",
+        "source": "nước trái cây",
+        "target": "triglycerid máu"
+      }
+    ]
+  },
+  "result_sha256": "ea3f3b23ac2fb0cc7590a5493d3eb7418324099610564aef854baca634800d97",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

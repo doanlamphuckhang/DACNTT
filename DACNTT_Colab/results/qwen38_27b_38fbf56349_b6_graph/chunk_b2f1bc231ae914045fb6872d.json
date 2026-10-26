@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 348,
+        "output_tokens": 630,
+        "seconds": 67.7328380429999
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp, còn gọi là hạ đường huyết",
+        "name": "Low blood glucose",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tên y khoa của tình trạng đường huyết thấp",
+        "name": "Hypoglycemia",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chất đường trong máu",
+        "name": "glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đo đường huyết",
+        "name": "blood glucose reading",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Ngưỡng đường huyết thấp phổ biến",
+        "name": "70 milligrams per deciliter (mg/dL)",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh tiểu đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bác sĩ hoặc đội ngũ chăm sóc sức khỏe",
+        "name": "doctor",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "định nghĩa, đồng nghĩa",
+        "relation": "Low blood glucose còn được gọi là Hypoglycemia",
+        "source": "Low blood glucose",
+        "target": "Hypoglycemia"
+      },
+      {
+        "keywords": "cơ chế, nguyên nhân",
+        "relation": "Xảy ra khi mức glucose trong máu giảm xuống dưới mức khỏe mạnh",
+        "source": "Low blood glucose",
+        "target": "glucose"
+      },
+      {
+        "keywords": "ngưỡng, tiêu chuẩn",
+        "relation": "Đối với nhiều người mắc diabetes, đường huyết thấp nghĩa là chỉ số đọc dưới 70 mg/dL",
+        "source": "diabetes",
+        "target": "blood glucose reading"
+      },
+      {
+        "keywords": "giá trị, ngưỡng",
+        "relation": "Chỉ số đọc thấp hơn 70 mg/dL được coi là thấp đối với nhiều người bệnh",
+        "source": "blood glucose reading",
+        "target": "70 milligrams per deciliter (mg/dL)"
+      },
+      {
+        "keywords": "tư vấn, cá nhân hóa",
+        "relation": "Bác sĩ xác định mức đường huyết nào là thấp đối với từng cá nhân",
+        "source": "doctor",
+        "target": "Low blood glucose"
+      }
+    ]
+  },
+  "result_sha256": "38edd7f2f6ebe2b17451482b086a4c610329c7f0e5583b757282a659995bac6a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

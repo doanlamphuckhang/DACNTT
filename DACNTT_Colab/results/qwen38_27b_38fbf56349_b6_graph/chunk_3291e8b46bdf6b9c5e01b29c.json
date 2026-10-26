@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 299,
+        "output_tokens": 675,
+        "seconds": 72.73050464800326
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tổ chức thực hiện và hỗ trợ các thử nghiệm lâm sàng",
+        "name": "NIDDK",
+        "type": "tổ chức"
+      },
+      {
+        "description": "Bệnh tiểu đường, một trong các bệnh được nghiên cứu",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các thử nghiệm lâm sàng nhằm tìm kiếm phương pháp mới",
+        "name": "clinical trials",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mục tiêu phòng ngừa bệnh tật",
+        "name": "prevent disease",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mục tiêu phát hiện bệnh",
+        "name": "detect disease",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Mục tiêu điều trị bệnh",
+        "name": "treat disease",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chất lượng cuộc sống cần được cải thiện",
+        "name": "quality of life",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "NIDDK, thử nghiệm lâm sàng, hỗ trợ",
+        "relation": "NIDDK thực hiện và hỗ trợ các thử nghiệm lâm sàng",
+        "source": "NIDDK",
+        "target": "clinical trials"
+      },
+      {
+        "keywords": "thử nghiệm lâm sàng, tiểu đường, nghiên cứu",
+        "relation": "Các thử nghiệm lâm sàng bao gồm nghiên cứu về bệnh tiểu đường",
+        "source": "clinical trials",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "thử nghiệm lâm sàng, phòng ngừa",
+        "relation": "Thử nghiệm lâm sàng tìm cách phòng ngừa bệnh",
+        "source": "clinical trials",
+        "target": "prevent disease"
+      },
+      {
+        "keywords": "thử nghiệm lâm sàng, phát hiện",
+        "relation": "Thử nghiệm lâm sàng tìm cách phát hiện bệnh",
+        "source": "clinical trials",
+        "target": "detect disease"
+      },
+      {
+        "keywords": "thử nghiệm lâm sàng, điều trị",
+        "relation": "Thử nghiệm lâm sàng tìm cách điều trị bệnh",
+        "source": "clinical trials",
+        "target": "treat disease"
+      },
+      {
+        "keywords": "thử nghiệm lâm sàng, chất lượng cuộc sống, cải thiện",
+        "relation": "Thử nghiệm lâm sàng nhằm cải thiện chất lượng cuộc sống",
+        "source": "clinical trials",
+        "target": "quality of life"
+      }
+    ]
+  },
+  "result_sha256": "58892739bf1f7ae0741c24171da15b6f9c78e4152eff7ae5c6d62da447bb54af",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

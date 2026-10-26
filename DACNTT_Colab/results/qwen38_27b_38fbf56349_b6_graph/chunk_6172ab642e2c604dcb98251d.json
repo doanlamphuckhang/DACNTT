@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 364,
+        "output_tokens": 593,
+        "seconds": 63.62124767400019
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số đo vòng eo dùng để ước tính nguy cơ mắc đái tháo đường",
+        "name": "waist circumference",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh đái tháo đường type 2",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm nam giới",
+        "name": "Men",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm phụ nữ không mang thai",
+        "name": "women who are not pregnant",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh tim mạch",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số khối cơ thể",
+        "name": "BMI",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "risk estimation, measurement",
+        "relation": "Đo vòng eo là một cách để ước tính nguy cơ phát triển đái tháo đường",
+        "source": "waist circumference",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "risk threshold, 40 inches",
+        "relation": "Nam giới có nguy cơ cao mắc đái tháo đường nếu vòng eo lớn hơn 40 inches",
+        "source": "Men",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "risk threshold, 35 inches",
+        "relation": "Phụ nữ không mang thai có nguy cơ cao mắc đái tháo đường nếu vòng eo lớn hơn 35 inches",
+        "source": "women who are not pregnant",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "risk factor, comorbidity",
+        "relation": "Vòng eo lớn là yếu tố nguy cơ cho bệnh tim mạch",
+        "source": "waist circumference",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "independent risk, normal BMI",
+        "relation": "Vòng eo lớn là yếu tố nguy cơ cho đái tháo đường và bệnh tim ngay cả khi BMI bình thường",
+        "source": "waist circumference",
+        "target": "BMI"
+      }
+    ]
+  },
+  "result_sha256": "16efba4a5c649bbfd626d9d8ce1886d420f4c9f827eb598c12e7cdc8802861e9",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

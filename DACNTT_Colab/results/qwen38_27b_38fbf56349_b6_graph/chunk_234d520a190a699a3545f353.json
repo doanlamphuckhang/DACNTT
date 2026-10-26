@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 361,
+        "output_tokens": 946,
+        "seconds": 103.0883062799985
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số đường huyết cao do bệnh tiểu đường gây ra.",
+        "name": "High blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh tiểu đường, nguyên nhân gây ra đường huyết cao.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mạch máu bị tổn thương do đường huyết cao.",
+        "name": "blood vessels",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thần kinh kiểm soát tim và mạch máu bị tổn thương.",
+        "name": "nerves that control your heart and blood vessels",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh tim mạch, hậu quả của tổn thương mạch máu và thần kinh.",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đột quỵ, bệnh lý liên quan đến tim mạch và tiểu đường.",
+        "name": "stroke",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm người mắc bệnh tiểu đường.",
+        "name": "People with diabetes",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm người không mắc bệnh tiểu đường.",
+        "name": "people without diabetes",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các bước quản lý bệnh tiểu đường.",
+        "name": "manage your diabetes",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tổn thương, mạch máu, đường huyết",
+        "relation": "High blood glucose từ diabetes có thể gây tổn thương cho blood vessels.",
+        "source": "High blood glucose",
+        "target": "blood vessels"
+      },
+      {
+        "keywords": "tổn thương, thần kinh, đường huyết",
+        "relation": "High blood glucose từ diabetes có thể gây tổn thương cho nerves that control your heart and blood vessels.",
+        "source": "High blood glucose",
+        "target": "nerves that control your heart and blood vessels"
+      },
+      {
+        "keywords": "dẫn đến, bệnh tim, biến chứng",
+        "relation": "Tổn thương blood vessels theo thời gian có thể dẫn đến heart disease.",
+        "source": "blood vessels",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "tuổi trẻ, nguy cơ, so sánh",
+        "relation": "People with diabetes có xu hướng phát triển heart disease ở tuổi trẻ hơn so với people without diabetes.",
+        "source": "People with diabetes",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "gấp đôi, nguy cơ, thống kê",
+        "relation": "Người lớn mắc diabetes có khả năng mắc heart disease hoặc stroke gần gấp đôi so với người không mắc.",
+        "source": "People with diabetes",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "gấp đôi, nguy cơ, thống kê",
+        "relation": "Người lớn mắc diabetes có khả năng mắc heart disease hoặc stroke gần gấp đôi so với người không mắc.",
+        "source": "People with diabetes",
+        "target": "stroke"
+      },
+      {
+        "keywords": "giảm nguy cơ, quản lý, phòng ngừa",
+        "relation": "Các bước để manage your diabetes cũng giúp giảm nguy cơ mắc heart disease.",
+        "source": "manage your diabetes",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "giảm nguy cơ, quản lý, phòng ngừa",
+        "relation": "Các bước để manage your diabetes cũng giúp giảm nguy cơ mắc stroke.",
+        "source": "manage your diabetes",
+        "target": "stroke"
+      }
+    ]
+  },
+  "result_sha256": "790a4afa07211989da7a8ea6d2e340e7ef9523ad8da153409e12f68d3a089875",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

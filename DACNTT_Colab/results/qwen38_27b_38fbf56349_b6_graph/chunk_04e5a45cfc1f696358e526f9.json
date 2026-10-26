@@ -1,0 +1,88 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 435,
+        "output_tokens": 649,
+        "seconds": 69.95457765299943
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng sức khỏe cần được điều trị và quản lý.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp thay đổi lối sống tốt cho tim mạch.",
+        "name": "heart-healthy lifestyle changes",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các loại thuốc dùng để điều trị.",
+        "name": "medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Các biến chứng có thể xảy ra do bệnh.",
+        "name": "complications",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Công cụ ước tính nguy cơ biến chứng.",
+        "name": "risk calculator",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số huyết áp tâm thu.",
+        "name": "systolic blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ngưỡng huyết áp tâm thu mục tiêu.",
+        "name": "120 mm Hg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các biến chứng nghiêm trọng.",
+        "name": "serious complications",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "treatment plan, lifestyle",
+        "relation": "Kế hoạch điều trị có thể bao gồm thay đổi lối sống tốt cho tim mạch.",
+        "source": "high blood pressure",
+        "target": "heart-healthy lifestyle changes"
+      },
+      {
+        "keywords": "treatment plan, medication",
+        "relation": "Kế hoạch điều trị có thể bao gồm thuốc.",
+        "source": "high blood pressure",
+        "target": "medicines"
+      },
+      {
+        "keywords": "risk estimation, complications",
+        "relation": "Công cụ ước tính nguy cơ biến chứng.",
+        "source": "risk calculator",
+        "target": "complications"
+      },
+      {
+        "keywords": "target, threshold",
+        "relation": "Mục tiêu là giữ dưới 120 mm Hg.",
+        "source": "systolic blood pressure",
+        "target": "120 mm Hg"
+      },
+      {
+        "keywords": "risk reduction, prevention",
+        "relation": "Giữ dưới 120 mm Hg có thể làm giảm nguy cơ biến chứng nghiêm trọng.",
+        "source": "systolic blood pressure",
+        "target": "serious complications"
+      }
+    ]
+  },
+  "result_sha256": "c02dc78d6273b864523d993d0859c5de73a6cee598eeeab0ed89d6b16b80b7bc",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

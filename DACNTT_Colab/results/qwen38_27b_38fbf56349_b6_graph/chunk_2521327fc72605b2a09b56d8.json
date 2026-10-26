@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 339,
+        "output_tokens": 559,
+        "seconds": 59.947634005999134
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp xảy ra khi sử dụng thuốc làm chậm tiêu hóa.",
+        "name": "low blood glucose",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các loại thuốc tiểu đường có tác dụng làm chậm quá trình tiêu hóa carbohydrate.",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Viên glucose dùng để điều trị hạ đường huyết cấp tính.",
+        "name": "glucose tablets",
+        "type": "thuốc"
+      },
+      {
+        "description": "Gel glucose dùng để điều trị hạ đường huyết cấp tính.",
+        "name": "glucose gel",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm chất dinh dưỡng bị ảnh hưởng bởi thuốc làm chậm tiêu hóa.",
+        "name": "carbohydrates",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chỉ số đường huyết trong máu.",
+        "name": "blood glucose level",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tiểu đường, tiêu hóa, carbohydrate",
+        "relation": "Làm chậm quá trình tiêu hóa carbohydrate để ngăn đường huyết tăng quá cao sau ăn.",
+        "source": "diabetes medicines",
+        "target": "carbohydrates"
+      },
+      {
+        "keywords": "hạ đường huyết, điều trị, glucose",
+        "relation": "Cần dùng ngay viên glucose khi xảy ra hạ đường huyết do dùng thuốc làm chậm tiêu hóa.",
+        "source": "low blood glucose",
+        "target": "glucose tablets"
+      },
+      {
+        "keywords": "hạ đường huyết, điều trị, glucose",
+        "relation": "Cần dùng ngay gel glucose khi xảy ra hạ đường huyết do dùng thuốc làm chậm tiêu hóa.",
+        "source": "low blood glucose",
+        "target": "glucose gel"
+      },
+      {
+        "keywords": "carbohydrate, đường huyết, hiệu quả chậm",
+        "relation": "Ăn hoặc uống các nguồn carbohydrate khác không làm tăng đường huyết đủ nhanh trong trường hợp này.",
+        "source": "carbohydrates",
+        "target": "blood glucose level"
+      }
+    ]
+  },
+  "result_sha256": "e6800e938b48602ec65da9ffb580cd69d2553f88805f79712b532eaa3f0fbd9c",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

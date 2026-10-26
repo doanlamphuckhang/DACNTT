@@ -1,0 +1,98 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 445,
+        "output_tokens": 824,
+        "seconds": 89.16240755099716
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hoạt động thể chất thường xuyên giúp hạ huyết áp và giảm nguy cơ bệnh khác.",
+        "name": "Regular physical activity",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số sức khỏe bị ảnh hưởng bởi hoạt động thể chất.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hoạt động aerobic cường độ vừa phải, mục tiêu 150 phút/tuần.",
+        "name": "moderate-intensity aerobic activity",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Một dạng bài tập aerobic cường độ vừa phải giúp hạ huyết áp và cân nặng.",
+        "name": "biking",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hoạt động aerobic được liệt kê trong khuyến nghị.",
+        "name": "swimming",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hoạt động aerobic được liệt kê trong khuyến nghị.",
+        "name": "brisk walking",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Phương tiện hỗ trợ cho hoạt động thể chất.",
+        "name": "wheelchair",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hoạt động hỗ trợ cho người cần sự trợ giúp.",
+        "name": "chair aerobics",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số sức khỏe có thể được giảm nhờ đạp xe.",
+        "name": "weight",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chuyên gia y tế cung cấp thông tin về mức độ hoạt động an toàn.",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạ huyết áp, hoạt động thể chất",
+        "relation": "Regular physical activity can lower your blood pressure",
+        "source": "Regular physical activity",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "150 phút/tuần, aerobic, cường độ vừa phải",
+        "relation": "Aim for at least 150 minutes per week of moderate-intensity aerobic activity to lower blood pressure",
+        "source": "moderate-intensity aerobic activity",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "đạp xe, hạ huyết áp",
+        "relation": "Biking is one type of moderate-intensity exercise that can help lower your blood pressure",
+        "source": "biking",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "đạp xe, giảm cân",
+        "relation": "Biking is one type of moderate-intensity exercise that can help lower your weight",
+        "source": "biking",
+        "target": "weight"
+      },
+      {
+        "keywords": "chuyên gia y tế, an toàn, khuyến nghị",
+        "relation": "A health care professional can provide information about how much and what kinds of activity are safe for you",
+        "source": "health care professional",
+        "target": "moderate-intensity aerobic activity"
+      }
+    ]
+  },
+  "result_sha256": "0eba7a9ea2c97f8eb0b11f01fdfc5a0a24e8c37ecbc3003007bb5d5b641baecc",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

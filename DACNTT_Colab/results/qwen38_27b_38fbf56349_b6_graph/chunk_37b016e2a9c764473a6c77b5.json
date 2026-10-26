@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 325,
+        "output_tokens": 713,
+        "seconds": 77.27694073800376
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thói quen hút thuốc lá",
+        "name": "smoking",
+        "type": "lối sống"
+      },
+      {
+        "description": "Mạch máu bị tổn thương do hút thuốc",
+        "name": "blood vessels",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh tăng huyết áp",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các vấn đề sức khỏe liên quan đến tăng huyết áp",
+        "name": "health problems related to high blood pressure",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biện pháp bỏ thuốc lá",
+        "name": "quit smoking",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chuyên gia y tế tư vấn",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các chương trình và sản phẩm hỗ trợ bỏ thuốc",
+        "name": "programs and products to help you quit smoking",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tổn thương, mạch máu, hút thuốc",
+        "relation": "Hút thuốc có thể gây tổn thương mạch máu",
+        "source": "smoking",
+        "target": "blood vessels"
+      },
+      {
+        "keywords": "tăng nguy cơ, phát triển, tăng huyết áp",
+        "relation": "Hút thuốc làm tăng khả năng phát triển bệnh tăng huyết áp",
+        "source": "smoking",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "trầm trọng, vấn đề sức khỏe, tăng huyết áp",
+        "relation": "Hút thuốc làm trầm trọng thêm các vấn đề sức khỏe liên quan đến tăng huyết áp",
+        "source": "smoking",
+        "target": "health problems related to high blood pressure"
+      },
+      {
+        "keywords": "khuyến cáo, bỏ thuốc, tăng huyết áp",
+        "relation": "Nếu có tăng huyết áp, nên bỏ thuốc lá",
+        "source": "high blood pressure",
+        "target": "quit smoking"
+      },
+      {
+        "keywords": "tư vấn, chuyên gia y tế, bỏ thuốc",
+        "relation": "Người bệnh tăng huyết áp nên trao đổi với chuyên gia y tế về việc bỏ thuốc",
+        "source": "high blood pressure",
+        "target": "health care professional"
+      },
+      {
+        "keywords": "hỗ trợ, chương trình, sản phẩm bỏ thuốc",
+        "relation": "Chuyên gia y tế có thể tư vấn các chương trình và sản phẩm hỗ trợ bỏ thuốc",
+        "source": "health care professional",
+        "target": "programs and products to help you quit smoking"
+      }
+    ]
+  },
+  "result_sha256": "7e3170250785b54ce547abbdde48f953da7cab7f5e48a7aa818ed094fba7fea9",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

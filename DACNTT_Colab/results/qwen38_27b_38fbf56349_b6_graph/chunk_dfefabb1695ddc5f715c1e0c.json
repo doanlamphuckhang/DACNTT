@@ -1,0 +1,116 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 332,
+        "output_tokens": 920,
+        "seconds": 100.26935529299953
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng suy tim liên quan đến giai đoạn tâm trương",
+        "name": "Suy tim tâm trương",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng thừa cân béo phì",
+        "name": "béo phì",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Đái tháo đường",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các vấn đề về giấc ngủ",
+        "name": "rối loạn giấc ngủ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm thuốc bài niệu",
+        "name": "lợi tiểu",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng ứ dịch",
+        "name": "sung huyết",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tần số và nhịp đập của tim",
+        "name": "nhịp tim",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Áp lực máu trong mạch",
+        "name": "huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Lipid máu",
+        "name": "lipid",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nồng độ đường trong máu",
+        "name": "glucose huyết",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "suy tim, béo phì, yếu tố nguy cơ",
+        "relation": "Suy tim tâm trương thường gặp ở người bệnh béo phì",
+        "source": "Suy tim tâm trương",
+        "target": "béo phì"
+      },
+      {
+        "keywords": "suy tim, đái tháo đường, yếu tố nguy cơ",
+        "relation": "Suy tim tâm trương thường gặp ở người bệnh ĐTĐ",
+        "source": "Suy tim tâm trương",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "suy tim, rối loạn giấc ngủ, yếu tố nguy cơ",
+        "relation": "Suy tim tâm trương thường gặp ở người bệnh rối loạn giấc ngủ",
+        "source": "Suy tim tâm trương",
+        "target": "rối loạn giấc ngủ"
+      },
+      {
+        "keywords": "lợi tiểu, sung huyết, điều trị",
+        "relation": "Dùng lợi tiểu để điều trị sung huyết",
+        "source": "lợi tiểu",
+        "target": "sung huyết"
+      },
+      {
+        "keywords": "suy tim, nhịp tim, kiểm soát",
+        "relation": "Điều trị suy tim tâm trương bao gồm kiểm soát nhịp tim",
+        "source": "Suy tim tâm trương",
+        "target": "nhịp tim"
+      },
+      {
+        "keywords": "suy tim, huyết áp, kiểm soát",
+        "relation": "Điều trị suy tim tâm trương bao gồm kiểm soát huyết áp",
+        "source": "Suy tim tâm trương",
+        "target": "huyết áp"
+      },
+      {
+        "keywords": "suy tim, lipid, kiểm soát",
+        "relation": "Điều trị suy tim tâm trương bao gồm kiểm soát lipid",
+        "source": "Suy tim tâm trương",
+        "target": "lipid"
+      },
+      {
+        "keywords": "suy tim, glucose huyết, kiểm soát",
+        "relation": "Điều trị suy tim tâm trương bao gồm kiểm soát tăng glucose huyết",
+        "source": "Suy tim tâm trương",
+        "target": "glucose huyết"
+      }
+    ]
+  },
+  "result_sha256": "7522b1b27222a5dd27cbe178fa8971274d39d7ef156b111e1e30f5bf382338bd",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

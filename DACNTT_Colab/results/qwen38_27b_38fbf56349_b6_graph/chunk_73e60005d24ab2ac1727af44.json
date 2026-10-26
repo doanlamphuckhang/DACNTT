@@ -1,0 +1,77 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 408,
+        "output_tokens": 659,
+        "seconds": 71.67253490699659
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao được chẩn đoán khi chỉ số đo lặp lại vượt ngưỡng nhất định.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thủ tục đo huyết áp, kết quả được ghi bằng hai số ngăn cách bằng dấu gạch chéo.",
+        "name": "blood pressure test",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Số trên trong kết quả đo huyết áp, đại diện cho áp lực khi tim đập và đẩy máu.",
+        "name": "systolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Số dưới trong kết quả đo huyết áp, đại diện cho áp lực khi mạch máu thư giãn giữa các nhịp tim.",
+        "name": "diastolic pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Ngưỡng huyết áp tham chiếu để chẩn đoán tăng huyết áp.",
+        "name": "130/80",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Dụng cụ được chuyên gia y tế sử dụng để đo huyết áp.",
+        "name": "blood pressure cuff",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhân viên y tế thực hiện chẩn đoán và đo huyết áp.",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "huyết áp, số trên, tim đập",
+        "relation": "Kết quả xét nghiệm huyết áp bao gồm chỉ số systolic pressure là số trên.",
+        "source": "blood pressure test",
+        "target": "systolic pressure"
+      },
+      {
+        "keywords": "huyết áp, số dưới, mạch máu thư giãn",
+        "relation": "Kết quả xét nghiệm huyết áp bao gồm chỉ số diastolic pressure là số dưới.",
+        "source": "blood pressure test",
+        "target": "diastolic pressure"
+      },
+      {
+        "keywords": "chẩn đoán, ngưỡng 130/80, đo lặp lại",
+        "relation": "Chuyên gia y tế chẩn đoán bệnh high blood pressure nếu chỉ số đo lặp lại cao hơn 130/80.",
+        "source": "health care professional",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "đo huyết áp, dụng cụ",
+        "relation": "Chuyên gia y tế sử dụng blood pressure cuff để đo huyết áp.",
+        "source": "health care professional",
+        "target": "blood pressure cuff"
+      }
+    ]
+  },
+  "result_sha256": "d688deb88d5af8f2ba6d55970cb607b559f9a7786969144bb26c0a1ffd3b3d4f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

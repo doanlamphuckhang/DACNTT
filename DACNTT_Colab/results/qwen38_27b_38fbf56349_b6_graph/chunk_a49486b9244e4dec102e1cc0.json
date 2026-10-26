@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 326,
+        "output_tokens": 665,
+        "seconds": 71.92182674800279
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được thực hiện hàng giờ cho đến khi ổn định",
+        "name": "đường huyết mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm được thực hiện mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "name": "điện giải đồ",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số được theo dõi mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "name": "ure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số được theo dõi mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "name": "creatinin",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Xét nghiệm được thực hiện mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "name": "khí máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Yếu tố quyết định tần suất xét nghiệm điện giải đồ, ure, creatinin và khí máu",
+        "name": "tình trạng lâm sàng",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "theo dõi, tần suất, ổn định",
+        "relation": "Đường huyết mao mạch được xét nghiệm hàng giờ cho đến khi ổn định",
+        "source": "đường huyết mao mạch",
+        "target": "tình trạng lâm sàng"
+      },
+      {
+        "keywords": "theo dõi, tần suất, lâm sàng",
+        "relation": "Điện giải đồ được xét nghiệm mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "source": "điện giải đồ",
+        "target": "tình trạng lâm sàng"
+      },
+      {
+        "keywords": "theo dõi, tần suất, lâm sàng",
+        "relation": "Ure được xét nghiệm mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "source": "ure",
+        "target": "tình trạng lâm sàng"
+      },
+      {
+        "keywords": "theo dõi, tần suất, lâm sàng",
+        "relation": "Creatinin được xét nghiệm mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "source": "creatinin",
+        "target": "tình trạng lâm sàng"
+      },
+      {
+        "keywords": "theo dõi, tần suất, lâm sàng",
+        "relation": "Khí máu được xét nghiệm mỗi 2-4 giờ tùy theo tình trạng lâm sàng",
+        "source": "khí máu",
+        "target": "tình trạng lâm sàng"
+      }
+    ]
+  },
+  "result_sha256": "3fb55fda3dc375bd0f10393fe23550bf29552ded516d99ea970c23afefa0b1f7",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

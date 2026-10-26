@@ -1,0 +1,133 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 392,
+        "output_tokens": 1070,
+        "seconds": 115.82654481799545
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hoạt động thể chất được khuyến cáo trong hướng dẫn điều trị.",
+        "name": "Tập luyện - vận động thể lực",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mục tiêu kiểm soát cân nặng.",
+        "name": "Giảm cân",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cholesterol toàn phần.",
+        "name": "TC",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Triglyceride.",
+        "name": "TG",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol lipoprotein tỷ trọng thấp.",
+        "name": "LDL-c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol lipoprotein tỷ trọng cao.",
+        "name": "HDL-c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nồng độ glucose trong máu.",
+        "name": "Đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Áp lực máu trong lòng mạch.",
+        "name": "Huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh lý liên quan đến huyết áp.",
+        "name": "Bệnh lý huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý mạch vành.",
+        "name": "Mạch vành",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng tim không bơm máu hiệu quả.",
+        "name": "Suy tim",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cân nặng, duy trì",
+        "relation": "Giúp giảm cân và duy trì cân nặng lý tưởng",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "Giảm cân"
+      },
+      {
+        "keywords": "lipid, cholesterol",
+        "relation": "Giảm TC",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "TC"
+      },
+      {
+        "keywords": "lipid, triglyceride",
+        "relation": "Giảm TG",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "TG"
+      },
+      {
+        "keywords": "lipid, cholesterol xấu",
+        "relation": "Giảm LDL-c",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "LDL-c"
+      },
+      {
+        "keywords": "lipid, cholesterol tốt",
+        "relation": "Tăng HDL-c",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "HDL-c"
+      },
+      {
+        "keywords": "đái tháo đường, glucose",
+        "relation": "Góp phần kiểm soát tốt đường huyết",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "Đường huyết"
+      },
+      {
+        "keywords": "tim mạch, huyết áp",
+        "relation": "Góp phần kiểm soát tốt huyết áp",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "Huyết áp"
+      },
+      {
+        "keywords": "điều chỉnh, sức khỏe",
+        "relation": "Cường độ và thời gian tập tùy thuộc vào tình trạng sức khỏe nhất là những người có bệnh lý huyết áp",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "Bệnh lý huyết áp"
+      },
+      {
+        "keywords": "điều chỉnh, sức khỏe",
+        "relation": "Cường độ và thời gian tập tùy thuộc vào tình trạng sức khỏe nhất là những người có bệnh lý mạch vành",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "Mạch vành"
+      },
+      {
+        "keywords": "điều chỉnh, sức khỏe",
+        "relation": "Cường độ và thời gian tập tùy thuộc vào tình trạng sức khỏe nhất là những người có suy tim",
+        "source": "Tập luyện - vận động thể lực",
+        "target": "Suy tim"
+      }
+    ]
+  },
+  "result_sha256": "90398280ae16130bfdcc968ed0cbb283fe1cd6c4e4ae4cddda0a2750b144cfc1",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

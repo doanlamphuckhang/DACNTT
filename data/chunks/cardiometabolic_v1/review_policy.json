@@ -1,0 +1,30 @@
+{
+  "base_manifest_sha256": "1d2021c0834c1e2ab08fc066398fd072620188f7fb054b0cb94ebf4bcb785d2b",
+  "table_artifact": "D:\\DACNTT\\outputs\\ingestion\\20260913T072851Z_c13697a8\\pdf\\tables.jsonl",
+  "table_sha256": "51b3a767e4da17719afb0049ada79349a3fb41c8a410f64382a01436e0274ec3",
+  "review_scope": "all 356 original quarantined chunks; structural/scope recheck of original 511 accepted chunks",
+  "clinical_currency_verified": false,
+  "manual_decision_script_sha256": "d4491ab5a9cd569ae3dbdb713c470a3a19b089969c025cedae27cb5698b81a4e",
+  "builder_sha256": "85d85edd3b44e64f33e15771120737343f4096ec48b80be9a6f9d006c618da6a",
+  "chunk_budget_words": 320,
+  "overlap_words": 0,
+  "limits": [
+    "Medical correctness/currentness is not clinically certified. Source ambiguities are excluded, not guessed.",
+    "Three image-only diagrams remain outside text retrieval.",
+    "Original normalized documents and prior runs remain immutable evidence, not index inputs.",
+    "Schema 2 text is an assembly; source_spans, not a single global start/end, provide citations.",
+    "Added sources were checked by rule and by the recorded visual review, not chunk by chunk by a person.",
+    "Source errors are kept as written (for example \"HDL-c < 40 mmol/L\" in the 2014 endocrine guideline).",
+    "A symbol drawn as a graphic is lost: the 2019 commune guide reads \"kèm 1 yếu tố\" where the page shows ≥."
+  ],
+  "release": "cardiometabolic_v1",
+  "base_release": "review356_v4",
+  "builder": "corpus_release_v1",
+  "visual_review_sha256": "cd4bf4b46e946ad0b11108db060a47249ef9091c21a9e4e51f4deba041137125",
+  "added_sources_policy": [
+    "Base release chunks are kept unchanged; documents absent from the source list are removed.",
+    "New chunks are exact source spans: HTML DOM blocks and cells, PDF page regions.",
+    "Recorded corrections only map damaged glyphs, known private-use symbols and NHLBI glossary pop-ups.",
+    "Tables whose cells cannot be separated, table-like text, figures, page furniture, overlaid lettering, bibliographies and blocks naming pregnancy, children or type 1 diabetes are excluded with a reason."
+  ]
+}

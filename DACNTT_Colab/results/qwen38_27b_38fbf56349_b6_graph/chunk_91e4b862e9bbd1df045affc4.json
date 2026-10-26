@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 400,
+        "output_tokens": 1283,
+        "seconds": 139.5273213620021
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc được đề cập trong phần quản lý tăng glucose máu ở bệnh nhân nội trú.",
+        "name": "thuốc hạ glucose huyết không phải insulin",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Điều kiện về sức khỏe tổng quát của bệnh nhân cho phép tiếp tục dùng thuốc.",
+        "name": "tình trạng BN ổn định",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mức độ nghiêm trọng của các bệnh lý đi kèm.",
+        "name": "bệnh mắc kèm theo nhẹ - trung bình",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thói quen dinh dưỡng của bệnh nhân.",
+        "name": "ăn uống bình thường",
+        "type": "lối sống"
+      },
+      {
+        "description": "Trạng thái của chỉ số đường huyết.",
+        "name": "glucose huyết ổn định",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Trạng thái chức năng của các cơ quan quan trọng.",
+        "name": "chức năng tim, thận bình thường",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm thuốc hạ đường huyết có nguy cơ tác dụng phụ cao.",
+        "name": "sulfonylurea",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc hạ đường huyết có nguy cơ tác dụng phụ cao.",
+        "name": "glinide",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc hạ đường huyết có nguy cơ tác dụng phụ cao.",
+        "name": "ức chế SGLT-2",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc hạ đường huyết có nguy cơ tác dụng phụ cao.",
+        "name": "thiazolidinedion",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc hạ đường huyết có nguy cơ tác dụng phụ cao.",
+        "name": "ức chế alpha- glucosidase",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nguy cơ xảy ra tác dụng không mong muốn khi sử dụng thuốc.",
+        "name": "tác dụng phụ cao",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tiếp tục sử dụng, điều kiện",
+        "relation": "Có thể tiếp tục sử dụng khi bệnh nhân có tình trạng ổn định",
+        "source": "thuốc hạ glucose huyết không phải insulin",
+        "target": "tình trạng BN ổn định"
+      },
+      {
+        "keywords": "tiếp tục sử dụng, bệnh kèm theo",
+        "relation": "Có thể tiếp tục sử dụng khi bệnh mắc kèm ở mức nhẹ đến trung bình",
+        "source": "thuốc hạ glucose huyết không phải insulin",
+        "target": "bệnh mắc kèm theo nhẹ - trung bình"
+      },
+      {
+        "keywords": "tiếp tục sử dụng, dinh dưỡng",
+        "relation": "Có thể tiếp tục sử dụng khi bệnh nhân ăn uống bình thường",
+        "source": "thuốc hạ glucose huyết không phải insulin",
+        "target": "ăn uống bình thường"
+      },
+      {
+        "keywords": "tiếp tục sử dụng, đường huyết",
+        "relation": "Có thể tiếp tục sử dụng khi glucose huyết ổn định",
+        "source": "thuốc hạ glucose huyết không phải insulin",
+        "target": "glucose huyết ổn định"
+      },
+      {
+        "keywords": "tiếp tục sử dụng, chức năng cơ quan",
+        "relation": "Có thể tiếp tục sử dụng khi chức năng tim và thận bình thường",
+        "source": "thuốc hạ glucose huyết không phải insulin",
+        "target": "chức năng tim, thận bình thường"
+      },
+      {
+        "keywords": "thận trọng, nguy cơ",
+        "relation": "Có nguy cơ tác dụng phụ cao nên cần thận trọng",
+        "source": "sulfonylurea",
+        "target": "tác dụng phụ cao"
+      },
+      {
+        "keywords": "thận trọng, nguy cơ",
+        "relation": "Có nguy cơ tác dụng phụ cao nên cần thận trọng",
+        "source": "glinide",
+        "target": "tác dụng phụ cao"
+      },
+      {
+        "keywords": "thận trọng, nguy cơ",
+        "relation": "Có nguy cơ tác dụng phụ cao nên cần thận trọng",
+        "source": "ức chế SGLT-2",
+        "target": "tác dụng phụ cao"
+      },
+      {
+        "keywords": "thận trọng, nguy cơ",
+        "relation": "Có nguy cơ tác dụng phụ cao nên cần thận trọng",
+        "source": "thiazolidinedion",
+        "target": "tác dụng phụ cao"
+      },
+      {
+        "keywords": "thận trọng, nguy cơ",
+        "relation": "Có nguy cơ tác dụng phụ cao nên cần thận trọng",
+        "source": "ức chế alpha- glucosidase",
+        "target": "tác dụng phụ cao"
+      }
+    ]
+  },
+  "result_sha256": "29765c93b3dac3fead4a334a1d439025bb90e94c2a6efd8833344aa02d7473b0",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

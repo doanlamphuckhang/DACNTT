@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 445,
+        "output_tokens": 1191,
+        "seconds": 127.83379220100005
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc được tiêm qua kim và ống tiêm để điều trị đái tháo đường.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Phương tiện dùng để tiêm insulin.",
+        "name": "needle and syringe",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Vị trí tiêm giúp insulin hoạt động nhanh nhất.",
+        "name": "belly",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng mô bị cứng do tiêm lặp lại tại cùng một vị trí.",
+        "name": "tissue to harden",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Vị trí thay thế để tiêm insulin, tốc độ hấp thu chậm hơn.",
+        "name": "thigh",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Vị trí thay thế để tiêm insulin, tốc độ hấp thu chậm hơn.",
+        "name": "buttocks",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Vị trí thay thế để tiêm insulin, tốc độ hấp thu chậm hơn.",
+        "name": "upper arm",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh lý mà người bệnh cần sử dụng insulin.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mục tiêu đường huyết cần đạt được.",
+        "name": "blood glucose targets",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tần suất tiêm insulin cần thiết cho một số người bệnh.",
+        "name": "2 to 4 shots a day",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tần suất tiêm insulin cho một số người bệnh khác.",
+        "name": "single shot",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các dụng cụ hỗ trợ giúp việc tiêm dễ dàng hơn.",
+        "name": "Injection aids",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phương pháp tiêm, dụng cụ",
+        "relation": "Insulin được tiêm bằng kim và ống tiêm.",
+        "source": "insulin",
+        "target": "needle and syringe"
+      },
+      {
+        "keywords": "tốc độ hấp thu, vị trí tiêm",
+        "relation": "Insulin hoạt động nhanh nhất khi tiêm vào bụng.",
+        "source": "insulin",
+        "target": "belly"
+      },
+      {
+        "keywords": "tác dụng phụ, vị trí tiêm",
+        "relation": "Tiêm lặp lại tại cùng một vị trí có thể gây cứng mô.",
+        "source": "tissue to harden",
+        "target": "belly"
+      },
+      {
+        "keywords": "vị trí thay thế, tốc độ hấp thu",
+        "relation": "Insulin có thể được tiêm vào đùi nhưng hoạt động chậm hơn.",
+        "source": "insulin",
+        "target": "thigh"
+      },
+      {
+        "keywords": "vị trí thay thế, tốc độ hấp thu",
+        "relation": "Insulin có thể được tiêm vào mông nhưng hoạt động chậm hơn.",
+        "source": "insulin",
+        "target": "buttocks"
+      },
+      {
+        "keywords": "vị trí thay thế, tốc độ hấp thu",
+        "relation": "Insulin có thể được tiêm vào cánh tay trên nhưng hoạt động chậm hơn.",
+        "source": "insulin",
+        "target": "upper arm"
+      },
+      {
+        "keywords": "chỉ định điều trị, bệnh lý",
+        "relation": "Một số người mắc đái tháo đường cần dùng insulin.",
+        "source": "diabetes",
+        "target": "insulin"
+      },
+      {
+        "keywords": "tần suất, mục tiêu điều trị",
+        "relation": "Một số người bệnh cần tiêm 2 đến 4 lần mỗi ngày để đạt mục tiêu đường huyết.",
+        "source": "2 to 4 shots a day",
+        "target": "blood glucose targets"
+      },
+      {
+        "keywords": "tần suất, mục tiêu điều trị",
+        "relation": "Một số người bệnh khác chỉ cần tiêm một lần duy nhất.",
+        "source": "single shot",
+        "target": "blood glucose targets"
+      },
+      {
+        "keywords": "hỗ trợ, dụng cụ",
+        "relation": "Các dụng cụ hỗ trợ tiêm có thể giúp việc sử dụng kim và ống tiêm dễ dàng hơn.",
+        "source": "Injection aids",
+        "target": "needle and syringe"
+      }
+    ]
+  },
+  "result_sha256": "60db6e4c78eb354c5a6c5c33fcdfc48b0261792c80b7f446f6a4006571f10c57",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

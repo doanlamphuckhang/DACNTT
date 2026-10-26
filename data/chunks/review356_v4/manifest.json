@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "run_id": "review356_v4",
+  "status": "source_reviewed_local_research",
+  "base_manifest": "D:\\DACNTT\\outputs\\ingestion-task\\review356\\before\\corpus.json",
+  "summary": "D:\\DACNTT\\data\\chunks\\review356_v4\\summary.json",
+  "audit": "D:\\DACNTT\\data\\chunks\\review356_v4\\audit.json",
+  "audit_sha256": "747769c37162d1b0de5797224c167fa82088e9d846594b2a57b705837e0289f0",
+  "artifacts": {
+    "chunks": {
+      "path": "D:\\DACNTT\\data\\chunks\\review356_v4\\chunks.jsonl",
+      "sha256": "0a442471884ec7a2981431380f654fe3c79d0a92d940e3631bac0e63cf8e8972",
+      "bytes": 2576537
+    },
+    "quarantine": {
+      "path": "D:\\DACNTT\\data\\chunks\\review356_v4\\quarantine.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "decisions": {
+      "path": "D:\\DACNTT\\data\\chunks\\review356_v4\\decisions.jsonl",
+      "sha256": "5bd288c7c158c56038b22b09b0797b77887c41eaeb466535654e51bec6f098f8",
+      "bytes": 434154
+    },
+    "accepted_recheck": {
+      "path": "D:\\DACNTT\\data\\chunks\\review356_v4\\accepted_recheck.jsonl",
+      "sha256": "cf71b0bd68b4a4e2116dcd46dba06c2e90d79b8fec44890d72116ee0eaaf43e4",
+      "bytes": 175834
+    },
+    "excluded_source_parts": {
+      "path": "D:\\DACNTT\\data\\chunks\\review356_v4\\excluded_source_parts.jsonl",
+      "sha256": "1ee20041502962e461b7c5a4f5878d737fc69e09b816c0cdaf947a5c9327eb29",
+      "bytes": 64152
+    },
+    "review_policy": {
+      "path": "D:\\DACNTT\\data\\chunks\\review356_v4\\review_policy.json",
+      "sha256": "7cc8b56d7fb98b7d40b7146a079e239d98569b21a31007d782cf0a7152704e86",
+      "bytes": 1073
+    },
+    "summary": {
+      "path": "D:\\DACNTT\\data\\chunks\\review356_v4\\summary.json",
+      "sha256": "8e5f3c85e4044be8717dddaa1a9441f9cdb25eae57ead28f8968d14ef31cadb5",
+      "bytes": 673
+    }
+  },
+  "documents": {
+    "path": "D:\\DACNTT\\data\\normalized\\20260913T072851Z_c13697a8\\documents.jsonl",
+    "sha256": "dfc16215a3fbf8167f14eba782fb9e42e6bb6eb5000a5376fc6d4be986a52ddc",
+    "bytes": 3084452
+  },
+  "clinical_currency_verified": false
+}

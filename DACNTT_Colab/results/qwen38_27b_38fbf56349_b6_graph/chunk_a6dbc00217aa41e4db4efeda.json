@@ -1,0 +1,128 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 465,
+        "output_tokens": 1178,
+        "seconds": 127.738792629003
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nguyên nhân gây sai lệch kết quả xét nghiệm",
+        "name": "Giấy thử bị ẩm hoặc hết hạn sử dụng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nguyên nhân kỹ thuật khi sử dụng máy đo",
+        "name": "Giấy thử và máy không cùng code",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Yếu tố làm loãng mẫu máu",
+        "name": "Ngón tay bị ướt do cồn hoặc nước",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Sai sót trong quy trình lấy mẫu",
+        "name": "Lấy máu quá ít vào giấy thử",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng vệ sinh thiết bị không đảm bảo",
+        "name": "Nơi gắn giấy thử không sạch",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biện pháp xử lý sau khi lấy giấy thử",
+        "name": "Đóng ngay nắp hộp lại",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bước kiểm tra trước khi sử dụng",
+        "name": "Kiểm tra số code của giấy thử và máy",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biện pháp vệ sinh trước khi lấy máu",
+        "name": "Rửa tay sạch để khô",
+        "type": "lối sống"
+      },
+      {
+        "description": "Yêu cầu kỹ thuật khi lấy mẫu",
+        "name": "Lấy đủ lượng máu vào giấy",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biện pháp bảo quản thiết bị",
+        "name": "Vệ sinh máy thường xuyên",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguyên nhân, giấy thử, ẩm, hết hạn",
+        "relation": "Là nguyên nhân gây sai lệch kết quả",
+        "source": "Giấy thử bị ẩm hoặc hết hạn sử dụng",
+        "target": "Kết quả xét nghiệm"
+      },
+      {
+        "keywords": "nguyên nhân, code, máy, giấy thử",
+        "relation": "Là nguyên nhân gây sai lệch kết quả",
+        "source": "Giấy thử và máy không cùng code",
+        "target": "Kết quả xét nghiệm"
+      },
+      {
+        "keywords": "nguyên nhân, ướt, cồn, nước, loãng máu",
+        "relation": "Làm loãng mẫu máu và không tạo ra giọt máu",
+        "source": "Ngón tay bị ướt do cồn hoặc nước",
+        "target": "Mẫu máu"
+      },
+      {
+        "keywords": "nguyên nhân, lấy máu, ít",
+        "relation": "Là nguyên nhân gây sai lệch kết quả",
+        "source": "Lấy máu quá ít vào giấy thử",
+        "target": "Kết quả xét nghiệm"
+      },
+      {
+        "keywords": "nguyên nhân, bẩn, bụi, máu",
+        "relation": "Là nguyên nhân gây sai lệch kết quả",
+        "source": "Nơi gắn giấy thử không sạch",
+        "target": "Kết quả xét nghiệm"
+      },
+      {
+        "keywords": "xử trí, đóng nắp, bảo quản",
+        "relation": "Là biện pháp xử lý sau khi mở hộp lấy giấy thử",
+        "source": "Đóng ngay nắp hộp lại",
+        "target": "Giấy thử"
+      },
+      {
+        "keywords": "xử trí, kiểm tra, code",
+        "relation": "Là biện pháp phòng ngừa trước khi sử dụng",
+        "source": "Kiểm tra số code của giấy thử và máy",
+        "target": "Giấy thử và máy không cùng code"
+      },
+      {
+        "keywords": "xử trí, rửa tay, khô, cồn",
+        "relation": "Là biện pháp xử lý để tránh tình trạng ngón tay ướt",
+        "source": "Rửa tay sạch để khô",
+        "target": "Ngón tay bị ướt do cồn hoặc nước"
+      },
+      {
+        "keywords": "xử trí, lấy máu, đủ lượng",
+        "relation": "Là biện pháp xử lý để khắc phục việc lấy máu quá ít",
+        "source": "Lấy đủ lượng máu vào giấy",
+        "target": "Lấy máu quá ít vào giấy thử"
+      },
+      {
+        "keywords": "xử trí, vệ sinh, máy, sạch",
+        "relation": "Là biện pháp xử lý để đảm bảo nơi gắn giấy thử sạch sẽ",
+        "source": "Vệ sinh máy thường xuyên",
+        "target": "Nơi gắn giấy thử không sạch"
+      }
+    ]
+  },
+  "result_sha256": "1f6788d5584c134f31bf3d0e383e881fe651c11d1e2d4f8301bffa7807716659",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

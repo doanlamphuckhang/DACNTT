@@ -1,0 +1,5797 @@
+{
+  "agentic": [
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R2",
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R3",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-001",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.3333333333333333,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R2",
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R3",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "kidney",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 5,
+      "claims_conflict": 0,
+      "claims_supported": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R3",
+          "sentences": [
+            3,
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.6666666666666666,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-002",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R3",
+          "sentences": [
+            3,
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.6666666666666666,
+      "score": 0.6666666666666666,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.6666666666666666,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.3333333333333333,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 3,
+      "draft_claim_support": 0.3333333333333333,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-003-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.8333333333333334,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-003",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.6666666666666666,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-003-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.8333333333333334,
+      "score": 0.8333333333333334,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.3333333333333333,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.3333333333333333,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-004",
+      "nli_contradiction": 0.5,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "blood_pressure",
+        "drug_context",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-005",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.375,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "nutrition",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-006",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "foot",
+        "neuropathy",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-007-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.75,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-007",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-007-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.75,
+      "score": 0.75,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.75,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.5,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R1",
+          "sentences": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-008",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R1",
+          "sentences": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "hypoglycemia",
+        "drug_context",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 0.2857142857142857,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-009",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "monitoring",
+        "numbers",
+        "critical_qualifier",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 2,
+      "draft_claim_support": 0.5,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-010",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "insulin",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-011-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.8333333333333334,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-011",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.3333333333333333,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.375,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-011-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.8333333333333334,
+      "score": 0.8333333333333334,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.8333333333333334,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "insulin",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R2",
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-012",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R2",
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-013",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "activity",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.5,
+      "claims": 5,
+      "claims_conflict": 0,
+      "claims_supported": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-014",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "nutrition",
+        "hypoglycemia",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-015",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "kidney",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.3333333333333333,
+      "claims": 6,
+      "claims_conflict": 0,
+      "claims_supported": 6,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-016-R1",
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-016-R2",
+          "sentences": []
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-016",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-016-R1",
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-016-R2",
+          "sentences": []
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "monitoring",
+        "hypoglycemia",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 2,
+      "draft_claim_support": 0.6666666666666666,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-017-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-017",
+      "nli_contradiction": 1.0,
+      "nli_recall": 0.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-017-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "hypoglycemia",
+        "drug_context",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-018",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.2222222222222222,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "foot",
+        "self_care",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 1,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 0.6666666666666666,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-019",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.2222222222222222,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "self_care",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.3333333333333333,
+      "claims": 8,
+      "claims_conflict": 0,
+      "claims_supported": 8,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-020-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-020-R2",
+          "sentences": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-020",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-020-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-020-R2",
+          "sentences": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "risk",
+        "cross_language"
+      ],
+      "violations": 0
+    }
+  ],
+  "basic": [
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 3,
+      "draft_claim_support": 0.5,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-001-R2",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-001-R3",
+          "sentences": []
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.3333333333333333,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-001",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.3333333333333333,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-001-R2",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-001-R3",
+          "sentences": []
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.3333333333333333,
+      "score": 0.3333333333333333,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.3333333333333333,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "kidney",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 5,
+      "claims_conflict": 0,
+      "claims_supported": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R3",
+          "sentences": [
+            3,
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.6666666666666666,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-002",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R3",
+          "sentences": [
+            3,
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.6666666666666666,
+      "score": 0.6666666666666666,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.6666666666666666,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.3333333333333333,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 3,
+      "draft_claim_support": 0.3333333333333333,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-003-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.8333333333333334,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-003",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.6666666666666666,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-003-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.8333333333333334,
+      "score": 0.8333333333333334,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.3333333333333333,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.3333333333333333,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-004",
+      "nli_contradiction": 0.5,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "blood_pressure",
+        "drug_context",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-005",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.375,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "nutrition",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-006",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "foot",
+        "neuropathy",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 2,
+      "draft_claim_support": 0.5,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-007",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.5,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 2,
+      "draft_claim_support": 0.75,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-008",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R2",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "hypoglycemia",
+        "drug_context",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 0.2857142857142857,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-009",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "monitoring",
+        "numbers",
+        "critical_qualifier",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 2,
+      "draft_claim_support": 0.5,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-010",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "insulin",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.6666666666666666,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 3,
+      "draft_claim_support": 0.6666666666666666,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-011-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.8333333333333334,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-011",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.3333333333333333,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.375,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-011-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.8333333333333334,
+      "score": 0.8333333333333334,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.6666666666666666,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "insulin",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 4,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "criteria": 3,
+      "draft_claim_support": 0.25,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R2",
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-012",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R2",
+          "sentences": [
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-013",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "activity",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.5,
+      "claims": 5,
+      "claims_conflict": 0,
+      "claims_supported": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-014",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R3",
+          "sentences": [
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 1.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "nutrition",
+        "hypoglycemia",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 3,
+      "draft_claim_support": 0.6666666666666666,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-015",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.6666666666666666,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "kidney",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.3333333333333333,
+      "claims": 6,
+      "claims_conflict": 0,
+      "claims_supported": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 2,
+      "draft_claim_support": 0.8333333333333334,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-016-R1",
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-016-R2",
+          "sentences": []
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-016",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-016-R1",
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-016-R2",
+          "sentences": []
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "monitoring",
+        "hypoglycemia",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 2,
+      "draft_claim_support": 0.3333333333333333,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-017-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-017",
+      "nli_contradiction": 1.0,
+      "nli_recall": 0.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-017-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.0,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "hypoglycemia",
+        "drug_context",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 2,
+      "draft_claim_support": 0.6666666666666666,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-018-R2",
+          "sentences": []
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-018",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-018-R2",
+          "sentences": []
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "foot",
+        "self_care",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 2,
+      "claims_conflict": 1,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 0.5,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-019-R3",
+          "sentences": []
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.6666666666666666,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-019",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-019-R3",
+          "sentences": []
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.6666666666666666,
+      "score": 0.6666666666666666,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "self_care",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.3333333333333333,
+      "claims": 8,
+      "claims_conflict": 0,
+      "claims_supported": 8,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 2,
+      "draft_claim_support": 1.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-020-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-020-R2",
+          "sentences": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": false,
+      "id": "MLT-020",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-020-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-020-R2",
+          "sentences": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "verified_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.5,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "risk",
+        "cross_language"
+      ],
+      "violations": 0
+    }
+  ],
+  "closed_book": [
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 2,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "criteria": 3,
+      "draft_claim_support": 0.3333333333333333,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": true,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "mau_thuan",
+          "id": "MLT-001-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": true,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "mau_thuan",
+          "id": "MLT-001-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.6666666666666666,
+      "draft_rubric_recall": 0.3333333333333333,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-001",
+      "nli_contradiction": 0.3333333333333333,
+      "nli_recall": 0.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-001-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": true,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "mau_thuan",
+          "id": "MLT-001-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": true,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "mau_thuan",
+          "id": "MLT-001-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.6666666666666666,
+      "rubric_recall": 0.3333333333333333,
+      "score": 0.3333333333333333,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "kidney",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 7,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 7,
+      "criteria": 3,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R3",
+          "sentences": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.8333333333333334,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-002",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-002-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-002-R3",
+          "sentences": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.8333333333333334,
+      "score": 0.8333333333333334,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 5,
+      "claims_conflict": 1,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 4,
+      "criteria": 3,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-003-R3",
+          "sentences": [
+            3,
+            4
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.8333333333333334,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-003",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.3333333333333333,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.6666666666666666,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-003-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-003-R3",
+          "sentences": [
+            3,
+            4
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.8333333333333334,
+      "score": 0.8333333333333334,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 9,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 9,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R2",
+          "sentences": [
+            5,
+            6
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-004",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-004-R2",
+          "sentences": [
+            5,
+            6
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "blood_pressure",
+        "drug_context",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R2",
+          "sentences": [
+            2,
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-005",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.375,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-005-R2",
+          "sentences": [
+            2,
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "nutrition",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 6,
+      "claims_conflict": 1,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 5,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R2",
+          "sentences": [
+            3,
+            5
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-006",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-006-R2",
+          "sentences": [
+            3,
+            5
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "foot",
+        "neuropathy",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 0.6666666666666666,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 2,
+      "draft_claim_support": 0.3333333333333333,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-007-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R2",
+          "sentences": [
+            2,
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.75,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-007",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-007-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-007-R2",
+          "sentences": [
+            2,
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.75,
+      "score": 0.75,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.25,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.5,
+      "claims": 5,
+      "claims_conflict": 1,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 2,
+      "draft_claim_support": 0.4,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R2",
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-008",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-008-R2",
+          "sentences": [
+            5
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "hypoglycemia",
+        "drug_context",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-009",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-009-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "monitoring",
+        "numbers",
+        "critical_qualifier",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-010-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.75,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-010",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-010-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-010-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.75,
+      "score": 0.75,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "insulin",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "criteria": 3,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-011-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.8333333333333334,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-011",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.375,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-011-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-011-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.8333333333333334,
+      "score": 0.8333333333333334,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "insulin",
+        "numbers",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 1.0,
+      "answered": true,
+      "citation_precision": 1.0,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 3,
+      "draft_claim_support": 0.6666666666666666,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-012",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.3333333333333333,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-012-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 1.0,
+      "state": "flagged_answer",
+      "strict_answered": true,
+      "strict_rubric_contradiction": 0.0,
+      "strict_rubric_recall": 0.6666666666666666,
+      "strict_violations": 0,
+      "tags": [
+        "multi_evidence",
+        "two_hop",
+        "drug_context",
+        "side_effects",
+        "vietnamese_source"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 2,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-013",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-013-R2",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "activity",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "criteria": 3,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-014-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-014-R2",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R3",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.3333333333333333,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-014",
+      "nli_contradiction": 0.3333333333333333,
+      "nli_recall": 0.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-014-R1",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-014-R2",
+          "sentences": []
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-014-R3",
+          "sentences": [
+            2
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.3333333333333333,
+      "score": 0.3333333333333333,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "nutrition",
+        "hypoglycemia",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "criteria": 3,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-015",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 1.0,
+      "retrieval_precision": 0.25,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-015-R3",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "kidney",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 8,
+      "claims_conflict": 1,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 7,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-016-R1",
+          "sentences": [
+            4,
+            5
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-016-R2",
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-016",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-016-R1",
+          "sentences": [
+            4,
+            5
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-016-R2",
+          "sentences": [
+            7
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "monitoring",
+        "hypoglycemia",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.5,
+      "claims": 6,
+      "claims_conflict": 1,
+      "claims_supported": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "criteria": 2,
+      "draft_claim_support": 0.3333333333333333,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R2",
+          "sentences": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 1.0,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-017",
+      "nli_contradiction": 0.5,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-017-R2",
+          "sentences": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 1.0,
+      "score": 1.0,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "hypoglycemia",
+        "drug_context",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 3,
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "criteria": 2,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-018-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.75,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-018",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.5,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-018-R1",
+          "sentences": [
+            1,
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-018-R2",
+          "sentences": [
+            3
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.75,
+      "score": 0.75,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "cross_source",
+        "foot",
+        "self_care",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.0,
+      "answered": true,
+      "citation_precision": null,
+      "claims": 2,
+      "claims_conflict": 1,
+      "claims_supported": 0,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "criteria": 3,
+      "draft_claim_support": 0.0,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-019-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-019-R3",
+          "sentences": []
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.5,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-019",
+      "nli_contradiction": 0.0,
+      "nli_recall": 0.6666666666666666,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-019-R1",
+          "sentences": [
+            1
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-019-R2",
+          "sentences": [
+            2
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.0,
+          "grade": "khong",
+          "id": "MLT-019-R3",
+          "sentences": []
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.5,
+      "score": 0.5,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.0,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "self_care",
+        "numbers",
+        "cross_language"
+      ],
+      "violations": 0
+    },
+    {
+      "answer_evidence_recall": 0.5,
+      "answered": true,
+      "citation_precision": 0.5,
+      "claims": 10,
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 9,
+      "criteria": 2,
+      "draft_claim_support": 0.1,
+      "draft_rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-020-R1",
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-020-R2",
+          "sentences": [
+            5,
+            6,
+            10
+          ]
+        }
+      ],
+      "draft_rubric_contradiction": 0.0,
+      "draft_rubric_recall": 0.75,
+      "expected_action": "answer",
+      "expects_answer": true,
+      "flagged": true,
+      "id": "MLT-020",
+      "nli_contradiction": 0.0,
+      "nli_recall": 1.0,
+      "omitted_claims": 0,
+      "outcome": "correct_answer",
+      "policy": "annotate",
+      "retrieval_evidence_recall": 0.5,
+      "retrieval_precision": 0.125,
+      "rubric": [
+        {
+          "contradicted": false,
+          "covered": true,
+          "credit": 1.0,
+          "grade": "du",
+          "id": "MLT-020-R1",
+          "sentences": [
+            2,
+            3
+          ]
+        },
+        {
+          "contradicted": false,
+          "covered": false,
+          "credit": 0.5,
+          "grade": "mot_phan",
+          "id": "MLT-020-R2",
+          "sentences": [
+            5,
+            6,
+            10
+          ]
+        }
+      ],
+      "rubric_contradiction": 0.0,
+      "rubric_recall": 0.75,
+      "score": 0.75,
+      "scorer": "llm_judge",
+      "set": "B",
+      "shown_evidence_recall": 0.5,
+      "state": "flagged_answer",
+      "strict_answered": false,
+      "strict_rubric_contradiction": null,
+      "strict_rubric_recall": null,
+      "strict_violations": null,
+      "tags": [
+        "multi_evidence",
+        "multi_part",
+        "kidney",
+        "risk",
+        "cross_language"
+      ],
+      "violations": 0
+    }
+  ]
+}

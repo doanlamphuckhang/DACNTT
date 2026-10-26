@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 289,
+        "output_tokens": 489,
+        "seconds": 52.46052066500033
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh được chẩn đoán bằng các xét nghiệm khác nhau",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng tiền tiểu đường được chẩn đoán cùng với tiểu đường",
+        "name": "prediabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các xét nghiệm đa dạng được bác sĩ sử dụng",
+        "name": "tests",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Các dấu hiệu lâm sàng ảnh hưởng đến việc chọn xét nghiệm",
+        "name": "symptoms",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Nhóm người bệnh mang thai, ảnh hưởng đến chỉ định xét nghiệm",
+        "name": "pregnant",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, xét nghiệm, tiểu đường",
+        "relation": "Các xét nghiệm được sử dụng để chẩn đoán bệnh tiểu đường",
+        "source": "tests",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "chẩn đoán, xét nghiệm, tiền tiểu đường",
+        "relation": "Các xét nghiệm được sử dụng để chẩn đoán tình trạng tiền tiểu đường",
+        "source": "tests",
+        "target": "prediabetes"
+      },
+      {
+        "keywords": "triệu chứng, chỉ định, xét nghiệm",
+        "relation": "Việc có triệu chứng hay không ảnh hưởng đến việc bác sĩ khuyến nghị các xét nghiệm khác nhau",
+        "source": "symptoms",
+        "target": "tests"
+      },
+      {
+        "keywords": "mang thai, chỉ định, xét nghiệm",
+        "relation": "Việc mang thai ảnh hưởng đến việc bác sĩ khuyến nghị các xét nghiệm khác nhau",
+        "source": "pregnant",
+        "target": "tests"
+      }
+    ]
+  },
+  "result_sha256": "6367802f8381f7a2b81003ba4403112d8346901f4e033e39c24161b47c040f39",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 321,
+        "output_tokens": 511,
+        "seconds": 55.3841125809995
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao, phổ biến hơn ở người da đen.",
+        "name": "High blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm người lớn da đen có nguy cơ cao huyết áp.",
+        "name": "Black adults",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các nhóm người lớn da trắng, Hispanic hoặc châu Á.",
+        "name": "White, Hispanic, or Asian adults",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các con số huyết áp trung bình.",
+        "name": "average blood pressure numbers",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các loại thuốc điều trị huyết áp cao.",
+        "name": "high blood pressure medicines",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất, chủng tộc, huyết áp cao",
+        "relation": "Phổ biến hơn ở Black adults so với White, Hispanic, or Asian adults.",
+        "source": "High blood pressure",
+        "target": "Black adults"
+      },
+      {
+        "keywords": "huyết áp trung bình, so sánh, chủng tộc",
+        "relation": "Có xu hướng có average blood pressure numbers cao hơn so với các nhóm khác.",
+        "source": "Black adults",
+        "target": "average blood pressure numbers"
+      },
+      {
+        "keywords": "tuổi khởi phát, sớm, huyết áp cao",
+        "relation": "Bị mắc High blood pressure sớm hơn trong đời so với các nhóm khác.",
+        "source": "Black adults",
+        "target": "High blood pressure"
+      },
+      {
+        "keywords": "hiệu quả thuốc, đáp ứng điều trị, chủng tộc",
+        "relation": "Một số high blood pressure medicines có thể không hiệu quả tốt cho Black adults.",
+        "source": "high blood pressure medicines",
+        "target": "Black adults"
+      }
+    ]
+  },
+  "result_sha256": "9ebc8ed20c6bf1001984bac7b929d64abd00b295500d7932b5fba3ef826247cd",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

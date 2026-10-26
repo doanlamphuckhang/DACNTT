@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 329,
+        "output_tokens": 561,
+        "seconds": 60.64520973499748
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "name": "Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Đường dùng của Insulin",
+        "name": "Tiêm",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Dạng bào chế của Insulin",
+        "name": "Dung dịch",
+        "type": "dạng bào chế"
+      },
+      {
+        "description": "Hàm lượng/nồng độ của Insulin",
+        "name": "40 IU/mL",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hàm lượng/nồng độ của Insulin",
+        "name": "100 IU/mL",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "danh mục thuốc thiết yếu, điều trị",
+        "relation": "Insulin là thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "source": "Insulin",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "đường dùng",
+        "relation": "Insulin có đường dùng là Tiêm",
+        "source": "Insulin",
+        "target": "Tiêm"
+      },
+      {
+        "keywords": "dạng bào chế",
+        "relation": "Insulin có dạng bào chế là Dung dịch",
+        "source": "Insulin",
+        "target": "Dung dịch"
+      },
+      {
+        "keywords": "hàm lượng, nồng độ",
+        "relation": "Insulin có hàm lượng/nồng độ là 40 IU/mL",
+        "source": "Insulin",
+        "target": "40 IU/mL"
+      },
+      {
+        "keywords": "hàm lượng, nồng độ",
+        "relation": "Insulin có hàm lượng/nồng độ là 100 IU/mL",
+        "source": "Insulin",
+        "target": "100 IU/mL"
+      }
+    ]
+  },
+  "result_sha256": "2aff0ef975a60010636bd71de2b148a473973da899d30dbf1076fa0c84d51366",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 326,
+        "output_tokens": 544,
+        "seconds": 59.08278903099563
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "name": "Gliclazid",
+        "type": "thuốc"
+      },
+      {
+        "description": "Đường dùng của thuốc",
+        "name": "Uống",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Dạng bào chế của thuốc",
+        "name": "Viên",
+        "type": "dạng bào chế"
+      },
+      {
+        "description": "Hàm lượng của thuốc",
+        "name": "30 mg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hàm lượng của thuốc",
+        "name": "80 mg",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, thuốc thiết yếu",
+        "relation": "Gliclazid là thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "source": "Gliclazid",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "đường dùng",
+        "relation": "Gliclazid có đường dùng là uống",
+        "source": "Gliclazid",
+        "target": "Uống"
+      },
+      {
+        "keywords": "dạng bào chế",
+        "relation": "Gliclazid có dạng bào chế là viên",
+        "source": "Gliclazid",
+        "target": "Viên"
+      },
+      {
+        "keywords": "hàm lượng",
+        "relation": "Gliclazid có hàm lượng 30 mg",
+        "source": "Gliclazid",
+        "target": "30 mg"
+      },
+      {
+        "keywords": "hàm lượng",
+        "relation": "Gliclazid có hàm lượng 80 mg",
+        "source": "Gliclazid",
+        "target": "80 mg"
+      }
+    ]
+  },
+  "result_sha256": "348445a27aee5a1caae08a5a725e2c33cbb2bc5f4a163e82d7f324260606f402",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

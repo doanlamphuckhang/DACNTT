@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 303,
+        "output_tokens": 616,
+        "seconds": 66.5674060129968
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số sức khỏe được đo để đánh giá tình trạng huyết áp.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng bệnh lý liên quan đến huyết áp cao.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm đối tượng từ 3 tuổi trở lên cần được kiểm tra.",
+        "name": "age 3 or older",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhân viên y tế thực hiện việc đo và kiểm tra.",
+        "name": "healthcare provider",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Khoảng giá trị huyết áp được coi là khỏe mạnh.",
+        "name": "healthy range",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Các phương pháp điều trị dành cho bệnh huyết áp cao.",
+        "name": "treatment for high blood pressure",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất, sàng lọc, định kỳ",
+        "relation": "Mọi người từ 3 tuổi trở lên nên được kiểm tra huyết áp ít nhất một lần mỗi năm.",
+        "source": "age 3 or older",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "thực hiện, đo lường",
+        "relation": "Nhà cung cấp dịch vụ y tế đo huyết áp của bệnh nhân.",
+        "source": "healthcare provider",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "đánh giá, ngưỡng",
+        "relation": "Việc đo huyết áp nhằm xem xét xem nó có nằm trong khoảng khỏe mạnh hay không.",
+        "source": "blood pressure",
+        "target": "healthy range"
+      },
+      {
+        "keywords": "liệu pháp, bệnh lý",
+        "relation": "Điều trị được áp dụng cho bệnh huyết áp cao.",
+        "source": "treatment for high blood pressure",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "theo dõi, hiệu quả điều trị",
+        "relation": "Kiểm tra định kỳ có thể cho thấy hiệu quả của việc điều trị huyết áp cao.",
+        "source": "blood pressure",
+        "target": "treatment for high blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "babd91c6318a3afb779e0b128472fe99921772644065e0e2f1298f28c0283def",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

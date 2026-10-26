@@ -1,0 +1,51 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 323,
+        "output_tokens": 357,
+        "seconds": 38.48054426300223
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được chỉ định cho người bệnh đái tháo đường",
+        "name": "Creatinin",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số được tính từ xét nghiệm Creatinin",
+        "name": "eGFR",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm đối tượng cần thực hiện xét nghiệm theo bảng 2",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "Người bệnh đái tháo đường cần thực hiện xét nghiệm Creatinin ở lần khám đầu",
+        "source": "người bệnh đái tháo đường",
+        "target": "Creatinin"
+      },
+      {
+        "keywords": "tính toán, chức năng thận",
+        "relation": "Xét nghiệm Creatinin bao gồm việc tính eGFR",
+        "source": "Creatinin",
+        "target": "eGFR"
+      },
+      {
+        "keywords": "tái khám, tần suất, theo dõi",
+        "relation": "Xét nghiệm Creatinin được làm lại mỗi năm hoặc theo yêu cầu lâm sàng khi tái khám",
+        "source": "người bệnh đái tháo đường",
+        "target": "Creatinin"
+      }
+    ]
+  },
+  "result_sha256": "ea03801489a3d6b0d5b094318c8f2ed354451d49ccb86490f1fe1a50c050b130",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

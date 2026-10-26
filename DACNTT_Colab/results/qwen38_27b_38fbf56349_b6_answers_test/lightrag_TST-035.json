@@ -1,0 +1,873 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T06:47:26+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo Bảng 15 (Sinh khả dụng của các loại insulin), nhóm insulin aspart, lispro, glulisine có các đặc điểm sau:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 189,
+                  "start": 45,
+                  "text": "Loại insulin: Insulin aspart, lispro, glulisine | Khởi đầu tác dụng: 5-15 phút | Đỉnh tác dụng: 30-90 phút | Thời gian kéo dài tác dụng: 3-4 giờ"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Khởi đầu tác dụng: 5-15 phút"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 189,
+                  "start": 45,
+                  "text": "Loại insulin: Insulin aspart, lispro, glulisine | Khởi đầu tác dụng: 5-15 phút | Đỉnh tác dụng: 30-90 phút | Thời gian kéo dài tác dụng: 3-4 giờ"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Đỉnh tác dụng: 30-90 phút"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 189,
+                  "start": 45,
+                  "text": "Loại insulin: Insulin aspart, lispro, glulisine | Khởi đầu tác dụng: 5-15 phút | Đỉnh tác dụng: 30-90 phút | Thời gian kéo dài tác dụng: 3-4 giờ"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Thời gian kéo dài tác dụng: 3-4 giờ"
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            45,
+            189
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 2.0857466063348413,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin aspart, lispro, glulisine | Khởi đầu tác dụng: 5-15 phút | Đỉnh tác dụng: 30-90 phút | Thời gian kéo dài tác dụng: 3-4 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.9854542086740228,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Several types of insulin are available. Each type starts to work at a different speed, known as “onset,” and its effects last a different length of time, known as “duration.” Most types of insulin reach a peak, which is when they have the strongest effect. After the peak, the effects of the insulin wear off over the next few hours or so. Table 1 lists the different types of insulin, how fast they start to work, when they peak, and how long they last.\n\nTable 1. Types of insulin and how they work1,2\n\nInsulin Type | How Fast It Starts to Work (onset) | When It Peaks | How Long It Lasts (duration)\nrapid-acting/ ultra rapid-acting | 15 minutes | 1 hour | 2 to 4 hours (rapid) 5 to 7 hours (ultra)\nrapid-acting, inhaled | 10 to 15 minutes | 30 minutes | 3 hours\nregular, also called short-acting | 30 minutes | 2 to 3 hours | 3 to 6 hours\nintermediate-acting | 2 to 4 hours | 4 to 12 hours | 12 to 18 hours\nlong-acting | 2 hours | does not peak | 24 hours\nultra long-acting | 6 hours | does not peak | 36 hours or longer\n\nYour doctor will work with you to review your medication options. Talk with your doctor about your activity level, what you eat and drink, how well you manage your blood glucose levels, your age and lifestyle, and how long your body takes to absorb insulin.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What are the different types of insulin?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "dbee271d83eaf40ac3b145b234f21138b1d4ff899fc9356a2214de4d6d5f8339",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 1.5749999999999997,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Human NPH | Khởi đầu tác dụng: 2-4 giờ | Đỉnh tác dụng: 6 -7 giờ | Thời gian kéo dài tác dụng: 10-20 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          70,
+          71
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              352.5,
+              244.0,
+              367.0
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              373.5,
+              273.6,
+              388.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              394.1,
+              527.1,
+              408.6
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              527.1,
+              453.5
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              459.8,
+              527.1,
+              474.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              475.0,
+              331.0,
+              489.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              495.8,
+              433.5,
+              510.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              452.7,
+              531.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              537.7,
+              527.1,
+              552.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              552.8,
+              322.5,
+              567.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              573.8,
+              527.1,
+              647.9
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              654.6,
+              527.0,
+              683.8
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              690.6,
+              331.8,
+              705.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              733.3,
+              519.2,
+              773.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              527.1,
+              145.3
+            ],
+            "page": 71
+          }
+        ],
+        "retrieval_score": 1.0678571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Theo cơ chế tác dụng: a) Insulin tác dụng nhanh, ngắn: - Insulin người (regular insulin) là loại tinh thể insulin zinc hòa tan, tác dụng 30 phút sau khi tiêm dưới da, và kéo dài 5- 7 giờ với liều thường dùng, liều càng cao thời gian tác dụng càng kéo dài. Thuốc có thể truyền tĩnh mạch khi điều trị cấp cứu hôn mê do nhiễm ceton acid, tăng áp lực thẩm thấu máu, khi phẫu thuật. - Insulin analog tác dụng nhanh, ngắn. Hiện tại có 3 loại insulin analog tác dụng nhanh, ngắn là: Aspart, Lispro và Glulisine - Insulin Aspart: Thay thế proline ở vị trí B28 bằng aspartic acid - Insulin Lispro: proline ở vị trí B28 đổi chỗ với lysine ở vị trí B29 - Insulin Glulisine: Asparagine ở vị trí B3 được thay thế bằng lysine và lysine ở vị trí B29 được thay thế bằng glutamic acid. 03 loại insulin này ít có khuynh hướng tạo thành hexamer so với human insulin. Sau khi tiêm dưới da, thuốc phân ly nhanh thành monomer và được hấp thu, đạt đỉnh tác dụng sau 1 giờ. Sự thay đổi cấu trúc này không ảnh hưởng đến việc gắn vào thụ thể insulin, ngoài ra thời gian kéo dài tác dụng khoảng 4 giờ, không thay đổi theo liều dùng. Do tác dụng nhanh của insulin analog, BN cần lưu ý có đủ lượng carbohydrat trong phần đầu của bữa ăn. b) Insulin tác dụng trung bình, trung gian: 4 Insulin người hay còn có các thuật ngữ khác tương đương trong điều trị là human insulin, insulin thường, regular insulin NPH (Neutral Protamine Hagedorn hoặc Isophane Insulin): thuốc có tác dụng kéo dài nhờ phối hợp 2 phần insulin zinc hòa tan với 1 phần protamine zinc insulin.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4e909b8e81059d0134934d34b5089e17366b7180dece528ce2f7dd838beec44f",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72,
+          73
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              703.7,
+              313.3,
+              773.0
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              176.1,
+              71.5,
+              436.0,
+              85.9
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              89.3,
+              92.4,
+              417.4,
+              393.7
+            ],
+            "page": 73
+          }
+        ],
+        "retrieval_score": 0.7053571428571428,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Các loại insulin hiện có tại Việt Nam: Bảng 16: Các loại Insulin hiện có tại Việt Nam Insulin analog tác dụng nhanh, ngắn - Aspart - Lispro - Glulisine Insulin người tác dụng nhanh, ngắn Regular Insulin- Insulin thường Insulin người tác dụng trung bình, trung gian NPH Insulin Insulin analog tác dụng chậm, kéo dài - Insulin Glargine - Insulin Detemir Insulin Degludec Insulin người trộn, hỗn hợp - 70% insulin isophane/30% Insulin hòa tan Insulin analog trộn, hỗn hợp - 75% NPL/25% Lispro - 50% NPL/50% Lispro - 70% Insulin Aspart Protamine/30% Insulin Aspart hòa tan - 50% Insulin Aspart Protamine/50% Insulin Aspart hòa tan - 70% insulin Degludec/30% insulin Aspart",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 5. Các loại insulin hiện có tại Việt Nam:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              427.0,
+              527.1,
+              527.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              530.5,
+              527.1,
+              562.0
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              103.1,
+              564.8,
+              527.1,
+              682.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.3678571428571429,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Vì glucagon có thể tiêm bắp nên tất cả bệnh nhân đái tháo đường đang dung insulin (hoăc gia đình họ) cần luôn mang theo glucagon và biết cách tiêm nếu cần. d) Theo dõi - Chú ý thời gian tác dụng của insulin hoặc các thuốc uống hạ đường máu mà bệnh nhân đã sử dụng. - Kiểm tra đường máu mao mạch mỗi giờ cho tới khi nồng độ glucose máu ổn định. Nói chung bệnh nhân cần được theo dõi qua thời gian tác dụng đỉnh của insulin, cụ thể như khoảng từ 30 phút tới 1-2 giờ đối với insulin lispro hoặc insulin aspart, 2 – 4 giờ đối với regular insulin, hoặc 6 – 8 giờ đối với NPH. Insulin glargine không có hoạt động đỉnh và nói chung bản thân nó không gây hạ đường máu. Những bệnh nhân dùng insulin tác dụng chậm có thời gian tác dụng đỉnh như lente hoặc ultralente, hoặc bệnh nhân uống thuốc sulfonylurea thì cần phải được theo dõi trong bệnh viện.",
+        "title": "PHẦN 6 / 3. Xử trí",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d1d08bc280cd68b6842a5ab9d032558fca0edefa9a25393ccb5d96e0000c0ce2",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.24066576698155645,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Several types of insulin are available. Each type starts to work at a different speed, known as “onset,” and its effects last a different length of time, known as “duration.” Most types of insulin reach a peak, which is when they have the strongest effect. After the peak, the effects of the insulin wear off over the next few hours or so. Table 1 lists the different types of insulin, how fast they start to work, when they peak, and how long they last. Table 1. Types of insulin and how they work1,2",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What are the different types of insulin?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "9c2f7575522b2aa2905e6c8f13042a2cc2e18d55c287551b782b3fe1f0f0749a",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 0.23333333333333334,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Chú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 4. Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-035",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16406353999627754,
+        "input_tokens": 163,
+        "output": "{\"high_level\": [\"đặc dược động học\", \"thời gian tác dụng\", \"nhóm insulin tác dụng nhanh\"], \"low_level\": [\"insulin aspart\", \"insulin lispro\", \"insulin glulisine\", \"thời gian khởi đầu tác dụng\", \"thời gian đạt đỉnh\", \"thời gian kéo dài tác dụng\"]}",
+        "output_tokens": 75,
+        "peak_gpu_gib": 57.13920450210571,
+        "reasoning": "off",
+        "seconds": 8.168785969988676,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.181290864461708
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.5930000939988531,
+        "input_tokens": 2795,
+        "output_tokens": 222,
+        "peak_gpu_gib": 57.79499340057373,
+        "reasoning": "low",
+        "seconds": 24.844756317004794,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.935487117177072
+      }
+    ],
+    "model_question": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+    "omitted": [],
+    "question": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+    "raw_answer": "Theo Bảng 15 (Sinh khả dụng của các loại insulin), nhóm insulin aspart, lispro, glulisine có các đặc điểm sau:\n\n- Khởi đầu tác dụng: 5-15 phút\n- Đỉnh tác dụng: 30-90 phút\n- Thời gian kéo dài tác dụng: 3-4 giờ\n\n[1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the pharmacokinetics of insulin aspart, lispro, glulisine group according to Table 15 (Bảng 15). Let me look at the provided documents.\n\nFrom document [1], which is specifically about Bảng 15: Sinh khả dụng của các loại insulin:\n- Loại insulin: Insulin aspart, lispro, glulisine\n- Khởi đầu tác dụng: 5-15 phút\n- Đỉnh tác dụng: 30-90 phút\n- Thời gian kéo dài tác dụng: 3-4 giờ\n\nThis directly answers the question. I'll provide the answer in Vietnamese with the reference code.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+      "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+      "dbee271d83eaf40ac3b145b234f21138b1d4ff899fc9356a2214de4d6d5f8339",
+      "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+      "4e909b8e81059d0134934d34b5089e17366b7180dece528ce2f7dd838beec44f",
+      "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+      "d1d08bc280cd68b6842a5ab9d032558fca0edefa9a25393ccb5d96e0000c0ce2",
+      "9c2f7575522b2aa2905e6c8f13042a2cc2e18d55c287551b782b3fe1f0f0749a"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 33.292,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 24.863,
+      "lightrag_keywords": 8.171,
+      "verify": 0.058
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+            "score": 2.0857466063348413
+          },
+          {
+            "chunk_id": "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+            "score": 1.9854542086740228
+          },
+          {
+            "chunk_id": "dbee271d83eaf40ac3b145b234f21138b1d4ff899fc9356a2214de4d6d5f8339",
+            "score": 1.5749999999999997
+          },
+          {
+            "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+            "score": 1.0678571428571428
+          },
+          {
+            "chunk_id": "4e909b8e81059d0134934d34b5089e17366b7180dece528ce2f7dd838beec44f",
+            "score": 0.7053571428571428
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.3678571428571429
+          },
+          {
+            "chunk_id": "d1d08bc280cd68b6842a5ab9d032558fca0edefa9a25393ccb5d96e0000c0ce2",
+            "score": 0.24066576698155645
+          },
+          {
+            "chunk_id": "9c2f7575522b2aa2905e6c8f13042a2cc2e18d55c287551b782b3fe1f0f0749a",
+            "score": 0.23333333333333334
+          }
+        ],
+        "query": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "đặc dược động học",
+          "thời gian tác dụng",
+          "nhóm insulin tác dụng nhanh"
+        ],
+        "low_level": [
+          "insulin aspart",
+          "insulin lispro",
+          "insulin glulisine",
+          "thời gian khởi đầu tác dụng",
+          "thời gian đạt đỉnh",
+          "thời gian kéo dài tác dụng"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Bảng 15 (Sinh khả dụng của các loại insulin), nhóm insulin aspart, lispro, glulisine có các đặc điểm sau:\n\n- Khởi đầu tác dụng: 5-15 phút\n- Đỉnh tác dụng: 30-90 phút\n- Thời gian kéo dài tác dụng: 3-4 giờ",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Bảng 15 (Sinh khả dụng của các loại insulin), nhóm insulin aspart, lispro, glulisine có các đặc điểm sau:",
+          "- Khởi đầu tác dụng: 5-15 phút",
+          "- Đỉnh tác dụng: 30-90 phút",
+          "- Thời gian kéo dài tác dụng: 3-4 giờ"
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9312645196914673,
+          "binding": "bound",
+          "claim": "Theo Bảng 15 (Sinh khả dụng của các loại insulin), nhóm insulin aspart, lispro, glulisine có các đặc điểm sau: Khởi đầu tác dụng: 5-15 phút",
+          "flags": [
+            "words_beyond_row"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.03198656439781189,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 1,
+            "kept": 1,
+            "limit": 512,
+            "omitted": []
+          },
+          "rule": "bound_row_requires_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "words_beyond_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.9312645196914673,
+              0.03674899786710739,
+              0.03198656439781189
+            ],
+            "unit_index": 1
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "words_beyond_row"
+              ],
+              "kind": "bound_row",
+              "probs": [
+                0.9312645196914673,
+                0.03674899786710739,
+                0.03198656439781189
+              ],
+              "unit_index": 1
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9108746647834778,
+          "binding": "bound",
+          "claim": "Theo Bảng 15 (Sinh khả dụng của các loại insulin), nhóm insulin aspart, lispro, glulisine có các đặc điểm sau: Đỉnh tác dụng: 30-90 phút",
+          "flags": [
+            "words_beyond_row"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.058442454785108566,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 1,
+            "kept": 1,
+            "limit": 512,
+            "omitted": []
+          },
+          "rule": "bound_row_requires_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "words_beyond_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.9108746647834778,
+              0.030682874843478203,
+              0.058442454785108566
+            ],
+            "unit_index": 1
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "words_beyond_row"
+              ],
+              "kind": "bound_row",
+              "probs": [
+                0.9108746647834778,
+                0.030682874843478203,
+                0.058442454785108566
+              ],
+              "unit_index": 1
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9300345778465271,
+          "binding": "bound",
+          "claim": "Theo Bảng 15 (Sinh khả dụng của các loại insulin), nhóm insulin aspart, lispro, glulisine có các đặc điểm sau: Thời gian kéo dài tác dụng: 3-4 giờ",
+          "flags": [
+            "words_beyond_row"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.04267061501741409,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 1,
+            "kept": 1,
+            "limit": 512,
+            "omitted": []
+          },
+          "rule": "bound_row_requires_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "words_beyond_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.9300345778465271,
+              0.027294734492897987,
+              0.04267061501741409
+            ],
+            "unit_index": 1
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "words_beyond_row"
+              ],
+              "kind": "bound_row",
+              "probs": [
+                0.9300345778465271,
+                0.027294734492897987,
+                0.04267061501741409
+              ],
+              "unit_index": 1
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1,
+        2
+      ],
+      "spans": {
+        "1": [
+          [
+            45,
+            189
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "a0334a94432fe41991b74350eca291fe5f90c9e3f49c1132a62e869e7e9cdbf7",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

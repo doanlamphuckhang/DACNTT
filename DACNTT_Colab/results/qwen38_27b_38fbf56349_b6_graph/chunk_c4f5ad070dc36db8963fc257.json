@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 377,
+        "output_tokens": 655,
+        "seconds": 70.95982106299925
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm dùng để đánh giá kiểm soát đường huyết",
+        "name": "HbA1c",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm người bệnh có đường huyết được kiểm soát ổn định",
+        "name": "người bệnh đáp ứng mục tiêu điều trị",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm người bệnh chưa đạt mục tiêu kiểm soát đường huyết",
+        "name": "người bệnh không đáp ứng mục tiêu về glucose huyết",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm người bệnh có sự thay đổi trong phác đồ điều trị",
+        "name": "người bệnh được thay đổi liệu pháp điều trị",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số cần được kiểm soát ổn định",
+        "name": "đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mục tiêu cần đạt được trong quá trình điều trị",
+        "name": "mục tiêu điều trị",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất xét nghiệm, kiểm soát đường huyết, ổn định",
+        "relation": "Thực hiện xét nghiệm HbA1c ít nhất 2 lần trong 1 năm ở những người bệnh đáp ứng mục tiêu điều trị",
+        "source": "HbA1c",
+        "target": "người bệnh đáp ứng mục tiêu điều trị"
+      },
+      {
+        "keywords": "tần suất xét nghiệm, theo dõi, glucose huyết",
+        "relation": "Thực hiện xét nghiệm HbA1c hàng quý ở những người bệnh không đáp ứng mục tiêu về glucose huyết",
+        "source": "HbA1c",
+        "target": "người bệnh không đáp ứng mục tiêu về glucose huyết"
+      },
+      {
+        "keywords": "tần suất xét nghiệm, thay đổi phác đồ, theo dõi",
+        "relation": "Thực hiện xét nghiệm HbA1c hàng quý ở những người bệnh được thay đổi liệu pháp điều trị",
+        "source": "HbA1c",
+        "target": "người bệnh được thay đổi liệu pháp điều trị"
+      },
+      {
+        "keywords": "đánh giá, can thiệp kịp thời, lâm sàng",
+        "relation": "Xét nghiệm HbA1c được thực hiện tại thời điểm khám để tạo cơ hội thay đổi điều trị kịp thời hơn nhằm đạt mục tiêu",
+        "source": "HbA1c",
+        "target": "mục tiêu điều trị"
+      }
+    ]
+  },
+  "result_sha256": "d0a0632bd53d0ac2bee1ebcbe178ff82b5219671686fdff6057df3579adc0712",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

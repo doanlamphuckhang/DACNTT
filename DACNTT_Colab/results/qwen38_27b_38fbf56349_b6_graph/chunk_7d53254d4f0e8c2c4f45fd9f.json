@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 568,
+        "output_tokens": 1271,
+        "seconds": 136.3681945620001
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh cần được quản lý bằng chế độ ăn uống lành mạnh.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thực phẩm và đồ uống lành mạnh giúp quản lý bệnh tiểu đường.",
+        "name": "healthy foods and drinks",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chất dinh dưỡng được cơ thể chuyển hóa thành glucose.",
+        "name": "carbohydrates",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Sản phẩm chuyển hóa từ carbohydrate, ảnh hưởng đến đường huyết.",
+        "name": "glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đường huyết trong máu.",
+        "name": "blood glucose level",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đồ uống cần hạn chế, đặc biệt khi dùng thuốc tiểu đường.",
+        "name": "alcohol",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tình trạng đường huyết giảm quá thấp.",
+        "name": "hypoglycemia",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thuốc điều trị tiểu đường, tương tác với rượu gây hạ đường huyết.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Các loại thuốc điều trị tiểu đường khác.",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Chất béo bão hòa nên hạn chế trong chế độ ăn.",
+        "name": "saturated fat",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khoáng chất có trong muối, nên hạn chế.",
+        "name": "sodium",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thực phẩm nhiều đường nên tránh.",
+        "name": "sugary foods",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "quản lý bệnh, dinh dưỡng",
+        "relation": "Chế độ ăn uống lành mạnh giúp quản lý bệnh tiểu đường.",
+        "source": "healthy foods and drinks",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "chuyển hóa, sinh lý",
+        "relation": "Cơ thể chuyển hóa carbohydrate thành glucose.",
+        "source": "carbohydrates",
+        "target": "glucose"
+      },
+      {
+        "keywords": "tăng đường huyết",
+        "relation": "Glucose có thể làm tăng mức đường huyết.",
+        "source": "glucose",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "tương tác thuốc, hạ đường huyết",
+        "relation": "Uống rượu có thể làm mức đường huyết giảm quá thấp nếu dùng insulin hoặc thuốc tiểu đường.",
+        "source": "alcohol",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "nguy cơ, biến chứng",
+        "relation": "Uống rượu khi dùng thuốc tiểu đường có thể gây ra tình trạng hạ đường huyết.",
+        "source": "alcohol",
+        "target": "hypoglycemia"
+      },
+      {
+        "keywords": "tương tác, nguy cơ",
+        "relation": "Sử dụng insulin kết hợp với rượu làm tăng nguy cơ hạ đường huyết.",
+        "source": "insulin",
+        "target": "hypoglycemia"
+      },
+      {
+        "keywords": "tương tác, nguy cơ",
+        "relation": "Sử dụng một số thuốc tiểu đường kết hợp với rượu làm tăng nguy cơ hạ đường huyết.",
+        "source": "diabetes medicines",
+        "target": "hypoglycemia"
+      },
+      {
+        "keywords": "hạn chế, dinh dưỡng",
+        "relation": "Nên hạn chế các thực phẩm giàu chất béo bão hòa trong kế hoạch ăn uống.",
+        "source": "healthy foods and drinks",
+        "target": "saturated fat"
+      },
+      {
+        "keywords": "hạn chế, muối",
+        "relation": "Nên hạn chế các thực phẩm giàu natri trong kế hoạch ăn uống.",
+        "source": "healthy foods and drinks",
+        "target": "sodium"
+      },
+      {
+        "keywords": "hạn chế, đường",
+        "relation": "Nên hạn chế các thực phẩm và đồ uống có đường trong kế hoạch ăn uống.",
+        "source": "healthy foods and drinks",
+        "target": "sugary foods"
+      },
+      {
+        "keywords": "theo dõi, an toàn",
+        "relation": "Cần kiểm tra mức đường huyết sau khi uống rượu.",
+        "source": "alcohol",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "lời khuyên, an toàn",
+        "relation": "Nên ăn thức ăn khi uống rượu để hỗ trợ quản lý đường huyết.",
+        "source": "alcohol",
+        "target": "healthy foods and drinks"
+      }
+    ]
+  },
+  "result_sha256": "a065a8eeea4d2142b2a52d888b0152cd1f3b2b7629ae0c484a818a6afb4575d6",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

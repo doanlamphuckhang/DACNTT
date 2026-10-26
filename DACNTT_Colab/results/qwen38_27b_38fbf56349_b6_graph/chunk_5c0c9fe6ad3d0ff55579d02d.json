@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 286,
+        "output_tokens": 379,
+        "seconds": 41.013355426999624
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số huyết áp có xu hướng tăng theo độ tuổi.",
+        "name": "Blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố liên quan đến sự thay đổi huyết áp và nguy cơ bệnh tim mạch.",
+        "name": "Age",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mạch máu tự nhiên dày lên và cứng lại theo thời gian.",
+        "name": "Blood vessels",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng huyết áp cao, nguy cơ tăng do thay đổi mạch máu.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "huyết áp, tuổi tác, xu hướng tăng",
+        "relation": "Blood pressure tends to rise with age",
+        "source": "Blood pressure",
+        "target": "Age"
+      },
+      {
+        "keywords": "mạch máu, dày lên, cứng lại, thời gian",
+        "relation": "Blood vessels naturally thicken and stiffen over time",
+        "source": "Blood vessels",
+        "target": "Age"
+      },
+      {
+        "keywords": "thay đổi mạch máu, nguy cơ, huyết áp cao",
+        "relation": "These changes increase the risk for high blood pressure",
+        "source": "Blood vessels",
+        "target": "high blood pressure"
+      }
+    ]
+  },
+  "result_sha256": "d5a9c21c2e0d5bae8232d210b62ba4aec92b7bbd7c2a297974e35a295a6e91e4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

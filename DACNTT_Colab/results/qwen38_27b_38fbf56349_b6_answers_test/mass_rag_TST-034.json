@@ -1,0 +1,779 @@
+{
+  "result": {
+    "baseline": {
+      "label": "MASS-RAG",
+      "name": "mass_rag",
+      "paper": "Xiao et al., Findings of ACL 2026, arXiv:2604.18509",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T06:45:34+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo Bảng 3 Bộ Y tế 2020 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2), HbA1c 8% tương ứng:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 142,
+                  "start": 67,
+                  "text": "HbA1c (%): 8 | HbA1c (mmol/mol): 64 | Glucose huyết trung bình (mmol/L): 10"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "HbA1c: 64 mmol/mol"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 142,
+                  "start": 67,
+                  "text": "HbA1c (%): 8 | HbA1c (mmol/mol): 64 | Glucose huyết trung bình (mmol/L): 10"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Glucose huyết trung bình: 10 mmol/L"
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "4": [
+          [
+            67,
+            142
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "71cb2363de1ef3ad396a32908ae19d3ba5a45f93b45c95d96990eef3eb410b87",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8904434442520142,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 13 | HbA1c (mmol/mol): 119 | Glucose huyết trung bình (mmol/L): 18\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5ebc68dc3d067a7fe7dccb0d02e9c816a2206b35ec2d13cba32b91603bfdcbaf",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8898890018463135,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 7 | HbA1c (mmol/mol): 53 | Glucose huyết trung bình (mmol/L): 8\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "c4f8b6c1f4ac5016e0573bd4a15d22a40c22c95aa34ccd63dfc0d30139e7b11f",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8893998861312866,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 10 | HbA1c (mmol/mol): 86 | Glucose huyết trung bình (mmol/L): 13\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "68332012a78e5efb1955240e69ecd7cc5dc4b4987c3f1d0e95955b2ab968ff96",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8887572288513184,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 8 | HbA1c (mmol/mol): 64 | Glucose huyết trung bình (mmol/L): 10\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1c254407a6d8ce16dc71406b98eb6d39c292d22f0ccfc4b79d9d6e1075c66c56",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.888373613357544,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 11 | HbA1c (mmol/mol): 97 | Glucose huyết trung bình (mmol/L): 15\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "91bab48ab0edb4cbc411a1c731a49012f2889fd962af4e714e72d91de0504f42",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8883348703384399,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 12 | HbA1c (mmol/mol): 108 | Glucose huyết trung bình (mmol/L): 17\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b9cde1e4c4976fd8fe9560b0f765caaba32c9b441d0fc9c9c80299314a1b2207",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.887717604637146,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 9 | HbA1c (mmol/mol): 75 | Glucose huyết trung bình (mmol/L): 12\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7f025ba5e8421fae81452768725eb4e1b9cc3f9dbe0797126341eb3a51480d6f",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              109.6,
+              224.1,
+              502.7,
+              238.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              259.5,
+              524.6,
+              474.2
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              181.1
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8867737650871277,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình\n\nHbA1c (%): 5 | HbA1c (mmol/mol): 31 | Glucose huyết trung bình (mmol/L): 5\n\nHbA1c là giá trị glucose huyết trung bình trong 3 tháng. Bảng dưới đây chỉ có tính cách tham khảo vì trị số glucose huyết dao động rất nhanh, do đó tốt nhất là tự đo đường huyết nhiều lần trong ngày (đối với ĐTĐ típ 2 có thể đo lúc đói, sau ăn, trước khi đi ngủ) để biết sự dao động của đường huyết và ảnh hưởng của bữa ăn. Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần xuất thưa hơn.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 3: Tương quan giữa HbA1c và nồng độ glucose huyết trung bình",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-034",
+    "method": "dense",
+    "mode": "mass_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.4478710020048311,
+        "input_tokens": 2086,
+        "output_tokens": 47,
+        "peak_gpu_gib": 57.618404388427734,
+        "reasoning": "off",
+        "seconds": 5.5700247770000715,
+        "stage": "mass_summarizer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.43802350647953
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.44732302700867876,
+        "input_tokens": 2076,
+        "output_tokens": 41,
+        "peak_gpu_gib": 57.61613988876343,
+        "reasoning": "off",
+        "seconds": 4.874109770011273,
+        "stage": "mass_extractor",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.411792498449449
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.44817598100053146,
+        "input_tokens": 2081,
+        "output_tokens": 656,
+        "peak_gpu_gib": 57.61727285385132,
+        "reasoning": "off",
+        "seconds": 71.05878124899755,
+        "stage": "mass_reasoner",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.23179357244119
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.22887210801127367,
+        "input_tokens": 1009,
+        "output_tokens": 186,
+        "peak_gpu_gib": 57.349732398986816,
+        "reasoning": "low",
+        "seconds": 20.36239324900089,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.134486193518848
+      }
+    ],
+    "model_question": "Theo Bảng 3 Bộ Y tế 2020, HbA1c 8% tương ứng bao nhiêu mmol/mol và glucose huyết trung bình bao nhiêu mmol/L?",
+    "omitted": [],
+    "question": "Theo Bảng 3 Bộ Y tế 2020, HbA1c 8% tương ứng bao nhiêu mmol/mol và glucose huyết trung bình bao nhiêu mmol/L?",
+    "raw_answer": "Theo Bảng 3 Bộ Y tế 2020 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2), HbA1c 8% tương ứng:\n\n- HbA1c: **64 mmol/mol**\n- Glucose huyết trung bình: **10 mmol/L**\n\n[4]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about HbA1c 8% corresponding to how many mmol/mol and what average blood glucose in mmol/L, according to Table 3 of the Ministry of Health 2020 guidelines.\n\nFrom the provided evidence, specifically document [4]:\n- HbA1c (%): 8\n- HbA1c (mmol/mol): 64\n- Average blood glucose (mmol/L): 10\n\nI'll provide a clear answer in Vietnamese with the document reference.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "71cb2363de1ef3ad396a32908ae19d3ba5a45f93b45c95d96990eef3eb410b87",
+      "5ebc68dc3d067a7fe7dccb0d02e9c816a2206b35ec2d13cba32b91603bfdcbaf",
+      "c4f8b6c1f4ac5016e0573bd4a15d22a40c22c95aa34ccd63dfc0d30139e7b11f",
+      "68332012a78e5efb1955240e69ecd7cc5dc4b4987c3f1d0e95955b2ab968ff96",
+      "1c254407a6d8ce16dc71406b98eb6d39c292d22f0ccfc4b79d9d6e1075c66c56",
+      "91bab48ab0edb4cbc411a1c731a49012f2889fd962af4e714e72d91de0504f42",
+      "b9cde1e4c4976fd8fe9560b0f765caaba32c9b441d0fc9c9c80299314a1b2207",
+      "7f025ba5e8421fae81452768725eb4e1b9cc3f9dbe0797126341eb3a51480d6f"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 102.087,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 20.368,
+      "mass_extractor": 4.884,
+      "mass_reasoner": 71.069,
+      "mass_summarizer": 5.578,
+      "retrieve": 0.011,
+      "verify": 0.049
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "71cb2363de1ef3ad396a32908ae19d3ba5a45f93b45c95d96990eef3eb410b87",
+            "score": 0.8904434442520142
+          },
+          {
+            "chunk_id": "5ebc68dc3d067a7fe7dccb0d02e9c816a2206b35ec2d13cba32b91603bfdcbaf",
+            "score": 0.8898890018463135
+          },
+          {
+            "chunk_id": "c4f8b6c1f4ac5016e0573bd4a15d22a40c22c95aa34ccd63dfc0d30139e7b11f",
+            "score": 0.8893998861312866
+          },
+          {
+            "chunk_id": "68332012a78e5efb1955240e69ecd7cc5dc4b4987c3f1d0e95955b2ab968ff96",
+            "score": 0.8887572288513184
+          },
+          {
+            "chunk_id": "1c254407a6d8ce16dc71406b98eb6d39c292d22f0ccfc4b79d9d6e1075c66c56",
+            "score": 0.888373613357544
+          },
+          {
+            "chunk_id": "91bab48ab0edb4cbc411a1c731a49012f2889fd962af4e714e72d91de0504f42",
+            "score": 0.8883348703384399
+          },
+          {
+            "chunk_id": "b9cde1e4c4976fd8fe9560b0f765caaba32c9b441d0fc9c9c80299314a1b2207",
+            "score": 0.887717604637146
+          },
+          {
+            "chunk_id": "7f025ba5e8421fae81452768725eb4e1b9cc3f9dbe0797126341eb3a51480d6f",
+            "score": 0.8867737650871277
+          }
+        ],
+        "query": "Theo Bảng 3 Bộ Y tế 2020, HbA1c 8% tương ứng bao nhiêu mmol/mol và glucose huyết trung bình bao nhiêu mmol/L?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "mass_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Bảng 3 Bộ Y tế 2020 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2), HbA1c 8% tương ứng:\n\n- HbA1c: **64 mmol/mol**\n- Glucose huyết trung bình: **10 mmol/L**",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Bảng 3 Bộ Y tế 2020 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2), HbA1c 8% tương ứng: - HbA1c: **64 mmol/mol**",
+          "- Glucose huyết trung bình: **10 mmol/L**"
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.3228425979614258,
+          "binding": "bound",
+          "claim": "Theo Bảng 3 Bộ Y tế 2020 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2), HbA1c 8% tương ứng: HbA1c: 64 mmol/mol",
+          "failure": "claim_not_verified",
+          "flags": [
+            "words_beyond_row"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.00364228175021708,
+          "nearest": {
+            "citation_id": 4,
+            "differences": [],
+            "flags": [
+              "words_beyond_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.3228425979614258,
+              0.6735151410102844,
+              0.00364228175021708
+            ],
+            "relation": "closest",
+            "unit_index": 1
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 1,
+            "kept": 1,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "bound_row_requires_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "words_beyond_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.3228425979614258,
+              0.6735151410102844,
+              0.00364228175021708
+            ],
+            "unit_index": 1
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "words_beyond_row"
+              ],
+              "kind": "bound_row",
+              "probs": [
+                0.3228425979614258,
+                0.6735151410102844,
+                0.00364228175021708
+              ],
+              "unit_index": 1
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.34893712401390076,
+          "binding": "bound",
+          "claim": "Theo Bảng 3 Bộ Y tế 2020 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2), HbA1c 8% tương ứng: Glucose huyết trung bình: 10 mmol/L",
+          "failure": "claim_not_verified",
+          "flags": [
+            "words_beyond_row"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.04584132507443428,
+          "nearest": {
+            "citation_id": 4,
+            "differences": [],
+            "flags": [
+              "words_beyond_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.34893712401390076,
+              0.6052215695381165,
+              0.04584132507443428
+            ],
+            "relation": "closest",
+            "unit_index": 1
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 1,
+            "kept": 1,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "bound_row_requires_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "words_beyond_row"
+            ],
+            "kind": "bound_row",
+            "probs": [
+              0.34893712401390076,
+              0.6052215695381165,
+              0.04584132507443428
+            ],
+            "unit_index": 1
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "words_beyond_row"
+              ],
+              "kind": "bound_row",
+              "probs": [
+                0.34893712401390076,
+                0.6052215695381165,
+                0.04584132507443428
+              ],
+              "unit_index": 1
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "148a274168375303314c1b3ecb9e89853f783d57bb6e44988812d4856a30052b",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

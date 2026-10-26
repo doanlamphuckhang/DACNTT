@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 329,
+        "output_tokens": 415,
+        "seconds": 44.70189633300015
+      }
+    ],
+    "entities": [
+      {
+        "description": "Phương pháp lập kế hoạch và theo dõi lượng carb ăn uống trong mỗi bữa ăn hoặc bữa ăn nhẹ.",
+        "name": "Carb counting",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh tiểu đường, tình trạng sức khỏe cần quản lý chế độ ăn uống.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc insulin, thường được sử dụng để điều trị đái tháo đường.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Lượng carbohydrate tiêu thụ, đối tượng được theo dõi trong phương pháp đếm carb.",
+        "name": "carbs",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "theo dõi, lập kế hoạch, lượng carbs",
+        "relation": "Carb counting là việc lập kế hoạch và theo dõi lượng carbs ăn uống trong mỗi bữa ăn hoặc bữa ăn nhẹ.",
+        "source": "Carb counting",
+        "target": "carbs"
+      },
+      {
+        "keywords": "không bắt buộc, người bệnh",
+        "relation": "Không phải tất cả người mắc diabetes đều cần thực hiện carb counting.",
+        "source": "diabetes",
+        "target": "Carb counting"
+      },
+      {
+        "keywords": "liều lượng, hỗ trợ, điều kiện sử dụng",
+        "relation": "Nếu sử dụng insulin, việc đếm carbs có thể giúp xác định liều lượng insulin cần dùng.",
+        "source": "insulin",
+        "target": "Carb counting"
+      }
+    ]
+  },
+  "result_sha256": "3423f74fe4be16da24625af7f959d091afc969e1b6b276107dfb1fabeadf90d2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

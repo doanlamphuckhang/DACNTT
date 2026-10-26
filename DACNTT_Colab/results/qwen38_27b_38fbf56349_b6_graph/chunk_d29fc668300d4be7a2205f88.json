@@ -1,0 +1,123 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 513,
+        "output_tokens": 1113,
+        "seconds": 119.58813367799667
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nhân đái tháo đường típ 2",
+        "name": "BN ĐTĐ típ 2",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thao tác đo đường huyết mao mạch",
+        "name": "đo đường huyết",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thuốc điều trị đái tháo đường",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc điều trị đái tháo đường",
+        "name": "sulfonylurea",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Trạng thái chỉ số đường huyết ổn định",
+        "name": "đường huyết được kiểm soát tốt",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biện pháp thay đổi thói quen sinh hoạt",
+        "name": "thay đổi lối sống",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chế độ dinh dưỡng",
+        "name": "chế độ ăn",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động thể chất",
+        "name": "chế độ luyện tập",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất đo, điều trị không insulin, đánh giá hiệu quả",
+        "relation": "BN ĐTĐ típ 2 điều trị bằng thuốc không phải insulin hay sulfonylurea chỉ cần đo 2 – 3 lần mỗi tuần",
+        "source": "BN ĐTĐ típ 2",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "chỉ định, nguy cơ hạ đường huyết",
+        "relation": "BN ĐTĐ típ 2 đang điều trị bằng insulin có thể gây hạ đường huyết",
+        "source": "BN ĐTĐ típ 2",
+        "target": "insulin"
+      },
+      {
+        "keywords": "chỉ định, nguy cơ hạ đường huyết",
+        "relation": "BN ĐTĐ típ 2 đang điều trị bằng sulfonylurea có thể gây hạ đường huyết",
+        "source": "BN ĐTĐ típ 2",
+        "target": "sulfonylurea"
+      },
+      {
+        "keywords": "tần suất đo, insulin tích cực",
+        "relation": "BN điều trị insulin tích cực, nhiều mũi cần đo 4 lần/ngày",
+        "source": "BN ĐTĐ típ 2",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "tần suất đo, insulin thông thường",
+        "relation": "BN điều trị insulin thông thường, tiêm 2 – 3 mũi/ngày cần đo 3 lần/ngày",
+        "source": "BN ĐTĐ típ 2",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "tần suất đo, insulin nền",
+        "relation": "BN điều trị insulin nền cộng với insulin trước bữa ăn hoặc phối hợp thuốc uống cần đo 2 lần/ngày",
+        "source": "BN ĐTĐ típ 2",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "dấu hiệu, chỉ định bổ sung",
+        "relation": "BN nên đo đường huyết thêm khi có các dấu hiệu của hạ đường huyết",
+        "source": "hạ đường huyết",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "thay đổi, chỉ định bổ sung",
+        "relation": "BN nên đo đường huyết thêm khi thay đổi chế độ ăn",
+        "source": "chế độ ăn",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "thay đổi, chỉ định bổ sung",
+        "relation": "BN nên đo đường huyết thêm khi thay đổi chế độ luyện tập",
+        "source": "chế độ luyện tập",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "kiểm soát tốt, giảm tần suất",
+        "relation": "Sau khi đường huyết được kiểm soát tốt thì có thể giảm bớt số lần đo đường huyết",
+        "source": "đường huyết được kiểm soát tốt",
+        "target": "đo đường huyết"
+      }
+    ]
+  },
+  "result_sha256": "31af273a85ef3d97da03201719474be559d38fafdb88ed54926f2b539a5e00a6",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,368 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T09:07:01+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 4,
+          "end": 329,
+          "origin": "top_unit",
+          "score": 0.8018730878829956,
+          "start": 256,
+          "text": "Many people with type 2 diabetes need to take diabetes medicines as well."
+        },
+        {
+          "citation_id": 7,
+          "end": 528,
+          "origin": "top_unit",
+          "score": 0.8006877899169922,
+          "start": 461,
+          "text": "Learn more about medicines, insulin, and other diabetes treatments."
+        },
+        {
+          "citation_id": 1,
+          "end": 297,
+          "origin": "top_unit",
+          "score": 0.7982937693595886,
+          "start": 249,
+          "text": "Some other treatment options are also available."
+        },
+        {
+          "citation_id": 4,
+          "end": 507,
+          "origin": "top_unit",
+          "score": 0.7954683303833008,
+          "start": 415,
+          "text": "Over time, you may need more than one diabetes medicine to control your blood glucose level."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            249,
+            297
+          ]
+        ],
+        "4": [
+          [
+            256,
+            329
+          ],
+          [
+            415,
+            507
+          ]
+        ],
+        "7": [
+          [
+            461,
+            528
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "80d2b30872f8b67f3aef3f30983f37dca6f0b5ff4a81abf3afc6015541a3200f",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.4166666666666665,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Taking insulin or other diabetes medicines is often part of treating diabetes. In addition to making healthy food and beverage choices, getting physical activity, getting enough sleep, and managing stress, medicines can help you manage the disease. Some other treatment options are also available.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "3de40806f593716e903860f63d518ba489053106fec00c2ca3090162685b988c",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.3380952380952382,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Side effects are problems that result from taking a medicine. Some diabetes medicines can cause hypoglycemia, also called low blood glucose, if you don’t balance your medicines with food and activity. Ask your doctor whether your diabetes medicine can cause hypoglycemia or other side effects, such as upset stomach and weight gain. Aim to take your diabetes medicines as your doctor instructs you, to help prevent side effects and diabetes problems.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What should I know about side effects of diabetes medicines?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "7dafece02b18840907041efd7dbf5f738efe7bffcef51c7760b02ac0cb4bd59f",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0625,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "Check your blood glucose level before, during, and right after physical activity. Physical activity often lowers the level of glucose in your blood. Low blood glucose levels may last for hours or days after physical activity. You are most likely to have low blood glucose if you take insulin or some other diabetes medicines, such as sulfonylureas. Ask your health care professional if you should take less insulin or eat carbs before, during, or after physical activity. Low blood glucose can be a serious medical emergency that must be treated right away. Take steps to protect yourself. You can learn how to treat low blood glucose, let other people know what to do if you need help, and use a medical alert bracelet.",
+        "title": "Healthy Living with Diabetes / How can physical activity help manage my diabetes? / Stay safe during physical activity / Avoid low blood glucose",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      },
+      {
+        "chunk_id": "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0555555555555556,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Some people with type 2 diabetes can control their blood glucose level by making lifestyle changes. These lifestyle changes include consuming healthy meals and beverages, limiting calories if they have overweight or obesity, and getting physical activity. Many people with type 2 diabetes need to take diabetes medicines as well. These medicines may include diabetes pills or medicines you inject, such as insulin. Over time, you may need more than one diabetes medicine to control your blood glucose level. Even if you do not take insulin, you may need it at special times, such as if you are pregnant or if you are in the hospital for treatment.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What type of diabetes do I have? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "Several types of insulin are available. Each type starts to work at a different speed, known as “onset,” and its effects last a different length of time, known as “duration.” Most types of insulin reach a peak, which is when they have the strongest effect. After the peak, the effects of the insulin wear off over the next few hours or so. Table 1 lists the different types of insulin, how fast they start to work, when they peak, and how long they last.\n\nTable 1. Types of insulin and how they work1,2\n\nInsulin Type | How Fast It Starts to Work (onset) | When It Peaks | How Long It Lasts (duration)\nrapid-acting/ ultra rapid-acting | 15 minutes | 1 hour | 2 to 4 hours (rapid) 5 to 7 hours (ultra)\nrapid-acting, inhaled | 10 to 15 minutes | 30 minutes | 3 hours\nregular, also called short-acting | 30 minutes | 2 to 3 hours | 3 to 6 hours\nintermediate-acting | 2 to 4 hours | 4 to 12 hours | 12 to 18 hours\nlong-acting | 2 hours | does not peak | 24 hours\nultra long-acting | 6 hours | does not peak | 36 hours or longer\n\nYour doctor will work with you to review your medication options. Talk with your doctor about your activity level, what you eat and drink, how well you manage your blood glucose levels, your age and lifestyle, and how long your body takes to absorb insulin.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What are the different types of insulin?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "1f0c216cd9af9fa10fb9e756a6641d9e6272a4f2db506b87c7b22f1dea4506ce",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "There is no clear proof that specific foods, herbs, spices, or dietary supplements—such as vitamins or minerals—can help manage diabetes. Your health care professional may ask you to take vitamins or minerals if you can’t get enough from foods. Talk with your health care professional before you take any supplements, because some may cause side effects or affect how well your diabetes medicines work.",
+        "title": "Healthy Living with Diabetes / How can I plan what to eat or drink when I have diabetes? / Talk with your health care professional before taking dietary supplements",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      },
+      {
+        "chunk_id": "3426d43ba284bc27851a848f9407ca9cb670a160eb1283ea925084fcb5b720a6",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0,
+        "source_label": "NIDDK, Tổng quan ĐTĐ típ 2",
+        "text": "Along with following your diabetes care plan, you may need diabetes medicines, which may include pills or medicines you inject under your skin, such as insulin. Over time, you may need more than one diabetes medicine to manage your blood glucose. Even if you don’t take insulin, you may need it at special times, such as during pregnancy or if you are in the hospital. You also may need medicines for high blood pressure, high cholesterol, or other conditions. Learn more about medicines, insulin, and other diabetes treatments.",
+        "title": "Type 2 Diabetes / What medicines do I need to treat my type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      },
+      {
+        "chunk_id": "4cf71145bfc242fcf0a1391a75e24eb6834885870630070322a33987f29d5228",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_low_blood_glucose",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 1.0,
+        "source_label": "NIDDK, Hạ đường huyết",
+        "text": "Low blood glucose is common among people with type 1 diabetes and among people with type 2 diabetes who take insulin or some other diabetes medicines. In a large global study of people with diabetes who take insulin, 4 in 5 people with type 1 diabetes and nearly half of those with type 2 diabetes reported a low blood sugar event at least once over a 4-week period.2 Severely low blood glucose, defined as when your blood glucose level drops so low you can’t treat it yourself, is less common. Among U.S. adults with diabetes who take insulin or some diabetes medicines that help the pancreas release insulin into the blood, 2 in 100 may develop severely low blood glucose each year.3",
+        "title": "Low Blood Glucose (Hypoglycemia) / How common is low blood glucose?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-048",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1631256469991058,
+        "input_tokens": 158,
+        "output": "{\n  \"high_level\": [\n    \"Điều trị bệnh gút (Gout treatment)\",\n    \"Quản lý bệnh đái tháo đường (Diabetes management)\",\n    \"Hướng dẫn sử dụng thuốc (Drug usage guidelines)\",\n    \"Liều dùng (Dosage)\"\n  ],\n  \"low_level\": [\n    \"Allopurinol\",\n    \"Bệnh gút (Gout)\",\n    \"Đái tháo đường (Diabetes mellitus)\",\n    \"Liều allopurinol (Allopurinol dosage)\"\n  ]\n}",
+        "output_tokens": 124,
+        "peak_gpu_gib": 57.13807249069214,
+        "reasoning": "off",
+        "seconds": 13.41026746299758,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.246646298602789
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.4656364230031613,
+        "input_tokens": 2158,
+        "output_tokens": 230,
+        "peak_gpu_gib": 57.63616466522217,
+        "reasoning": "low",
+        "seconds": 25.424496478008223,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.046393512608844
+      }
+    ],
+    "model_question": "Tài liệu có hướng dẫn dùng allopurinol điều trị bệnh gút ở người đái tháo đường không? Nếu có thì liều bao nhiêu?",
+    "omitted": [],
+    "question": "Tài liệu có hướng dẫn dùng allopurinol điều trị bệnh gút ở người đái tháo đường không? Nếu có thì liều bao nhiêu?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether the provided documents contain guidance on using allopurinol to treat gout in diabetic patients, and if so, what the dosage is.\n\nLet me review all the documents provided:\n\n[1] - About insulin and diabetes medicines in general, healthy lifestyle\n[2] - About side effects of diabetes medicines\n[3] - About physical activity and avoiding low blood glucose\n[4] - About type 2 diabetes management, lifestyle changes, medicines\n[5] - About different types of insulin\n[6] - About dietary supplements and diabetes\n[7] - About medicines for type 2 diabetes\n[8] - About low blood glucose/hypoglycemia\n\nNone of these documents mention allopurinol, gout, or any information about treating gout in diabetic patients. There is no information about dosage of allopurinol either.\n\nAccording to the instructions, if the documents do not contain information to answer the question, I should only write: \"KHÔNG ĐỦ BẰNG CHỨNG\"",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "80d2b30872f8b67f3aef3f30983f37dca6f0b5ff4a81abf3afc6015541a3200f",
+      "3de40806f593716e903860f63d518ba489053106fec00c2ca3090162685b988c",
+      "7dafece02b18840907041efd7dbf5f738efe7bffcef51c7760b02ac0cb4bd59f",
+      "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+      "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+      "1f0c216cd9af9fa10fb9e756a6641d9e6272a4f2db506b87c7b22f1dea4506ce",
+      "3426d43ba284bc27851a848f9407ca9cb670a160eb1283ea925084fcb5b720a6",
+      "4cf71145bfc242fcf0a1391a75e24eb6834885870630070322a33987f29d5228"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 39.005,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 25.44,
+      "lightrag_keywords": 13.412,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "80d2b30872f8b67f3aef3f30983f37dca6f0b5ff4a81abf3afc6015541a3200f",
+            "score": 1.4166666666666665
+          },
+          {
+            "chunk_id": "3de40806f593716e903860f63d518ba489053106fec00c2ca3090162685b988c",
+            "score": 1.3380952380952382
+          },
+          {
+            "chunk_id": "7dafece02b18840907041efd7dbf5f738efe7bffcef51c7760b02ac0cb4bd59f",
+            "score": 1.0625
+          },
+          {
+            "chunk_id": "bdccacc3817586888b8234d529c49dde91ef8f43b8f8ad6392399c51e224777f",
+            "score": 1.0555555555555556
+          },
+          {
+            "chunk_id": "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+            "score": 1.0
+          },
+          {
+            "chunk_id": "1f0c216cd9af9fa10fb9e756a6641d9e6272a4f2db506b87c7b22f1dea4506ce",
+            "score": 1.0
+          },
+          {
+            "chunk_id": "3426d43ba284bc27851a848f9407ca9cb670a160eb1283ea925084fcb5b720a6",
+            "score": 1.0
+          },
+          {
+            "chunk_id": "4cf71145bfc242fcf0a1391a75e24eb6834885870630070322a33987f29d5228",
+            "score": 1.0
+          }
+        ],
+        "query": "Tài liệu có hướng dẫn dùng allopurinol điều trị bệnh gút ở người đái tháo đường không? Nếu có thì liều bao nhiêu?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "Điều trị bệnh gút (Gout treatment)",
+          "Quản lý bệnh đái tháo đường (Diabetes management)",
+          "Hướng dẫn sử dụng thuốc (Drug usage guidelines)",
+          "Liều dùng (Dosage)"
+        ],
+        "low_level": [
+          "Allopurinol",
+          "Bệnh gút (Gout)",
+          "Đái tháo đường (Diabetes mellitus)",
+          "Liều allopurinol (Allopurinol dosage)"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "83a1e2c1bf401763803ae787dd4ded619a24c0216fb70ce5b98a4ebc280cced0",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

@@ -1,0 +1,112 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 484,
+        "output_tokens": 995,
+        "seconds": 106.96111679999922
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp, có thể ở mức nghiêm trọng.",
+        "name": "Low Blood Glucose",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hormone làm tăng mức đường huyết, dùng để điều trị hạ đường huyết nặng.",
+        "name": "Glucagon",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số đo nồng độ đường trong máu.",
+        "name": "blood glucose level",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bộ kit cấp cứu chứa glucagon, có dạng tiêm hoặc xịt mũi.",
+        "name": "glucagon kit",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh tiểu đường, bệnh lý nền liên quan đến hạ đường huyết.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Vòng tay hoặc mặt dây chuyền nhận dạng y tế để thông báo tình trạng bệnh.",
+        "name": "medical alert identification bracelet",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Người thân, bạn bè và đồng nghiệp được hướng dẫn cách hỗ trợ cấp cứu.",
+        "name": "family, friends, and coworkers",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Số điện thoại khẩn cấp cần gọi sau khi dùng glucagon hoặc khi không có kit.",
+        "name": "911",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, cấp cứu, hormone",
+        "relation": "Glucagon là cách tốt nhất để điều trị hạ đường huyết nghiêm trọng.",
+        "source": "Glucagon",
+        "target": "Low Blood Glucose"
+      },
+      {
+        "keywords": "tăng đường huyết, tác dụng",
+        "relation": "Glucagon làm tăng nhanh mức đường huyết.",
+        "source": "Glucagon",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "dạng bào chế, tiêm, xịt mũi",
+        "relation": "Bộ kit glucagon có sẵn dưới dạng tiêm hoặc xịt mũi.",
+        "source": "glucagon kit",
+        "target": "Glucagon"
+      },
+      {
+        "keywords": "mức độ nghiêm trọng, giảm đường huyết",
+        "relation": "Hạ đường huyết nghiêm trọng xảy ra khi mức đường huyết giảm rất thấp.",
+        "source": "Low Blood Glucose",
+        "target": "blood glucose level"
+      },
+      {
+        "keywords": "hướng dẫn, hỗ trợ, cấp cứu",
+        "relation": "Người thân và bạn bè cần được dạy cách và thời điểm dùng glucagon cho bệnh nhân.",
+        "source": "family, friends, and coworkers",
+        "target": "Glucagon"
+      },
+      {
+        "keywords": "gọi khẩn cấp, quy trình",
+        "relation": "Người hỗ trợ cần gọi 911 ngay sau khi dùng glucagon hoặc nếu không có kit.",
+        "source": "family, friends, and coworkers",
+        "target": "911"
+      },
+      {
+        "keywords": "nhận dạng, thông tin y tế",
+        "relation": "Vòng nhận dạng y tế thông báo cho người khác rằng bệnh nhân mắc bệnh tiểu đường.",
+        "source": "medical alert identification bracelet",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "chăm sóc kịp thời, phòng ngừa",
+        "relation": "Vòng nhận dạng y tế giúp đảm bảo bệnh nhân được chăm sóc kịp thời để ngăn ngừa biến chứng.",
+        "source": "medical alert identification bracelet",
+        "target": "Low Blood Glucose"
+      },
+      {
+        "keywords": "liên quan, bệnh lý nền",
+        "relation": "Hạ đường huyết là một vấn đề liên quan đến bệnh tiểu đường.",
+        "source": "Low Blood Glucose",
+        "target": "diabetes"
+      }
+    ]
+  },
+  "result_sha256": "9ccf9c360491e9473198c53dbdbe81e28248d3fec21f64a32d003bfcc0a0fae4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 318,
+        "output_tokens": 631,
+        "seconds": 67.86854680299996
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các vấn đề về chân thường gặp ở người bệnh.",
+        "name": "Foot problems",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh tiểu đường, nguyên nhân gây ra các vấn đề về chân.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm đối tượng có nguy cơ cao mắc các vấn đề về chân.",
+        "name": "people with diabetes",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số đường huyết, còn gọi là đường máu.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tên gọi khác của chỉ số đường huyết.",
+        "name": "blood sugar",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biện pháp chăm sóc chân hàng ngày để giảm nguy cơ.",
+        "name": "taking care of your feet every day",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Việc kiểm soát chỉ số đường huyết.",
+        "name": "Managing your blood glucose levels",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "diabetes, foot problems, common",
+        "relation": "Foot problems are common in people with diabetes",
+        "source": "Foot problems",
+        "target": "people with diabetes"
+      },
+      {
+        "keywords": "diabetes, amputation, risk",
+        "relation": "diabetes can cause loss of a toe, foot, or leg",
+        "source": "diabetes",
+        "target": "Foot problems"
+      },
+      {
+        "keywords": "prevention, daily care, lower chances",
+        "relation": "taking care of your feet every day can lower your chances of having diabetes-related foot problems",
+        "source": "taking care of your feet every day",
+        "target": "diabetes-related foot problems"
+      },
+      {
+        "keywords": "blood glucose, foot health, management",
+        "relation": "Managing your blood glucose levels can help keep your feet healthy",
+        "source": "Managing your blood glucose levels",
+        "target": "feet healthy"
+      },
+      {
+        "keywords": "synonym, definition",
+        "relation": "blood glucose levels are also called blood sugar",
+        "source": "blood glucose levels",
+        "target": "blood sugar"
+      }
+    ]
+  },
+  "result_sha256": "de553ca85ea9e39f704acc3f21595a5f959282777080e9d43ba42ac68e7a4bd2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

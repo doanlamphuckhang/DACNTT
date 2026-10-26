@@ -1,0 +1,132 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 746,
+        "output_tokens": 1331,
+        "seconds": 143.50108545900002
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc viên 2,5-5mg, uống 1 lần/ngày, giảm HbA1c 0,5-0,9%.",
+        "name": "Saxagliptin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc viên 50mg, uống 1-2 lần/ngày, giảm HbA1c 0,5-1%.",
+        "name": "Vildagliptin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc viên 5mg, uống 1 lần/ngày, giảm HbA1c 0,4-0,6% khi phối hợp.",
+        "name": "Linagliptin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nguy cơ thay đổi theo nghiên cứu, là tác dụng phụ có thể gặp của Linagliptin.",
+        "name": "Viêm tụy cấp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Báo cáo hiếm gặp khi dùng Vildagliptin.",
+        "name": "Viêm gan",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số được các thuốc Incretin làm giảm.",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số chức năng thận ảnh hưởng đến liều dùng Saxagliptin và Linagliptin.",
+        "name": "Độ lọc cầu thận",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm thuốc hoạt động qua thụ thể GLP-1 trên tế bào beta tụy.",
+        "name": "Thuốc đồng vận thụ thể GLP-1",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc phối hợp với Linagliptin.",
+        "name": "Sulfonylurea",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc phối hợp với Linagliptin.",
+        "name": "Metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc phối hợp với Linagliptin.",
+        "name": "Pioglitazone",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tác dụng của GLP-1 RA qua cơ chế giảm cảm giác đói.",
+        "name": "Giảm cân nặng",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạ đường huyết, hiệu quả điều trị",
+        "relation": "Saxagliptin làm giảm HbA1c khoảng 0,5-0,9%.",
+        "source": "Saxagliptin",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "chỉnh liều, suy thận",
+        "relation": "Liều Saxagliptin giảm xuống 2,5 mg/ngày khi độ lọc cầu thận dưới 50 mL/1 phút.",
+        "source": "Saxagliptin",
+        "target": "Độ lọc cầu thận"
+      },
+      {
+        "keywords": "hạ đường huyết, hiệu quả điều trị",
+        "relation": "Vildagliptin làm giảm HbA1c khoảng 0,5-1%.",
+        "source": "Vildagliptin",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "tác dụng phụ, gan",
+        "relation": "Có một số báo cáo hiếm gặp về viêm gan khi dùng Vildagliptin.",
+        "source": "Vildagliptin",
+        "target": "Viêm gan"
+      },
+      {
+        "keywords": "phối hợp thuốc, hiệu quả điều trị",
+        "relation": "Linagliptin giảm HbA1c khoảng 0,4-0,6% khi kết hợp với sulfonylurea, metformin, pioglitazone.",
+        "source": "Linagliptin",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "chỉnh liều, thận",
+        "relation": "Linagliptin không cần chỉnh liều khi độ lọc cầu thận giảm đến 15 mL/phút.",
+        "source": "Linagliptin",
+        "target": "Độ lọc cầu thận"
+      },
+      {
+        "keywords": "tác dụng phụ, tụy",
+        "relation": "Viêm tụy cấp là một tác dụng phụ có thể gặp của Linagliptin.",
+        "source": "Linagliptin",
+        "target": "Viêm tụy cấp"
+      },
+      {
+        "keywords": "cơ chế tác dụng, chuyển hóa",
+        "relation": "Thuốc đồng vận thụ thể GLP-1 làm giảm cân nặng và khối lượng chất béo.",
+        "source": "Thuốc đồng vận thụ thể GLP-1",
+        "target": "Giảm cân nặng"
+      },
+      {
+        "keywords": "cơ chế tác dụng, insulin",
+        "relation": "Thuốc đồng vận thụ thể GLP-1 kích thích tiết insulin và giảm tiết glucagon để kiểm soát đường huyết.",
+        "source": "Thuốc đồng vận thụ thể GLP-1",
+        "target": "HbA1c"
+      }
+    ]
+  },
+  "result_sha256": "199887e765ea3dc058becec79918d8954ad5d08dcbc041c1afd8dbf007022db2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,124 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 344,
+        "output_tokens": 1069,
+        "seconds": 116.04863130999729
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường, làm tăng nguy cơ mắc bệnh tim.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tim, có nguy cơ cao hơn ở người mắc tiểu đường.",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Huyết áp cao, một yếu tố nguy cơ làm tăng khả năng đột quỵ hoặc nhồi máu cơ tim.",
+        "name": "high blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol cao, một yếu tố nguy cơ làm tăng khả năng đột quỵ hoặc nhồi máu cơ tim.",
+        "name": "high cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhồi máu cơ tim, biến chứng có nguy cơ cao hơn do các yếu tố nguy cơ.",
+        "name": "heart attack",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đột quỵ, biến chứng có nguy cơ cao hơn do các yếu tố nguy cơ.",
+        "name": "stroke",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đường huyết, cần được kiểm soát để bảo vệ tim và sức khỏe.",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thói quen hút thuốc, cần được bỏ để bảo vệ sức khỏe.",
+        "name": "smoking",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ, bệnh tim, tiểu đường",
+        "relation": "Mắc diabetes làm tăng khả năng phát triển heart disease.",
+        "source": "diabetes",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, huyết áp",
+        "relation": "Người mắc diabetes có khả năng cao hơn để có high blood pressure.",
+        "source": "diabetes",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, cholesterol",
+        "relation": "Người mắc diabetes có khả năng cao hơn để có high cholesterol.",
+        "source": "diabetes",
+        "target": "high cholesterol"
+      },
+      {
+        "keywords": "nguy cơ, nhồi máu cơ tim",
+        "relation": "High blood pressure làm tăng khả năng xảy ra heart attack.",
+        "source": "high blood pressure",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "nguy cơ, nhồi máu cơ tim",
+        "relation": "High cholesterol làm tăng khả năng xảy ra heart attack.",
+        "source": "high cholesterol",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "nguy cơ, đột quỵ",
+        "relation": "High blood pressure làm tăng khả năng xảy ra stroke.",
+        "source": "high blood pressure",
+        "target": "stroke"
+      },
+      {
+        "keywords": "nguy cơ, đột quỵ",
+        "relation": "High cholesterol làm tăng khả năng xảy ra stroke.",
+        "source": "high cholesterol",
+        "target": "stroke"
+      },
+      {
+        "keywords": "điều trị, bảo vệ tim, đường huyết",
+        "relation": "Quản lý blood glucose giúp bảo vệ tim và giảm nguy cơ heart disease.",
+        "source": "blood glucose",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "điều trị, bảo vệ tim, huyết áp",
+        "relation": "Kiểm soát high blood pressure giúp bảo vệ tim và giảm nguy cơ heart disease.",
+        "source": "high blood pressure",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "điều trị, bảo vệ tim, cholesterol",
+        "relation": "Kiểm soát high cholesterol giúp bảo vệ tim và giảm nguy cơ heart disease.",
+        "source": "high cholesterol",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "lối sống, bảo vệ tim, hút thuốc",
+        "relation": "Bỏ smoking giúp bảo vệ tim và sức khỏe tổng thể.",
+        "source": "smoking",
+        "target": "heart disease"
+      }
+    ]
+  },
+  "result_sha256": "f99ae82c30881065f6a7458b334e10384d7793697a2b3af35e0ca6ace1b4e622",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

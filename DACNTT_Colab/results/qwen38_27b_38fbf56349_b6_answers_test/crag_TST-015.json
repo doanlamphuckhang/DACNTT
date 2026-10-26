@@ -1,0 +1,1109 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T03:55:30+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo tài liệu cung cấp:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [
+                "polarity_flipped"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 73,
+                  "start": 0,
+                  "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Người đái tháo đường có biến chứng thận (không lọc thận): khuyến cáo mức protein xấp xỉ 0,8 g/kg cân nặng/ngày."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_about_sources",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người đái tháo đường không có biến chứng thận: tài liệu không nêu mức protein cụ thể, chỉ ghi nhận rằng người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_about_sources",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Kết luận: Tài liệu chỉ cung cấp mức protein khuyến cáo cho nhóm có biến chứng thận (0,8 g/kg/ngày), nhưng không có thông tin về mức protein khuyến cáo cụ thể cho người đái tháo đường không có biến chứng thận, nên không thể so sánh mức chênh lệch giữa hai nhóm."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 1,
+      "claims_supported": 0,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            0,
+            73
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": true
+    },
+    "documents": [
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7211cd2edcc52f52c0cd0799e27fd2697a85f2e3f9b1fb5dce304bb1d7aed4c8",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n4. Chế độ ăn với khẩu phần đạm xấp xỉ 0,8 g/kg cân nặng/ngày được khuyến cáo cho người bệnh thận do ĐTĐ không lọc thận. Hạn chế natri < 2.300 mg/ngày và hạn chế kali.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n1. Cần tầm soát biến chứng thận cho người bệnh ĐTĐ típ 1 sau 5 năm và người bệnh ĐTĐ típ 2 ngay khi chẩn đoán. Tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất. Tầm soát và đánh giá lại tối thiểu 6-12 tháng một lần. BN có tỷ số A/C > 30mg/g và/hoặc eGFR < 60mL/ph/1,73m2 da được định nghĩa là bệnh thận do ĐTĐ và theo dõi sát hơn (mỗi 6 tháng)",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Albumin/Protein | Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n2. Kiểm soát đường huyết chặt chẽ là nền tảng để phòng ngừa và làm chậm biến chứng thận do ĐTĐ. Metformin là thuốc lựa chọn đầu tay trừ khi có chống chỉ định (eGFR < 30mL/ph/1,73m2 da). Ức chế SGLT-2 được chỉ định là thuốc hàng thứ nhì khi có tỷ số A/C > 30 mg/g. Nếu có nguy cơ cao tim mạch kèm theo, đồng vận thụ thể GLP-1 được xem xét chỉ định.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22,
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              658.3,
+              523.4,
+              672.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              679.3,
+              462.8,
+              693.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              77.5,
+              389.7,
+              91.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              97.9,
+              258.0,
+              112.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              118.9,
+              349.0,
+              133.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              139.9,
+              333.9,
+              154.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              160.7,
+              451.3,
+              175.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              181.7,
+              479.9,
+              196.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              202.6,
+              340.8,
+              217.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              223.8,
+              527.1,
+              238.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              238.8,
+              228.1,
+              253.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              259.6,
+              314.7,
+              274.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              520.2,
+              295.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              301.6,
+              436.4,
+              316.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              322.6,
+              420.9,
+              337.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              343.5,
+              213.8,
+              358.0
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              364.6,
+              526.6,
+              379.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              379.7,
+              527.1,
+              408.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              415.5,
+              516.2,
+              430.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              436.4,
+              252.5,
+              450.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              457.5,
+              478.7,
+              472.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              478.5,
+              526.9,
+              493.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              493.6,
+              527.1,
+              537.8
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              544.3,
+              526.9,
+              558.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              559.4,
+              527.1,
+              603.7
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2 Hình 2: Lược đồ lựa chọn thuốc và phương pháp điều trị ĐTĐ típ 2 4. 1. Các yếu tố cần xem xét khi chọn lựa thuốc điều trị: a) Hiệu quả giảm glucose huyết b) Nguy cơ hạ glucose máu: sulfonylurea, insulin c) Tăng cân: Pioglitazon, insulin, sulfonylurea d) Giảm cân: GLP-1 RA, ức chế SGLT2, ức chế DPP-4 (giảm cân ít) e) Không ảnh hưởng nhiều lên cân nặng: ức chế enzym DPP-4, metformin f) Ảnh hưởng lên bệnh lý tim mạch do xơ vữa: - Hiệu quả có lợi (bằng chứng rõ ràng: GLP-1 RA và ức chế SGLT-2 trừ lixisenatide trung tính) - Có thể có lợi pioglitazone và metformin g) Ảnh hưởng lên suy tim, đặc biệt suy tim phân suất tống máu giảm LVEF<45%: - SGLT-2i giảm tiến triển suy tim, nguy cơ nhập viện do duy tim - Chống chỉ định dùng nhóm TZD do tăng suy tim sung huyết h) Ảnh hưởng lên thận: - Tác động tốt, giúp phục hồi chức năng thận, giảm tiến triển bệnh thận mạn: AECi, SGLT-2i. Nếu không dung nạp hoặc chống chỉ định với SGLT-2i hoặc mức lọc cầu thận không phù hợp, bổ sung GLP-1 RA - Tác động không có lợi hoặc thận trọng, giảm liều khi suy thận: SU, Metformin i) Các đối tượng BN đặc biệt: - Người cao tuổi ( > 65 tuổi): Không cần chỉnh liều GLP-1 RA, SGLT-2i - Suy thận: Không cần chỉnh liều GLP-1 RA, Linaglipin đối với suy thận nhẹ, trung bình hay nặng. SGLT-2i được ưu tiên trên BN có eGFR 30-60 mL/phút/1,73m2 da hoặc albumin niệu>30mg/g creatinin để giảm tiến triển bệnh thận mạn - Suy gan: Không cần chỉnh liều GLP-1 RA, SGLT-2i đối với suy gan nhẹ hoặc trung bình.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-015",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6192588080011774,
+        "input_tokens": 2947,
+        "output": "{\"grades\": {\"1\": \"mo_ho\", \"2\": \"sai\", \"3\": \"mo_ho\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 62,
+        "peak_gpu_gib": 57.833792209625244,
+        "reasoning": "off",
+        "seconds": 7.3737583750044,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.408195230558121
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16312288199696923,
+        "input_tokens": 118,
+        "output": "{\"query\": \"mức protein khuyến cáo mỗi ngày người đái tháo đường không suy thận so với biến chứng thận\"}",
+        "output_tokens": 26,
+        "peak_gpu_gib": 57.127554416656494,
+        "reasoning": "off",
+        "seconds": 2.8720530799982953,
+        "stage": "crag_rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.052757478986228
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.24734189599985257,
+        "input_tokens": 1089,
+        "output_tokens": 529,
+        "peak_gpu_gib": 57.37077045440674,
+        "reasoning": "low",
+        "seconds": 57.45850423000229,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.206644118030827
+      }
+    ],
+    "model_question": "Mức protein khuyến cáo mỗi ngày cho người đái tháo đường không có suy thận khác gì so với người đã có biến chứng thận?",
+    "omitted": [],
+    "question": "Mức protein khuyến cáo mỗi ngày cho người đái tháo đường không có suy thận khác gì so với người đã có biến chứng thận?",
+    "raw_answer": "Theo tài liệu cung cấp:\n\n- **Người đái tháo đường có biến chứng thận (không lọc thận):** khuyến cáo mức protein xấp xỉ **0,8 g/kg cân nặng/ngày** [1, 2].\n\n- **Người đái tháo đường không có biến chứng thận:** tài liệu không nêu mức protein cụ thể, chỉ ghi nhận rằng người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường [1].\n\n**Kết luận:** Tài liệu chỉ cung cấp mức protein khuyến cáo cho nhóm có biến chứng thận (0,8 g/kg/ngày), nhưng **không có thông tin** về mức protein khuyến cáo cụ thể cho người đái tháo đường không có biến chứng thận, nên không thể so sánh mức chênh lệch giữa hai nhóm.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the difference in recommended protein intake per day for diabetic patients without kidney complications versus those with kidney complications.\n\nLet me look at the provided documents:\n\n[1] mentions: \"BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày.\" This is for patients WITH kidney complications. It also mentions \"Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường\" but this is about micronutrients, not protein.\n\n[2] mentions: \"Chế độ ăn với khẩu phần đạm xấp xỉ 0,8 g/kg cân nặng/ngày được khuyến cáo cho người bệnh thận do ĐTĐ không lọc thận.\" This is also for diabetic kidney disease patients not on dialysis.\n\nNow, for diabetic patients WITHOUT kidney complications - the documents do NOT provide a specific recommended protein intake level. The documents only mention the 0.8 g/kg/day recommendation for those WITH kidney complications.\n\nSo I can state what the recommendation is for those with kidney complications (0.8 g/kg/day), but I cannot state what the recommendation is for those without kidney complications because the provided documents don't contain that information.\n\nTherefore, I cannot fully answer the question about the difference, since I only have data for one group (those with kidney complications). I should state what I know and note that the documents don't provide the specific protein recommendation for diabetic patients without kidney complications.\n\nWait, let me reconsider. The question asks what the difference is. I can tell them the recommendation for those with kidney complications is 0.8 g/kg/day, but I don't have information about the recommendation for those without kidney complications from the provided documents. So I should be honest about this limitation.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "7211cd2edcc52f52c0cd0799e27fd2697a85f2e3f9b1fb5dce304bb1d7aed4c8",
+      "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+      "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+      "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+      "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 68.263,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.385,
+      "crag_rewrite": 2.874,
+      "crag_search": 0.015,
+      "generate": 57.464,
+      "retrieve": 0.013,
+      "verify": 0.352
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8778460621833801
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8685406446456909
+          },
+          {
+            "chunk_id": "7211cd2edcc52f52c0cd0799e27fd2697a85f2e3f9b1fb5dce304bb1d7aed4c8",
+            "score": 0.8619990348815918
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.8604175448417664
+          },
+          {
+            "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+            "score": 0.8602573871612549
+          },
+          {
+            "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+            "score": 0.8585423827171326
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8569101095199585
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.8555771112442017
+          }
+        ],
+        "query": "Mức protein khuyến cáo mỗi ngày cho người đái tháo đường không có suy thận khác gì so với người đã có biến chứng thận?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "7211cd2edcc52f52c0cd0799e27fd2697a85f2e3f9b1fb5dce304bb1d7aed4c8",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+            "score": 0.028531243721117136
+          },
+          {
+            "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+            "score": 0.027432808155699723
+          },
+          {
+            "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+            "score": 0.026916221033868093
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.026838432635534086
+          },
+          {
+            "chunk_id": "5c6f480f371666a7bcf8bb533190bc978804358861257f7e382fb00175be20b9",
+            "score": 0.030886196246139225
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.030158730158730156
+          }
+        ],
+        "query": "mức protein khuyến cáo mỗi ngày người đái tháo đường không suy thận so với biến chứng thận",
+        "stage": "crag_search"
+      },
+      {
+        "action": "ambiguous",
+        "added": 6,
+        "grades": [
+          "mo_ho",
+          "sai",
+          "mo_ho",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo tài liệu cung cấp:\n\n- **Người đái tháo đường có biến chứng thận (không lọc thận):** khuyến cáo mức protein xấp xỉ **0,8 g/kg cân nặng/ngày**.\n\n- **Người đái tháo đường không có biến chứng thận:** tài liệu không nêu mức protein cụ thể, chỉ ghi nhận rằng người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường.\n\n**Kết luận:** Tài liệu chỉ cung cấp mức protein khuyến cáo cho nhóm có biến chứng thận (0,8 g/kg/ngày), nhưng **không có thông tin** về mức protein khuyến cáo cụ thể cho người đái tháo đường không có biến chứng thận, nên không thể so sánh mức chênh lệch giữa hai nhóm.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo tài liệu cung cấp:",
+          "- **Người đái tháo đường có biến chứng thận (không lọc thận):** khuyến cáo mức protein xấp xỉ **0,8 g/kg cân nặng/ngày**.",
+          "- **Người đái tháo đường không có biến chứng thận:** tài liệu không nêu mức protein cụ thể, chỉ ghi nhận rằng người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường.",
+          "**Kết luận:** Tài liệu chỉ cung cấp mức protein khuyến cáo cho nhóm có biến chứng thận (0,8 g/kg/ngày), nhưng **không có thông tin** về mức protein khuyến cáo cụ thể cho người đái tháo đường không có biến chứng thận, nên không thể so sánh mức chênh lệch giữa hai nhóm."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.707159161567688,
+          "binding": "not_table",
+          "claim": "Theo tài liệu cung cấp: Người đái tháo đường có biến chứng thận (không lọc thận): khuyến cáo mức protein xấp xỉ 0,8 g/kg cân nặng/ngày.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4334975779056549,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [
+              "polarity_flipped"
+            ],
+            "flags": [
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.2908274829387665,
+              0.5746001601219177,
+              0.13457238674163818
+            ],
+            "relation": "differs",
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 54,
+            "kept": 52,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 834,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 901,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.23178733885288239,
+              0.3347151279449463,
+              0.4334975779056549
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.707159161567688,
+                0.1663089394569397,
+                0.12653188407421112
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.688062310218811,
+                0.20738571882247925,
+                0.10455194115638733
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.5428802371025085,
+                0.24032066762447357,
+                0.21679909527301788
+              ],
+              "unit_index": null
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "about_sources",
+          "claim": "Theo tài liệu cung cấp: Người đái tháo đường không có biến chứng thận: tài liệu không nêu mức protein cụ thể, chỉ ghi nhận rằng người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường.",
+          "failure": "claim_about_sources",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_about_sources",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "about_sources",
+          "claim": "Kết luận: Tài liệu chỉ cung cấp mức protein khuyến cáo cho nhóm có biến chứng thận (0,8 g/kg/ngày), nhưng không có thông tin về mức protein khuyến cáo cụ thể cho người đái tháo đường không có biến chứng thận, nên không thể so sánh mức chênh lệch giữa hai nhóm.",
+          "failure": "claim_about_sources",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_about_sources",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_about_sources": 2,
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "a6af640b79f540d7e553fc4df6e45785eb6a835fe2eb1940d1ace4980663402e",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

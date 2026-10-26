@@ -1,0 +1,112 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 479,
+        "output_tokens": 1001,
+        "seconds": 108.04104356600146
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh rối loạn lipid máu cần điều trị",
+        "name": "RLLPM",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp can thiệp đầu tiên trong điều trị",
+        "name": "thay đổi lối sống",
+        "type": "lối sống"
+      },
+      {
+        "description": "Biện pháp điều trị kết hợp với thay đổi lối sống",
+        "name": "dùng thuốc",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hành vi cụ thể trong thay đổi lối sống",
+        "name": "tập luyện - vận động thể lực",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hành vi cụ thể trong thay đổi lối sống",
+        "name": "điều chỉnh chế độ tiết thực",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chương trình Giáo dục Quốc gia về Cholesterol tại Mỹ (dùng làm cơ sở hướng dẫn)",
+        "name": "NCEP",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Ủy ban điều trị tăng Cholesterol ở người trưởng thành (dùng làm cơ sở hướng dẫn)",
+        "name": "ATPIII",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh lý có nguy cơ gia tăng dựa trên điểm cắt lâm sàng",
+        "name": "bệnh lý mạch vành",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguyên tắc điều trị, kết hợp",
+        "relation": "Điều trị RLLPM phải kết hợp thay đổi lối sống",
+        "source": "RLLPM",
+        "target": "thay đổi lối sống"
+      },
+      {
+        "keywords": "nguyên tắc điều trị, kết hợp",
+        "relation": "Điều trị RLLPM phải kết hợp dùng thuốc",
+        "source": "RLLPM",
+        "target": "dùng thuốc"
+      },
+      {
+        "keywords": "chỉ định đầu tiên, ưu tiên",
+        "relation": "Thay đổi lối sống là chỉ định đầu tiên cho RLLPM",
+        "source": "thay đổi lối sống",
+        "target": "RLLPM"
+      },
+      {
+        "keywords": "bao gồm, thành phần",
+        "relation": "Thay đổi lối sống bao gồm tăng cường tập luyện - vận động thể lực",
+        "source": "thay đổi lối sống",
+        "target": "tập luyện - vận động thể lực"
+      },
+      {
+        "keywords": "bao gồm, thành phần",
+        "relation": "Thay đổi lối sống bao gồm điều chỉnh chế độ tiết thực hợp lý",
+        "source": "thay đổi lối sống",
+        "target": "điều chỉnh chế độ tiết thực"
+      },
+      {
+        "keywords": "đối tượng, công việc tĩnh tại",
+        "relation": "Tăng cường tập luyện nhất là cho những người làm công việc tĩnh tại trong điều trị RLLPM",
+        "source": "tập luyện - vận động thể lực",
+        "target": "RLLPM"
+      },
+      {
+        "keywords": "cơ sở, hướng dẫn",
+        "relation": "Kế hoạch điều trị RLLPM thường dựa trên báo cáo lần ba của NCEP",
+        "source": "NCEP",
+        "target": "RLLPM"
+      },
+      {
+        "keywords": "cơ sở, hướng dẫn",
+        "relation": "Kế hoạch điều trị RLLPM thường dựa trên hướng dẫn của ATPIII",
+        "source": "ATPIII",
+        "target": "RLLPM"
+      },
+      {
+        "keywords": "nguy cơ, điểm cắt lâm sàng",
+        "relation": "Hướng dẫn của NCEP dựa trên điểm cắt lâm sàng có sự gia tăng nguy cơ tương đối của bệnh lý mạch vành",
+        "source": "NCEP",
+        "target": "bệnh lý mạch vành"
+      }
+    ]
+  },
+  "result_sha256": "588d6319ac7ef18a0daf97af8f8cdd5ca6dcbd4edcf87126f635d3847a343ca9",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

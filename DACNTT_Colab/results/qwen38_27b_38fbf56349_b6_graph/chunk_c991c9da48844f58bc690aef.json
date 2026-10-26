@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 351,
+        "output_tokens": 505,
+        "seconds": 54.68071168100141
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý được đề cập trong hướng dẫn chẩn đoán và điều trị.",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số huyết áp tâm thu, một phần của kết quả đo huyết áp.",
+        "name": "HA tâm thu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp tâm trương, một phần của kết quả đo huyết áp.",
+        "name": "HA tâm trương",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đơn vị đo áp suất huyết áp.",
+        "name": "mmHg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thao tác ghi nhận kết quả đo huyết áp theo quy định.",
+        "name": "Ghi lại số đo",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đơn vị, ghi nhận, huyết áp",
+        "relation": "Ghi lại số đo theo đơn vị mmHg",
+        "source": "Ghi lại số đo",
+        "target": "mmHg"
+      },
+      {
+        "keywords": "định dạng, ghi nhận, huyết áp",
+        "relation": "Ghi lại số đo dưới dạng HA tâm thu",
+        "source": "Ghi lại số đo",
+        "target": "HA tâm thu"
+      },
+      {
+        "keywords": "định dạng, ghi nhận, huyết áp",
+        "relation": "Ghi lại số đo dưới dạng HA tâm trương",
+        "source": "Ghi lại số đo",
+        "target": "HA tâm trương"
+      },
+      {
+        "keywords": "hướng dẫn, quy trình, bệnh lý",
+        "relation": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp bao gồm việc ghi lại số đo",
+        "source": "tăng huyết áp",
+        "target": "Ghi lại số đo"
+      }
+    ]
+  },
+  "result_sha256": "7fb6bb0f78f79725346243fe3e09a4a7413ac507279e68ef1a569cfbfec36a8b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

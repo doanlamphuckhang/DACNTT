@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 357,
+        "output_tokens": 647,
+        "seconds": 69.88149629899999
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biến chứng thần kinh do đái tháo đường",
+        "name": "Biến chứng thần kinh",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh nhân",
+        "name": "BN",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng bệnh lý thần kinh cần được đánh giá",
+        "name": "bệnh thần kinh ngoại biên",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường típ 1",
+        "name": "bệnh tiểu đường típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thủ tục kiểm tra sức khỏe thần kinh",
+        "name": "đánh giá về bệnh thần kinh ngoại biên",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đánh giá, thần kinh ngoại biên, bệnh nhân",
+        "relation": "Tất cả BN cần được thực hiện đánh giá về bệnh thần kinh ngoại biên",
+        "source": "BN",
+        "target": "đánh giá về bệnh thần kinh ngoại biên"
+      },
+      {
+        "keywords": "thời điểm chẩn đoán, ĐTĐ típ 2",
+        "relation": "Đánh giá được thực hiện tại thời điểm bắt đầu được chẩn đoán ĐTĐ típ 2",
+        "source": "đánh giá về bệnh thần kinh ngoại biên",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "5 năm sau, chẩn đoán, tiểu đường típ 1",
+        "relation": "Đánh giá được thực hiện 5 năm sau khi chẩn đoán bệnh tiểu đường típ 1",
+        "source": "đánh giá về bệnh thần kinh ngoại biên",
+        "target": "bệnh tiểu đường típ 1"
+      },
+      {
+        "keywords": "tần suất, mỗi năm, theo dõi",
+        "relation": "Sau thời điểm chẩn đoán ban đầu, BN cần được đánh giá ít nhất mỗi năm một lần",
+        "source": "đánh giá về bệnh thần kinh ngoại biên",
+        "target": "BN"
+      },
+      {
+        "keywords": "liên quan, thần kinh",
+        "relation": "Biến chứng thần kinh liên quan đến bệnh thần kinh ngoại biên",
+        "source": "Biến chứng thần kinh",
+        "target": "bệnh thần kinh ngoại biên"
+      }
+    ]
+  },
+  "result_sha256": "b4979642ab846f9ecf6c93135f1af8b78f68f7402bc9a19db3c0f9707ccbdd2b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,113 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 465,
+        "output_tokens": 924,
+        "seconds": 99.6680962989999
+      }
+    ],
+    "entities": [
+      {
+        "description": "Máy nhỏ cung cấp liều insulin ổn định trong ngày",
+        "name": "insulin pump",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thuốc được bơm vào cơ thể",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Ống nhựa nhỏ kết nối với bơm",
+        "name": "plastic tube",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Cây kim rất nhỏ dùng để chích dưới da",
+        "name": "needle",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Miếng dán tự dính để gắn bơm không ống vào da",
+        "name": "self-adhesive pad",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thiết bị cầm tay điều khiển bơm không ống",
+        "name": "hand-held device",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời điểm ăn uống để tiêm liều insulin bổ sung",
+        "name": "mealtimes",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "insulin pump, insulin, steady doses",
+        "relation": "Cung cấp liều insulin ổn định trong ngày",
+        "source": "insulin pump",
+        "target": "insulin"
+      },
+      {
+        "keywords": "insulin pump, plastic tube, connects",
+        "relation": "Kết nối với ống nhựa nhỏ",
+        "source": "insulin pump",
+        "target": "plastic tube"
+      },
+      {
+        "keywords": "plastic tube, needle, insert, under skin",
+        "relation": "Được chích dưới da cùng với kim rồi rút kim ra",
+        "source": "plastic tube",
+        "target": "needle"
+      },
+      {
+        "keywords": "plastic tube, insulin pump, several days",
+        "relation": "Duy trì gắn với bơm trong vài ngày",
+        "source": "plastic tube",
+        "target": "insulin pump"
+      },
+      {
+        "keywords": "insulin pump, insulin, 24 hours a day",
+        "relation": "Bơm insulin vào cơ thể 24 giờ mỗi ngày",
+        "source": "insulin pump",
+        "target": "insulin"
+      },
+      {
+        "keywords": "insulin pump, insulin, programmed, needs",
+        "relation": "Có thể lập trình để cung cấp nhiều hoặc ít insulin dựa trên nhu cầu",
+        "source": "insulin pump",
+        "target": "insulin"
+      },
+      {
+        "keywords": "insulin pump, mealtimes, doses",
+        "relation": "Cho phép tiêm liều insulin vào thời điểm ăn uống",
+        "source": "insulin pump",
+        "target": "mealtimes"
+      },
+      {
+        "keywords": "insulin pump, self-adhesive pad, no tubes",
+        "relation": "Loại không ống gắn trực tiếp vào da bằng miếng dán tự dính",
+        "source": "insulin pump",
+        "target": "self-adhesive pad"
+      },
+      {
+        "keywords": "insulin pump, hand-held device, controlled",
+        "relation": "Loại không ống được điều khiển bằng thiết bị cầm tay",
+        "source": "insulin pump",
+        "target": "hand-held device"
+      },
+      {
+        "keywords": "plastic tube, insulin pump, changed, several days",
+        "relation": "Được thay đổi mỗi vài ngày",
+        "source": "plastic tube",
+        "target": "insulin pump"
+      }
+    ]
+  },
+  "result_sha256": "7a0875b5141fb7d05787125d589adca533915c98ce787c45d0656f9402a8d858",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

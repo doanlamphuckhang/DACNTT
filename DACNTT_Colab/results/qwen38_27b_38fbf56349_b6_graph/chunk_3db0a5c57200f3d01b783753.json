@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 354,
+        "output_tokens": 636,
+        "seconds": 69.0303530309975
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao được đề cập trong các nghiên cứu lâm sàng.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh thận được đề cập trong các nghiên cứu lâm sàng.",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các nghiên cứu lâm sàng đang tuyển dụng người tham gia.",
+        "name": "clinical studies",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nền tảng trực tuyến để xem danh sách các nghiên cứu lâm sàng.",
+        "name": "ClinicalTrials.gov",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tổ chức tài trợ liên bang, không xem xét các nghiên cứu từ các nguồn khác.",
+        "name": "National Institutes of Health",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chuyên gia y tế cần được tham vấn trước khi tham gia nghiên cứu.",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nghiên cứu lâm sàng, huyết áp cao, tuyển dụng",
+        "relation": "Các nghiên cứu lâm sàng tập trung vào bệnh huyết áp cao.",
+        "source": "clinical studies",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "nghiên cứu lâm sàng, bệnh thận, tuyển dụng",
+        "relation": "Các nghiên cứu lâm sàng tập trung vào bệnh thận.",
+        "source": "clinical studies",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "nền tảng, danh sách, nghiên cứu",
+        "relation": "ClinicalTrials.gov cung cấp danh sách các nghiên cứu lâm sàng đang mở và tuyển dụng.",
+        "source": "ClinicalTrials.gov",
+        "target": "clinical studies"
+      },
+      {
+        "keywords": "tài trợ, không xem xét, an toàn",
+        "relation": "National Institutes of Health không xem xét các nghiên cứu từ ngành công nghiệp, đại học và cá nhân.",
+        "source": "National Institutes of Health",
+        "target": "clinical studies"
+      },
+      {
+        "keywords": "tham vấn, an toàn, khuyến cáo",
+        "relation": "Luôn tham vấn chuyên gia y tế trước khi tham gia nghiên cứu lâm sàng.",
+        "source": "health care professional",
+        "target": "clinical studies"
+      }
+    ]
+  },
+  "result_sha256": "e73749358bb4a666cbf7d1265c6f4155948c9ddc5b26610daa0e20cf0aa5dc77",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

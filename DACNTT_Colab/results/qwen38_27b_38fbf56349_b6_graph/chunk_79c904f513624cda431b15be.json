@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 370,
+        "output_tokens": 745,
+        "seconds": 80.62842274300056
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các thói quen lối sống lành mạnh được duy trì đều đặn.",
+        "name": "healthy lifestyle habits",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bệnh tiểu đường cần được kiểm soát.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tim mạch cần được phòng ngừa.",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Kế hoạch ăn uống lành mạnh.",
+        "name": "healthy eating plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hoạt động thể chất thường xuyên.",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Cân nặng khỏe mạnh cần duy trì hoặc đạt được.",
+        "name": "healthy weight",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Giấc ngủ đủ giấc.",
+        "name": "sleep",
+        "type": "lối sống"
+      },
+      {
+        "description": "Công cụ hỗ trợ tạo kế hoạch cá nhân để đạt cân nặng mục tiêu.",
+        "name": "Body Weight Planner",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "quản lý, bệnh tiểu đường",
+        "relation": "Giúp kiểm soát bệnh tiểu đường",
+        "source": "healthy lifestyle habits",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "phòng ngừa, bệnh tim",
+        "relation": "Giúp phòng ngừa bệnh tim mạch",
+        "source": "healthy lifestyle habits",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "ăn uống, kế hoạch",
+        "relation": "Bao gồm việc tuân thủ kế hoạch ăn uống lành mạnh",
+        "source": "healthy lifestyle habits",
+        "target": "healthy eating plan"
+      },
+      {
+        "keywords": "vận động, thói quen",
+        "relation": "Bao gồm việc đưa hoạt động thể chất vào thói quen hàng ngày",
+        "source": "healthy lifestyle habits",
+        "target": "physical activity"
+      },
+      {
+        "keywords": "cân nặng, duy trì",
+        "relation": "Bao gồm việc duy trì hoặc đạt được cân nặng khỏe mạnh",
+        "source": "healthy lifestyle habits",
+        "target": "healthy weight"
+      },
+      {
+        "keywords": "ngủ, giấc ngủ",
+        "relation": "Bao gồm việc ngủ đủ giấc",
+        "source": "healthy lifestyle habits",
+        "target": "sleep"
+      },
+      {
+        "keywords": "kế hoạch, cân nặng mục tiêu",
+        "relation": "Có thể giúp tạo kế hoạch cá nhân để đạt cân nặng mục tiêu",
+        "source": "Body Weight Planner",
+        "target": "healthy weight"
+      }
+    ]
+  },
+  "result_sha256": "da82f63aea9cd75c66f80fe3779a07c699864e7ec7467dea03abd36c780dee08",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

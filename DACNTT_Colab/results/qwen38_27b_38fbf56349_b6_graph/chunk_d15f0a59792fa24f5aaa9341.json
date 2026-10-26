@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 328,
+        "output_tokens": 440,
+        "seconds": 47.58804853599577
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý được đề cập trong hướng dẫn chẩn đoán và điều trị.",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số sinh lý cần được theo dõi trong trường hợp nghi ngờ.",
+        "name": "huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thiết bị dùng để theo dõi huyết áp tại nhà.",
+        "name": "máy đo tự động tại nhà",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thiết bị dùng để theo dõi huyết áp liên tục trong 24 giờ.",
+        "name": "máy đo huyết áp tự động 24 giờ (Holter huyết áp)",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, nghi ngờ, theo dõi",
+        "relation": "Trong trường hợp nghi ngờ tăng huyết áp, có thể theo dõi huyết áp.",
+        "source": "tăng huyết áp",
+        "target": "huyết áp"
+      },
+      {
+        "keywords": "phương pháp đo, tại nhà",
+        "relation": "Huyết áp có thể được theo dõi bằng máy đo tự động tại nhà.",
+        "source": "huyết áp",
+        "target": "máy đo tự động tại nhà"
+      },
+      {
+        "keywords": "phương pháp đo, Holter, 24 giờ",
+        "relation": "Huyết áp có thể được theo dõi bằng máy đo huyết áp tự động 24 giờ (Holter huyết áp).",
+        "source": "huyết áp",
+        "target": "máy đo huyết áp tự động 24 giờ (Holter huyết áp)"
+      }
+    ]
+  },
+  "result_sha256": "ef1103ed66d8e29c56a860421a889dce6607450ba241a52fb043bb2372e44e4f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,106 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 438,
+        "output_tokens": 966,
+        "seconds": 104.506239817998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh nhân nội trú tại các khoa thường",
+        "name": "BN nội trú",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thuốc insulin hỗn hợp tiêm 2 mũi/ngày",
+        "name": "insulin hỗn hợp",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thủ thuật đo đường huyết qua mao mạch",
+        "name": "đo đường huyết mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Triệu chứng hoặc biến chứng cần đo thêm đường huyết",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm thuốc có thể làm nặng tình trạng bệnh",
+        "name": "Corticoid",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng bệnh lý nặng cần tăng tần suất đo",
+        "name": "nhiễm trùng nặng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thủ thuật y tế làm thay đổi chỉ định đo đường huyết",
+        "name": "phẫu thuật",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chỉ định, nội trú, khoa thường",
+        "relation": "BN nội trú tại khoa thường được áp dụng chỉ định cho bệnh ĐTĐ típ 2",
+        "source": "BN nội trú",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "tiêm, 2 mũi, insulin",
+        "relation": "BN ĐTĐ típ 2 tiêm 2 mũi insulin hỗn hợp/ngày thuộc nhóm cần đo đường huyết",
+        "source": "ĐTĐ típ 2",
+        "target": "insulin hỗn hợp"
+      },
+      {
+        "keywords": "tần suất, 3 lần/ngày, trước bữa ăn",
+        "relation": "BN dùng insulin hỗn hợp 2 mũi/ngày cần đo đường huyết mao mạch 3 lần/ngày trước 3 bữa ăn",
+        "source": "insulin hỗn hợp",
+        "target": "đo đường huyết mao mạch"
+      },
+      {
+        "keywords": "đo thêm, triệu chứng",
+        "relation": "Cần đo thêm đường huyết mao mạch khi có triệu chứng hạ đường huyết",
+        "source": "đo đường huyết mao mạch",
+        "target": "hạ đường huyết"
+      },
+      {
+        "keywords": "tiến triển nặng, 4 lần/ngày",
+        "relation": "Nếu BN tiến triển nặng hoặc có nhiễm trùng nặng, cần đo đường huyết ít nhất 4 lần/ngày",
+        "source": "BN nội trú",
+        "target": "nhiễm trùng nặng"
+      },
+      {
+        "keywords": "dùng thuốc, 4 lần/ngày",
+        "relation": "Nếu BN dùng Corticoid, cần đo đường huyết ít nhất 4 lần/ngày",
+        "source": "BN nội trú",
+        "target": "Corticoid"
+      },
+      {
+        "keywords": "phẫu thuật, 4 lần/ngày",
+        "relation": "Nếu BN phải phẫu thuật, cần đo đường huyết ít nhất 4 lần/ngày",
+        "source": "BN nội trú",
+        "target": "phẫu thuật"
+      },
+      {
+        "keywords": "tần suất, đi ngủ, 1-2 lần/tuần",
+        "relation": "Tần suất đo chính là 3 lần/ngày và đo lúc đi ngủ 1-2 lần/tuần cho BN nội trú",
+        "source": "đo đường huyết mao mạch",
+        "target": "BN nội trú"
+      }
+    ]
+  },
+  "result_sha256": "fc9c564af1aede83cd4a68b9573535a517c8fbe33c552562e42955a0c5df63de",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

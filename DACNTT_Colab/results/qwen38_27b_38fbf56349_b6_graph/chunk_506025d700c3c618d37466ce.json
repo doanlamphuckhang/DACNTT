@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 323,
+        "output_tokens": 452,
+        "seconds": 48.90630329199848
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được chỉ định trong bảng 2 cho người bệnh đái tháo đường",
+        "name": "HbA1c",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Đối tượng áp dụng các xét nghiệm trong bảng 2",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tần suất tái khám và xét nghiệm định kỳ",
+        "name": "Mỗi 3 tháng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Điều kiện đặc biệt yêu cầu thực hiện xét nghiệm",
+        "name": "nhập viện không có thông số tham khảo của những lần khám trước",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, đái tháo đường, chỉ định",
+        "relation": "HbA1c là xét nghiệm được chỉ định cho người bệnh đái tháo đường",
+        "source": "HbA1c",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tần suất, tái khám, định kỳ",
+        "relation": "HbA1c được thực hiện mỗi 3 tháng khi tái khám",
+        "source": "HbA1c",
+        "target": "Mỗi 3 tháng"
+      },
+      {
+        "keywords": "điều kiện, nhập viện, thiếu dữ liệu",
+        "relation": "HbA1c được thực hiện khi nhập viện không có thông số tham khảo của những lần khám trước",
+        "source": "HbA1c",
+        "target": "nhập viện không có thông số tham khảo của những lần khám trước"
+      }
+    ]
+  },
+  "result_sha256": "55b6751411ac7b9ef8603e944e3c00397c4a2aef7f4d49cf73bd52862f45874a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 428,
+        "output_tokens": 798,
+        "seconds": 86.45607213100448
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh cảnh di truyền theo gen lặn",
+        "name": "Tăng triglycerid tiên phát",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biểu hiện lâm sàng của tăng triglycerid tiên phát",
+        "name": "gan lách lớn",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Biến chứng gây đau bụng do tăng triglycerid tiên phát",
+        "name": "viêm tụy cấp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh cảnh di truyền trong gia đình",
+        "name": "Tăng lipid máu hỗn hợp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biểu hiện lâm sàng thường gặp ở tăng lipid máu hỗn hợp",
+        "name": "béo phì",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Bệnh đi kèm thường gặp ở tăng lipid máu hỗn hợp",
+        "name": "đái đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Rối loạn chuyển hóa đi kèm tăng lipid máu hỗn hợp",
+        "name": "tăng acid uric máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biểu hiện lâm sàng của tăng lipid máu hỗn hợp",
+        "name": "kháng insulin",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "di truyền, gen lặn, lâm sàng",
+        "relation": "Tăng triglycerid tiên phát biểu hiện lâm sàng có gan lách lớn",
+        "source": "Tăng triglycerid tiên phát",
+        "target": "gan lách lớn"
+      },
+      {
+        "keywords": "biến chứng, đau bụng, di truyền",
+        "relation": "Tăng triglycerid tiên phát có thể gây viêm tụy cấp dẫn đến đau bụng",
+        "source": "Tăng triglycerid tiên phát",
+        "target": "viêm tụy cấp"
+      },
+      {
+        "keywords": "di truyền, lâm sàng, gia đình",
+        "relation": "Tăng lipid máu hỗn hợp thường biểu hiện lâm sàng là béo phì",
+        "source": "Tăng lipid máu hỗn hợp",
+        "target": "béo phì"
+      },
+      {
+        "keywords": "lâm sàng, chuyển hóa, di truyền",
+        "relation": "Tăng lipid máu hỗn hợp đi kèm với đái đường típ 2",
+        "source": "Tăng lipid máu hỗn hợp",
+        "target": "đái đường típ 2"
+      },
+      {
+        "keywords": "lâm sàng, chuyển hóa, di truyền",
+        "relation": "Tăng lipid máu hỗn hợp có biểu hiện tăng acid uric máu",
+        "source": "Tăng lipid máu hỗn hợp",
+        "target": "tăng acid uric máu"
+      },
+      {
+        "keywords": "lâm sàng, chuyển hóa, di truyền",
+        "relation": "Tăng lipid máu hỗn hợp thường có kháng insulin",
+        "source": "Tăng lipid máu hỗn hợp",
+        "target": "kháng insulin"
+      }
+    ]
+  },
+  "result_sha256": "19e5d95ee1df8fa26f6e59649b6a9f5b5ee922da1b6a05f1a34eac0305fda499",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

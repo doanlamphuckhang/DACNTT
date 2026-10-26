@@ -1,0 +1,22 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 668,
+        "output_tokens": 1536,
+        "seconds": 166.83780165899952
+      },
+      {
+        "input_tokens": 668,
+        "output_tokens": 1536,
+        "seconds": 166.40890941199905
+      }
+    ],
+    "entities": [],
+    "error": "JSON output was truncated",
+    "failed": true,
+    "relations": []
+  },
+  "result_sha256": "3a9fbd456ae30670662e5a7d81b69b0b18753ded910a36af2a3b73288058ec53",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

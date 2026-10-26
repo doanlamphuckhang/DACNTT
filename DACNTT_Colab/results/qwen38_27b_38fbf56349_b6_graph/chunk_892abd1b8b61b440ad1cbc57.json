@@ -1,0 +1,113 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 326,
+        "output_tokens": 1018,
+        "seconds": 110.000167143
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biện pháp can thiệp y tế được đề cập trong đoạn văn",
+        "name": "can thiệp",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm chuyên gia y tế tham gia vào quá trình chuẩn bị trước phẫu thuật",
+        "name": "đội ngũ chuyên khoa sửa soạn tiền phẫu",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chuyên gia y tế thực hiện thủ thuật phẫu thuật",
+        "name": "bác sĩ phẫu thuật",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chuyên gia y tế chuyên về bệnh lý nội tiết và chuyển hóa",
+        "name": "bác sĩ nội tiết chuyển hóa",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chuyên gia y tế chuyên về bệnh lý tim mạch",
+        "name": "bác sĩ tim mạch",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chuyên gia y tế tư vấn về chế độ dinh dưỡng",
+        "name": "chuyên gia dinh dưỡng",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mục tiêu duy trì kết quả điều trị ổn định trong thời gian dài",
+        "name": "hiệu quả lâu dài",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "yêu cầu, nhân sự, tiền phẫu",
+        "relation": "Can thiệp cần đội ngũ chuyên khoa sửa soạn tiền phẫu để thực hiện",
+        "source": "can thiệp",
+        "target": "đội ngũ chuyên khoa sửa soạn tiền phẫu"
+      },
+      {
+        "keywords": "yêu cầu, nhân sự, phẫu thuật",
+        "relation": "Can thiệp cần bác sĩ phẫu thuật để thực hiện",
+        "source": "can thiệp",
+        "target": "bác sĩ phẫu thuật"
+      },
+      {
+        "keywords": "yêu cầu, nhân sự, nội tiết",
+        "relation": "Can thiệp cần bác sĩ nội tiết chuyển hóa để thực hiện",
+        "source": "can thiệp",
+        "target": "bác sĩ nội tiết chuyển hóa"
+      },
+      {
+        "keywords": "yêu cầu, nhân sự, tim mạch",
+        "relation": "Can thiệp cần bác sĩ tim mạch để thực hiện",
+        "source": "can thiệp",
+        "target": "bác sĩ tim mạch"
+      },
+      {
+        "keywords": "yêu cầu, nhân sự, dinh dưỡng",
+        "relation": "Can thiệp cần chuyên gia dinh dưỡng để thực hiện",
+        "source": "can thiệp",
+        "target": "chuyên gia dinh dưỡng"
+      },
+      {
+        "keywords": "mục tiêu, duy trì, kết quả",
+        "relation": "Đội ngũ chuyên khoa sửa soạn tiền phẫu giúp duy trì hiệu quả lâu dài",
+        "source": "đội ngũ chuyên khoa sửa soạn tiền phẫu",
+        "target": "hiệu quả lâu dài"
+      },
+      {
+        "keywords": "mục tiêu, duy trì, kết quả",
+        "relation": "Bác sĩ phẫu thuật giúp duy trì hiệu quả lâu dài",
+        "source": "bác sĩ phẫu thuật",
+        "target": "hiệu quả lâu dài"
+      },
+      {
+        "keywords": "mục tiêu, duy trì, kết quả",
+        "relation": "Bác sĩ nội tiết chuyển hóa giúp duy trì hiệu quả lâu dài",
+        "source": "bác sĩ nội tiết chuyển hóa",
+        "target": "hiệu quả lâu dài"
+      },
+      {
+        "keywords": "mục tiêu, duy trì, kết quả",
+        "relation": "Bác sĩ tim mạch giúp duy trì hiệu quả lâu dài",
+        "source": "bác sĩ tim mạch",
+        "target": "hiệu quả lâu dài"
+      },
+      {
+        "keywords": "mục tiêu, duy trì, kết quả",
+        "relation": "Chuyên gia dinh dưỡng giúp duy trì hiệu quả lâu dài",
+        "source": "chuyên gia dinh dưỡng",
+        "target": "hiệu quả lâu dài"
+      }
+    ]
+  },
+  "result_sha256": "44d6df6d6ef28461647d8f2286a55aae8e9a8e93703d9776e43d8b877cd8d7e8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

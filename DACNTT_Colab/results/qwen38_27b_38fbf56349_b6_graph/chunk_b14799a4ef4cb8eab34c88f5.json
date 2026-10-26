@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 295,
+        "output_tokens": 401,
+        "seconds": 43.25692636700114
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nhân đái tháo đường",
+        "name": "BN ĐTĐ",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Vắc xin phòng bệnh cúm",
+        "name": "vacxin phòng cúm",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Vắc xin phòng nhiễm trùng do phế cầu",
+        "name": "vacxin phòng phế cầu trùng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Vắc xin phòng viêm gan B",
+        "name": "vacxin phòng viêm gan siêu vi B",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tiêm vacxin, hàng năm, phòng cúm",
+        "relation": "BN ĐTĐ cần được tiêm vacxin phòng cúm hàng năm",
+        "source": "BN ĐTĐ",
+        "target": "vacxin phòng cúm"
+      },
+      {
+        "keywords": "tiêm vacxin, hàng năm, phòng phế cầu",
+        "relation": "BN ĐTĐ cần được tiêm vacxin phòng phế cầu trùng hàng năm",
+        "source": "BN ĐTĐ",
+        "target": "vacxin phòng phế cầu trùng"
+      },
+      {
+        "keywords": "tiêm vacxin, phòng viêm gan B, khuyến cáo",
+        "relation": "BN ĐTĐ cũng nên tiêm vacxin phòng viêm gan siêu vi B",
+        "source": "BN ĐTĐ",
+        "target": "vacxin phòng viêm gan siêu vi B"
+      }
+    ]
+  },
+  "result_sha256": "f63e38dc9cecd11825fee85becd76faa1091debfa0316ca5974fb2d7514183db",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

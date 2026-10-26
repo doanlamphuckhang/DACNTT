@@ -1,0 +1,118 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 579,
+        "output_tokens": 1145,
+        "seconds": 123.25950202999957
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chiếm 90-95% các trường hợp ĐTĐ, do thiếu insulin tương đối và đề kháng insulin.",
+        "name": "Đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng giảm tác dụng của insulin ở các cơ quan đích như gan, tế bào mỡ, tế bào cơ.",
+        "name": "Đề kháng insulin",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Đặc điểm thường gặp ở đa số BN, liên quan đến tăng acid béo trong máu và đề kháng insulin.",
+        "name": "Béo phì vùng bụng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tế bào chịu trách nhiệm tiết insulin, có thể bù trừ ban đầu nhưng sau đó không tiết đủ.",
+        "name": "Tế bào beta",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hormon cần thiết để kiểm soát đường huyết, BN ĐTĐ típ 2 giai đoạn đầu có thể không cần dùng.",
+        "name": "Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Biện pháp giúp cải thiện tình trạng đề kháng insulin.",
+        "name": "Giảm cân",
+        "type": "lối sống"
+      },
+      {
+        "description": "Một số thuốc có thể giúp cải thiện tình trạng đề kháng insulin.",
+        "name": "Thuốc",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tăng lên do béo phì vùng bụng, góp phần gây đề kháng insulin.",
+        "name": "Acid béo trong máu",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ĐTĐ típ 2, cơ chế bệnh sinh",
+        "relation": "Đái tháo đường típ 2 bao gồm những người có thiếu insulin tương đối cùng với đề kháng insulin.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Đề kháng insulin"
+      },
+      {
+        "keywords": "điều trị, giai đoạn đầu",
+        "relation": "Ít nhất ở giai đoạn đầu hoặc có khi suốt cuộc sống BN ĐTĐ típ 2 không cần insulin để sống sót.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Insulin"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, đặc điểm lâm sàng",
+        "relation": "Đa số BN có béo phì hoặc thừa cân và/hoặc béo phì vùng bụng với vòng eo to.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Béo phì vùng bụng"
+      },
+      {
+        "keywords": "liên quan, chuyển hóa lipid",
+        "relation": "Béo phì nhất là béo phì vùng bụng có liên quan với tăng acid béo trong máu.",
+        "source": "Béo phì vùng bụng",
+        "target": "Acid béo trong máu"
+      },
+      {
+        "keywords": "cơ chế, tác động",
+        "relation": "Béo phì vùng bụng làm giảm tác dụng của insulin ở các cơ quan đích (đề kháng insulin).",
+        "source": "Béo phì vùng bụng",
+        "target": "Đề kháng insulin"
+      },
+      {
+        "keywords": "bù trừ, giai đoạn đầu",
+        "relation": "Do tình trạng đề kháng insulin, ở giai đoạn đầu tế bào beta bù trừ và tăng tiết insulin trong máu.",
+        "source": "Đề kháng insulin",
+        "target": "Tế bào beta"
+      },
+      {
+        "keywords": "tiến triển, xuất hiện bệnh",
+        "relation": "Nếu tình trạng đề kháng insulin kéo dài hoặc nặng dần, tế bào beta sẽ không tiết đủ insulin và ĐTĐ típ 2 lâm sàng sẽ xuất hiện.",
+        "source": "Tế bào beta",
+        "target": "Đái tháo đường típ 2"
+      },
+      {
+        "keywords": "can thiệp, cải thiện",
+        "relation": "Tình trạng đề kháng insulin có thể cải thiện khi giảm cân.",
+        "source": "Giảm cân",
+        "target": "Đề kháng insulin"
+      },
+      {
+        "keywords": "điều trị, cải thiện",
+        "relation": "Tình trạng đề kháng insulin có thể cải thiện khi dùng một số thuốc.",
+        "source": "Thuốc",
+        "target": "Đề kháng insulin"
+      },
+      {
+        "keywords": "hạn chế, tiên lượng",
+        "relation": "Tình trạng đề kháng insulin không bao giờ hoàn toàn trở lại bình thường.",
+        "source": "Đề kháng insulin",
+        "target": "Bình thường"
+      }
+    ]
+  },
+  "result_sha256": "4f62b4fe2beda2bc1d8b2f3c6e07e4d3b0dac33ac5ed797d8d4374e8eec1c1c3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

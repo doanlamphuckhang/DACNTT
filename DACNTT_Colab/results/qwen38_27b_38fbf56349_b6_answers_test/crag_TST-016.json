@@ -1,0 +1,783 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T04:05:06+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                2
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 1123,
+                  "start": 1019,
+                  "text": "- Chất xơ có nhiều trong các phần như vỏ, dây, lá, hạt, … của các loại cây lấy quả, rau xanh và ngũ cốc."
+                },
+                {
+                  "citation_id": 2,
+                  "end": 1149,
+                  "start": 1124,
+                  "text": "- Nhu cầu: 20 – 30g/ngày."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo hướng dẫn dinh dưỡng của Bộ Y tế, nhu cầu chất xơ cho người bệnh đái tháo đường là 20 – 30g/ngày."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "2": [
+          [
+            1019,
+            1123
+          ],
+          [
+            1124,
+            1149
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              420.2,
+              361.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              367.5,
+              527.9,
+              382.0
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              382.7,
+              193.7,
+              397.1
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              403.4,
+              362.8,
+              417.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              424.4,
+              527.7,
+              438.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              439.6,
+              143.1,
+              453.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              460.8,
+              220.0,
+              475.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              481.3,
+              527.1,
+              495.8
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              496.4,
+              527.1,
+              540.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              547.1,
+              526.5,
+              561.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              562.3,
+              153.5,
+              576.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              583.5,
+              154.3,
+              597.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              604.0,
+              527.0,
+              618.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              619.0,
+              527.1,
+              678.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              684.8,
+              527.1,
+              699.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              699.8,
+              239.6,
+              714.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              720.6,
+              234.5,
+              735.2
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Nên ăn nhạt tương đối, < 5g muối/ngày (2,000 mg Na/ngày) - Hạn chế các thực phẩm chế biến sẵn chứa nhiều muối: dưa muối, cà muối, mỳ tôm, xúc xích, ... - Hạn chế cho thêm nước mắm, gia vị khi ăn uống. - BN có tăng huyết áp và suy thận nên hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng. f) Đồ uống có chứa cồn: - Rượu, bia: có nguy cơ làm hạ đường huyết. Người nghiện rượu có nguy cơ xơ gan. Người bị bệnh ĐTĐ vẫn được uống rượu nhưng không quá 1-2 đơn vị rượu. Một đơn vị rượu chứa 10g cồn, tương đương 120 mL rượu vang, 300 mL bia, hoặc 30mL rượu mạnh. - Các loại nước ngọt, nước giải khát có ga: chỉ sử dụng các loại nước không hoặc ít đường. g) Chất xơ : - Chất xơ có tác dụng giúp thức ăn ở dạ dày lâu hơn, ngăn cản men tiêu hóa tác dụng với thức ăn => chậm tốc độ tiêu hóa, giải phóng Glucose vào máu từ từ. Ngoài ra, chất xơ còn có tác dụng giảm hấp thu Cholesterol, chống xơ vữa động mạch, điều hòa nhu động ruột, tác dụng hữu ích trong giảm táo bón và hạn chế các tác nhân ung thư trực tràng và đường ruột, …. - Chất xơ có nhiều trong các phần như vỏ, dây, lá, hạt, … của các loại cây lấy quả, rau xanh và ngũ cốc. - Nhu cầu: 20 – 30g/ngày.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-016",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.7494643710015225,
+        "input_tokens": 3644,
+        "output": "{\"grades\": {\"1\": \"mo_ho\", \"2\": \"dung\", \"3\": \"sai\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 60,
+        "peak_gpu_gib": 58.00619840621948,
+        "reasoning": "off",
+        "seconds": 7.40025459699973,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.107829158246215
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1749720099978731,
+        "input_tokens": 706,
+        "output_tokens": 111,
+        "peak_gpu_gib": 57.275291442871094,
+        "reasoning": "low",
+        "seconds": 12.212409145999118,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.089115724260228
+      }
+    ],
+    "model_question": "Người đái tháo đường cần bao nhiêu gam chất xơ mỗi ngày theo hướng dẫn dinh dưỡng của Bộ Y tế?",
+    "omitted": [],
+    "question": "Người đái tháo đường cần bao nhiêu gam chất xơ mỗi ngày theo hướng dẫn dinh dưỡng của Bộ Y tế?",
+    "raw_answer": "Theo hướng dẫn dinh dưỡng của Bộ Y tế, nhu cầu chất xơ cho người bệnh đái tháo đường là **20 – 30g/ngày** [2].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about how many grams of fiber per day a diabetic patient needs according to the Ministry of Health's nutritional guidelines.\n\nLooking at the provided documents, in [2] under section \"g) Chất xơ:\", it states:\n- Nhu cầu: 20 – 30g/ngày.\n\nThis directly answers the question.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 19.935,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.418,
+      "generate": 12.217,
+      "retrieve": 0.012,
+      "verify": 0.186
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8867322206497192
+          },
+          {
+            "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+            "score": 0.8744485378265381
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8723083138465881
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8694781064987183
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.8687958717346191
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.8661906123161316
+          },
+          {
+            "chunk_id": "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+            "score": 0.861777126789093
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.8603004217147827
+          }
+        ],
+        "query": "Người đái tháo đường cần bao nhiêu gam chất xơ mỗi ngày theo hướng dẫn dinh dưỡng của Bộ Y tế?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "mo_ho",
+          "dung",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo hướng dẫn dinh dưỡng của Bộ Y tế, nhu cầu chất xơ cho người bệnh đái tháo đường là **20 – 30g/ngày**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo hướng dẫn dinh dưỡng của Bộ Y tế, nhu cầu chất xơ cho người bệnh đái tháo đường là **20 – 30g/ngày**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9649792313575745,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn dinh dưỡng của Bộ Y tế, nhu cầu chất xơ cho người bệnh đái tháo đường là 20 – 30g/ngày.",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.42378896474838257,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 33,
+            "kept": 31,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 818,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 724,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.11486287415027618,
+              0.46134817600250244,
+              0.42378896474838257
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2
+          ],
+          "supporting_units": [
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              11
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9649792313575745,
+                0.0318790078163147,
+                0.0031416548881679773
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                10,
+                11
+              ]
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8293960094451904,
+                0.14812502264976501,
+                0.022478969767689705
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2163931429386139,
+                0.7484509348869324,
+                0.03515591472387314
+              ],
+              "unit_index": 13,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0
+      ],
+      "spans": {
+        "2": [
+          [
+            1019,
+            1123
+          ],
+          [
+            1124,
+            1149
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "c483fbe2de4ceab5b6b1f12903315d1697735b9b178495e7a42ac4c586c1f808",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

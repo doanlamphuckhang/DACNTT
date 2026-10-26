@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 312,
+        "output_tokens": 717,
+        "seconds": 76.8857487639998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hình thức tập luyện thể chất nhằm tăng cường sức mạnh cơ và xương.",
+        "name": "Strength training or resistance training",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bộ phận cơ thể được cải thiện sức mạnh nhờ tập luyện.",
+        "name": "muscles",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bộ phận cơ thể được cải thiện sức mạnh nhờ tập luyện.",
+        "name": "bones",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Một dạng bài tập cụ thể của tập luyện sức mạnh.",
+        "name": "lifting weights",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Một dạng bài tập cụ thể của tập luyện sức mạnh.",
+        "name": "wall pushups",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Một dạng bài tập cụ thể của tập luyện sức mạnh.",
+        "name": "arm raises",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tần suất khuyến nghị cho việc tập luyện sức mạnh.",
+        "name": "two times a week",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tập luyện sức mạnh, cơ, mạnh hơn",
+        "relation": "Strength training or resistance training may make muscles stronger",
+        "source": "Strength training or resistance training",
+        "target": "muscles"
+      },
+      {
+        "keywords": "tập luyện sức mạnh, xương, mạnh hơn",
+        "relation": "Strength training or resistance training may make bones stronger",
+        "source": "Strength training or resistance training",
+        "target": "bones"
+      },
+      {
+        "keywords": "tập luyện sức mạnh, nâng tạ, ví dụ",
+        "relation": "You can try lifting weights as a form of strength training",
+        "source": "Strength training or resistance training",
+        "target": "lifting weights"
+      },
+      {
+        "keywords": "tập luyện sức mạnh, chống đẩy tường, ví dụ",
+        "relation": "You can try wall pushups as a form of strength training",
+        "source": "Strength training or resistance training",
+        "target": "wall pushups"
+      },
+      {
+        "keywords": "tập luyện sức mạnh, nâng tay, ví dụ",
+        "relation": "You can try arm raises as a form of strength training",
+        "source": "Strength training or resistance training",
+        "target": "arm raises"
+      },
+      {
+        "keywords": "tập luyện sức mạnh, tần suất, khuyến nghị",
+        "relation": "Try to do this kind of training two times a week",
+        "source": "Strength training or resistance training",
+        "target": "two times a week"
+      }
+    ]
+  },
+  "result_sha256": "c292c2c014fb3e01703235d26a494d55c28f828566989db134e8bbb71a38630d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

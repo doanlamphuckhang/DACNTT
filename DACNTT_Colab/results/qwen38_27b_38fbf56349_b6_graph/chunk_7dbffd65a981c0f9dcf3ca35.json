@@ -1,0 +1,144 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 506,
+        "output_tokens": 1488,
+        "seconds": 160.69263599900296
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao do các nguyên nhân bệnh lý cụ thể khác.",
+        "name": "tăng huyết áp thứ phát",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm bệnh nhân tăng huyết áp dưới 30 tuổi cần tìm nguyên nhân thứ phát.",
+        "name": "THA ở tuổi trẻ (dưới 30 tuổi)",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng tăng huyết áp không đáp ứng với điều trị, cần tìm nguyên nhân thứ phát.",
+        "name": "THA kháng trị",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm bệnh lý thận bao gồm viêm cầu thận, sỏi thận, suy thận...",
+        "name": "Bệnh thận cấp hoặc mạn tính",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng hẹp mạch máu nuôi thận gây tăng huyết áp.",
+        "name": "Hẹp động mạch thận",
+        "type": "bệnh"
+      },
+      {
+        "description": "U lành tính ở tủy thượng thận gây tăng huyết áp.",
+        "name": "U tủy thượng thận (Pheocromocytome)",
+        "type": "bệnh"
+      },
+      {
+        "description": "Rối loạn nội tiết do tăng tiết aldosterone gây tăng huyết áp.",
+        "name": "Cường Aldosterone tiên phát (Hội chứng Conn)",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hội chứng do dư thừa cortisol gây tăng huyết áp.",
+        "name": "Hội chứng Cushing’s",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các rối loạn nội tiết ở tuyến giáp, cận giáp hoặc tuyến yên.",
+        "name": "Bệnh lý tuyến giáp/cận giáp, tuyến yên",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các loại thuốc như NSAID, tránh thai, corticoid, cam thảo...",
+        "name": "thuốc",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Dị tật bẩm sinh gây hẹp động mạch chủ.",
+        "name": "Hẹp eo động mạch chủ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Rối loạn giấc ngủ được liệt kê như một nguyên nhân cần chú ý.",
+        "name": "Ngừng thở khi ngủ",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, nguyên nhân, tuổi trẻ",
+        "relation": "Cần chú ý tìm kiếm nguyên nhân gây tăng huyết áp thứ phát trong trường hợp THA ở tuổi trẻ (dưới 30 tuổi).",
+        "source": "tăng huyết áp thứ phát",
+        "target": "THA ở tuổi trẻ (dưới 30 tuổi)"
+      },
+      {
+        "keywords": "chẩn đoán, nguyên nhân, kháng trị",
+        "relation": "Cần chú ý tìm kiếm nguyên nhân gây tăng huyết áp thứ phát trong trường hợp THA kháng trị.",
+        "source": "tăng huyết áp thứ phát",
+        "target": "THA kháng trị"
+      },
+      {
+        "keywords": "nguyên nhân, thận, bệnh lý",
+        "relation": "Bệnh thận cấp hoặc mạn tính là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "Bệnh thận cấp hoặc mạn tính",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, mạch máu, thận",
+        "relation": "Hẹp động mạch thận là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "Hẹp động mạch thận",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, nội tiết, u",
+        "relation": "U tủy thượng thận (Pheocromocytome) là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "U tủy thượng thận (Pheocromocytome)",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, nội tiết, aldosterone",
+        "relation": "Cường Aldosterone tiên phát (Hội chứng Conn) là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "Cường Aldosterone tiên phát (Hội chứng Conn)",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, nội tiết, cortisol",
+        "relation": "Hội chứng Cushing’s là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "Hội chứng Cushing’s",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, nội tiết, tuyến",
+        "relation": "Bệnh lý tuyến giáp/cận giáp, tuyến yên là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "Bệnh lý tuyến giáp/cận giáp, tuyến yên",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, dược lý, tác dụng phụ",
+        "relation": "Việc sử dụng thuốc (kháng viêm non-steroid, thuốc tránh thai, corticoid, cam thảo...) là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "thuốc",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, tim mạch, dị tật",
+        "relation": "Hẹp eo động mạch chủ là một nguyên nhân gây tăng huyết áp thứ phát.",
+        "source": "Hẹp eo động mạch chủ",
+        "target": "tăng huyết áp thứ phát"
+      },
+      {
+        "keywords": "nguyên nhân, giấc ngủ, hô hấp",
+        "relation": "Ngừng thở khi ngủ là một nguyên nhân cần chú ý tìm kiếm gây tăng huyết áp thứ phát.",
+        "source": "Ngừng thở khi ngủ",
+        "target": "tăng huyết áp thứ phát"
+      }
+    ]
+  },
+  "result_sha256": "86a43a6fa005ae077a78118ecfa43266ac8b47e450ae39ae92b2e133e1003a8b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

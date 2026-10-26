@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 314,
+        "output_tokens": 655,
+        "seconds": 70.38134866300061
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tổn thương thần kinh do đái tháo đường gây ra.",
+        "name": "Diabetic neuropathy",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh nền gây ra tổn thương thần kinh và các biến chứng khác.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mức đường huyết cao, còn gọi là đường trong máu.",
+        "name": "high blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức chất béo cao trong máu, ví dụ như triglycerides.",
+        "name": "high levels of fats",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Loại chất béo cụ thể trong máu có thể gây tổn thương thần kinh.",
+        "name": "triglycerides",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng tổn thương thần kinh.",
+        "name": "nerve damage",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các biểu hiện lâm sàng phụ thuộc vào loại bệnh.",
+        "name": "Symptoms",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguyên nhân, bệnh nền",
+        "relation": "Diabetic neuropathy là tổn thương thần kinh do diabetes gây ra.",
+        "source": "Diabetic neuropathy",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "cơ chế bệnh sinh, đường huyết",
+        "relation": "Mức đường huyết cao theo thời gian có thể gây tổn thương thần kinh.",
+        "source": "high blood glucose levels",
+        "target": "nerve damage"
+      },
+      {
+        "keywords": "cơ chế bệnh sinh, lipid máu",
+        "relation": "Mức chất béo cao trong máu từ diabetes có thể gây tổn thương thần kinh.",
+        "source": "high levels of fats",
+        "target": "nerve damage"
+      },
+      {
+        "keywords": "phân loại, lipid",
+        "relation": "Triglycerides là một ví dụ về chất béo có mức độ cao trong máu.",
+        "source": "triglycerides",
+        "target": "high levels of fats"
+      },
+      {
+        "keywords": "lâm sàng, phân loại",
+        "relation": "Triệu chứng phụ thuộc vào loại Diabetic neuropathy mà người bệnh mắc phải.",
+        "source": "Symptoms",
+        "target": "Diabetic neuropathy"
+      }
+    ]
+  },
+  "result_sha256": "5c7c5deabd0e49d01757944c9927dd31f2bf2436f23521b742bd1261d9394ce8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

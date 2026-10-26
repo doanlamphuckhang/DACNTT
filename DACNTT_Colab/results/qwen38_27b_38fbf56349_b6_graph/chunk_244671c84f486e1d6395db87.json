@@ -1,0 +1,34 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 304,
+        "output_tokens": 185,
+        "seconds": 20.011891329999344
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được chỉ định trong bảng 2",
+        "name": "Glucose",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Đối tượng áp dụng các xét nghiệm trong bảng",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, tần suất, đái tháo đường",
+        "relation": "Glucose là xét nghiệm được thực hiện lần đầu và mỗi lần tái khám cho người bệnh đái tháo đường",
+        "source": "Glucose",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "f3f15bef24b0aa96b7c7ea1abd7c911a14b1027f3b65cdc600a9e5528871748f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

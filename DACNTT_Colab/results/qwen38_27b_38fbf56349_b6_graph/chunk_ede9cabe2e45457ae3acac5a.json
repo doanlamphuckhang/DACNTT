@@ -1,0 +1,127 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 419,
+        "output_tokens": 1150,
+        "seconds": 124.13111304299673
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc được truyền cho bệnh nhân có pH ≤ 6,9 và giảm co bóp cơ tim.",
+        "name": "Bicarbonate",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số acid-base, ngưỡng điều trị là ≤ 6,9 và ngừng khi > 7,0.",
+        "name": "pH",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Triệu chứng đi kèm chỉ định truyền bicarbonate.",
+        "name": "giảm co bóp cơ tim",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dạng muối natri bicarbonate dùng để pha dung dịch truyền.",
+        "name": "NaHCO3",
+        "type": "thuốc"
+      },
+      {
+        "description": "Dung dịch nền dùng để pha NaHCO3.",
+        "name": "muối NaCl 0,9%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số nồng độ kali trong máu, ngưỡng can thiệp là < 5,3 mmol/L.",
+        "name": "kali máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Muối kali clorua được pha thêm khi kali máu thấp.",
+        "name": "KCl",
+        "type": "thuốc"
+      },
+      {
+        "description": "Bệnh đi kèm cần điều trị.",
+        "name": "viêm phổi",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đi kèm cần điều trị.",
+        "name": "nhồi máu cơ tim",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đi kèm cần điều trị.",
+        "name": "tai biến mạch não",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm thuốc cần ngừng nếu bệnh nhân có sử dụng.",
+        "name": "thuốc ức chế SGLT-2",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chỉ định, ngưỡng pH, điều trị",
+        "relation": "Có thể truyền bicarbonate cho bệnh nhân có pH ≤ 6,9",
+        "source": "Bicarbonate",
+        "target": "pH"
+      },
+      {
+        "keywords": "chỉ định, triệu chứng, tim",
+        "relation": "Chỉ định truyền khi có giảm co bóp cơ tim",
+        "source": "Bicarbonate",
+        "target": "giảm co bóp cơ tim"
+      },
+      {
+        "keywords": "pha chế, nồng độ, dung dịch",
+        "relation": "Pha 100 mEq NaHCO3 trong 400mL muối NaCl 0,9%",
+        "source": "NaHCO3",
+        "target": "muối NaCl 0,9%"
+      },
+      {
+        "keywords": "điều kiện, kali, bổ sung",
+        "relation": "Nếu kali máu < 5,3 mmol/L thì pha thêm 20 mEq KCl vào dung dịch",
+        "source": "Bicarbonate",
+        "target": "kali máu"
+      },
+      {
+        "keywords": "ngừng điều trị, ngưỡng pH, theo dõi",
+        "relation": "Ngừng điều trị khi pH tăng lên > 7,0",
+        "source": "Bicarbonate",
+        "target": "pH"
+      },
+      {
+        "keywords": "bệnh đi kèm, điều trị đồng thời",
+        "relation": "Cần điều trị viêm phổi như bệnh đi kèm trong quá trình điều trị biến chứng",
+        "source": "viêm phổi",
+        "target": "Bicarbonate"
+      },
+      {
+        "keywords": "bệnh đi kèm, điều trị đồng thời",
+        "relation": "Cần điều trị nhồi máu cơ tim như bệnh đi kèm trong quá trình điều trị biến chứng",
+        "source": "nhồi máu cơ tim",
+        "target": "Bicarbonate"
+      },
+      {
+        "keywords": "bệnh đi kèm, điều trị đồng thời",
+        "relation": "Cần điều trị tai biến mạch não như bệnh đi kèm trong quá trình điều trị biến chứng",
+        "source": "tai biến mạch não",
+        "target": "Bicarbonate"
+      },
+      {
+        "keywords": "ngừng thuốc, tương tác, điều trị",
+        "relation": "Ngừng thuốc ức chế SGLT-2 nếu có dùng trong quá trình điều trị",
+        "source": "thuốc ức chế SGLT-2",
+        "target": "Bicarbonate"
+      }
+    ]
+  },
+  "result_sha256": "451985bc217761357fad6fc9fe658365a41ea39f775b2a5d378f9dad40c6f305",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

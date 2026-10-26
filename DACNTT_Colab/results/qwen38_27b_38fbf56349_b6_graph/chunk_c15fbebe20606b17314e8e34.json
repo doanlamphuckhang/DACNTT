@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 465,
+        "output_tokens": 1181,
+        "seconds": 127.34025535600085
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 1 với các biểu hiện lâm sàng đặc trưng.",
+        "name": "Đái tháo đường típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2 với diễn tiến âm ỉ và các yếu tố nguy cơ.",
+        "name": "Đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Triệu chứng lâm sàng của đái tháo đường típ 1.",
+        "name": "Sút cân nhanh chóng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng lâm sàng của đái tháo đường típ 1.",
+        "name": "Đái nhiều",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng lâm sàng của đái tháo đường típ 1.",
+        "name": "Uống nhiều",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Thể trạng thường gặp ở bệnh nhân đái tháo đường típ 2.",
+        "name": "Béo, thừa cân",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Yếu tố nguy cơ liên quan đến đái tháo đường típ 2.",
+        "name": "Tiền sử gia đình",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Dấu hiệu da liên quan đến đái tháo đường típ 2.",
+        "name": "Dấu gai đen (Acanthosis nigricans)",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Hội chứng thường đi kèm với đái tháo đường típ 2.",
+        "name": "Hội chứng buồng trứng đa nang",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thuốc điều trị đái tháo đường, quyết định sử dụng dựa trên bệnh cảnh lâm sàng.",
+        "name": "Insulin",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biểu hiện lâm sàng, típ 1",
+        "relation": "Đái tháo đường típ 1 có biểu hiện lâm sàng là sút cân nhanh chóng.",
+        "source": "Đái tháo đường típ 1",
+        "target": "Sút cân nhanh chóng"
+      },
+      {
+        "keywords": "biểu hiện lâm sàng, típ 1",
+        "relation": "Đái tháo đường típ 1 có biểu hiện lâm sàng là đái nhiều.",
+        "source": "Đái tháo đường típ 1",
+        "target": "Đái nhiều"
+      },
+      {
+        "keywords": "biểu hiện lâm sàng, típ 1",
+        "relation": "Đái tháo đường típ 1 có biểu hiện lâm sàng là uống nhiều.",
+        "source": "Đái tháo đường típ 1",
+        "target": "Uống nhiều"
+      },
+      {
+        "keywords": "thể trạng, típ 2",
+        "relation": "Đái tháo đường típ 2 thường có thể trạng béo, thừa cân.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Béo, thừa cân"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, di truyền",
+        "relation": "Tiền sử gia đình có người mắc bệnh là đặc điểm của đái tháo đường típ 2.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Tiền sử gia đình"
+      },
+      {
+        "keywords": "dấu hiệu da, típ 2",
+        "relation": "Dấu gai đen là một đặc điểm lâm sàng của đái tháo đường típ 2.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Dấu gai đen (Acanthosis nigricans)"
+      },
+      {
+        "keywords": "hội chứng, típ 2",
+        "relation": "Hội chứng buồng trứng đa nang là một đặc điểm liên quan đến đái tháo đường típ 2.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Hội chứng buồng trứng đa nang"
+      },
+      {
+        "keywords": "phân biệt, trùng lấp",
+        "relation": "Có nhiều thể bệnh trùng lấp giữa đái tháo đường típ 1 và típ 2.",
+        "source": "Đái tháo đường típ 2",
+        "target": "Đái tháo đường típ 1"
+      },
+      {
+        "keywords": "điều trị, quyết định lâm sàng",
+        "relation": "Việc dùng ngay insulin hay không được quyết định dựa trên bệnh cảnh lâm sàng của bệnh nhân đái tháo đường.",
+        "source": "Insulin",
+        "target": "Đái tháo đường típ 1"
+      }
+    ]
+  },
+  "result_sha256": "39d08a90ffb33a35026a0e0ac99a4668a1747f5f24397612011f3dabe3ad29d0",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

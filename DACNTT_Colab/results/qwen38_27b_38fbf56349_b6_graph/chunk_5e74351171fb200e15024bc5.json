@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 344,
+        "output_tokens": 502,
+        "seconds": 54.33496540100168
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc viên hạ glucose máu uống",
+        "name": "Glimepiride",
+        "type": "thuốc"
+      },
+      {
+        "description": "Liều thông thường mỗi ngày",
+        "name": "1-4 mg/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Liều tối đa mỗi ngày",
+        "name": "8mg/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời gian tác dụng",
+        "name": "24 giờ",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hàm lượng thuốc",
+        "name": "1-2 và 4 mg",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "liều dùng, thông thường, Glimepiride",
+        "relation": "Liều thông thường mỗi ngày của Glimepiride là 1-4 mg/ngày",
+        "source": "Glimepiride",
+        "target": "1-4 mg/ngày"
+      },
+      {
+        "keywords": "liều dùng, tối đa, Glimepiride",
+        "relation": "Liều tối đa mỗi ngày của Glimepiride là 8mg/ngày",
+        "source": "Glimepiride",
+        "target": "8mg/ngày"
+      },
+      {
+        "keywords": "thời gian tác dụng, Glimepiride",
+        "relation": "Thời gian tác dụng của Glimepiride là 24 giờ",
+        "source": "Glimepiride",
+        "target": "24 giờ"
+      },
+      {
+        "keywords": "hàm lượng, Glimepiride",
+        "relation": "Hàm lượng của Glimepiride bao gồm 1-2 và 4 mg",
+        "source": "Glimepiride",
+        "target": "1-2 và 4 mg"
+      }
+    ]
+  },
+  "result_sha256": "f851e28b90b9cd1bdb77b761ea8221c20185c5f85a8ec07ae890b305a63e046f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

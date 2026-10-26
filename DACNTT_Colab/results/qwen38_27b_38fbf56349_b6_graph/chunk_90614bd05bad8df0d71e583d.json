@@ -1,0 +1,105 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 361,
+        "output_tokens": 847,
+        "seconds": 91.59182736799994
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh được kiểm soát thông qua các hoạt động tăng tiêu thụ năng lượng.",
+        "name": "đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các hoạt động hàng ngày có lợi cho việc kiểm soát bệnh.",
+        "name": "hoạt động tăng tiêu thụ năng lượng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Một ví dụ về hoạt động tăng tiêu thụ năng lượng.",
+        "name": "làm vườn",
+        "type": "lối sống"
+      },
+      {
+        "description": "Một ví dụ về hoạt động tăng tiêu thụ năng lượng.",
+        "name": "đi bộ lên cầu thang",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thói quen cần tránh để hỗ trợ điều trị.",
+        "name": "ngồi kéo dài",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tình trạng bệnh lý phù hợp với thể dục dưới nước.",
+        "name": "thoái hoá khớp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hình thức thể dục phù hợp với người bị thoái hoá khớp.",
+        "name": "thể dục dưới nước",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Một hình thức thể dục dưới nước cụ thể.",
+        "name": "bơi lội",
+        "type": "lối sống"
+      },
+      {
+        "description": "Một hình thức thể dục dưới nước cụ thể.",
+        "name": "đi bộ nhanh trong nước",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "kiểm soát, năng lượng, hàng ngày",
+        "relation": "Có lợi cho kiểm soát",
+        "source": "hoạt động tăng tiêu thụ năng lượng",
+        "target": "đái tháo đường"
+      },
+      {
+        "keywords": "hoạt động, ví dụ",
+        "relation": "Là một ví dụ của",
+        "source": "làm vườn",
+        "target": "hoạt động tăng tiêu thụ năng lượng"
+      },
+      {
+        "keywords": "hoạt động, ví dụ",
+        "relation": "Là một ví dụ của",
+        "source": "đi bộ lên cầu thang",
+        "target": "hoạt động tăng tiêu thụ năng lượng"
+      },
+      {
+        "keywords": "tránh, tư thế, kiểm soát",
+        "relation": "Cần tránh để hỗ trợ kiểm soát",
+        "source": "ngồi kéo dài",
+        "target": "đái tháo đường"
+      },
+      {
+        "keywords": "phù hợp, khớp, thể dục",
+        "relation": "Phù hợp với người bị",
+        "source": "thể dục dưới nước",
+        "target": "thoái hoá khớp"
+      },
+      {
+        "keywords": "hình thức, nước",
+        "relation": "Là một hình thức của",
+        "source": "bơi lội",
+        "target": "thể dục dưới nước"
+      },
+      {
+        "keywords": "hình thức, nước",
+        "relation": "Là một hình thức của",
+        "source": "đi bộ nhanh trong nước",
+        "target": "thể dục dưới nước"
+      }
+    ]
+  },
+  "result_sha256": "16089cecaa14acfba232b29e62d3b82455653fe0123223f7ee8126a9209d7dec",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

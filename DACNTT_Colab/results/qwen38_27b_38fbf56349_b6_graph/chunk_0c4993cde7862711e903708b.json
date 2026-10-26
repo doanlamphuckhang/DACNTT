@@ -1,0 +1,145 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 545,
+        "output_tokens": 1235,
+        "seconds": 133.22167081399675
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng rối loạn chuyển hóa lipid trong máu",
+        "name": "tăng lipid máu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Dấu hiệu màu trắng nhạt quanh mống mắt",
+        "name": "Cung giác mạc",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu vàng ở mí mắt",
+        "name": "Ban vàng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu u vàng ở gân duỗi ngón và gân Achille",
+        "name": "U vàng gân",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu u vàng ở củ chày trước và mỏm khuỷu",
+        "name": "U vàng dưới màng xương",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu u vàng ở khuỷu và đầu gối",
+        "name": "U vàng da hoặc củ",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Dấu hiệu vàng ở nếp gấp ngón tay và lòng bàn tay",
+        "name": "ban vàng lòng bàn tay",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chỉ số cholesterol toàn phần",
+        "name": "TC",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Phân loại tăng lipid máu",
+        "name": "typ 2a",
+        "type": "bệnh"
+      },
+      {
+        "description": "Phân loại tăng lipid máu",
+        "name": "typ 2b",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm tuổi có giá trị chẩn đoán cao cho cung giác mạc",
+        "name": "người dưới 50 tuổi",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "dấu chứng, ngoại biên, chẩn đoán",
+        "relation": "Cung giác mạc là dấu chứng đặc hiệu ở ngoại biên của tăng lipid máu",
+        "source": "Cung giác mạc",
+        "target": "tăng lipid máu"
+      },
+      {
+        "keywords": "chỉ điểm, cholesterol",
+        "relation": "Cung giác mạc chỉ điểm tăng TC",
+        "source": "Cung giác mạc",
+        "target": "TC"
+      },
+      {
+        "keywords": "phân loại, typ 2a",
+        "relation": "Cung giác mạc chỉ điểm tăng TC typ 2a",
+        "source": "Cung giác mạc",
+        "target": "typ 2a"
+      },
+      {
+        "keywords": "phân loại, typ 2b",
+        "relation": "Cung giác mạc chỉ điểm tăng TC typ 2b",
+        "source": "Cung giác mạc",
+        "target": "typ 2b"
+      },
+      {
+        "keywords": "tuổi, giá trị chẩn đoán",
+        "relation": "Cung giác mạc thường có giá trị đối với người dưới 50 tuổi",
+        "source": "Cung giác mạc",
+        "target": "người dưới 50 tuổi"
+      },
+      {
+        "keywords": "dấu chứng, mí mắt",
+        "relation": "Ban vàng là dấu chứng đặc hiệu ở ngoại biên của tăng lipid máu",
+        "source": "Ban vàng",
+        "target": "tăng lipid máu"
+      },
+      {
+        "keywords": "gặp, typ 2a",
+        "relation": "Ban vàng gặp ở typ 2a",
+        "source": "Ban vàng",
+        "target": "typ 2a"
+      },
+      {
+        "keywords": "gặp, typ 2b",
+        "relation": "Ban vàng gặp ở typ 2b",
+        "source": "Ban vàng",
+        "target": "typ 2b"
+      },
+      {
+        "keywords": "dấu chứng, gân",
+        "relation": "U vàng gân là dấu chứng đặc hiệu ở ngoại biên của tăng lipid máu",
+        "source": "U vàng gân",
+        "target": "tăng lipid máu"
+      },
+      {
+        "keywords": "đặc hiệu, typ 2a",
+        "relation": "U vàng gân đặc hiệu của typ 2a",
+        "source": "U vàng gân",
+        "target": "typ 2a"
+      },
+      {
+        "keywords": "dấu chứng, xương",
+        "relation": "U vàng dưới màng xương là dấu chứng đặc hiệu ở ngoại biên của tăng lipid máu",
+        "source": "U vàng dưới màng xương",
+        "target": "tăng lipid máu"
+      },
+      {
+        "keywords": "dấu chứng, da",
+        "relation": "U vàng da hoặc củ là dấu chứng đặc hiệu ở ngoại biên của tăng lipid máu",
+        "source": "U vàng da hoặc củ",
+        "target": "tăng lipid máu"
+      }
+    ]
+  },
+  "result_sha256": "d5b738e6dde7af45d9eb1456fff14f0dbee548469d4bbbfa3ca93a75cd453e5c",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

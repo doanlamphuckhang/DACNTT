@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 374,
+        "output_tokens": 501,
+        "seconds": 54.06639559299947
+      }
+    ],
+    "entities": [
+      {
+        "description": "Quy trình thực hiện việc đo huyết áp đúng cách",
+        "name": "đo huyết áp",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Yêu cầu nghỉ ngơi ít nhất 5-10 phút trước khi đo",
+        "name": "nghỉ ngơi trong phòng yên tĩnh",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chất kích thích cần tránh trước khi đo",
+        "name": "cà phê",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hành vi cần tránh trước khi đo",
+        "name": "hút thuốc",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chất kích thích cần tránh trước khi đo",
+        "name": "rượu bia",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chuẩn bị, thời gian, môi trường",
+        "relation": "Yêu cầu nghỉ ngơi trong phòng yên tĩnh ít nhất 5 – 10 phút trước khi đo",
+        "source": "đo huyết áp",
+        "target": "nghỉ ngơi trong phòng yên tĩnh"
+      },
+      {
+        "keywords": "chống chỉ định, thời gian, chất kích thích",
+        "relation": "Không dùng cà phê trước đó 2 giờ",
+        "source": "đo huyết áp",
+        "target": "cà phê"
+      },
+      {
+        "keywords": "chống chỉ định, thời gian, chất kích thích",
+        "relation": "Không hút thuốc trước đó 2 giờ",
+        "source": "đo huyết áp",
+        "target": "hút thuốc"
+      },
+      {
+        "keywords": "chống chỉ định, thời gian, chất kích thích",
+        "relation": "Không dùng rượu bia trước đó 2 giờ",
+        "source": "đo huyết áp",
+        "target": "rượu bia"
+      }
+    ]
+  },
+  "result_sha256": "c4c3fd6f3966ce21fe867c1861b4c3a6c679b1047c06a2bb24660b054be4b7e2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

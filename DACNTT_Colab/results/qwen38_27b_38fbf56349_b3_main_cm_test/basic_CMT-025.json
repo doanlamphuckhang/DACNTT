@@ -1,0 +1,1167 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T16:33:08+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 920,
+                  "start": 710,
+                  "text": "- Điều trị huyết áp: Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            710,
+            920
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "daf103df5be376066eeac87ed39a9f21b973a5fee7fd37c4d6ae039ffe87ee34",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          217,
+          218
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.0,
+              562.5,
+              376.3,
+              574.5
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              606.9,
+              247.9,
+              619.0
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              625.5,
+              284.2,
+              637.6
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              58.3,
+              644.2,
+              484.8,
+              670.0
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              86.6,
+              59.1,
+              452.6,
+              71.2
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              58.3,
+              77.8,
+              484.9,
+              117.4
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              86.6,
+              124.0,
+              484.1,
+              136.2
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              86.6,
+              142.7,
+              419.9,
+              154.9
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              161.3,
+              484.9,
+              232.6
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              239.2,
+              484.9,
+              292.6
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              85.0,
+              298.5,
+              454.0,
+              310.5
+            ],
+            "page": 218
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "Điện tim: tìm dấu hiệu của bệnh cơ tim thiếu máu, rung nhĩ.\n- Thuộc chuyên khoa thần kinh.\n- Các nguyên tắc của điều trị bao gồm:\n+ Cần biết chính xác thời gian bắt đầu của triệu chứng đột quị để quyết định sử dụng tPA (tissue plasminogen activator) làm giảm tác hại của đột quị thiếu máu.\n+ Can thiệp loại bỏ cục máu đông trong trường hợp thuyên tắc mạch máu.\n+ Dùng thuốc kháng đông trong thời gian nằm viện: khi người bệnh có cục máu đông ở đỉnh tim, đặt van tim nhân tạo. Đa số các trường hợp đột quị thiếu máu không cần kháng đông trong lúc nằm viện.\n+ Có thể bắt đầu aspirin 24-48 giờ sau khi đột quị, aspirin giúp giảm đột quị tái phát.\n+ Nếu người bệnh không dung nạp aspirin, có thể dùng clopidogrel.\n- Điều trị huyết áp: Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên. Cũng cần lưu ý chống chỉ định dùng tPA khi huyết áp tâm thu> 185mmHg và huyết áp tâm trương >110mmHg.\n- Glucose huyết cần được giữ trong giới hạn bình thường trong cơn đột quị cấp. Tăng glucose huyết sẽ làm tăng nhu cầu chuyển hóa ở não và do đó có thể làm xấu đi tình trạng phù não. Kiểm soát glucose huyết đặc biệt quan trọng trong giai đoạn cấp sau đột quị.\nNếu có nhu cầu chụp hình với thuốc cản quang, không nên dùng metformin.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 5. Sử dụng thuốc hạ glucose",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "bc1b3eef9c8f8336bd8ea047599ce8a5403feaeab19ec2ce6ab2ba9e489ce349",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          216,
+          217
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              281.1,
+              205.1,
+              293.1
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              300.6,
+              484.8,
+              326.4
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              334.2,
+              484.9,
+              360.0
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              85.0,
+              367.8,
+              460.0,
+              379.8
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              239.2,
+              412.2,
+              302.9,
+              426.3
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              477.4,
+              484.8,
+              503.2
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              85.0,
+              511.0,
+              351.7,
+              523.0
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              530.8,
+              484.8,
+              556.6
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              564.4,
+              484.9,
+              590.2
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              85.0,
+              598.0,
+              331.3,
+              610.0
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              617.8,
+              484.9,
+              671.2
+            ],
+            "page": 216
+          },
+          {
+            "bbox": [
+              56.6,
+              58.4,
+              485.0,
+              97.9
+            ],
+            "page": 217
+          }
+        ],
+        "retrieval_score": 0.024568668046928914,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "5. Sử dụng thuốc hạ glucose Insulin nếu dùng liều cao có thể giữ muối và làm tăng thể tích dịch, nên bắt đầu bằng liều thấp và theo dõi cẩn thận trên lâm sàng, người bệnh cần hạn chế muối.\nMetformin: hiện nay cơ quan thuốc và dược phẩm Mỹ (FDA) không còn cảnh báo trong thông tin kê đơn của metformin về suy tim, tuy nhiên cần chú ý đến chức năng thận.\nKhông dùng thiazolidinedion khi người bệnh suy tim hoặc có tiền sử suy tim.\nĐỘT QUỊ Đột quỵ xảy ra khi giảm tưới máu não với thời gian đủ lâu để làm chết tế bào và gây ra triệu chứng thần kinh cục bộ.\nĐột quị xuất huyết: máu chảy từ mạch máu và mô não.\nĐột quị thiếu máu: do tắc nghẽn mạch máu. Có nhiều loại: tắc nghẽn mạch máu lớn, thuyên tắc mạch từ tim, tắc mạch máu nhỏ.\nCác nguyên nhân khác của đột quị: tăng đông, bóc tách động mạch, bệnh hồng cầu hình liềm.\nĐTĐ làm tăng nguy cơ đột quị lên khoảng 2-5 lần.\nĐTĐ có nhiều yếu tố nguy cơ làm tăng đột quị: ĐTĐ tăng khả năng bị xơ vữa động mạch và các bệnh lý mạch máu nhỏ, ĐTĐ cũng thường kết hợp với các tình trạng tăng đông và/hoặc tăng nguy cơ bệnh tim mạch thí dụ béo phì, THA, rối loạn chuyển hóa lipid.\nKiểu đột quị thường kết hợp với ĐTĐ là dạng lỗ khuyết do tắc mạch máu nhỏ, tuy nhiên cũng có thể gặp thuyên tắc do cục máu đông từ tim (gặp trong bệnh van tim, rung nhĩ), tình trạng tăng đông và các dạng khác.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 5. Sử dụng thuốc hạ glucose",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          214
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              58.6,
+              104.4,
+              70.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              76.8,
+              484.9,
+              116.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              125.2,
+              485.0,
+              151.0
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              159.6,
+              484.9,
+              185.5
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              194.1,
+              456.6,
+              206.2
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              214.7,
+              487.9,
+              240.7
+            ],
+            "page": 214
+          }
+        ],
+        "retrieval_score": 0.023822791864028976,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "3. Thuốc - Thuốc được chọn lựa đầu tiên để điều trị là nhóm ức chế hệ renin angiotensin (gồm ức chế men chuyển, ức chế thụ thể angiotensin II), lựa chọn tiếp theo là lợi tiểu, chẹn kênh calci.\n- Dùng thuốc lợi tiểu nhóm thiazid khi độ lọc cầu thận ước tính (ĐLCT ước tính) ≥ 30mL/phút/1,73m2 và lợi tiểu quai khi ĐLCT ước tính < 30mL/phút/1,73m2.\n- Người bệnh ĐTĐ có THA thường cần đến 2-3 loại thuốc hạ áp để đạt mục tiêu điều trị huyết áp < 130 mmHg.\n- Thuốc chẹn beta được sử dụng khi người bệnh có bệnh cơ tim thiếu máu.\n- Hiện nay có viên phối hợp cố định ức chế men chuyển (hoặc ức chế thụ thể) với liều thấp lợi tiểu, hoặc ức chế men chuyển (hoặc ức chế thụ thể) với chẹn kênh calci.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 3. Thuốc",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "9be81da23b759d6a297ed6099bc2ec49d7880a6073ba9358a33b58d55f273d5d",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          215
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              293.8,
+              172.9,
+              305.8
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              85.0,
+              313.3,
+              419.9,
+              325.3
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              56.6,
+              333.1,
+              484.9,
+              358.9
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              56.6,
+              366.3,
+              484.9,
+              391.4
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              85.0,
+              398.4,
+              451.2,
+              410.4
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              56.6,
+              417.3,
+              484.9,
+              442.4
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              85.0,
+              449.4,
+              427.8,
+              461.4
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              56.6,
+              468.3,
+              485.0,
+              506.4
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              85.0,
+              513.3,
+              371.5,
+              525.3
+            ],
+            "page": 215
+          },
+          {
+            "bbox": [
+              56.6,
+              556.2,
+              484.9,
+              598.2
+            ],
+            "page": 215
+          }
+        ],
+        "retrieval_score": 0.02303921568627451,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "III. CẬN LÂM SÀNG Điện tim: tìm dấu dày thất trái, loạn nhịp tim, bệnh cơ tim thiếu máu.\nX quang phổi: tìm dấu hiệu tim lớn, đo tỉ số tim/lồng ngực >0,5, dấu hiệu sung huyết ở phổi.\nXét nghiệm BNP, ProBNP có giá trị tiên đoán âm cao. Nếu kết quả âm tính sẽ loại trừ chẩn đoán suy tim. Điểm cắt để chẩn đoán thay đổi theo tuổi và chức năng thận.\nKhi nồng độ tăng cao vẫn cần kết hợp với lâm sàng để chẩn đoán xác định.\nCần đo BNP và ProBNP khi chẩn đoán không chắc chắn thí dụ để loại trừ bệnh phổi mạn tính giai đoạn nặng, đo nhiều lần có thể giúp đánh giá dự hậu.\nBNP và ProBNP không giúp phân biệt suy tim tâm trương và tâm thu.\nTroponin I có thể tăng cao trong suy tim mất bù cấp, dù người bệnh không có bệnh mạch vành. Nguyên nhân của tăng Troponin I trong trường hợp này là do thiếu máu dưới nội mạc khi áp lực cuối tâm trương ở thất trái tăng cao.\nNếu nghi suy tim do bệnh mạch vành có thể cần thông tim.\nĐiều trị cần ý kiến của bác sĩ chuyên khoa tim mạch. Điều trị các triệu chứng sung huyết, sau đó điều trị các nguyên nhân làm suy tim trầm trọng thêm.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / III. CẬN LÂM SÀNG",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "ee5725bd4ccaff3cb644af6aec7e2a4a1a2baf7e3ba000abc72dd5d949075001",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          214
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              254.8,
+              192.0,
+              266.8
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              274.3,
+              443.3,
+              286.3
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              294.1,
+              271.0,
+              306.1
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              313.9,
+              484.9,
+              339.7
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              347.5,
+              484.9,
+              373.3
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              239.5,
+              405.7,
+              302.5,
+              419.8
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              469.7,
+              484.9,
+              509.4
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              515.9,
+              484.9,
+              541.9
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              548.4,
+              332.3,
+              560.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              567.0,
+              485.0,
+              656.1
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              662.0,
+              301.9,
+              674.0
+            ],
+            "page": 214
+          }
+        ],
+        "retrieval_score": 0.02295788939624556,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "V. THEO DÕI ĐIỀU TRỊ Đo huyết áp người bệnh nằm và ngồi mỗi khi người bệnh đến khám bệnh.\nNên theo dõi huyết áp liên tục tại nhà.\nKhi dùng thuốc ức chế hệ renin và lợi tiểu cần theo dõi ĐLCT và kali huyết nhất là khi bắt đầu dùng thuốc hoặc tăng liều.\nNếu dùng thuốc lợi tiểu kéo dài, cần chú trọng kiểm tra kali, nhất là ở người bệnh lớn tuổi.\nSUY TIM - Định nghĩa suy tim: Khi tim hoạt động trong tình trạng áp lực đổ đầy máu bình thường nhưng không thể bơm đủ máu để đáp ứng nhu cầu của cơ thể, đưa đến các đáp ứng không thích hợp như sung huyết, khó thở và mệt, tăng nguy cơ đột tử.\n- Suy tim sung huyết là từ được sử dụng khi triệu chứng sung huyết nổi bật. Tuy nhiên nhiều người bệnh suy tim không có triệu chứng này dù BNP/ ProBNP gia tăng.\n- Suy tim tâm thu: khi phân suất tống máu <45%.\n- Suy tim tâm trương: có triệu chứng suy tim khi phân suất tống máu ≥45%. ĐTĐ làm tăng nguy cơ suy tim từ 3-5 lần, nữ nhiều hơn nam. Tăng huyết áp, bệnh mạch vành thường kết hợp với ĐTĐ và/hoặc hội chứng chuyển hóa là nguyên nhân hàng đầu của suy tim ở các nước phát triển. Ở các nước đang phát triển, nguyên nhân thường gặp là bệnh van tim hậu thấp, nhiễm HIV, bệnh ký sinh trùng, suy dinh dưỡng thiếu sinh tố B1.\nHút thuốc lá cũng liên hệ mạnh với suy tim.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / V. THEO DÕI ĐIỀU TRỊ",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "b2b5a815bfc79598c327cf6fcb25f21df5d1a3fe0761b197d2371d2947c479c4",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          217
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              103.8,
+              484.9,
+              147.3
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              180.9,
+              484.9,
+              206.7
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              214.5,
+              484.9,
+              254.1
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              261.9,
+              401.5,
+              273.9
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              281.7,
+              485.0,
+              307.5
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              315.3,
+              484.9,
+              341.1
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              374.7,
+              484.9,
+              400.5
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              408.3,
+              485.0,
+              434.1
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              441.9,
+              337.6,
+              453.9
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              461.7,
+              477.0,
+              473.7
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              481.5,
+              484.9,
+              507.3
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              515.1,
+              484.8,
+              554.7
+            ],
+            "page": 217
+          }
+        ],
+        "retrieval_score": 0.022377622377622378,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "Đột quị do xuất huyết ít gặp ở người ĐTĐ hơn người không ĐTĐ. Khoảng 1/3 người đột quị nhập viện có glucose huyết tăng cao. Glucose huyết tăng cao liên hệ với dự hậu xấu.\nThay đổi tùy theo vùng não bị tổn thương, tuy nhiên các triệu chứng thường xuất hiện đột ngột trong đột quị.\nCác triệu chứng thường gặp: Tê hoặc yếu cơ mặt, tay và/ hoặc chân; nói khó, không hiểu được ngôn ngữ của người tiếp xúc; chóng mặt, mất thăng bằng, thất điều vận động; rối loạn thị giác, nhìn đôi, mờ mắt, mất thị giác một bên, giới hạn thị trường mắt.\nĐột quị xuất huyết thường đi kèm với nhức đầu, buồn ói, ói mửa.\nCác triệu chứng do đột quị cũ có thể trở nên rõ rệt hơn khi người bệnh ĐTĐ có một bệnh lý cấp tính như tăng, hạ glucose huyết, nhiễm trùng.\nỞ người bệnh ĐTĐ có xơ vữa động mạch, cơn hạ glucose huyết có thể gây ra triệu chứng thần kinh định vị.\nCần ý kiến của bác sĩ chuyên khoa thần kinh, nhất là khi chỉ định các xét nghiệm hình ảnh học.\nHình ảnh cộng hưởng từ não (MRI não) có độ nhạy và độ chuyên biệt tốt hơn chụp hình cắt lớp điện toán (CT).\nChụp hình mạch máu não để tìm chỗ tắc mạch máu.\nChụp hình tưới máu não với MRI, CT để xem vùng não nguy cơ có thể cứu vãn được.\nSiêu âm động mạch cảnh, siêu âm tim để tìm cục máu đông, mảng xơ vữa và bệnh nền tảng.\nCác xét nghiệm máu: để đánh giá tình trạng bệnh của người bệnh và các bệnh có thể gây đột quị, tìm các yếu tố thuận lợi của đột quị: glucose huyết, điện giải, đếm tiểu cầu, yếu tố đông máu, bộ lipid, troponin.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 5. Sử dụng thuốc hạ glucose",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "ec955a2a0d54507b1132f04984148018ad820ff0aea5a920f68de49112e0e48f",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          213
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              78.1,
+              484.9,
+              117.7
+            ],
+            "page": 213
+          },
+          {
+            "bbox": [
+              56.6,
+              123.6,
+              484.9,
+              149.4
+            ],
+            "page": 213
+          },
+          {
+            "bbox": [
+              56.6,
+              155.2,
+              484.9,
+              180.9
+            ],
+            "page": 213
+          },
+          {
+            "bbox": [
+              56.6,
+              186.8,
+              485.0,
+              267.7
+            ],
+            "page": 213
+          },
+          {
+            "bbox": [
+              56.6,
+              273.6,
+              484.9,
+              327.0
+            ],
+            "page": 213
+          },
+          {
+            "bbox": [
+              56.6,
+              358.6,
+              484.9,
+              384.3
+            ],
+            "page": 213
+          }
+        ],
+        "retrieval_score": 0.01872010555830447,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "THA ở người bệnh ĐTĐ được chẩn đoán khi huyết áp (HA) tâm thu ≥ 130 mmHg và/ hoặc huyết áp tâm trương ≥ 80mmHg sau hai lần đo ở hai ngày khác nhau, người bệnh ở tư thế ngồi.\nCác xét nghiệm cơ bản cần làm ở người bệnh THA: công thức máu, các chất điện giải, bộ mỡ, phân tích nước tiểu chú trọng tìm albumin hoặc đạm.\nCác xét nghiệm khác sẽ chỉ định khi nghi ngờ có một nguyên nhân khác gây THA (chỉ định cần ý kiến của bác sĩ chuyên khoa nội tiết chuyển hóa hoặc tim mạch).\nĐánh giá để loại trừ tăng huyết áp thứ phát trong các trường hợp sau đây: huyết áp không kiểm soát được nếu đã phối hợp từ ba loại thuốc trở lên (tuy nhiên cần hỏi kỹ xem người bệnh đã uống đủ thuốc trong đơn hay không?), huyết áp đột ngột tăng cao, huyết áp cao nhiều dù đã điều trị (>180/110 mmHg), các cơ quan đích bị tổn thương trầm trọng, người bệnh <20 tuổi hoặc >50 tuổi, không có tiền căn gia đình bị THA, khám lâm sàng hoặc xét nghiệm nghi ngờ có nguyên nhân thứ phát.\nCác nguyên nhân THA thứ phát có thể là: hẹp động mạch thận, bệnh lý chủ mô thận, hẹp eo động mạch chủ, cường aldosteron, u tủy thượng thận, hội chứng Cushing, cường giáp (THA chủ yếu tâm thu), ngừng thở khi ngủ, ăn quá nhiều muối, uống estrogens….\nMục tiêu huyết áp: tâm thu < 140mmHg và huyết áp tâm trương < 80mmHg nếu chưa có biến chứng thận và huyết áp < 130/80mmHg nếu đã có biến chứng thận.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / TĂNG HUYẾT ÁP Ở NGƯỜI BỆNH ĐÁI THÁO ĐƯỜNG",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "89c1298de9879b139b28e176a7c7b5d0628271ce1fcf154f02848121655ad0d5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          218
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              494.5,
+              216.8,
+              506.5
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              512.1,
+              484.9,
+              551.7
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              557.6,
+              484.9,
+              583.3
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              589.2,
+              484.9,
+              614.8
+            ],
+            "page": 218
+          }
+        ],
+        "retrieval_score": 0.01496621432959178,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "VI. PHÒNG NGỪA ĐỘT QUỊ Thay đổi cách sống: giảm cân, hạn chế muối, khẩu phần giảm mỡ nếu có tăng cholesterol, luyện tập thể lực đều đặn phù hợp với tình trạng bệnh lý của người bệnh, ngừng hút thuốc.\nKiểm soát chặt chẽ glucose huyết, HbA1c <7%; nếu người bệnh yếu, không thể tự chăm sóc bản thân, có nhiều bệnh lý đi kèm có thể chấp nhận mức glucose huyết cao hơn.\nHuyết áp mục tiêu <140-130/80 mmHg, kiểm soát tốt huyết áp giảm được khoảng 30-40% nguy cơ đột quị.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / VI. PHÒNG NGỪA ĐỘT QUỊ",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-025",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16546265199940535,
+        "input_tokens": 331,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.116039752960205,
+        "reasoning": "off",
+        "seconds": 0.8175507229971117,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.562159879619763
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.875695374001225,
+        "input_tokens": 4208,
+        "output_tokens": 280,
+        "peak_gpu_gib": 57.08145093917847,
+        "reasoning": "low",
+        "seconds": 30.987595529000828,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.035873717208945
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2014, trong giai đoạn đột quỵ thiếu máu cấp, khi nào mới can thiệp hạ huyết áp và hạ bao nhiêu trong ngày đầu?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2014, trong giai đoạn đột quỵ thiếu máu cấp, khi nào mới can thiệp hạ huyết áp và hạ bao nhiêu trong ngày đầu?",
+    "raw_answer": "Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên [1].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about when to intervene to lower blood pressure in acute ischemic stroke phase, and how much to reduce it on the first day, according to the 2014 Ministry of Health guidelines.\n\nLooking at the provided documents, I can find the relevant information in document [1]:\n\n\"Điều trị huyết áp: Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên.\"\n\nThis directly answers the question. Let me also note the contraindication for tPA mentioned in the same sentence: \"Cũng cần lưu ý chống chỉ định dùng tPA khi huyết áp tâm thu> 185mmHg và huyết áp tâm trương >110mmHg.\"\n\nThe user asks specifically about when to intervene and how much to reduce on the first day. I'll provide the direct answer from the document.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "daf103df5be376066eeac87ed39a9f21b973a5fee7fd37c4d6ae039ffe87ee34",
+      "bc1b3eef9c8f8336bd8ea047599ce8a5403feaeab19ec2ce6ab2ba9e489ce349",
+      "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+      "9be81da23b759d6a297ed6099bc2ec49d7880a6073ba9358a33b58d55f273d5d",
+      "ee5725bd4ccaff3cb644af6aec7e2a4a1a2baf7e3ba000abc72dd5d949075001",
+      "b2b5a815bfc79598c327cf6fcb25f21df5d1a3fe0761b197d2371d2947c479c4",
+      "ec955a2a0d54507b1132f04984148018ad820ff0aea5a920f68de49112e0e48f",
+      "89c1298de9879b139b28e176a7c7b5d0628271ce1fcf154f02848121655ad0d5"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 32.821,
+    "source_usage": {
+      "retrieved_by_language": {
+        "vi": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 31.01,
+      "retrieve": 0.015,
+      "route": 0.821,
+      "verify": 0.743
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "daf103df5be376066eeac87ed39a9f21b973a5fee7fd37c4d6ae039ffe87ee34",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "bc1b3eef9c8f8336bd8ea047599ce8a5403feaeab19ec2ce6ab2ba9e489ce349",
+            "score": 0.024568668046928914
+          },
+          {
+            "chunk_id": "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+            "score": 0.023822791864028976
+          },
+          {
+            "chunk_id": "9be81da23b759d6a297ed6099bc2ec49d7880a6073ba9358a33b58d55f273d5d",
+            "score": 0.02303921568627451
+          },
+          {
+            "chunk_id": "ee5725bd4ccaff3cb644af6aec7e2a4a1a2baf7e3ba000abc72dd5d949075001",
+            "score": 0.02295788939624556
+          },
+          {
+            "chunk_id": "b2b5a815bfc79598c327cf6fcb25f21df5d1a3fe0761b197d2371d2947c479c4",
+            "score": 0.022377622377622378
+          },
+          {
+            "chunk_id": "ec955a2a0d54507b1132f04984148018ad820ff0aea5a920f68de49112e0e48f",
+            "score": 0.01872010555830447
+          },
+          {
+            "chunk_id": "89c1298de9879b139b28e176a7c7b5d0628271ce1fcf154f02848121655ad0d5",
+            "score": 0.01496621432959178
+          }
+        ],
+        "query": "Theo Bộ Y tế 2014, trong giai đoạn đột quỵ thiếu máu cấp, khi nào mới can thiệp hạ huyết áp và hạ bao nhiêu trong ngày đầu?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.6755557656288147,
+          "binding": "not_table",
+          "claim": "Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8955832719802856,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.6755557656288147,
+              0.2511568069458008,
+              0.07328739762306213
+            ],
+            "relation": "closest",
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 93,
+            "kept": 86,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 821,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 862,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 538,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 704,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 791,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 943,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 849,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.01782005839049816,
+              0.08659671247005463,
+              0.8955832719802856
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.6755557656288147,
+                0.2511568069458008,
+                0.07328739762306213
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.6501684784889221,
+                0.30802521109580994,
+                0.04180628061294556
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                8,
+                9
+              ]
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.08642852306365967,
+                0.8615620732307434,
+                0.05200933292508125
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "deb62e210c5a851c6e95c204cdc01d16a3b919e7df1bf24b80aa71c65264c75c",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

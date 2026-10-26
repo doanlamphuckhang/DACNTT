@@ -1,0 +1,66 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 332,
+        "output_tokens": 514,
+        "seconds": 55.616675026998564
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý được hướng dẫn chẩn đoán và điều trị trong tài liệu.",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số sức khỏe cần được đo và theo dõi.",
+        "name": "huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thủ tục đo lường huyết áp.",
+        "name": "đo huyết áp",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Vị trí cơ thể được đề cập để thực hiện việc đo.",
+        "name": "hai cánh tay",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Giá trị huyết áp lớn hơn giữa hai lần đo ở hai tay.",
+        "name": "chỉ số huyết áp cao hơn",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hành động giám sát chỉ số huyết áp trong thời gian dài.",
+        "name": "theo dõi huyết áp",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "lần đo đầu tiên, hai cánh tay, đo huyết áp",
+        "relation": "Lần đo đầu tiên cần đo huyết áp ở cả hai cánh tay.",
+        "source": "đo huyết áp",
+        "target": "hai cánh tay"
+      },
+      {
+        "keywords": "chỉ số cao hơn, theo dõi, về sau",
+        "relation": "Tay có chỉ số huyết áp cao hơn sẽ dùng để theo dõi huyết áp về sau.",
+        "source": "chỉ số huyết áp cao hơn",
+        "target": "theo dõi huyết áp"
+      },
+      {
+        "keywords": "tăng huyết áp, hướng dẫn, chẩn đoán",
+        "relation": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp bao gồm quy trình đo huyết áp.",
+        "source": "tăng huyết áp",
+        "target": "đo huyết áp"
+      }
+    ]
+  },
+  "result_sha256": "018c6247894d8143da1d3222e277fa0de4d2602c5d733df809eb50fd3309109a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

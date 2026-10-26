@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 312,
+        "output_tokens": 553,
+        "seconds": 60.107770384001924
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biến chứng cấp tính, còn gọi là hạ đường huyết",
+        "name": "Hạ glucose huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm bệnh nhân mắc bệnh đái tháo đường",
+        "name": "BN đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mục tiêu điều trị trong quản lý bệnh",
+        "name": "Kiểm soát đường huyết đạt mục tiêu",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh nhân đái tháo đường típ 1",
+        "name": "BN đái tháo đường típ 1",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh nhân đái tháo đường típ 2",
+        "name": "BN đái tháo đường típ 2",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng cấp tính, thường gặp",
+        "relation": "Hạ glucose huyết là biến chứng cấp tính thường gặp ở BN đái tháo đường",
+        "source": "Hạ glucose huyết",
+        "target": "BN đái tháo đường"
+      },
+      {
+        "keywords": "rào cản lớn, kiểm soát đường huyết",
+        "relation": "Hạ glucose huyết là rào cản lớn trong việc kiểm soát đường huyết đạt mục tiêu",
+        "source": "Hạ glucose huyết",
+        "target": "Kiểm soát đường huyết đạt mục tiêu"
+      },
+      {
+        "keywords": "kiểm soát chặt, típ 1",
+        "relation": "Hạ glucose huyết là rào cản lớn trong việc kiểm soát chặt cho BN đái tháo đường típ 1",
+        "source": "Hạ glucose huyết",
+        "target": "BN đái tháo đường típ 1"
+      },
+      {
+        "keywords": "kiểm soát chặt, típ 2",
+        "relation": "Hạ glucose huyết là rào cản lớn trong việc kiểm soát chặt cho BN đái tháo đường típ 2",
+        "source": "Hạ glucose huyết",
+        "target": "BN đái tháo đường típ 2"
+      }
+    ]
+  },
+  "result_sha256": "984bd2dedce6a4524a046fdc76e6a4679f1ea7e82b3602604680de99b4fcf640",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

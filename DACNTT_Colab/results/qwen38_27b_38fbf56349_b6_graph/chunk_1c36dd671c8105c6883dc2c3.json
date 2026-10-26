@@ -1,0 +1,116 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 356,
+        "output_tokens": 899,
+        "seconds": 96.62556771599975
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các thói quen lối sống lành mạnh giúp đạt mục tiêu sức khỏe",
+        "name": "Healthy lifestyle habits",
+        "type": "lối sống"
+      },
+      {
+        "description": "Chỉ số đường huyết cần kiểm soát",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp cần kiểm soát",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cơ quan thận cần được bảo vệ",
+        "name": "kidneys",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp bỏ thuốc lá",
+        "name": "Stop smoking",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Kế hoạch ăn uống cho người tiểu đường",
+        "name": "diabetes meal plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hàm lượng muối và natri cần hạn chế",
+        "name": "salt and sodium",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hoạt động thể chất thường xuyên",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Cân nặng khỏe mạnh cần duy trì",
+        "name": "healthy weight",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Giấc ngủ cần đủ 7-8 giờ mỗi đêm",
+        "name": "sleep",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "lối sống, đường huyết, mục tiêu",
+        "relation": "Healthy lifestyle habits help reach blood glucose goals",
+        "source": "Healthy lifestyle habits",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "lối sống, huyết áp, mục tiêu",
+        "relation": "Healthy lifestyle habits help reach blood pressure goals",
+        "source": "Healthy lifestyle habits",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "lối sống, thận, sức khỏe",
+        "relation": "Healthy lifestyle habits help keep kidneys healthy",
+        "source": "Healthy lifestyle habits",
+        "target": "kidneys"
+      },
+      {
+        "keywords": "bỏ thuốc lá, thận, biện pháp",
+        "relation": "Stop smoking is a step to keep kidneys healthy",
+        "source": "Stop smoking",
+        "target": "kidneys"
+      },
+      {
+        "keywords": "kế hoạch ăn uống, muối, natri, hạn chế",
+        "relation": "Develop a diabetes meal plan to limit salt and sodium",
+        "source": "diabetes meal plan",
+        "target": "salt and sodium"
+      },
+      {
+        "keywords": "hoạt động thể chất, thận, thói quen",
+        "relation": "Making physical activity part of routine helps keep kidneys healthy",
+        "source": "physical activity",
+        "target": "kidneys"
+      },
+      {
+        "keywords": "cân nặng, thận, duy trì",
+        "relation": "Staying at or getting to a healthy weight helps keep kidneys healthy",
+        "source": "healthy weight",
+        "target": "kidneys"
+      },
+      {
+        "keywords": "giấc ngủ, thận, 7-8 giờ",
+        "relation": "Getting enough sleep (7 to 8 hours) helps keep kidneys healthy",
+        "source": "sleep",
+        "target": "kidneys"
+      }
+    ]
+  },
+  "result_sha256": "f8828b4c3a7f2e5df789c6c8f6e27260a51607e2bd6c907a3e3e0cd017e68ef7",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 308,
+        "output_tokens": 400,
+        "seconds": 43.404772529000184
+      }
+    ],
+    "entities": [
+      {
+        "description": "Một trong các biến chứng khác của đái tháo đường",
+        "name": "Rối loạn điện giải",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Một trong các biến chứng khác của đái tháo đường",
+        "name": "hạ đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng xảy ra do truyền dịch nhiều và nhanh",
+        "name": "phù phổi",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nguyên nhân dẫn đến phù phổi",
+        "name": "truyền dịch nhiều và nhanh",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "biến chứng, đái tháo đường, điện giải",
+        "relation": "Rối loạn điện giải là một biến chứng khác của đái tháo đường",
+        "source": "Rối loạn điện giải",
+        "target": "đái tháo đường"
+      },
+      {
+        "keywords": "biến chứng, đái tháo đường, đường huyết",
+        "relation": "Hạ đường huyết là một biến chứng khác của đái tháo đường",
+        "source": "hạ đường huyết",
+        "target": "đái tháo đường"
+      },
+      {
+        "keywords": "phù phổi, truyền dịch, nguyên nhân",
+        "relation": "Phù phổi xảy ra do truyền dịch nhiều và nhanh",
+        "source": "phù phổi",
+        "target": "truyền dịch nhiều và nhanh"
+      }
+    ]
+  },
+  "result_sha256": "e5682bc4c0294b1033205545416cfda733c5a89a152edeb38af20142afc1e2db",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

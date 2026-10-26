@@ -1,0 +1,1196 @@
+{
+  "result": {
+    "baseline": {
+      "label": "SEMA-RAG",
+      "name": "sema_rag",
+      "paper": "Huang et al., Findings of ACL 2026, arXiv:2605.17101",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T03:01:30+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Phụ nữ đã được chẩn đoán đái tháo đường thai kỳ cần được theo dõi lâu dài và xét nghiệm tầm soát đái tháo đường hoặc tiền đái tháo đường ít nhất mỗi 3 năm một lần."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                4
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 953,
+                  "start": 809,
+                  "text": "d) Nếu các kết quả bình thường, xét nghiệm sẽ được làm lại trong vòng 1- 3 năm sau hoặc ngắn hơn tùy theo kết quả ban đầu và các yếu tố nguy cơ."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nếu kết quả xét nghiệm bình thường, xét nghiệm sẽ được làm lại trong vòng 1–3 năm sau, hoặc ngắn hơn tùy theo kết quả ban đầu và các yếu tố nguy cơ."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "4": [
+          [
+            809,
+            953
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "table_binding_failed",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "c5030005ea24d3b2f61de219aed7a16e2948e67072e14651739c0c9260dc95a6",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Điện tim, X - quang ngực | Lần đầu: x | Tái khám: 1 – 2 tháng/lần, tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Công thức máu | Lần đầu: x | Tái khám: 3- 6 tháng, Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Lipid máu | Lần đầu: x | Tái khám: 1 - 2 tháng/lần, tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5345cfbeb6ad306b92d8141af04f3cd0dd13e9133e57fac8fa0f5a889a33d540",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11,
+          12
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              538.3,
+              527.8,
+              567.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              527.7,
+              588.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              588.7,
+              394.6,
+              603.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              609.5,
+              469.7,
+              624.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              630.5,
+              342.2,
+              645.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              651.4,
+              430.5,
+              665.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              672.4,
+              527.1,
+              686.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              687.5,
+              173.2,
+              701.8
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              708.3,
+              323.2,
+              722.8
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              729.2,
+              208.0,
+              743.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              750.2,
+              527.1,
+              764.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              765.3,
+              219.1,
+              779.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.9,
+              85.5
+            ],
+            "page": 12
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              165.3,
+              100.4
+            ],
+            "page": 12
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              286.6,
+              121.4
+            ],
+            "page": 12
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.8,
+              142.4
+            ],
+            "page": 12
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              453.8,
+              157.3
+            ],
+            "page": 12
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Khuyến cáo làm xét nghiệm để tầm soát, phát hiện ĐTĐ hoặc tiền ĐTĐ ở người lớn không có triệu chứng, biểu hiện lâm sàng. a) Người trưởng thành ở bất kỳ tuổi nào có thừa cân hoặc béo phì (BMI ≥ 23 kg/m2) và có kèm một trong số các yếu tố nguy cơ sau: - Có người thân đời thứ nhất ( bố mẹ, anh chị em ruột, con đẻ ) bị ĐTĐ - Tiền sử bệnh tim mạch do xơ vữa động mạch - Tăng huyết áp (HA ≥ 140/90 mmHg, hoặc đang điều trị THA) - HDL cholesterol < 35 mg/dL (0,9mmol/L) và/hoặc triglyceride >250mg/dL (2,8mmol/L) - Phụ nữ bị hội chứng buồng trứng đa nang - Ít hoạt động thể lực - Các tình trạng lâm sàng khác liên quan với kháng insulin (như dấu gai đen: acanthosis nigricans). b) Phụ nữ đã được chẩn đoán ĐTĐ thai kỳ cần theo dõi lâu dài, xét nghiệm ít nhất mỗi 3 năm. c) Tất cả mọi người từ 45 tuổi trở lên d) Nếu các kết quả bình thường, xét nghiệm sẽ được làm lại trong vòng 1- 3 năm sau hoặc ngắn hơn tùy theo kết quả ban đầu và các yếu tố nguy cơ.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.2. Khuyến cáo làm xét nghiệm để tầm soát, phát hiện ĐTĐ hoặc tiền ĐTĐ ở người lớn không có triệu chứng, biểu hiện lâm sàng.",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "f38134070717f259910b1eae3fabb757c57792565c5ce38d1e3cbbfae0a9a1e1",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: MAU/creatinin niệu | Lần đầu: x | Tái khám: 3- 6 tháng/lần",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              224.5,
+              340.5
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              527.1,
+              361.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              361.7,
+              483.6,
+              376.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              382.7,
+              527.1,
+              397.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              397.7,
+              527.1,
+              426.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              433.5,
+              432.8,
+              448.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              454.5,
+              485.1,
+              469.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              475.5,
+              527.1,
+              490.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              490.6,
+              527.1,
+              519.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              526.5,
+              527.1,
+              541.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              541.5,
+              527.1,
+              570.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              577.5,
+              387.7,
+              592.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              598.5,
+              476.0,
+              613.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              619.5,
+              527.1,
+              634.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              634.5,
+              418.1,
+              648.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              655.3,
+              438.7,
+              669.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              676.3,
+              527.0,
+              690.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              691.4,
+              223.0,
+              705.8
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              712.4,
+              318.1,
+              726.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              733.4,
+              409.5,
+              747.9
+            ],
+            "page": 16
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.1. Bệnh sử - Lâm sàng: - Tuổi, đặc điểm lúc khởi phát đái tháo đường (nhiễm toan ceton đái tháo đường, phát hiện đái tháo đường bằng xét nghiệm nhưng không có triệu chứng). - Cách ăn uống, tình trạng dinh dưỡng, tiền sử cân nặng, thói quen luyện tập thể lực, đặc điểm công việc hàng ngày, trình độ học vấn, sự hiểu biết về chăm sóc sức khoẻ, bệnh ĐTĐ, tiền sử và nhu cầu về hỗ trợ tâm lý - Tiền sử sử dụng thuốc lá, đồ uống có cồn và thuốc gây nghiện. - Tìm hiểu BN có tham gia các chương trình giáo dục về ĐTĐ, tự quản lý - Rà soát lại các phác đồ điều trị trước và đáp ứng điều trị (dựa vào các số liệu HbA1c, cơn hạ đường huyết). Đánh giá sự tuân thủ điều trị thuốc uống, thuốc tiêm và các rào cản đối với sự tuân thủ điều trị. - Khai thác việc sử dụng các thuốc bổ sung và thay thế: Các thực phẩm chức năng, thuốc cổ truyền đã sử dụng. Các loại thuốc điều trị bệnh khác, thí dụ thuốc điều trị đau khớp… - Các bệnh đồng mắc và bệnh về răng miệng đang mắc. - Tầm soát trầm cảm, lo âu, các khó khăn về tài chính, sự trợ giúp xã hội - Nếu BN có máy thử glucose huyết cá nhân hoặc sổ theo dõi khám bệnh, kiểm tra lại các thông số theo dõi glucose huyết và xử trí của BN. - Tiền sử nhiễm toan ceton, tần suất, độ trầm trọng, nguyên nhân. - Tiền sử các cơn hạ glucose máu, khả năng nhận biết và cách xử trí lúc có cơn, tần suất, nguyên nhân. - Tiền sử tăng huyết áp, rối loạn lipid máu - Các biến chứng mạch máu nhỏ: võng mạc, thận, thần kinh",
+        "title": "PHẦN 3: KHÁM VÀ ĐÁNH GIÁ TOÀN DIỆN NGƯỜI BỆNH ĐTĐ / 2.1. Bệnh sử - Lâm sàng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          13
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              486.8,
+              560.9,
+              519.3
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              525.6,
+              352.1,
+              539.9
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              546.4,
+              526.5,
+              560.9
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              561.6,
+              130.5,
+              575.9
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              582.3,
+              526.6,
+              596.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              597.4,
+              225.4,
+              611.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              618.1,
+              526.9,
+              632.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              633.3,
+              508.9,
+              647.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              85.1,
+              654.0,
+              526.8,
+              668.5
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              103.0,
+              669.2,
+              527.1,
+              698.6
+            ],
+            "page": 13
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2. Phân loại đái tháo đường Bệnh đái tháo đường được phân thành 4 loại chính a) Đái tháo đường típ 1 (do phá hủy tế bào beta tụy, dẫn đến thiếu insulin tuyệt đối). b) Đái tháo đường típ 2 (do giảm chức năng của tế bào beta tụy tiến triển trên nền tảng đề kháng insulin). c) Đái tháo đường thai kỳ (là ĐTĐ được chẩn đoán trong 3 tháng giữa hoặc 3 tháng cuối của thai kỳ và không có bằng chứng về ĐTĐ típ 1, típ 2 trước đó). d) Các loại ĐTĐ đặc biệt do các nguyên nhân khác, như ĐTĐ sơ sinh hoặc đái tháo đường do sử dụng thuốc và hoá chất như sử dụng glucocorticoid, điều trị HIV/AIDS hoặc sau cấy ghép mô…",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 2. Phân loại đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-007",
+    "method": "dense",
+    "mode": "sema_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16631980599777307,
+        "input_tokens": 207,
+        "output": "{\n  \"intent\": \"theo dõi\",\n  \"entities\": [\n    \"đái tháo đường thai kỳ\",\n    \"xét nghiệm đái tháo đường\"\n  ],\n  \"constraints\": [\n    \"phụ nữ sau sinh\",\n    \"lịch trình xét nghiệm định kỳ\"\n  ],\n  \"query\": \"tần suất xét nghiệm đái tháo đường sau sinh cho phụ nữ tiền sử đái tháo đường thai kỳ\"\n}",
+        "output_tokens": 101,
+        "peak_gpu_gib": 57.15062713623047,
+        "reasoning": "off",
+        "seconds": 11.140890862996457,
+        "stage": "sema_interpret",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.06570230711649
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.49794637900049565,
+        "input_tokens": 2396,
+        "output": "{\"sufficient\": true, \"gap\": \"\", \"queries\": []}",
+        "output_tokens": 16,
+        "peak_gpu_gib": 57.69589328765869,
+        "reasoning": "off",
+        "seconds": 2.307015993996174,
+        "stage": "sema_explore",
+        "stop_reason": "eos",
+        "tokens_per_second": 6.935365875936157
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.47514439599763136,
+        "input_tokens": 2300,
+        "output_tokens": 435,
+        "peak_gpu_gib": 57.671234130859375,
+        "reasoning": "off",
+        "seconds": 48.16926733099535,
+        "stage": "sema_arbiter",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.03065427611542
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17158526100683957,
+        "input_tokens": 659,
+        "output_tokens": 234,
+        "peak_gpu_gib": 57.26318883895874,
+        "reasoning": "low",
+        "seconds": 25.704676710003696,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.103401791041874
+      }
+    ],
+    "model_question": "Phụ nữ đã từng được chẩn đoán đái tháo đường thai kỳ, nay đã sinh, thì cần xét nghiệm đái tháo đường bao lâu một lần?",
+    "omitted": [],
+    "question": "Phụ nữ đã từng được chẩn đoán đái tháo đường thai kỳ, nay đã sinh, thì cần xét nghiệm đái tháo đường bao lâu một lần?",
+    "raw_answer": "Phụ nữ đã được chẩn đoán đái tháo đường thai kỳ cần được theo dõi lâu dài và xét nghiệm tầm soát đái tháo đường hoặc tiền đái tháo đường **ít nhất mỗi 3 năm một lần** [4].\n\nNếu kết quả xét nghiệm bình thường, xét nghiệm sẽ được làm lại trong vòng 1–3 năm sau, hoặc ngắn hơn tùy theo kết quả ban đầu và các yếu tố nguy cơ [4].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about how often women who have been diagnosed with gestational diabetes mellitus (GDM) and have since given birth should be tested for diabetes.\n\nBased on the evidence report provided, the answer is clear:\n\n- Document [4] (Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, mục 1.2) states: \"Phụ nữ đã được chẩn đoán ĐTĐ thai kỳ cần theo dõi lâu dài, xét nghiệm ít nhất mỗi 3 năm\"\n\nSo the answer is: at least every 3 years.\n\nI need to answer in Vietnamese, cite the document code, and keep it concise.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "c5030005ea24d3b2f61de219aed7a16e2948e67072e14651739c0c9260dc95a6",
+      "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+      "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+      "5345cfbeb6ad306b92d8141af04f3cd0dd13e9133e57fac8fa0f5a889a33d540",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "f38134070717f259910b1eae3fabb757c57792565c5ce38d1e3cbbfae0a9a1e1",
+      "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+      "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 88.043,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 25.709,
+      "retrieve": 0.011,
+      "sema_arbiter": 48.178,
+      "sema_explore": 2.316,
+      "sema_interpret": 11.144,
+      "verify": 0.48
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "c5030005ea24d3b2f61de219aed7a16e2948e67072e14651739c0c9260dc95a6",
+            "score": 0.884202241897583
+          },
+          {
+            "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+            "score": 0.8823137283325195
+          },
+          {
+            "chunk_id": "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+            "score": 0.8815110921859741
+          },
+          {
+            "chunk_id": "5345cfbeb6ad306b92d8141af04f3cd0dd13e9133e57fac8fa0f5a889a33d540",
+            "score": 0.881496787071228
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.879525363445282
+          },
+          {
+            "chunk_id": "f38134070717f259910b1eae3fabb757c57792565c5ce38d1e3cbbfae0a9a1e1",
+            "score": 0.877876877784729
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.8776623606681824
+          },
+          {
+            "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+            "score": 0.8773349523544312
+          }
+        ],
+        "query": "tần suất xét nghiệm đái tháo đường sau sinh cho phụ nữ tiền sử đái tháo đường thai kỳ; theo dõi; đái tháo đường thai kỳ, xét nghiệm đái tháo đường; phụ nữ sau sinh, lịch trình xét nghiệm định kỳ",
+        "stage": "retrieve"
+      },
+      {
+        "gap": "",
+        "next_queries": 0,
+        "round": 1,
+        "stage": "sema",
+        "sufficient": true
+      }
+    ],
+    "variant": "sema_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Phụ nữ đã được chẩn đoán đái tháo đường thai kỳ cần được theo dõi lâu dài và xét nghiệm tầm soát đái tháo đường hoặc tiền đái tháo đường **ít nhất mỗi 3 năm một lần**.\n\nNếu kết quả xét nghiệm bình thường, xét nghiệm sẽ được làm lại trong vòng 1–3 năm sau, hoặc ngắn hơn tùy theo kết quả ban đầu và các yếu tố nguy cơ.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Phụ nữ đã được chẩn đoán đái tháo đường thai kỳ cần được theo dõi lâu dài và xét nghiệm tầm soát đái tháo đường hoặc tiền đái tháo đường **ít nhất mỗi 3 năm một lần**.",
+          "Nếu kết quả xét nghiệm bình thường, xét nghiệm sẽ được làm lại trong vòng 1–3 năm sau, hoặc ngắn hơn tùy theo kết quả ban đầu và các yếu tố nguy cơ."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Phụ nữ đã được chẩn đoán đái tháo đường thai kỳ cần được theo dõi lâu dài và xét nghiệm tầm soát đái tháo đường hoặc tiền đái tháo đường ít nhất mỗi 3 năm một lần.",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "table_binding_failed",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.7881132364273071,
+          "binding": "not_table",
+          "claim": "Nếu kết quả xét nghiệm bình thường, xét nghiệm sẽ được làm lại trong vòng 1–3 năm sau, hoặc ngắn hơn tùy theo kết quả ban đầu và các yếu tố nguy cơ.",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "restates_unit",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0801914855837822,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 58,
+            "kept": 55,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 708,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 805,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 935,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "restated_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "unit_mismatch",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.057900186628103256,
+              0.8619083166122437,
+              0.0801914855837822
+            ],
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "supporting_citations": [
+            4
+          ],
+          "supporting_units": [
+            [
+              4,
+              11
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "restates_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7881132364273071,
+                0.18383120000362396,
+                0.02805553562939167
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5879276990890503,
+                0.40713465213775635,
+                0.004937630146741867
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.3992294371128082,
+                0.5956130623817444,
+                0.005157534033060074
+              ],
+              "unit_index": null
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "table_binding_failed": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "table_binding_failed",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "f2d0e69f4aa0bb3bedc53ff8a18fd077c86196fb19b961d3499647988cc5e0c9",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

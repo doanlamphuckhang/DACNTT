@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 652,
+        "output_tokens": 1211,
+        "seconds": 130.78112034600053
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc ức chế enzym HMG-CoA reductase",
+        "name": "Nhóm statin",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Lipoprotein tỷ trọng thấp",
+        "name": "LDL-c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol toàn phần",
+        "name": "TC",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Triglyceride",
+        "name": "TG",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Lipoprotein tỷ trọng cao",
+        "name": "HDL-c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Lipoprotein tỷ trọng rất thấp",
+        "name": "VLDL",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tác dụng không mong muốn của statin",
+        "name": "tăng men gan",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tác dụng không mong muốn của statin",
+        "name": "tăng men cơ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm đối tượng có nguy cơ cao tác dụng phụ",
+        "name": "người già",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng bệnh lý cần thận trọng khi dùng statin",
+        "name": "bệnh lý gan",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ định điều trị bằng statin",
+        "name": "tăng LDL-c",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ định điều trị bằng statin",
+        "name": "tăng TC",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "giảm lipid, điều trị",
+        "relation": "Nhóm statin làm giảm LDL-c",
+        "source": "Nhóm statin",
+        "target": "LDL-c"
+      },
+      {
+        "keywords": "giảm lipid, điều trị",
+        "relation": "Nhóm statin làm giảm TC",
+        "source": "Nhóm statin",
+        "target": "TC"
+      },
+      {
+        "keywords": "giảm lipid, điều trị",
+        "relation": "Nhóm statin làm giảm TG",
+        "source": "Nhóm statin",
+        "target": "TG"
+      },
+      {
+        "keywords": "tăng lipid tốt, điều trị",
+        "relation": "Nhóm statin làm tăng HDL-c",
+        "source": "Nhóm statin",
+        "target": "HDL-c"
+      },
+      {
+        "keywords": "giảm lipid, điều trị",
+        "relation": "Nhóm statin làm giảm VLDL",
+        "source": "Nhóm statin",
+        "target": "VLDL"
+      },
+      {
+        "keywords": "tác dụng phụ, gan",
+        "relation": "Nhóm statin có thể gây tăng men gan",
+        "source": "Nhóm statin",
+        "target": "tăng men gan"
+      },
+      {
+        "keywords": "tác dụng phụ, cơ",
+        "relation": "Nhóm statin có thể gây tăng men cơ khi dùng liều cao",
+        "source": "Nhóm statin",
+        "target": "tăng men cơ"
+      },
+      {
+        "keywords": "nhóm nguy cơ, tác dụng phụ",
+        "relation": "Người già có nguy cơ cao gặp tăng men cơ khi dùng statin",
+        "source": "tăng men cơ",
+        "target": "người già"
+      },
+      {
+        "keywords": "chống chỉ định tương đối, gan",
+        "relation": "Cần thận trọng khi dùng Nhóm statin cho người bệnh có bệnh lý gan",
+        "source": "Nhóm statin",
+        "target": "bệnh lý gan"
+      },
+      {
+        "keywords": "chỉ định, điều trị",
+        "relation": "Nhóm statin được chỉ định cho bệnh tăng LDL-c",
+        "source": "Nhóm statin",
+        "target": "tăng LDL-c"
+      },
+      {
+        "keywords": "chỉ định, điều trị",
+        "relation": "Nhóm statin được chỉ định cho bệnh tăng TC",
+        "source": "Nhóm statin",
+        "target": "tăng TC"
+      },
+      {
+        "keywords": "tác dụng phụ, tim mạch",
+        "relation": "Nhóm statin giúp thoái triển mảng xơ vữa",
+        "source": "Nhóm statin",
+        "target": "mảng xơ vữa"
+      }
+    ]
+  },
+  "result_sha256": "4d7cef59e52b7c49ed82c1bccfba0888636bc379930c4ce68fd16825884d9a1f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

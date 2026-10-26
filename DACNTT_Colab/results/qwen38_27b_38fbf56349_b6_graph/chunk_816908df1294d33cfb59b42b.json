@@ -1,0 +1,77 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 356,
+        "output_tokens": 700,
+        "seconds": 75.52098685199962
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm đối tượng được đề cập trong các khuyến cáo xét nghiệm và chẩn đoán.",
+        "name": "Adults and children",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Kết quả xét nghiệm đái tháo đường bình thường.",
+        "name": "normal diabetes test results",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức đường huyết trong máu.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng tiền đái tháo đường, mức đường huyết cao hơn mục tiêu nhưng chưa đủ chẩn đoán đái tháo đường.",
+        "name": "prediabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường type 2.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Khuyến cáo xét nghiệm lại sau 3 năm cho người có kết quả bình thường.",
+        "name": "retested every 3 years",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Khuyến cáo xét nghiệm đái tháo đường type 2 hàng năm cho người tiền đái tháo đường.",
+        "name": "tested for type 2 diabetes every year",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tần suất xét nghiệm, kết quả bình thường, 3 năm",
+        "relation": "Người lớn và trẻ em có kết quả xét nghiệm đái tháo đường bình thường nên được xét nghiệm lại mỗi 3 năm.",
+        "source": "Adults and children",
+        "target": "retested every 3 years"
+      },
+      {
+        "keywords": "chẩn đoán, mức đường huyết, tiền đái tháo đường",
+        "relation": "Nếu mức đường huyết cao hơn phạm vi mục tiêu nhưng chưa đủ cao để chẩn đoán đái tháo đường, bác sĩ sẽ chẩn đoán là tiền đái tháo đường.",
+        "source": "blood glucose levels",
+        "target": "prediabetes"
+      },
+      {
+        "keywords": "nguy cơ, biến chứng, tiến triển bệnh",
+        "relation": "Tiền đái tháo đường làm tăng khả năng phát triển thành đái tháo đường type 2.",
+        "source": "prediabetes",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "tần suất xét nghiệm, tiền đái tháo đường, 1 năm",
+        "relation": "Người lớn và trẻ em được chẩn đoán tiền đái tháo đường nên được xét nghiệm đái tháo đường type 2 mỗi năm.",
+        "source": "Adults and children",
+        "target": "tested for type 2 diabetes every year"
+      }
+    ]
+  },
+  "result_sha256": "f6fd1bbac8fcbd6c2f45a43cd566a715f2f3b9927ab25209618083cd72e79a3b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

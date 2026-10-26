@@ -1,0 +1,71 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 289,
+        "output_tokens": 550,
+        "seconds": 58.8009063290001
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các dấu hiệu lâm sàng của bệnh tiểu đường",
+        "name": "symptoms of diabetes",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Bệnh tiểu đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các yếu tố nguy cơ dẫn đến tiểu đường type 2 (phân loại gần nhất trong danh sách cho phép)",
+        "name": "risk factors for type 2 diabetes",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh tiểu đường type 2",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Việc thực hiện xét nghiệm chẩn đoán bệnh",
+        "name": "tested for the disease",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm người có triệu chứng tiểu đường",
+        "name": "Anyone who has symptoms of diabetes",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm người không có triệu chứng nhưng có yếu tố nguy cơ",
+        "name": "Some people",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, triệu chứng, chỉ định xét nghiệm",
+        "relation": "Bất kỳ ai có triệu chứng tiểu đường nên được xét nghiệm bệnh",
+        "source": "Anyone who has symptoms of diabetes",
+        "target": "tested for the disease"
+      },
+      {
+        "keywords": "yếu tố nguy cơ, không triệu chứng, tiểu đường type 2",
+        "relation": "Một số người không có triệu chứng nhưng có yếu tố nguy cơ tiểu đường type 2",
+        "source": "Some people",
+        "target": "risk factors for type 2 diabetes"
+      },
+      {
+        "keywords": "chỉ định xét nghiệm, yếu tố nguy cơ, sàng lọc",
+        "relation": "Những người có yếu tố nguy cơ tiểu đường type 2 cần được xét nghiệm",
+        "source": "Some people",
+        "target": "tested for the disease"
+      }
+    ]
+  },
+  "result_sha256": "4bd1d6118589345d24c3251c52c7d074474a1605f8df1c6a62ce79b6d9b1625f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

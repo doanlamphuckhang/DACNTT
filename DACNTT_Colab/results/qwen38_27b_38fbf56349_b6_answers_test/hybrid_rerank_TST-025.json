@@ -1,0 +1,620 @@
+{
+  "result": {
+    "baseline": {
+      "label": "Hybrid RAG + reranker",
+      "name": "hybrid_rerank",
+      "paper": "Gao et al., arXiv:2312.10997 (Advanced RAG); Chen et al., arXiv:2402.03216 (BGE M3)",
+      "retrieval": "rerank",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T05:20:36+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 3,
+          "end": 52,
+          "origin": "top_unit",
+          "score": 0.8700566291809082,
+          "start": 0,
+          "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường"
+        },
+        {
+          "citation_id": 3,
+          "end": 116,
+          "origin": "top_unit",
+          "score": 0.8690893650054932,
+          "start": 54,
+          "text": "Tên xét nghiệm: Na+, K+, Ca++, Cl- | Tùy tình trạng người bệnh"
+        },
+        {
+          "citation_id": 5,
+          "end": 101,
+          "origin": "top_unit",
+          "score": 0.8667351007461548,
+          "start": 54,
+          "text": "Tên xét nghiệm: GGT | Tùy tình trạng người bệnh"
+        },
+        {
+          "citation_id": 7,
+          "end": 113,
+          "origin": "top_unit",
+          "score": 0.8666331768035889,
+          "start": 54,
+          "text": "Tên xét nghiệm: Albumin/Protein | Tùy tình trạng người bệnh"
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "3": [
+          [
+            0,
+            52
+          ],
+          [
+            54,
+            116
+          ]
+        ],
+        "5": [
+          [
+            54,
+            101
+          ]
+        ],
+        "7": [
+          [
+            54,
+            113
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "7455cd50d4b8bda3a6360784c89128145cfd2aefa3eae5c5cf06ebd9f668f4ca",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              86.5,
+              71.4,
+              526.0,
+              86.9
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              164.7,
+              87.2,
+              448.7,
+              118.9
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": -1.4638671875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 (Ban hành kèm theo Quyết định số /QĐ-BYT ngày tháng năm 2020 của Bộ trưởng Bộ Y tế)",
+        "title": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 ........................................................................................................... 73",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              427.0,
+              527.1,
+              527.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              530.5,
+              527.1,
+              562.0
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              103.1,
+              564.8,
+              527.1,
+              682.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": -2.138671875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Vì glucagon có thể tiêm bắp nên tất cả bệnh nhân đái tháo đường đang dung insulin (hoăc gia đình họ) cần luôn mang theo glucagon và biết cách tiêm nếu cần. d) Theo dõi - Chú ý thời gian tác dụng của insulin hoặc các thuốc uống hạ đường máu mà bệnh nhân đã sử dụng. - Kiểm tra đường máu mao mạch mỗi giờ cho tới khi nồng độ glucose máu ổn định. Nói chung bệnh nhân cần được theo dõi qua thời gian tác dụng đỉnh của insulin, cụ thể như khoảng từ 30 phút tới 1-2 giờ đối với insulin lispro hoặc insulin aspart, 2 – 4 giờ đối với regular insulin, hoặc 6 – 8 giờ đối với NPH. Insulin glargine không có hoạt động đỉnh và nói chung bản thân nó không gây hạ đường máu. Những bệnh nhân dùng insulin tác dụng chậm có thời gian tác dụng đỉnh như lente hoặc ultralente, hoặc bệnh nhân uống thuốc sulfonylurea thì cần phải được theo dõi trong bệnh viện.",
+        "title": "PHẦN 6 / 3. Xử trí",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "96df9db177be6515fe029aac03a6610c24cc090fcd1e318091e01e426f790f06",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": -3.3046875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Na+, K+, Ca++, Cl- | Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              180.4,
+              146.8,
+              431.7,
+              161.1
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              188.3,
+              527.1,
+              262.4
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              269.1,
+              527.1,
+              432.9
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": -3.775390625,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC Bệnh đái tháo đường là bệnh rối loạn chuyển hóa, có đặc điểm tăng glucose huyết mạn tính do khiếm khuyết về tiết insulin, về tác động của insulin, hoặc cả hai. Tăng glucose mạn tính trong thời gian dài gây nên những rối loạn chuyển hóa carbohydrate, protide, lipide, gây tổn thương ở nhiều cơ quan khác nhau, đặc biệt ở tim và mạch máu, thận, mắt, thần kinh. Theo Liên đoàn Đái tháo đường Quốc tế (IDF), năm 2019 toàn thế giới có 463 triệu người (trong độ tuổi 20-79) bị bệnh đái tháo đường (ĐTĐ), dự kiến sẽ đạt 578 triệu người vào năm 2030 và 700 triệu người vào năm 2045. Ước tính hơn 4 triệu người trong độ tuổi từ 20-79 đã tử vong vì các nguyên nhân liên quan đến ĐTĐ trong năm 2019. Bên cạnh đó, cùng với việc tăng sử dụng thực phẩm không thích hợp, ít hoặc không hoạt động thể lực ở trẻ em, bệnh ĐTĐ típ 2 đang có xu hướng tăng ở cả trẻ em, trở thành vấn đề sức khỏe cộng đồng nghiêm trọng. Bệnh ĐTĐ gây nên nhiều biến chứng nguy hiểm, là nguyên nhân hàng đầu gây bệnh tim mạch, mù lòa, suy thận, và cắt cụt chi.",
+        "title": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a1f28e0b02d958396bac5d112f5e43e8ef0f811fd634bac688e9227a4fe4ee03",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": -3.892578125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: GGT | Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              74.1,
+              439.1,
+              97.6
+            ],
+            "page": 17
+          },
+          {
+            "bbox": [
+              72.0,
+              97.9,
+              571.6,
+              114.8
+            ],
+            "page": 17
+          },
+          {
+            "bbox": [
+              72.0,
+              114.8,
+              571.6,
+              147.7
+            ],
+            "page": 17
+          }
+        ],
+        "retrieval_score": -3.9453125,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ Đối tượng áp dụng 1. Người trưởng thành có nguy cơ mắc đái tháo đường (ĐTĐ) típ 2 đến trạm y tế. 2. Người bệnh ĐTĐ sau khi điều trị ổn định, được chuyển từ tuyến trên về.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": -3.94921875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Albumin/Protein | Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": -3.994140625,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: HbA1c | Lần đầu: x | Tái khám: Mỗi 3 tháng hoặc khi nhập viện không có thông số tham khảo của những lần khám trước",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-025",
+    "method": "rerank",
+    "mode": "hybrid_rerank",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.3544403770065401,
+        "input_tokens": 1582,
+        "output_tokens": 212,
+        "peak_gpu_gib": 57.49260854721069,
+        "reasoning": "low",
+        "seconds": 23.41921919900051,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.052394027254666
+      }
+    ],
+    "model_question": "Người đái tháo đường nên tiêm những loại vắc xin nào theo hướng dẫn Bộ Y tế 2020?",
+    "omitted": [],
+    "question": "Người đái tháo đường nên tiêm những loại vắc xin nào theo hướng dẫn Bộ Y tế 2020?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about which vaccines diabetic patients should get according to the Ministry of Health 2020 guidelines.\n\nLet me review the provided documents:\n- [1] is about the appendix listing essential drugs for type 2 diabetes treatment\n- [2] is about management of hypoglycemia and monitoring\n- [3] is about laboratory tests (Na+, K+, Ca++, Cl-)\n- [4] is about definitions and epidemiology of diabetes\n- [5] is about GGT test\n- [6] is about diabetes management at commune health stations\n- [7] is about Albumin/Protein test\n- [8] is about HbA1c test\n\nNone of the provided documents contain any information about vaccines for diabetic patients. The documents cover diagnosis, treatment, monitoring, and laboratory tests, but nothing about vaccination.\n\nTherefore, I should respond with: KHÔNG ĐỦ BẰNG CHỨNG",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "7455cd50d4b8bda3a6360784c89128145cfd2aefa3eae5c5cf06ebd9f668f4ca",
+      "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+      "96df9db177be6515fe029aac03a6610c24cc090fcd1e318091e01e426f790f06",
+      "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+      "a1f28e0b02d958396bac5d112f5e43e8ef0f811fd634bac688e9227a4fe4ee03",
+      "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+      "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+      "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 23.609,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 23.427,
+      "rerank": 0.084,
+      "retrieve": 0.015,
+      "verify": 0.0
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+            "score": 0.030621785881252923
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.029906956136464335
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": 0.02976190476190476
+          },
+          {
+            "chunk_id": "7455cd50d4b8bda3a6360784c89128145cfd2aefa3eae5c5cf06ebd9f668f4ca",
+            "score": 0.029551337359792925
+          },
+          {
+            "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+            "score": 0.028083267871170464
+          },
+          {
+            "chunk_id": "71d3a5b5d7cb302cfdf07a4d85c5703ca860f1d737802db8ad75f8cca9255457",
+            "score": 0.027529761904761904
+          },
+          {
+            "chunk_id": "2abd235c037b0aaa169ee66e4d730458041efc671037464f798b7208476e48e5",
+            "score": 0.026992753623188405
+          },
+          {
+            "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+            "score": 0.026334026334026334
+          },
+          {
+            "chunk_id": "96df9db177be6515fe029aac03a6610c24cc090fcd1e318091e01e426f790f06",
+            "score": 0.025679012345679014
+          },
+          {
+            "chunk_id": "72bc74d816970c542cefcefce360d60897ba7d2d556abab57af0dde6c3982dff",
+            "score": 0.02532051282051282
+          },
+          {
+            "chunk_id": "08ea99f1abeff3b5c7f630a46a7cba753315186ab2b13f5d1543cb6ea275f45f",
+            "score": 0.024722804914593947
+          },
+          {
+            "chunk_id": "2be691e899d866f3b968e2a016e6e5ac23d0f363c788f945913fac2076f9ed1e",
+            "score": 0.024675324675324677
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.02441077441077441
+          },
+          {
+            "chunk_id": "a1f28e0b02d958396bac5d112f5e43e8ef0f811fd634bac688e9227a4fe4ee03",
+            "score": 0.024222968043192763
+          },
+          {
+            "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+            "score": 0.024172008547008548
+          },
+          {
+            "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+            "score": 0.024099685060933865
+          },
+          {
+            "chunk_id": "b8d54632917af26a8ab781228c875e47350bc73d7b12c71fb9c47ec2dce03824",
+            "score": 0.023799640237996404
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.02363150867823765
+          },
+          {
+            "chunk_id": "d3e45967e2e7162f5f65bf75af9a116dd783a1d8f82c6df609dd6bdd67918618",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "6dc6e66eca89ca643533fe2c0a7b1723643472b256bd95e471a5671b4e59846e",
+            "score": 0.030621785881252923
+          }
+        ],
+        "query": "Người đái tháo đường nên tiêm những loại vắc xin nào theo hướng dẫn Bộ Y tế 2020?",
+        "stage": "retrieve"
+      },
+      {
+        "candidates": 20,
+        "kept": [
+          {
+            "chunk_id": "7455cd50d4b8bda3a6360784c89128145cfd2aefa3eae5c5cf06ebd9f668f4ca",
+            "score": -1.4639
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": -2.1387
+          },
+          {
+            "chunk_id": "96df9db177be6515fe029aac03a6610c24cc090fcd1e318091e01e426f790f06",
+            "score": -3.3047
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": -3.7754
+          },
+          {
+            "chunk_id": "a1f28e0b02d958396bac5d112f5e43e8ef0f811fd634bac688e9227a4fe4ee03",
+            "score": -3.8926
+          },
+          {
+            "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+            "score": -3.9453
+          },
+          {
+            "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+            "score": -3.9492
+          },
+          {
+            "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+            "score": -3.9941
+          }
+        ],
+        "stage": "rerank"
+      }
+    ],
+    "variant": "hybrid_rerank",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "295bcc386462b6dff2e979ae3019e7ee747a0a9f082261b15475e77f81382694",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

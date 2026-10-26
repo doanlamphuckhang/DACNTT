@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 300,
+        "output_tokens": 304,
+        "seconds": 32.95939391099819
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được liệt kê trong bảng hướng dẫn cho người bệnh đái tháo đường",
+        "name": "Chụp đáy mắt",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm đối tượng cần thực hiện các xét nghiệm theo bảng 2",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bác sĩ chuyên khoa có quyền chỉ định xét nghiệm",
+        "name": "BS chuyên khoa",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, đái tháo đường, bảng 2",
+        "relation": "Là một trong các xét nghiệm được áp dụng cho người bệnh đái tháo đường",
+        "source": "Chụp đáy mắt",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "chỉ định, chuyên khoa, chụp đáy mắt",
+        "relation": "Được thực hiện theo chỉ định của BS chuyên khoa",
+        "source": "Chụp đáy mắt",
+        "target": "BS chuyên khoa"
+      }
+    ]
+  },
+  "result_sha256": "f213c740024367e461b9648ad5887c339811faf1467f7d308ad452914e41ec3d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

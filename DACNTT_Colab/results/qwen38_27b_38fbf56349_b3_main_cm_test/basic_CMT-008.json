@@ -1,0 +1,1135 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T15:51:55+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1,
+                2,
+                3
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 171,
+                  "start": 54,
+                  "text": "Liên hệ với tuyến trên để được hướng dẫn thêm - Dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định."
+                },
+                {
+                  "citation_id": 2,
+                  "end": 524,
+                  "start": 356,
+                  "text": "• THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về."
+                },
+                {
+                  "citation_id": 2,
+                  "end": 1106,
+                  "start": 941,
+                  "text": "Cá thể hoá các lựa chọn thuốc hạ huyết áp hoặc khi có các chỉ định ưu tiên để chọn thuốc HA: tham khảo Hướng dẫn chẩn đoán và điều trị THA dành cho tuyến y tế cơ sở."
+                },
+                {
+                  "citation_id": 3,
+                  "end": 614,
+                  "start": 446,
+                  "text": "Nên phối hợp sớm 2 thuốc để nhanh chóng đạt HA mục tiêu trừ các trường hợp THA độ I hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế;"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Trạm y tế xã có thể dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 279,
+                  "start": 172,
+                  "text": "Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            54,
+            171
+          ],
+          [
+            172,
+            279
+          ]
+        ],
+        "2": [
+          [
+            356,
+            524
+          ],
+          [
+            941,
+            1106
+          ]
+        ],
+        "3": [
+          [
+            446,
+            614
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          26,
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.9,
+              43.9,
+              200.1,
+              58.2
+            ],
+            "page": 26
+          },
+          {
+            "bbox": [
+              72.0,
+              57.7,
+              571.7,
+              275.6
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "C. Chẩn đoán ĐTĐ - Cần chuyển khẩn cấp tới bệnh viện. Liên hệ với tuyến trên để được hướng dẫn thêm - Dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định. Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát. 2. Xử trí cấp cứu hạ glucose máu - Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. - Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15g glucose tương ứng 75 mL glucose 20%; hoặc 150 mL glucose10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / C. Chẩn đoán ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5899291aae17c6a71edfe61655579dd86f2d66d067de9747c71627da6c8d7252",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          13
+        ],
+        "regions": [
+          {
+            "bbox": [
+              71.8,
+              301.9,
+              574.8,
+              333.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              89.8,
+              334.5,
+              575.0,
+              363.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              71.8,
+              367.3,
+              574.9,
+              704.8
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              450.2,
+              388.3,
+              564.8,
+              404.1
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              450.2,
+              404.7,
+              564.8,
+              494.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              459.6,
+              495.3,
+              564.8,
+              629.3
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              71.8,
+              705.4,
+              575.0,
+              737.7
+            ],
+            "page": 13
+          },
+          {
+            "bbox": [
+              89.8,
+              738.3,
+              516.6,
+              752.7
+            ],
+            "page": 13
+          }
+        ],
+        "retrieval_score": 0.03125,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "B. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên 1. Khi chưa đủ các thông tin về YTNC tim mạch khác, về tổn thương cơ quan đích và các bệnh lý phối hợp thì có thể khởi trị THA như đối với người không có chỉ định ưu tiên theo phác đồ sau:\n• Đa số các trường hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế xã; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về. 2. Nên phối hợp sớm 2 thuốc để nhanh chóng đạt HA mục tiêu trừ các trường hợp THA độ I • Đa số các trường hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế xã; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về.\nnguy cơ thấp, người ≥ 80 tuổi hoặc dễ tổn thương. 3. Cá thể hoá các lựa chọn thuốc hạ huyết áp hoặc khi có các chỉ định ưu tiên để chọn thuốc HA: tham khảo Hướng dẫn chẩn đoán và điều trị THA dành cho tuyến y tế cơ sở.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / B. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "0b701d81618f4add374743fe7a1d94eb246df09c879cbc337fb082bb3417d8f1",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              76.3,
+              435.9,
+              570.2,
+              464.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              453.5,
+              487.3,
+              566.6,
+              502.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              76.3,
+              496.6,
+              570.5,
+              741.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              453.5,
+              503.2,
+              566.6,
+              589.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              462.8,
+              590.3,
+              566.6,
+              719.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              76.3,
+              741.9,
+              570.5,
+              771.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              94.3,
+              771.8,
+              521.2,
+              786.1
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.03076923076923077,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "C. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên 1. Khi chưa đủ các thông tin về YTNC tim mạch khác, về tổn thương cơ quan đích và các bệnh • Đa số các trường • Đa số các trường hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về. 2. Nên phối hợp sớm 2 thuốc để nhanh chóng đạt HA mục tiêu trừ các trường hợp THA độ I hợp THA đều có thể được phát hiện, chẩn đoán, xử trí và theo dõi ngay tại trạm y tế; • THA có thể quản lý tốt tại trạm y tế xã kể cả khi nguy cơ tim mạch cao - rất cao và/ hoặc có nhiều bệnh đồng mắc nếu đã có được phác đồ hiệu quả từ tuyến trên gửi về.\nnguy cơ thấp, người ≥ 80 tuổi hoặc dễ tổn thương. 3. Cá thể hoá các lựa chọn thuốc hạ huyết áp hoặc khi có các chỉ định ưu tiên để chọn thuốc HA: tham khảo Hướng dẫn chẩn đoán và điều trị THA dành cho tuyến y tế cơ sở.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / C. Phác đồ chung điều trị THA khi không có chỉ định ưu tiên",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "6950ff9baf52484666e3f51833f2cc78e601567bbf5a5b02bddd5aeac8378ba9",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              76.3,
+              61.5,
+              565.2,
+              94.5
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              76.3,
+              95.0,
+              567.0,
+              128.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              76.3,
+              128.9,
+              567.4,
+              196.0
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              76.3,
+              196.6,
+              543.0,
+              248.7
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              94.3,
+              249.2,
+              508.2,
+              263.6
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.030158730158730156,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Phác đồ điều trị THA áp dụng tại những cơ sở mới triển khai quản lý, điều trị THA. • Phác đồ phối hợp thuốc HA dưới đây là một ví dụ dễ thực hiện cho những trạm y tế xã mới triển khai chương trình quản lý THA; • Khi BN được tuyến trên chuyển về (sau khi THA đã được kiểm soát ổn định với một phác đồ hiệu quả, đạt mục tiêu điều trị THA, trên cơ sở các thuốc sẵn có tại tuyến cơ sở), thì sẽ theo hướng dẫn điều trị của tuyến trên; • Nếu THA độ 2 thì bắt đầu từ bước 2 (phối hợp 2 loại thuốc). • Trường hợp chỉ có một loại thuốc thì tăng dần liều cho đến khi đạt HA mục tiêu. Nếu tăng đến liều tối đa mà không đạt HA mục tiêu thì phải chuyển tuyến. • Cần lưu ý luôn luôn giáo dục và tư vấn cho người bệnh để thay đối lối sống tích cực; • Khi chưa đạt được huyết áp mục tiêu, xem lại việc dùng thuốc hạ áp, việc thay đổi lối sống và phối hợp thuốc như trong trong hướng dẫn chẩn đoán và điều trị THA.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Phác đồ điều trị THA áp dụng tại những cơ sở mới triển khai quản lý, điều trị THA.",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "d5b53d5d90fd377ac83ca42fc39617db531a49c1ada3cfc595a9f94c75e98c5a",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              71.8,
+              61.5,
+              573.7,
+              90.5
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              71.8,
+              91.1,
+              562.5,
+              120.4
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              71.8,
+              121.1,
+              570.8,
+              180.2
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              71.8,
+              180.8,
+              556.2,
+              225.1
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              89.8,
+              225.7,
+              539.9,
+              240.1
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.02964254577157803,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "C. Phác đồ điều trị THA áp dụng tại những cơ sở mới triển khai quản lý và điều trị THA. 1. Phác đồ phối hợp thuốc HA dưới đây là một ví dụ dễ thực hiện cho những trạm y tế xã mới triển khai chương trình quản lý THA; 2. Khi BN được tuyến trên chuyển về (sau khi THA đã được kiểm soát ổn định với một phác đồ hiệu quả, đạt mục tiêu điều trị THA, trên cơ sở các thuốc sẵn có tại trạm y tế xã), điều trị sẽ theo chỉ định điều trị của tuyến trên; 3. Nếu THA độ 2 thì bắt đầu từ bước 2 (phối hợp 2 loại thuốc). 4. Trường hợp chỉ có một loại thuốc thì tăng dần liều cho đến khi đạt HA mục tiêu. Nếu tăng đến liều tối đa mà không đạt HA mục tiêu thì phải chuyển tuyến. 5. Cần lưu ý luôn luôn giáo dục và tư vấn cho người bệnh để thay đối lối sống tích cực; 6. Khi chưa đạt được HA mục tiêu, xem lại việc dùng thuốc hạ áp, việc thay đổi lối sống và phối hợp thuốc như trong trong hướng dẫn chẩn đoán và điều trị THA tại tuyến cơ sở.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / C. Phác đồ điều trị THA áp dụng tại những cơ sở mới triển khai quản lý và điều trị THA.",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.028814262023217248,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              74.1,
+              439.1,
+              97.6
+            ],
+            "page": 17
+          },
+          {
+            "bbox": [
+              72.0,
+              97.9,
+              571.6,
+              114.8
+            ],
+            "page": 17
+          },
+          {
+            "bbox": [
+              72.0,
+              114.8,
+              571.6,
+              147.7
+            ],
+            "page": 17
+          }
+        ],
+        "retrieval_score": 0.028381642512077296,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ Đối tượng áp dụng 1. Người trưởng thành có nguy cơ mắc đái tháo đường (ĐTĐ) típ 2 đến trạm y tế. 2. Người bệnh ĐTĐ sau khi điều trị ổn định, được chuyển từ tuyến trên về.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              117.3,
+              73.2,
+              495.9,
+              87.5
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              72.1,
+              118.3,
+              571.6,
+              135.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              72.1,
+              135.2,
+              571.6,
+              154.6
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.02761904761904762,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "TĂNG HUYẾT ÁP VÀ ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ Đối tượng áp dụng Người mắc bệnh tăng huyết áp và đái tháo đường",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / TĂNG HUYẾT ÁP VÀ ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-008",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16711206900072284,
+        "input_tokens": 332,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11626482009888,
+        "reasoning": "off",
+        "seconds": 0.8180160600022646,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.557289205276264
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.8013496679996024,
+        "input_tokens": 3937,
+        "output_tokens": 303,
+        "peak_gpu_gib": 57.014256954193115,
+        "reasoning": "low",
+        "seconds": 33.43316025400054,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.062858482357907
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2019, khi cần chuyển khẩn cấp người tăng huyết áp, trạm y tế xã có thể dùng thuốc hạ áp nào và cần tránh thuốc nào?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2019, khi cần chuyển khẩn cấp người tăng huyết áp, trạm y tế xã có thể dùng thuốc hạ áp nào và cần tránh thuốc nào?",
+    "raw_answer": "Trạm y tế xã có thể dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định. [1]\nTránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát. [1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about what antihypertensive drugs the commune health station can use and what drugs should be avoided when urgently transferring a patient with hypertension, according to the Ministry of Health 2019 guidelines.\n\nLooking at the provided documents, I need to find the relevant section about urgent transfer and antihypertensive drug use at commune health stations.\n\nIn document [1], I can find the relevant information:\n\"Dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định. Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát.\"\n\nThis directly answers the question:\n- Can use: antihypertensive drugs available at the commune health station if there are no contraindications\n- Should avoid: fast-acting nifedipine (oral or sublingual) because of its strong, hard-to-control blood pressure-lowering effect.\n\nLet me format this properly according to the instructions. I need to quote the Vietnamese source sentences directly, keeping all clauses, conditions, and exceptions.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+      "5899291aae17c6a71edfe61655579dd86f2d66d067de9747c71627da6c8d7252",
+      "0b701d81618f4add374743fe7a1d94eb246df09c879cbc337fb082bb3417d8f1",
+      "6950ff9baf52484666e3f51833f2cc78e601567bbf5a5b02bddd5aeac8378ba9",
+      "d5b53d5d90fd377ac83ca42fc39617db531a49c1ada3cfc595a9f94c75e98c5a",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+      "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 35.592,
+    "source_usage": {
+      "retrieved_by_language": {
+        "vi": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 3
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 33.45,
+      "retrieve": 0.016,
+      "route": 0.821,
+      "verify": 1.095
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "5899291aae17c6a71edfe61655579dd86f2d66d067de9747c71627da6c8d7252",
+            "score": 0.03125
+          },
+          {
+            "chunk_id": "0b701d81618f4add374743fe7a1d94eb246df09c879cbc337fb082bb3417d8f1",
+            "score": 0.03076923076923077
+          },
+          {
+            "chunk_id": "6950ff9baf52484666e3f51833f2cc78e601567bbf5a5b02bddd5aeac8378ba9",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "d5b53d5d90fd377ac83ca42fc39617db531a49c1ada3cfc595a9f94c75e98c5a",
+            "score": 0.02964254577157803
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.028814262023217248
+          },
+          {
+            "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+            "score": 0.028381642512077296
+          },
+          {
+            "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+            "score": 0.02761904761904762
+          }
+        ],
+        "query": "Theo Bộ Y tế 2019, khi cần chuyển khẩn cấp người tăng huyết áp, trạm y tế xã có thể dùng thuốc hạ áp nào và cần tránh thuốc nào?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Trạm y tế xã có thể dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định.\nTránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Trạm y tế xã có thể dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định.",
+          "Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9717156291007996,
+          "binding": "not_table",
+          "claim": "Trạm y tế xã có thể dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định.",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.07447446137666702,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 84,
+            "kept": 78,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 689,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 760,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 711,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 666,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 677,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 1345,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.6752563118934631,
+              0.25026923418045044,
+              0.07447446137666702
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1,
+            2,
+            3
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9717156291007996,
+                0.021700244396924973,
+                0.006584161426872015
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.952205240726471,
+                0.04037180915474892,
+                0.007422994822263718
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9506986141204834,
+                0.04173145815730095,
+                0.007569928653538227
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.45178350806236267,
+          "binding": "not_table",
+          "claim": "Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát.",
+          "flags": [
+            "copies_unit",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.2731519937515259,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 84,
+            "kept": 78,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 693,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 764,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 715,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 670,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 681,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 1349,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "copied_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0042583514004945755,
+              0.7225896120071411,
+              0.2731519937515259
+            ],
+            "unit_index": 23,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "copies_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.45178350806236267,
+                0.42313629388809204,
+                0.12508010864257812
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.014162921346724033,
+                0.9440128803253174,
+                0.041824232786893845
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.012950277887284756,
+                0.7728382349014282,
+                0.21421146392822266
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            54,
+            171
+          ],
+          [
+            172,
+            279
+          ]
+        ],
+        "2": [
+          [
+            356,
+            524
+          ],
+          [
+            719,
+            887
+          ],
+          [
+            941,
+            1106
+          ]
+        ],
+        "3": [
+          [
+            274,
+            442
+          ],
+          [
+            446,
+            614
+          ],
+          [
+            615,
+            783
+          ],
+          [
+            837,
+            1002
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "da3dc4a1ce0665e12ee6295d53f9795f628236c10dd3439a47bd498dff320f69",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

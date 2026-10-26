@@ -1,0 +1,25 @@
+{
+  "state": "finished",
+  "pid": 23212,
+  "creation_time_100ns": 134371252601286286,
+  "cwd": "D:\\DACNTT",
+  "executable": "C:\\Users\\phuck\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "command_sha256": "cf541a8a9832fa4acc0a4bfd84239c6e27131942ca4e5d6f29ec900737bdbed5",
+  "runner_sha256": "04b4efbd6452d09f201ea37a33096e9b3e3461efbacb815c36438b69152ee6bf",
+  "memory_limit_bytes": 536870912,
+  "job_membership_verified": true,
+  "log": "D:\\DACNTT\\outputs\\presentation_20261022\\guard\\20261022-134740-37264\\stdout.log",
+  "stop_file": "D:\\DACNTT\\outputs\\presentation_20261022\\guard\\20261022-134740-37264\\stop.request",
+  "memory": {
+    "total": 34029125632,
+    "available": 13840166912,
+    "used_fraction": 0.5932846743794936,
+    "commit": 25251610624,
+    "commit_limit": 36176609280
+  },
+  "active_processes": 0,
+  "seconds_since_output": 0,
+  "stop_reason": null,
+  "exit_code": 1,
+  "peak_job_memory_bytes": 12439552
+}

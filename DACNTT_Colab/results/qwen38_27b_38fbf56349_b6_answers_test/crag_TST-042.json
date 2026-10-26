@@ -1,0 +1,903 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T08:00:34+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 4,
+          "end": 1345,
+          "origin": "top_unit",
+          "score": 0.8504382967948914,
+          "start": 1186,
+          "text": "c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết."
+        },
+        {
+          "citation_id": 4,
+          "end": 645,
+          "origin": "top_unit",
+          "score": 0.8496721982955933,
+          "start": 363,
+          "text": "a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường."
+        },
+        {
+          "citation_id": 3,
+          "end": 233,
+          "origin": "top_unit",
+          "score": 0.8483980894088745,
+          "start": 0,
+          "text": "PHẦN 6 HẠ ĐƯỜNG HUYẾT Hạ glucose huyết (hay hạ đường huyết) là biến chứng cấp tính, thường gặp ở BN đái tháo đường, là rào cản lớn trong việc kiểm soát đường huyết đạt mục tiêu, kiểm soát chặt cho cả BN đái tháo đường típ 1 và típ 2."
+        },
+        {
+          "citation_id": 1,
+          "end": 215,
+          "origin": "top_unit",
+          "score": 0.8317045569419861,
+          "start": 25,
+          "text": "Tất cả BN cần được đánh giá về bệnh thần kinh ngoại biên tại thời điểm bắt đầu được chẩn đoán đoán ĐTĐ típ 2 và 5 năm sau khi chẩn đoán bệnh tiểu đường típ 1, sau đó ít nhất mỗi năm một lần."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            25,
+            215
+          ]
+        ],
+        "3": [
+          [
+            0,
+            233
+          ]
+        ],
+        "4": [
+          [
+            1186,
+            1345
+          ],
+          [
+            363,
+            645
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "f50900b993ffb996499abeb11f3c585be2b8d3bbd98258c060abd231a9004753",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          52
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              360.4,
+              236.7,
+              375.9
+            ],
+            "page": 52
+          },
+          {
+            "bbox": [
+              85.1,
+              384.8,
+              526.8,
+              429.0
+            ],
+            "page": 52
+          },
+          {
+            "bbox": [
+              90.5,
+              436.5,
+              514.7,
+              450.8
+            ],
+            "page": 52
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3. Biến chứng thần kinh: Tất cả BN cần được đánh giá về bệnh thần kinh ngoại biên tại thời điểm bắt đầu được chẩn đoán đoán ĐTĐ típ 2 và 5 năm sau khi chẩn đoán bệnh tiểu đường típ 1, sau đó ít nhất mỗi năm một lần. KHUYẾN CÁO VỀ BIẾN CHỨNG THẦN KINH DO ĐÁI THÁO ĐƯỜNG",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 3. Biến chứng thần kinh:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "de33f3a2d2bdac90129043a4b94723be4201bd2d8fe17d96d99eb1667f3f30fc",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              203.2,
+              161.3,
+              409.0,
+              175.6
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              79.4,
+              193.8,
+              567.1,
+              719.0
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              85.1,
+              725.4,
+              527.1,
+              784.6
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2\n\nĐặc điểm: Các bệnh lý đi kèm lúc mới chẩn đoán: tăng huyết áp, rối loạn chuyển hóa lipid, béo phì | Đái tháo đường típ 1: Không có Nếu có, phải tìm các bệnh lý khác đồng mắc | Đái tháo đường típ 2: Thường gặp, nhất là hội chứng chuyển hóa\n\nChú thích: bảng trên chỉ có tính tham khảo, có nhiều thể bệnh trùng lấp giữa các đặc điểm. Khi biểu hiện bệnh lý không rõ ràng, cần theo dõi một thời gian để phân loại đúng bệnh. Điều trị chủ yếu dựa trên bệnh cảnh lâm sàng của BN để quyết định có cần dùng ngay insulin hay không.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "56dfcedd09978db96297d7f1dc2cbdc3a0fe031ad28082f11c10a96540074e42",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          42
+        ],
+        "regions": [
+          {
+            "bbox": [
+              281.2,
+              71.5,
+              331.0,
+              85.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              243.6,
+              92.4,
+              368.5,
+              106.7
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              527.1,
+              157.3
+            ],
+            "page": 42
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHẦN 6 HẠ ĐƯỜNG HUYẾT Hạ glucose huyết (hay hạ đường huyết) là biến chứng cấp tính, thường gặp ở BN đái tháo đường, là rào cản lớn trong việc kiểm soát đường huyết đạt mục tiêu, kiểm soát chặt cho cả BN đái tháo đường típ 1 và típ 2.",
+        "title": "PHẦN 6",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              224.5,
+              340.5
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              527.1,
+              361.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              361.7,
+              483.6,
+              376.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              382.7,
+              527.1,
+              397.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              397.7,
+              527.1,
+              426.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              433.5,
+              432.8,
+              448.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              454.5,
+              485.1,
+              469.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              475.5,
+              527.1,
+              490.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              490.6,
+              527.1,
+              519.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              526.5,
+              527.1,
+              541.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              541.5,
+              527.1,
+              570.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              577.5,
+              387.7,
+              592.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              598.5,
+              476.0,
+              613.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              619.5,
+              527.1,
+              634.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              634.5,
+              418.1,
+              648.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              655.3,
+              438.7,
+              669.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              676.3,
+              527.0,
+              690.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              691.4,
+              223.0,
+              705.8
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              712.4,
+              318.1,
+              726.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              733.4,
+              409.5,
+              747.9
+            ],
+            "page": 16
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.1. Bệnh sử - Lâm sàng: - Tuổi, đặc điểm lúc khởi phát đái tháo đường (nhiễm toan ceton đái tháo đường, phát hiện đái tháo đường bằng xét nghiệm nhưng không có triệu chứng). - Cách ăn uống, tình trạng dinh dưỡng, tiền sử cân nặng, thói quen luyện tập thể lực, đặc điểm công việc hàng ngày, trình độ học vấn, sự hiểu biết về chăm sóc sức khoẻ, bệnh ĐTĐ, tiền sử và nhu cầu về hỗ trợ tâm lý - Tiền sử sử dụng thuốc lá, đồ uống có cồn và thuốc gây nghiện. - Tìm hiểu BN có tham gia các chương trình giáo dục về ĐTĐ, tự quản lý - Rà soát lại các phác đồ điều trị trước và đáp ứng điều trị (dựa vào các số liệu HbA1c, cơn hạ đường huyết). Đánh giá sự tuân thủ điều trị thuốc uống, thuốc tiêm và các rào cản đối với sự tuân thủ điều trị. - Khai thác việc sử dụng các thuốc bổ sung và thay thế: Các thực phẩm chức năng, thuốc cổ truyền đã sử dụng. Các loại thuốc điều trị bệnh khác, thí dụ thuốc điều trị đau khớp… - Các bệnh đồng mắc và bệnh về răng miệng đang mắc. - Tầm soát trầm cảm, lo âu, các khó khăn về tài chính, sự trợ giúp xã hội - Nếu BN có máy thử glucose huyết cá nhân hoặc sổ theo dõi khám bệnh, kiểm tra lại các thông số theo dõi glucose huyết và xử trí của BN. - Tiền sử nhiễm toan ceton, tần suất, độ trầm trọng, nguyên nhân. - Tiền sử các cơn hạ glucose máu, khả năng nhận biết và cách xử trí lúc có cơn, tần suất, nguyên nhân. - Tiền sử tăng huyết áp, rối loạn lipid máu - Các biến chứng mạch máu nhỏ: võng mạc, thận, thần kinh",
+        "title": "PHẦN 3: KHÁM VÀ ĐÁNH GIÁ TOÀN DIỆN NGƯỜI BỆNH ĐTĐ / 2.1. Bệnh sử - Lâm sàng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b2b5a815bfc79598c327cf6fcb25f21df5d1a3fe0761b197d2371d2947c479c4",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          217
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              103.8,
+              484.9,
+              147.3
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              180.9,
+              484.9,
+              206.7
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              214.5,
+              484.9,
+              254.1
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              261.9,
+              401.5,
+              273.9
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              281.7,
+              485.0,
+              307.5
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              315.3,
+              484.9,
+              341.1
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              374.7,
+              484.9,
+              400.5
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              408.3,
+              485.0,
+              434.1
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              441.9,
+              337.6,
+              453.9
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              461.7,
+              477.0,
+              473.7
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              481.5,
+              484.9,
+              507.3
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              56.6,
+              515.1,
+              484.8,
+              554.7
+            ],
+            "page": 217
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "Đột quị do xuất huyết ít gặp ở người ĐTĐ hơn người không ĐTĐ. Khoảng 1/3 người đột quị nhập viện có glucose huyết tăng cao. Glucose huyết tăng cao liên hệ với dự hậu xấu.\nThay đổi tùy theo vùng não bị tổn thương, tuy nhiên các triệu chứng thường xuất hiện đột ngột trong đột quị.\nCác triệu chứng thường gặp: Tê hoặc yếu cơ mặt, tay và/ hoặc chân; nói khó, không hiểu được ngôn ngữ của người tiếp xúc; chóng mặt, mất thăng bằng, thất điều vận động; rối loạn thị giác, nhìn đôi, mờ mắt, mất thị giác một bên, giới hạn thị trường mắt.\nĐột quị xuất huyết thường đi kèm với nhức đầu, buồn ói, ói mửa.\nCác triệu chứng do đột quị cũ có thể trở nên rõ rệt hơn khi người bệnh ĐTĐ có một bệnh lý cấp tính như tăng, hạ glucose huyết, nhiễm trùng.\nỞ người bệnh ĐTĐ có xơ vữa động mạch, cơn hạ glucose huyết có thể gây ra triệu chứng thần kinh định vị.\nCần ý kiến của bác sĩ chuyên khoa thần kinh, nhất là khi chỉ định các xét nghiệm hình ảnh học.\nHình ảnh cộng hưởng từ não (MRI não) có độ nhạy và độ chuyên biệt tốt hơn chụp hình cắt lớp điện toán (CT).\nChụp hình mạch máu não để tìm chỗ tắc mạch máu.\nChụp hình tưới máu não với MRI, CT để xem vùng não nguy cơ có thể cứu vãn được.\nSiêu âm động mạch cảnh, siêu âm tim để tìm cục máu đông, mảng xơ vữa và bệnh nền tảng.\nCác xét nghiệm máu: để đánh giá tình trạng bệnh của người bệnh và các bệnh có thể gây đột quị, tìm các yếu tố thuận lợi của đột quị: glucose huyết, điện giải, đếm tiểu cầu, yếu tố đông máu, bộ lipid, troponin.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 5. Sử dụng thuốc hạ glucose",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-042",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6566541450010845,
+        "input_tokens": 3224,
+        "output": "{\"grades\": {\"1\": \"sai\", \"2\": \"sai\", \"3\": \"sai\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 60,
+        "peak_gpu_gib": 57.90234565734863,
+        "reasoning": "off",
+        "seconds": 7.555539091001265,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 7.941193775499183
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1695557709899731,
+        "input_tokens": 114,
+        "output": "{\"query\": \"bệnh thần kinh khu trú đái tháo đường vị trí ảnh hưởng loại hay gặp nhất\"}",
+        "output_tokens": 24,
+        "peak_gpu_gib": 57.12664794921875,
+        "reasoning": "off",
+        "seconds": 2.759467624986428,
+        "stage": "crag_rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.697329797488761
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.2522116859909147,
+        "input_tokens": 1145,
+        "output_tokens": 283,
+        "peak_gpu_gib": 57.3834433555603,
+        "reasoning": "low",
+        "seconds": 32.05376110499492,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.828917114375706
+      }
+    ],
+    "model_question": "Bệnh thần kinh khu trú do đái tháo đường thường ảnh hưởng ở đâu, và loại nào hay gặp nhất?",
+    "omitted": [],
+    "question": "Bệnh thần kinh khu trú do đái tháo đường thường ảnh hưởng ở đâu, và loại nào hay gặp nhất?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about \"bệnh thần kinh khu trú do đái tháo đường\" (diabetic mononeuropathy/focal neuropathy) - specifically where it commonly affects and which type is most common.\n\nLet me review the provided documents:\n\n[1] - Talks about peripheral neuropathy evaluation timing in T2DM and T1DM.\n[2] - Distinguishes T1DM from T2DM characteristics.\n[3] - About hypoglycemia as an acute complication.\n[4] - About pre-exercise assessment, including peripheral neuropathy as a condition to check before exercise.\n[5] - About medical history and clinical assessment, mentioning small vessel complications including nerve.\n[6] - About stroke in diabetes and hypoglycemia causing focal neurological symptoms.\n\nNone of these documents specifically discuss \"bệnh thần kinh khu trú do đái tháo đường\" (diabetic focal/mononeuropathy) - they don't mention which cranial nerves or specific nerves are affected, nor do they state which type is most common. The documents mention \"bệnh thần kinh ngoại biên\" (peripheral neuropathy) but not the focal/mononeuropathy type specifically.\n\nTherefore, I should answer: KHÔNG ĐỦ BẰNG CHỨNG",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "f50900b993ffb996499abeb11f3c585be2b8d3bbd98258c060abd231a9004753",
+      "de33f3a2d2bdac90129043a4b94723be4201bd2d8fe17d96d99eb1667f3f30fc",
+      "56dfcedd09978db96297d7f1dc2cbdc3a0fe031ad28082f11c10a96540074e42",
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+      "b2b5a815bfc79598c327cf6fcb25f21df5d1a3fe0761b197d2371d2947c479c4"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 42.577,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.57,
+      "crag_rewrite": 2.762,
+      "crag_search": 0.015,
+      "generate": 32.06,
+      "retrieve": 0.01,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+            "score": 0.8567413091659546
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.8562062978744507
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": 0.8530951738357544
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.8522194623947144
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8502060174942017
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.8496919870376587
+          },
+          {
+            "chunk_id": "9f7ad91b174d0f835a215881827acca5cfedfbcb3b9d404d8683dcfe5c23dcaf",
+            "score": 0.8491151332855225
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.8488989472389221
+          }
+        ],
+        "query": "Bệnh thần kinh khu trú do đái tháo đường thường ảnh hưởng ở đâu, và loại nào hay gặp nhất?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "f50900b993ffb996499abeb11f3c585be2b8d3bbd98258c060abd231a9004753",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "de33f3a2d2bdac90129043a4b94723be4201bd2d8fe17d96d99eb1667f3f30fc",
+            "score": 0.029850746268656716
+          },
+          {
+            "chunk_id": "56dfcedd09978db96297d7f1dc2cbdc3a0fe031ad28082f11c10a96540074e42",
+            "score": 0.0288981288981289
+          },
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.02886002886002886
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.028577260665441927
+          },
+          {
+            "chunk_id": "b2b5a815bfc79598c327cf6fcb25f21df5d1a3fe0761b197d2371d2947c479c4",
+            "score": 0.027119252873563218
+          },
+          {
+            "chunk_id": "0fd9196c5209339ec33b1146145c7f5871e1405e55fdb7f72ab15ac3db77cd71",
+            "score": 0.031054405392392875
+          },
+          {
+            "chunk_id": "ab61c1dfd2afd81cbf142d8ba2259ae49a3bed4cca3fb59ca64dd435fd822476",
+            "score": 0.030679156908665108
+          }
+        ],
+        "query": "bệnh thần kinh khu trú đái tháo đường vị trí ảnh hưởng loại hay gặp nhất",
+        "stage": "crag_search"
+      },
+      {
+        "action": "incorrect",
+        "added": 8,
+        "grades": [
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "3b4bdad50dc505ee90b21681186e9da2b2db9ee5c1bcd9967ee6784952490b9b",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

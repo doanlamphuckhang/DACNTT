@@ -1,0 +1,814 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T18:00:38+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 5,
+          "end": 722,
+          "origin": "top_unit",
+          "score": 0.856401264667511,
+          "start": 553,
+          "text": "- Hạn chế uống rượu, bia: số lượng ít hơn 3 cốc chuẩn/ngày (nam), ít hơn 2 cốc chuẩn/ngày (nữ) và tổng cộng ít hơn 14 cốc chuẩn/tuần (nam), ít hơn 9 cốc chuẩn/tuần (nữ)."
+        },
+        {
+          "citation_id": 5,
+          "end": 266,
+          "origin": "top_unit",
+          "score": 0.8552290201187134,
+          "start": 205,
+          "text": "+ Giảm ăn mặn (< 6 gam muối hay 1 thìa cà phê muối mỗi ngày)."
+        },
+        {
+          "citation_id": 4,
+          "end": 632,
+          "origin": "top_unit",
+          "score": 0.8516663312911987,
+          "start": 478,
+          "text": "c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ)."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "4": [
+          [
+            478,
+            632
+          ]
+        ],
+        "5": [
+          [
+            553,
+            722
+          ],
+          [
+            205,
+            266
+          ]
+        ]
+      },
+      "state": "abstain",
+      "withheld_citations": [
+        1,
+        2
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "a7a17b1516749c709138c26fb43c9b45ae4eb05df690cfbc6a8faa46fde515e4",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              247.3,
+              378.3,
+              262.9
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              269.3,
+              187.0,
+              284.8
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              291.4,
+              558.8,
+              339.1
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              345.6,
+              549.2,
+              377.2
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              383.8,
+              536.8,
+              447.7
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              454.2,
+              556.0,
+              518.1
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              524.7,
+              536.2,
+              556.3
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              562.8,
+              548.5,
+              594.5
+            ],
+            "page": 4
+          }
+        ],
+        "retrieval_score": 0.031099324975891997,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4.3. Điều trị tăng huyết áp bằng thuốc tại tuyến cơ sở:\n- Chọn thuốc khởi đầu:\n+ Tăng huyết áp độ 1: có thể lựa chọn một thuốc trong số các nhóm: lợi tiểu thiazide liều thấp; ức chế men chuyển; chẹn kênh canxi loại tác dụng kéo dài; chẹn beta giao cảm (nếu không có chống chỉ định).\n+ Tăng huyết áp từ độ 2 trở lên: nên phối hợp 2 loại thuốc (lợi tiểu, chẹn kênh canxi, ức chế men chuyển, ức chế thụ thể AT1 của angiotensin II, chẹn bêta giao cảm.\n+ Từng bước phối hợp các thuốc hạ huyến áp cơ bản, bắt đầu từ liều thấp như lợi tiểu thiazide (hydrochlorothiazide 12.5mg/ngày), chẹn kênh canxi dạng phóng thích chậm (nifedipine chậm (retard) 10-20mg/ngày), ức chế men chuyển (enalapril 5mg/ngày; perindopril 2,5-5 mg/ngày …).\n- Quản lý người bệnh ngay tại tuyến cơ sở để đảm bảo bệnh nhân được uống thuốc đúng, đủ và đều; đồng thời giám sát quá trình điều trị, tái khám, phát hiện sớm các biến chứng và tác dụng phụ của thuốc theo 4 bước quản lý tăng huyết áp ở tuyến cơ sở (Phụ lục 3 – Quy trình 4 bước điều trị tăng huyết áp tại tuyến cơ sở).\n- Nếu chưa đạt huyết áp mục tiêu: chỉnh liều tối ưu hoặc bổ sung thêm một loại thuốc khác cho đến khi đạt huyết áp mục tiêu.\n- Nếu vẫn không đạt huyết áp mục tiêu hoặc có biến cố: cần chuyển tuyến trên hoặc gửi khám chuyên khoa tim mạch.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4.3. Điều trị tăng huyết áp bằng thuốc tại tuyến cơ sở:",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              420.2,
+              361.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              367.5,
+              527.9,
+              382.0
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              382.7,
+              193.7,
+              397.1
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              403.4,
+              362.8,
+              417.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              424.4,
+              527.7,
+              438.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              439.6,
+              143.1,
+              453.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              460.8,
+              220.0,
+              475.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              481.3,
+              527.1,
+              495.8
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              496.4,
+              527.1,
+              540.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              547.1,
+              526.5,
+              561.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              562.3,
+              153.5,
+              576.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              583.5,
+              154.3,
+              597.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              604.0,
+              527.0,
+              618.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              619.0,
+              527.1,
+              678.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              684.8,
+              527.1,
+              699.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              699.8,
+              239.6,
+              714.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              720.6,
+              234.5,
+              735.2
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.029877369007803793,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Nên ăn nhạt tương đối, < 5g muối/ngày (2,000 mg Na/ngày) - Hạn chế các thực phẩm chế biến sẵn chứa nhiều muối: dưa muối, cà muối, mỳ tôm, xúc xích, ... - Hạn chế cho thêm nước mắm, gia vị khi ăn uống. - BN có tăng huyết áp và suy thận nên hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng. f) Đồ uống có chứa cồn: - Rượu, bia: có nguy cơ làm hạ đường huyết. Người nghiện rượu có nguy cơ xơ gan. Người bị bệnh ĐTĐ vẫn được uống rượu nhưng không quá 1-2 đơn vị rượu. Một đơn vị rượu chứa 10g cồn, tương đương 120 mL rượu vang, 300 mL bia, hoặc 30mL rượu mạnh. - Các loại nước ngọt, nước giải khát có ga: chỉ sử dụng các loại nước không hoặc ít đường. g) Chất xơ : - Chất xơ có tác dụng giúp thức ăn ở dạ dày lâu hơn, ngăn cản men tiêu hóa tác dụng với thức ăn => chậm tốc độ tiêu hóa, giải phóng Glucose vào máu từ từ. Ngoài ra, chất xơ còn có tác dụng giảm hấp thu Cholesterol, chống xơ vữa động mạch, điều hòa nhu động ruột, tác dụng hữu ích trong giảm táo bón và hạn chế các tác nhân ung thư trực tràng và đường ruột, …. - Chất xơ có nhiều trong các phần như vỏ, dây, lá, hạt, … của các loại cây lấy quả, rau xanh và ngũ cốc. - Nhu cầu: 20 – 30g/ngày.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              529.3,
+              188.4,
+              543.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              549.9,
+              526.9,
+              609.0
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              615.7,
+              527.1,
+              704.8
+            ],
+            "page": 34
+          }
+        ],
+        "retrieval_score": 0.029877369007803793,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1. Tăng huyết áp 6.1.1. Theo dõi huyết áp: Phải đo huyết áp định kỳ ở mỗi lần thăm khám. Nếu huyết áp tâm thu ≥ 130mmHg hay huyết áp tâm trương ≥80 mmHg cần phải kiểm tra lại huyết áp vào ngày khác. Chẩn đoán tăng huyết áp khi kiểm tra lại có huyết áp tâm thu ≥140 mmHg và/hay huyết áp tâm trương ≥90 mmHg. 6.1.2. Mục tiêu điều trị về huyết áp: Mục tiêu huyết áp tâm thu <140 mmHg phù hợp với đa số BN đái tháo đường. Mục tiêu huyết áp tâm trương < 90 mmHg. Có thể đặt mục tiêu huyết áp tâm thu cao hơn hay thấp hơn tùy vào đặc điểm của BN và đáp ứng với điều trị. BN còn trẻ, có thể giảm huyết áp đến <130/90-80 mmHg nếu BN dung nạp được. Mục tiêu huyết áp ở BN ĐTĐ và bệnh thận mạn có thể <130/80-85 mmHg.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1. Tăng huyết áp",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              73.2,
+              550.3,
+              567.8,
+              678.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              679.3,
+              571.8,
+              721.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              722.4,
+              569.9,
+              750.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              751.2,
+              549.7,
+              793.7
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.029827662395050816,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Giáo dục, tư vấn cho người bệnh tăng huyết áp 1. Tích cực thay đổi lối sống: a) Chế độ ăn hợp lý: - Giảm ăn mặn, đảm bảo đủ kali và các yếu tố vi lượng; - Tăng cường rau xanh, quả tươi, nhiều mầu sắc, ưu tiên các loại hạt thô, dầu thực vật; - Hạn chế thức ăn nhiều cholesterol và axít béo no; cân đối dầu thực vật và mỡ động vật; - Hạn chế thức ăn chế biến sẵn, đồ uống ngọt có gas. b) Duy trì cân nặng lý tưởng: BMI 18,5 đến 22,9 kg/m2; vòng bụng <90cm (nam) và <80cm (nữ); c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ). Không uống rượu nhiều cùng một lúc; d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc; e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động); f) Tránh lo âu, căng thẳng; cần có thời gian thư giãn, nghỉ ngơi hợp lý, tránh bị lạnh đột ngột. 2. Tuân thủ điều trị, không tự ý bỏ thuốc hoặc giảm liều khi không có chỉ định của Bác sỹ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Giáo dục, tư vấn cho người bệnh tăng huyết áp",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          3,
+          4
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              508.1,
+              530.7,
+              539.7
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              546.4,
+              390.2,
+              561.9
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              568.5,
+              425.6,
+              584.0
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              590.6,
+              269.2,
+              606.1
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              612.7,
+              362.4,
+              628.2
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              634.8,
+              560.3,
+              666.4
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              672.9,
+              431.9,
+              688.5
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              72.2,
+              545.8,
+              136.0
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              142.7,
+              347.9,
+              158.2
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              164.8,
+              557.9,
+              196.4
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              202.9,
+              518.9,
+              218.5
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              225.0,
+              194.5,
+              240.5
+            ],
+            "page": 4
+          }
+        ],
+        "retrieval_score": 0.029513888888888888,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4.2. Các biện pháp tích cực thay đổi lối sống: áp dụng cho mọi bệnh nhân để ngăn ngừa tiến triển và giảm được huyết áp, giảm số thuốc cần dùng … - Chế độ ăn hợp lý, đảm bảo đủ kali và các yếu tố vi lượng:\n+ Giảm ăn mặn (< 6 gam muối hay 1 thìa cà phê muối mỗi ngày).\n+ Tăng cường rau xanh, hoa quả tươi.\n+ Hạn chế thức ăn có nhiều cholesterol và axít béo no.\n- Tích cực giảm cân (nếu quá cân), duy trì cân nặng lý tưởng với chỉ số khối cơ thể (BMI: body mass index) từ 18,5 đến 22,9 kg/m2.\n- Cố gắng duy trì vòng bụng dưới 90cm ở nam và dưới 80cm ở nữ.\n- Hạn chế uống rượu, bia: số lượng ít hơn 3 cốc chuẩn/ngày (nam), ít hơn 2 cốc chuẩn/ngày (nữ) và tổng cộng ít hơn 14 cốc chuẩn/tuần (nam), ít hơn 9 cốc chuẩn/tuần (nữ). 1 cốc chuẩn chứa 10g ethanol tương đương với 330ml bia hoặc 120ml rượu vang, hoặc 30ml rượu mạnh.\n- Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào.\n- Tăng cường hoạt động thể lực ở mức thích hợp: tập thể dục, đi bộ hoặc vận động ở mức độ vừa phải, đều đặn khoảng 30-60 phút mỗi ngày.\n- Tránh lo âu, căng thẳng thần kinh; cần chú ý đến việc thư giãn, nghỉ ngơi hợp lý.\n- Tránh bị lạnh đột ngột.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4.2. Các biện pháp tích cực thay đổi lối sống: áp dụng cho mọi bệnh nhân để ngăn",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "4ada6130e0f5780ac2308903a06fcbbfcc45d626b70ef7e76579b238e96662d9",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          48
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              559.2,
+              486.5,
+              573.5
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              579.6,
+              527.1,
+              594.1
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              594.7,
+              453.6,
+              609.0
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.1,
+              630.0
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              167.8,
+              645.0
+            ],
+            "page": 48
+          }
+        ],
+        "retrieval_score": 0.02844551282051282,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.2. Tăng đường huyết cấp cứu được coi là khỏi nếu BN tỉnh, ăn được và: a) Hết nhiễm toan ketone: đường huyết < 200mg/dL (11 mmol/L) và có ít nhất 2/3 tiêu chuẩn: pH > 7,3, khoảng trống anion < 12 và bicarbonate ≥ 15 b) Hết tăng áp lực thẩm thấu: áp lực thẩm thấu máu giảm xuống dưới 315 mOsmol/kg",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 5.2. Tăng đường huyết cấp cứu được coi là khỏi nếu BN tỉnh, ăn được và:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032018442622950824,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "When healthy lifestyle changes alone do not control or lower high blood pressure, your provider may prescribe blood pressure medicines. These medicines act in different ways to lower blood pressure. When prescribing medicines, your provider also considers their effects on other conditions you may have, such as heart or kidney disease.\n\nKeep up your healthy lifestyle changes while taking these medicines. The combination of medicines and heart-healthy lifestyle changes can help control and lower your high blood pressure and prevent heart disease.\n\nTalk to your provider if you have any concerns about side effects from the medicines. Your provider may change the dose or give you a new medicine. To manage high blood pressure, many people need to take two or more medicines.\n\nThere are several common high blood pressure medicines your provider can prescribe:\n\nAngiotensin-converting enzyme inhibitors keep your blood vessels from narrowing as much.\n\nAngiotensin II receptor blockers also keep blood vessels from narrowing.\n\nCalcium channel blockers prevent calcium from entering the muscle cells of your heart and blood vessels. This allows blood vessels to relax.\n\nDiuretics remove extra water and sodium (salt) from your body, lowering the amount of fluid in your blood. The main diuretic for high blood pressure treatment is thiazide. Diuretics are often used with other high blood pressure medicines, sometimes in one combined pill.",
+        "title": "High Blood Pressure Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      },
+      {
+        "chunk_id": "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03177805800756621,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "If you have high blood pressure, your provider may recommend that you adopt a heart-healthy lifestyle to help lower and control high blood pressure.\n\nChoose heart-healthy foods such as those in the DASH eating plan. NHLBI-funded research has shown that DASH combined with a low-salt eating plan can be as effective as medicines in lowering high blood pressure. Living With the DASH Eating Plan and Tips to Reduce Salt and Sodium offer more information.\n\nAvoid or limit alcohol. Talk to your provider about how much alcohol you drink. You may need to limit it or stop drinking. Resources and support are available at the Alcohol Treatment Navigator from the National Institute on Alcohol Abuse and Alcoholism.\n\nGet regular physical activity. There are many health benefits to getting the recommended amount of physical activity each week. Studies have shown that physical activity can help lower and control high blood pressure levels. Even a small amount of physical activity may help, like walking for 10 minutes each day. Reducing the amount of time you sit each day can also help you achieve your blood pressure goal. Before starting any exercise program, ask your provider what level of activity is right for you.\n\nAim for a healthy weight. If you are an adult who is living with overweight or obesity, losing 5% to 10% of your weight over 6 months can improve your health. Even losing just 3% to 5% of your weight can improve blood pressure.\n\nQuit smoking. The Tips to Quit Smoking Fact Sheet has information about how to quit smoking. For free help and support to quit smoking, you can call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nManage stress. Learning how to manage stress and cope with problems can improve your mental and physical health. Relaxation techniques, talking to a counselor, and finding a support group can all help.",
+        "title": "High Blood Pressure Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-047",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1679473069998494,
+        "input_tokens": 310,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.10982084274292,
+        "reasoning": "off",
+        "seconds": 0.8101147669985949,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.64075102091324
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7995607330012717,
+        "input_tokens": 3928,
+        "output_tokens": 293,
+        "peak_gpu_gib": 57.01221752166748,
+        "reasoning": "low",
+        "seconds": 32.48096018100114,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.020669289554514
+      }
+    ],
+    "model_question": "Uống nước ép cần tây mỗi ngày có chữa khỏi tăng huyết áp không?",
+    "omitted": [],
+    "question": "Uống nước ép cần tây mỗi ngày có chữa khỏi tăng huyết áp không?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether drinking celery juice every day can cure high blood pressure. I need to check the provided documents for any mention of celery juice or its effect on high blood pressure.\n\nLooking through all the documents:\n- [1] discusses drug treatment for hypertension at the grassroots level\n- [2] discusses diet for type 2 diabetes, mentions salt, alcohol, fiber\n- [3] discusses blood pressure monitoring and treatment targets in diabetes\n- [4] discusses lifestyle changes for hypertension patients (diet, weight, alcohol, smoking, exercise, stress)\n- [5] discusses lifestyle changes for hypertension (salt, weight, alcohol, smoking, exercise, stress)\n- [6] discusses acute hyperglycemia\n- [7] discusses blood pressure medicines (ACE inhibitors, ARBs, calcium channel blockers, diuretics)\n- [8] discusses healthy lifestyle changes for hypertension (DASH diet, alcohol, physical activity, weight, smoking, stress)\n\nNone of the documents mention celery juice (nước ép cần tây) or any claim about it curing or treating high blood pressure. Therefore, I cannot provide evidence-based information on this topic from the provided documents.\n\nAccording to my instructions: \"Nếu tài liệu không có bằng chứng cho ý nào được hỏi, chỉ viết đúng: KHÔNG ĐỦ BẰNG CHỨNG\"",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "a7a17b1516749c709138c26fb43c9b45ae4eb05df690cfbc6a8faa46fde515e4",
+      "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+      "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+      "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+      "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+      "4ada6130e0f5780ac2308903a06fcbbfcc45d626b70ef7e76579b238e96662d9",
+      "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+      "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 33.557,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 32.501,
+      "retrieve": 0.014,
+      "route": 0.813,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "a7a17b1516749c709138c26fb43c9b45ae4eb05df690cfbc6a8faa46fde515e4",
+            "score": 0.031099324975891997
+          },
+          {
+            "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+            "score": 0.029877369007803793
+          },
+          {
+            "chunk_id": "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+            "score": 0.029877369007803793
+          },
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.029827662395050816
+          },
+          {
+            "chunk_id": "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+            "score": 0.029513888888888888
+          },
+          {
+            "chunk_id": "4ada6130e0f5780ac2308903a06fcbbfcc45d626b70ef7e76579b238e96662d9",
+            "score": 0.02844551282051282
+          },
+          {
+            "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075",
+            "score": 0.03177805800756621
+          }
+        ],
+        "query": "Uống nước ép cần tây mỗi ngày có chữa khỏi tăng huyết áp không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "08a086922aa73a9e4d7b5b2b95812a41b66d5181bdb92a55094172e24d1caf07",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

@@ -1,0 +1,1438 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": {
+      "accepted": false,
+      "additions": [],
+      "before": {
+        "conflict": 0,
+        "supported": 1,
+        "unconfirmed": 1
+      },
+      "dropped_parts": [],
+      "parts": [],
+      "policy": "missing_part_quotes",
+      "reason": "no_missing_parts",
+      "refused_additions": []
+    },
+    "created_utc": "2026-10-25T11:57:11+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1355,
+                  "start": 959,
+                  "text": "- Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Người bệnh dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                2
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 669,
+                  "start": 586,
+                  "text": "- Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            959,
+            1355
+          ]
+        ],
+        "2": [
+          [
+            586,
+            669
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false,
+      "withheld_citations": [
+        3
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "853d76a316ba125e8f222b213f088d9aa69e8a9702580e13651ab7d7211a4e7b",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              135.5,
+              85.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              409.5,
+              106.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              293.9,
+              127.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              134.1,
+              527.1,
+              165.8
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              168.6,
+              527.1,
+              217.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              220.2,
+              527.1,
+              251.7
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              254.5,
+              527.1,
+              372.8
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              375.2,
+              527.1,
+              424.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              427.0,
+              527.1,
+              527.5
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.031746031746031744,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3. Xử trí Thực hiện các biện pháp cấp cứu ban đầu theo các bước ABC Các biện pháp điều trị cấp cứu đặc hiệu a) Truyền glucose tĩnh mạch - Nếu đã có đường truyền tĩnh mạch, tiêm 50 ml dung dịch glucose 50% (chứa đựng xấp xỉ 25g glucose, có thể giải quyết được hầu hết các giai đoạn hạ đường máu). - Theo dõi tình trạng ý thức bệnh nhân và kiểm tra lại đường máu mao mạch 15 – 30 phút sau tiêm glucose 50%. - Nhắc lại các liều dung dịch glucose 50% hoặc truyền tĩnh mạch dung dịch glucose 5 – 10% có thể cần thiết để duy trì nồng độ glucose máu phù hợp. Thiếu glucose não (rối loạn ý thức, các biểu hiện giống co giật, các tổn thương thần kinh trung ương) có thể phải mất một thời gian mới hồi phục hoàn toàn được. Nếu các bất thường vẫn còn tồn tại trên 30 phút sau khi truyền glucose và hạ đường máu không trở lại (không còn hạ đường máu) thì phải tìm kiếm các nguyên nhân khác bằng chụp CT sọ não và các xét nghiệm phù hợp b) Ăn uống đường miệng: Ngay khi bệnh nhân tỉnh lại (hoặc bệnh nhân còn tỉnh), nước hoa quả (vd: nước táo, nước nho; 300 ml chứa khoảng 15g glucose) là sự lựa chọn tốt để duy trì nồng độ glucose máu, hoặc một bữa ăn nhẹ là phù hợp c) Glucagon: Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon. Thời gian đáp ứng vào khoảng 10 – 15 phút, và buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến.",
+        "title": "PHẦN 6 / 3. Xử trí",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          42
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              164.3,
+              171.7,
+              178.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              184.6,
+              527.1,
+              199.1
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              199.8,
+              515.6,
+              214.1
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              220.5,
+              527.1,
+              235.0
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              235.7,
+              527.1,
+              279.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              286.4,
+              527.1,
+              300.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              301.5,
+              527.1,
+              375.7
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              382.1,
+              522.6,
+              396.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              403.1,
+              527.1,
+              417.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              418.1,
+              527.1,
+              447.5
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              453.8,
+              527.1,
+              468.3
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              469.0,
+              527.1,
+              498.3
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              504.7,
+              527.1,
+              519.2
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              519.9,
+              467.7,
+              534.2
+            ],
+            "page": 42
+          }
+        ],
+        "retrieval_score": 0.029910714285714284,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Khuyến cáo: a) Với các BN có nguy cơ hạ đường huyết: cần hỏi bệnh kỹ các cơn hạ đường huyết có triệu chứng và hạ đường huyết không triệu chứng mỗi lần thăm khám b) Với người bệnh dùng các nhóm thuốc có nguy cơ hạ đường huyết (insulin, SU) cần theo dõi, đánh giá, sàng lọc và hướng dẫn nhận biết nguy cơ và sự tái xuất hiện những cơn hạ đường huyết do người bệnh có thể không biết cơn hạ đường huyết c) Điều trị cơn hạ đường huyết cho người bệnh tỉnh táo, tự uống được (Glucose huyết <3,9 mmol/L hay 70mg/dL) bằng 15-20g glucose pha nước uống, hoặc bất cứ loại thực phẩm nào chứa carbonhydrate có glucose dùng thay thế. Thử lại glucose huyết mao mạch sau 15 phút. Nếu vẫn còn thấp, điều trị nhắc lại liều như trên. Nếu glucose huyết về bình thường: cho người bệnh ăn nhẹ ngay để tránh nguy cơ tái xuất hiện hạ glucose huyết. d) Người bệnh hạ glucose huyết mức độ 2 trở lên cần được tiêm glucagon (nếu có) e) Người bệnh có nhiều cơn hạ đường huyết, hạ đường huyết không triệu chứng hoặc hạ đường huyết nặng cần được rà soát lại phác đồ điều trị, tìm nguyên nhân và có kế hoạch điều trị phù hợp. f) Với những BN đang điều trị bằng insulin mà xuất hiện hạ đường huyết không nhận biết, hạ đường huyết mức độ nặng thì cần điều chỉnh nới lỏng mục tiêu kiểm soát đường huyết trong vài tuần, nhằm giảm nguy cơ hạ đường huyết. g) Cần đánh giá chức năng nhận thức cho những BN có nhiều cơn hạ đường huyết hoặc cơn hạ đường huyết nặng để kịp thời điều chỉnh phác đồ điều trị",
+        "title": "PHẦN 6 / 1. Khuyến cáo:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          26,
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.9,
+              43.9,
+              200.1,
+              58.2
+            ],
+            "page": 26
+          },
+          {
+            "bbox": [
+              72.0,
+              57.7,
+              571.7,
+              275.6
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.029877369007803793,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "C. Chẩn đoán ĐTĐ - Cần chuyển khẩn cấp tới bệnh viện. Liên hệ với tuyến trên để được hướng dẫn thêm - Dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định. Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát. 2. Xử trí cấp cứu hạ glucose máu - Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. - Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15g glucose tương ứng 75 mL glucose 20%; hoặc 150 mL glucose10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / C. Chẩn đoán ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.028381642512077296,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "12292154074429f3ee08117132861011eff7a9d389c3023176f5ec0f4e6c13d4",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_tests",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "NIDDK, Xét nghiệm và chẩn đoán",
+        "text": "The fasting plasma glucose (FPG) test measures your blood glucose level at a single point in time. For the most reliable results, your doctor will give you the test in the morning after you have fasted for at least 8 hours. Fasting means having nothing to eat or drink except sips of water.",
+        "title": "Diabetes Tests & Diagnosis / What tests are used to diagnose diabetes? / Fasting plasma glucose test",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      },
+      {
+        "chunk_id": "52e37902b154f5dd51986a2fb30c98b57c6283224d679649980b2cc72d7c0540",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_tests",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "NIDDK, Xét nghiệm và chẩn đoán",
+        "text": "The oral glucose tolerance test (OGTT) helps doctors detect type 2 diabetes, prediabetes, and gestational diabetes. However, the OGTT is a more expensive test than the FPG test and the glucose challenge test, and it is not as easy to give. Before the test, you will need to fast for at least 8 hours. A health care professional will take a blood sample to measure your glucose level after fasting. Next, you will drink a liquid that is high in sugar. Another blood sample is taken 2 hours later to check your blood glucose level. If your blood glucose level is high, you may have diabetes.",
+        "title": "Diabetes Tests & Diagnosis / What tests are used to diagnose diabetes? / Oral glucose tolerance test",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-003",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1622316109996973,
+        "input_tokens": 325,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11467981338501,
+        "reasoning": "off",
+        "seconds": 0.7960919279994414,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.792954373486515
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.8830651049993321,
+        "input_tokens": 4272,
+        "output_tokens": 523,
+        "peak_gpu_gib": 57.09740161895752,
+        "reasoning": "low",
+        "seconds": 57.02690940699995,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.171108963092479
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16419298399978288,
+        "input_tokens": 184,
+        "output": "{\"translations\": [\"The patient uses a dose of 75g glucose, dissolved in 250-300 mL of water, drunk in 5 minutes.\"]}",
+        "output_tokens": 38,
+        "peak_gpu_gib": 56.07836961746216,
+        "reasoning": "off",
+        "seconds": 4.082577717999811,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.307844853132996
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1616857600001822,
+        "input_tokens": 210,
+        "output": "{\n  \"translations\": [\n    \"Bệnh nhân sử dụng một liều 75g glucose, được hòa tan trong 250-300 mL nước, uống trong 5 phút.\"\n  ]\n}",
+        "output_tokens": 50,
+        "peak_gpu_gib": 56.085721492767334,
+        "reasoning": "off",
+        "seconds": 5.362302280000222,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.32435312095049
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.234733887999937,
+        "input_tokens": 1025,
+        "output": "{\"edits\": [{\"claim\": \"Y1\", \"action\": \"quote\", \"source\": \"S1\", \"text\": \"\"}]}",
+        "output_tokens": 31,
+        "peak_gpu_gib": 56.28923416137695,
+        "reasoning": "off",
+        "seconds": 3.4622794050001175,
+        "stage": "revise",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.95363902613716
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1686109510001188,
+        "input_tokens": 264,
+        "output": "{\n  \"translations\": [\n    \"The oral glucose tolerance test must be performed according to the guidelines of the World Health Organization: the patient fasts from midnight before the test, uses a quantity of 75g glucose, dissolved in 250-300 mL of water, drunk in 5 minutes;\",\n    \"in the 3 previous days the patient eats a diet containing approximately 150-200 grams of carbohydrate per day, does not have acute diseases and does not use drugs that increase blood glucose.\"\n  ]\n}",
+        "output_tokens": 119,
+        "peak_gpu_gib": 56.09940767288208,
+        "reasoning": "off",
+        "seconds": 12.704987060999883,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.366400723483672
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1626147850001871,
+        "input_tokens": 279,
+        "output": "{\n  \"translations\": [\n    \"Xét nghiệm dung nạp glucose đường uống phải được thực hiện theo các hướng dẫn của Tổ chức Y tế Thế giới: bệnh nhân nhịn ăn từ nửa đêm trước khi xét nghiệm, sử dụng một lượng 75g glucose, được hòa tan trong 250-300 mL nước, uống trong 5 phút;\",\n    \"trong 3 ngày trước đó bệnh nhân ăn một chế độ ăn chứa khoảng 150-200 gram carbohydrate mỗi ngày, không có các bệnh cấp tính và không sử dụng các thuốc làm tăng glucose máu.\"\n  ]\n}",
+        "output_tokens": 131,
+        "peak_gpu_gib": 56.1028037071228,
+        "reasoning": "off",
+        "seconds": 14.014467009999862,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.347483561560097
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16359451600055763,
+        "input_tokens": 313,
+        "output": "{\"missing\": []}",
+        "output_tokens": 6,
+        "peak_gpu_gib": 56.110498905181885,
+        "reasoning": "off",
+        "seconds": 0.6971928100001605,
+        "stage": "cover_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.605940729650696
+      }
+    ],
+    "model_question": "Khi làm nghiệm pháp dung nạp glucose bằng đường uống, người bệnh uống bao nhiêu gam glucose, pha trong bao nhiêu nước và uống trong bao lâu?",
+    "omitted": [],
+    "question": "Khi làm nghiệm pháp dung nạp glucose bằng đường uống, người bệnh uống bao nhiêu gam glucose, pha trong bao nhiêu nước và uống trong bao lâu?",
+    "raw_answer": "- Người bệnh dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút [1].\n- Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút [2].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the oral glucose tolerance test (OGTT) - specifically how many grams of glucose the patient drinks, how much water it's mixed in, and how long they take to drink it.\n\nLet me look through the documents:\n\nFrom [1] (Bộ Y tế 2020): \"Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút\"\n\nFrom [2] (Bộ Y tế 2019): \"Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút.\"\n\nFrom [8] (NIDDK): \"Next, you will drink a liquid that is high in sugar.\" - This doesn't give specific numbers.\n\nSo the answer is:\n- 75g glucose\n- hòa trong 250-300 mL nước (from [1]) or 250ml nước trắng (from [2])\n- uống trong 5 phút\n\nI'll use the source that gives the most complete information. Source [1] says 250-300 mL, source [2] says 250ml. Both say 5 phút. I should report both or pick the one that's most directly answering. Let me provide both pieces of information clearly.\n\nActually, let me re-read the instructions: \"Khi một câu của tài liệu tiếng Việt trả lời trực tiếp ý được hỏi, chép lại trọn câu đó\"\n\nSource [1] has the most complete sentence: \"BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút\"\n\nSource [2]: \"Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút.\"\n\nBoth answer the question. I'll present both.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "853d76a316ba125e8f222b213f088d9aa69e8a9702580e13651ab7d7211a4e7b",
+      "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+      "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "12292154074429f3ee08117132861011eff7a9d389c3023176f5ec0f4e6c13d4",
+      "52e37902b154f5dd51986a2fb30c98b57c6283224d679649980b2cc72d7c0540"
+    ],
+    "review_state": "flagged_answer",
+    "revision": {
+      "accepted": false,
+      "added_documents": [],
+      "after": {
+        "conflict": 0,
+        "supported": 1,
+        "unconfirmed": 2
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 1,
+        "unconfirmed": 1
+      },
+      "edits": [
+        {
+          "action": "quote",
+          "citations": [
+            1
+          ],
+          "claim": 0,
+          "label": "Y1",
+          "quoted": "Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết.",
+          "sources": [
+            "S1"
+          ],
+          "text": ""
+        }
+      ],
+      "initial_answer": "- Người bệnh dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút [1].\n- Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút [2].",
+      "policy": "claim_quote_revision",
+      "reason": "no_gain",
+      "refused_edits": [],
+      "revised_answer": "- Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết [1].\n- Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút [2].",
+      "targets": [
+        0
+      ],
+      "trigger": "failed_claims"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 102.046,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 1
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "cover": 0.7,
+      "generate": 57.045,
+      "retrieve": 0.014,
+      "revise": 3.651,
+      "route": 0.799,
+      "verify": 10.593,
+      "verify_revision": 28.803
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "853d76a316ba125e8f222b213f088d9aa69e8a9702580e13651ab7d7211a4e7b",
+            "score": 0.031746031746031744
+          },
+          {
+            "chunk_id": "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+            "score": 0.029910714285714284
+          },
+          {
+            "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+            "score": 0.029877369007803793
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.028381642512077296
+          },
+          {
+            "chunk_id": "12292154074429f3ee08117132861011eff7a9d389c3023176f5ec0f4e6c13d4",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "52e37902b154f5dd51986a2fb30c98b57c6283224d679649980b2cc72d7c0540",
+            "score": 0.032266458495966696
+          }
+        ],
+        "query": "Khi làm nghiệm pháp dung nạp glucose bằng đường uống, người bệnh uống bao nhiêu gam glucose, pha trong bao nhiêu nước và uống trong bao lâu?",
+        "stage": "retrieve"
+      },
+      {
+        "claim": 0,
+        "hits": [
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "fc96577bf42d8cd43302e5f5f0d5f559a0e8d5bf0009f1a759b8329b8615d83b",
+            "score": 0.030621785881252923
+          }
+        ],
+        "query": "Người bệnh dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút.",
+        "stage": "claim_search"
+      },
+      {
+        "accepted": false,
+        "edits": 1,
+        "reason": "no_gain",
+        "refused": 0,
+        "stage": "revise"
+      },
+      {
+        "accepted": false,
+        "reason": "no_missing_parts",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Người bệnh dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút.\n- Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Người bệnh dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút.",
+          "- Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.23316079378128052,
+          "binding": "not_table",
+          "claim": "Người bệnh dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9874186515808105,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.23316079378128052,
+              0.5164827704429626,
+              0.2503564655780792
+            ],
+            "relation": "closest",
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 91,
+            "kept": 85,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 814,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 770,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 735,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 765,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 674,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 1330,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "comparator_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0031483855564147234,
+              0.00943296030163765,
+              0.9874186515808105
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.23316079378128052,
+                0.5164827704429626,
+                0.2503564655780792
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.12111468613147736,
+                0.690373957157135,
+                0.18851134181022644
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1161310225725174,
+                0.7386946082115173,
+                0.14517435431480408
+              ],
+              "unit_index": 22,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh nhân sử dụng một liều 75g glucose, được hòa tan trong 250-300 mL nước, uống trong 5 phút.",
+            "binding": "not_table",
+            "english": "The patient uses a dose of 75g glucose, dissolved in 250-300 mL of water, drunk in 5 minutes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.377098023891449,
+          "binding": "not_table",
+          "claim": "Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút.",
+          "flags": [
+            "comparator_mismatch",
+            "copies_unit",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.7027505040168762,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 91,
+            "kept": 85,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 814,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 770,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 735,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 765,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 674,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 1330,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "copied_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.00086155318422243,
+              0.2963879406452179,
+              0.7027505040168762
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2
+          ],
+          "supporting_units": [
+            [
+              2,
+              7
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "copies_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.377098023891449,
+                0.39653462171554565,
+                0.22636736929416656
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.2656523883342743,
+                0.5255013704299927,
+                0.20884619653224945
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                6,
+                7
+              ]
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.08691702038049698,
+                0.7459213733673096,
+                0.16716165840625763
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 1,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        1
+      ],
+      "spans": {
+        "2": [
+          [
+            586,
+            669
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "3a0d58b4911793dba240346443c097b1f47ed980c6d139f2d505ff1a9d78cd89",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

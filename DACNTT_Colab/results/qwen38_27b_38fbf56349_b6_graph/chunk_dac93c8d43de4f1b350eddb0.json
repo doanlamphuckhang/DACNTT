@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 355,
+        "output_tokens": 791,
+        "seconds": 85.5836607650017
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý thận do đái tháo đường",
+        "name": "biến chứng thận do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm bệnh nhân bị biến chứng thận do đái tháo đường chưa cần lọc máu",
+        "name": "người bệnh thận do ĐTĐ không lọc thận",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Phương pháp can thiệp dinh dưỡng",
+        "name": "chế độ ăn",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Lượng protein trong khẩu phần ăn",
+        "name": "khẩu phần đạm",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức khuyến cáo về lượng đạm",
+        "name": "0,8 g/kg cân nặng/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hợp chất cần hạn chế trong chế độ ăn",
+        "name": "natri",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức giới hạn natri được khuyến cáo",
+        "name": "< 2.300 mg/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hợp chất cần hạn chế trong chế độ ăn",
+        "name": "kali",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "khuyến cáo, biến chứng thận, ĐTĐ",
+        "relation": "Chế độ ăn được khuyến cáo cho người bệnh thận do ĐTĐ không lọc thận",
+        "source": "chế độ ăn",
+        "target": "người bệnh thận do ĐTĐ không lọc thận"
+      },
+      {
+        "keywords": "đạm, dinh dưỡng, mức khuyến cáo",
+        "relation": "Khẩu phần đạm xấp xỉ 0,8 g/kg cân nặng/ngày được khuyến cáo",
+        "source": "khẩu phần đạm",
+        "target": "0,8 g/kg cân nặng/ngày"
+      },
+      {
+        "keywords": "dinh dưỡng, protein",
+        "relation": "Chế độ ăn bao gồm khẩu phần đạm xấp xỉ 0,8 g/kg cân nặng/ngày",
+        "source": "chế độ ăn",
+        "target": "khẩu phần đạm"
+      },
+      {
+        "keywords": "hạn chế, natri, dinh dưỡng",
+        "relation": "Chế độ ăn yêu cầu hạn chế natri",
+        "source": "chế độ ăn",
+        "target": "natri"
+      },
+      {
+        "keywords": "giới hạn, natri, liều lượng",
+        "relation": "Natri được hạn chế ở mức < 2.300 mg/ngày",
+        "source": "natri",
+        "target": "< 2.300 mg/ngày"
+      },
+      {
+        "keywords": "hạn chế, kali, dinh dưỡng",
+        "relation": "Chế độ ăn yêu cầu hạn chế kali",
+        "source": "chế độ ăn",
+        "target": "kali"
+      }
+    ]
+  },
+  "result_sha256": "9076aff8eac18f41a552f04cfaf7ea9f6263047230308190010fce0087c7f9f1",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

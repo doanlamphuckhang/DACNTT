@@ -1,0 +1,1201 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T19:27:11+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 212,
+                  "start": 160,
+                  "text": "Tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020, tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất cho biến chứng thận."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 395,
+                  "start": 268,
+                  "text": "BN có tỷ số A/C > 30mg/g và/hoặc eGFR < 60mL/ph/1,73m2 da được định nghĩa là bệnh thận do ĐTĐ và theo dõi sát hơn (mỗi 6 tháng)"
+                }
+              ],
+              "reason": "translation_not_equivalent",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Người bệnh có tỷ số A/C > 30 mg/g và/hoặc eGFR < 60 mL/ph/1,73m² da được định nghĩa là bệnh thận do đái tháo đường."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                7
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 62,
+                  "start": 0,
+                  "text": "Most people with diabetic kidney disease do not have symptoms."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo trang NIDDK, đa số người bị bệnh thận do đái tháo đường không có triệu chứng."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            160,
+            212
+          ],
+          [
+            268,
+            395
+          ]
+        ],
+        "7": [
+          [
+            0,
+            62
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n1. Cần tầm soát biến chứng thận cho người bệnh ĐTĐ típ 1 sau 5 năm và người bệnh ĐTĐ típ 2 ngay khi chẩn đoán. Tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất. Tầm soát và đánh giá lại tối thiểu 6-12 tháng một lần. BN có tỷ số A/C > 30mg/g và/hoặc eGFR < 60mL/ph/1,73m2 da được định nghĩa là bệnh thận do ĐTĐ và theo dõi sát hơn (mỗi 6 tháng)",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.030158730158730156,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.0293236301369863,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n2. Kiểm soát đường huyết chặt chẽ là nền tảng để phòng ngừa và làm chậm biến chứng thận do ĐTĐ. Metformin là thuốc lựa chọn đầu tay trừ khi có chống chỉ định (eGFR < 30mL/ph/1,73m2 da). Ức chế SGLT-2 được chỉ định là thuốc hàng thứ nhì khi có tỷ số A/C > 30 mg/g. Nếu có nguy cơ cao tim mạch kèm theo, đồng vận thụ thể GLP-1 được xem xét chỉ định.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              215.7,
+              87.1
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              95.5,
+              527.1,
+              110.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              110.6,
+              369.1,
+              125.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              131.3,
+              527.1,
+              145.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              146.5,
+              486.2,
+              160.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              167.2,
+              527.1,
+              181.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              182.4,
+              232.7,
+              196.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              203.2,
+              527.1,
+              217.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              218.3,
+              527.1,
+              262.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              269.0,
+              527.1,
+              283.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              284.1,
+              527.1,
+              313.4
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              87.7,
+              320.4,
+              524.3,
+              334.8
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.02674825174825175,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Biến chứng thận: a) Ít nhất mỗi năm một lần đánh giá albumin niệu và mức lọc cầu thận ở tất cả các BN ĐTĐ típ 2, không kể đang điều trị như thế nào b) BN có albumin niệu > 30 mg/g creatinine và/ hoặc mức lọc cầu thận eGFR< 60 mL/phút/1,73m2 cần đánh giá hai lần một năm nhằm định hướng điều trị c) Cần tối ưu kiểm soát đường huyết để giảm nguy cơ hoặc làm chậm quá trình tiến triển bệnh thận mạn d) Bênh nhân ĐTĐ típ 2 mắc kèm bệnh thận do ĐTĐ, cân nhắc sử dụng Ức chế SGLT2 ở BN có độ lọc cầu thận ≥30 mL/phút/1,73m2 và albumin niệu >30 mg/g creatinine, đặc biệt ở những BN có albumin niệu ≥300 mg/g creatinine, để giảm nguy cơ tiến triển bệnh thận mạn và biến cố tim mạch hoặc cả hai. e) BN có bệnh thận mạn có gia tăng nguy cơ gặp biến cố tim mạch, sử dụng GLP-1 RA có thể giảm nguy cơ tiến triển almumin niệu và biến cố tim mạch hoặc cả hai. Bảng 8. Các xét nghiệm đánh giá và theo dõi biểu hiện của biến chứng thận do",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.2. Biến chứng thận:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              180.4,
+              146.8,
+              431.7,
+              161.1
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              188.3,
+              527.1,
+              262.4
+            ],
+            "page": 10
+          },
+          {
+            "bbox": [
+              85.1,
+              269.1,
+              527.1,
+              432.9
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.026387470207694927,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC Bệnh đái tháo đường là bệnh rối loạn chuyển hóa, có đặc điểm tăng glucose huyết mạn tính do khiếm khuyết về tiết insulin, về tác động của insulin, hoặc cả hai. Tăng glucose mạn tính trong thời gian dài gây nên những rối loạn chuyển hóa carbohydrate, protide, lipide, gây tổn thương ở nhiều cơ quan khác nhau, đặc biệt ở tim và mạch máu, thận, mắt, thần kinh. Theo Liên đoàn Đái tháo đường Quốc tế (IDF), năm 2019 toàn thế giới có 463 triệu người (trong độ tuổi 20-79) bị bệnh đái tháo đường (ĐTĐ), dự kiến sẽ đạt 578 triệu người vào năm 2030 và 700 triệu người vào năm 2045. Ước tính hơn 4 triệu người trong độ tuổi từ 20-79 đã tử vong vì các nguyên nhân liên quan đến ĐTĐ trong năm 2019. Bên cạnh đó, cùng với việc tăng sử dụng thực phẩm không thích hợp, ít hoặc không hoạt động thể lực ở trẻ em, bệnh ĐTĐ típ 2 đang có xu hướng tăng ở cả trẻ em, trở thành vấn đề sức khỏe cộng đồng nghiêm trọng. Bệnh ĐTĐ gây nên nhiều biến chứng nguy hiểm, là nguyên nhân hàng đầu gây bệnh tim mạch, mù lòa, suy thận, và cắt cụt chi.",
+        "title": "PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": 0.025448143405889884,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e15f8a00bae1f1007d9cb5cc3a19c3e19119bd87e13eac924d374bbe8c0dfd26",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Most people with diabetic kidney disease do not have symptoms. The only way to know if you have diabetic kidney disease is to get your kidneys checked. Health care professionals use blood and urine tests to check for diabetic kidney disease. Your health care professional will check your urine for albumin and will also do a blood test to see how well your kidneys are filtering your blood. You should get tested every year for kidney disease if you have type 2 diabetes have had type 1 diabetes for more than 5 years Health care professionals use blood and urine tests to check for kidney disease.",
+        "title": "Diabetic Kidney Disease / How can I tell if I have diabetic kidney disease?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_kidney_disease",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03125,
+        "source_label": "NIDDK, Bệnh thận do đái tháo đường",
+        "text": "Blood pressure is the force of your blood against the wall of your blood vessels. High blood pressure makes your heart work too hard. It can cause heart attack, stroke, and kidney disease. Your health care team will also work with you to help you set and reach your blood pressure goal. The blood pressure goal for most people with diabetes is below 140/90 mm Hg. Ask your health care team what your goal should be. Protect your kidneys by keeping your blood pressure under control. Medicines that lower blood pressure can also help slow kidney damage. Two types of blood pressure medicines, ACE inhibitors and ARBs, play a special role in protecting your kidneys. Each has been found to slow kidney damage in people with diabetes who have high blood pressure and DKD. The names of these medicines end in –pril or –sartan. ACE inhibitors and ARBs are not safe for women who are pregnant.",
+        "title": "Diabetic Kidney Disease / How can I keep my kidneys healthy if I have diabetes? / Control your blood pressure",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "MLT-015",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16767159500159323,
+        "input_tokens": 356,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.12169599533081,
+        "reasoning": "off",
+        "seconds": 0.8230146499990951,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.505316399905757
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7787586010017549,
+        "input_tokens": 3815,
+        "output_tokens": 376,
+        "peak_gpu_gib": 56.9837121963501,
+        "reasoning": "low",
+        "seconds": 41.322435381000105,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.09917328282358
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16488814799959073,
+        "input_tokens": 222,
+        "output": "{\n  \"translations\": [\n    \"Patients with an A/C ratio > 30 mg/g and/or eGFR < 60 mL/min/1.73m² body surface area are defined as having diabetic kidney disease.\",\n    \"According to the NIDDK page, most people with diabetic kidney disease have no symptoms.\"\n  ]\n}",
+        "output_tokens": 78,
+        "peak_gpu_gib": 56.08843755722046,
+        "reasoning": "off",
+        "seconds": 8.454047903003811,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.226349423958881
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16442452600313118,
+        "input_tokens": 238,
+        "output": "{\n  \"translations\": [\n    \"Bệnh nhân có tỷ lệ A/C > 30 mg/g và/hoặc eGFR < 60 mL/min/1.73m² diện tích bề mặt cơ thể được xác định là mắc bệnh thận do đái tháo đường.\",\n    \"Theo trang NIDDK, hầu hết những người mắc bệnh thận do đái tháo đường không có triệu chứng.\"\n  ]\n}",
+        "output_tokens": 94,
+        "peak_gpu_gib": 56.09205865859985,
+        "reasoning": "off",
+        "seconds": 10.194909391000692,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.220287929481374
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1672269310001866,
+        "input_tokens": 270,
+        "output": "{\"verdicts\": [\"same\"]}",
+        "output_tokens": 9,
+        "peak_gpu_gib": 56.10076713562012,
+        "reasoning": "off",
+        "seconds": 1.0326486299964017,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.715452418729651
+      }
+    ],
+    "model_question": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm nào tầm soát biến chứng thận hiệu quả nhất và ngưỡng nào thì được định nghĩa là bệnh thận do đái tháo đường; trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường có triệu chứng không?",
+    "omitted": [],
+    "question": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm nào tầm soát biến chứng thận hiệu quả nhất và ngưỡng nào thì được định nghĩa là bệnh thận do đái tháo đường; trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường có triệu chứng không?",
+    "raw_answer": "- Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020, tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất cho biến chứng thận [1].\n- Người bệnh có tỷ số A/C > 30 mg/g và/hoặc eGFR < 60 mL/ph/1,73m² da được định nghĩa là bệnh thận do đái tháo đường [1].\n- Theo trang NIDDK, đa số người bị bệnh thận do đái tháo đường không có triệu chứng [7].",
+    "reasoning": "low",
+    "reasoning_text": "The user asks three things:\n1. According to the Ministry of Health 2020 guidelines, which test is the most effective for screening kidney complications?\n2. What threshold defines diabetic kidney disease?\n3. According to the NIDDK page, do most people with diabetic kidney disease have symptoms?\n\nLet me find the evidence:\n\n1. From [1]: \"Tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất.\" - This directly answers which test is most effective.\n\n2. From [1]: \"BN có tỷ số A/C > 30mg/g và/hoặc eGFR < 60mL/ph/1,73m2 da được định nghĩa là bệnh thận do ĐTĐ\" - This gives the threshold.\n\n3. From [7]: \"Most people with diabetic kidney disease do not have symptoms.\" - This answers whether most people have symptoms.\n\nNow let me format the answer according to the rules:\n- Each point on one line\n- Each sentence is complete with subject\n- Include citation codes\n- For English source, translate faithfully\n- Write in Vietnamese\n- No bold, no headers, no tables\n- Use bullet points \"- \" if needed",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+      "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+      "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "e15f8a00bae1f1007d9cb5cc3a19c3e19119bd87e13eac924d374bbe8c0dfd26",
+      "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 64.008,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "en": 1,
+        "vi": 1
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 41.341,
+      "retrieve": 0.016,
+      "route": 0.826,
+      "verify": 21.61
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "17f9b0ad1ef5e0edc7fbf112384ed18bdd8172bde76eb42165b4002995abe364",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+            "score": 0.0293236301369863
+          },
+          {
+            "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+            "score": 0.02674825174825175
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": 0.026387470207694927
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.025448143405889884
+          },
+          {
+            "chunk_id": "e15f8a00bae1f1007d9cb5cc3a19c3e19119bd87e13eac924d374bbe8c0dfd26",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "1af1301135df0f595901c7f3ff3a84cb18ca8fa4893ba5d367a7dbbc3664f640",
+            "score": 0.03125
+          }
+        ],
+        "query": "Theo hướng dẫn Bộ Y tế 2020, xét nghiệm nào tầm soát biến chứng thận hiệu quả nhất và ngưỡng nào thì được định nghĩa là bệnh thận do đái tháo đường; trang NIDDK cho biết đa số người bị bệnh thận do đái tháo đường có triệu chứng không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020, tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất cho biến chứng thận.\n- Người bệnh có tỷ số A/C > 30 mg/g và/hoặc eGFR < 60 mL/ph/1,73m² da được định nghĩa là bệnh thận do đái tháo đường.\n- Theo trang NIDDK, đa số người bị bệnh thận do đái tháo đường không có triệu chứng.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020, tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất cho biến chứng thận.",
+          "- Người bệnh có tỷ số A/C > 30 mg/g và/hoặc eGFR < 60 mL/ph/1,73m² da được định nghĩa là bệnh thận do đái tháo đường.",
+          "- Theo trang NIDDK, đa số người bị bệnh thận do đái tháo đường không có triệu chứng."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9915168285369873,
+          "binding": "not_table",
+          "claim": "Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020, tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất cho biến chứng thận.",
+          "contradicted_elsewhere": [
+            2
+          ],
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "restates_unit"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.8481622338294983,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1369,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 646,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 651,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "restated_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0019240708788856864,
+              0.14991365373134613,
+              0.8481622338294983
+            ],
+            "unit_index": 20,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "restates_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9915168285369873,
+                0.006062658969312906,
+                0.002420581178739667
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.9758791923522949,
+                0.0114092156291008,
+                0.012711536139249802
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.022178970277309418,
+                0.9578729867935181,
+                0.019948042929172516
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.5583781599998474,
+          "binding": "not_table",
+          "claim": "Người bệnh có tỷ số A/C > 30 mg/g và/hoặc eGFR < 60 mL/ph/1,73m² da được định nghĩa là bệnh thận do đái tháo đường.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.7891232967376709,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.4082150161266327,
+              0.20912858843803406,
+              0.382656455039978
+            ],
+            "relation": "closest",
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 73,
+            "kept": 69,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1356,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 633,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 638,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 840,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "comparator_mismatch",
+              "unit_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.11398667097091675,
+              0.09689006209373474,
+              0.7891232967376709
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8740315437316895,
+                0.09722378104925156,
+                0.028744693845510483
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7729628086090088,
+                0.19997157156467438,
+                0.02706565335392952
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.758649468421936,
+                0.23017141222953796,
+                0.011179178953170776
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh nhân có tỷ lệ A/C > 30 mg/g và/hoặc eGFR < 60 mL/min/1.73m² diện tích bề mặt cơ thể được xác định là mắc bệnh thận do đái tháo đường.",
+            "binding": "not_table",
+            "english": "Patients with an A/C ratio > 30 mg/g and/or eGFR < 60 mL/min/1.73m² body surface area are defined as having diabetic kidney disease.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9377821683883667,
+          "binding": "not_table",
+          "claim": "Theo trang NIDDK, đa số người bị bệnh thận do đái tháo đường không có triệu chứng.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "claim_not_verified",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 45,
+            "kept": 45,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.8598924875259399,
+              0.14010751247406006,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            7
+          ],
+          "supporting_units": [
+            [
+              7,
+              0
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9377821683883667,
+                0.0622178316116333,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8598924875259399,
+                0.14010751247406006,
+                0.0
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.6757983565330505,
+                0.32420164346694946,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo trang NIDDK, hầu hết những người mắc bệnh thận do đái tháo đường không có triệu chứng.",
+            "binding": "not_table",
+            "english": "According to the NIDDK page, most people with diabetic kidney disease have no symptoms.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "translation_not_equivalent": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 1,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        0,
+        2
+      ],
+      "spans": {
+        "1": [
+          [
+            160,
+            212
+          ]
+        ],
+        "7": [
+          [
+            0,
+            62
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "32513008dd5ae2bd6edf3a27254a44e7177df8b8f959a8f5091bb54f5062e758",
+  "run_key": "5c651d502c73f46fba97437954bab6cad1636241b94910151b7c61455e480b07"
+}

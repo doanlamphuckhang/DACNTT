@@ -1,0 +1,50 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 293,
+        "output_tokens": 360,
+        "seconds": 38.70569691599667
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm máu để sàng lọc mức cholesterol không lành mạnh",
+        "name": "lipid panel",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Mức cholesterol không lành mạnh cần được sàng lọc",
+        "name": "unhealthy cholesterol levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yêu cầu nhịn ăn từ 8 đến 12 giờ trước khi xét nghiệm",
+        "name": "fast for 8 to 12 hours",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Xét nghiệm liên quan đến lipoprotein",
+        "name": "lipoprotein panel",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "sàng lọc, cholesterol, xét nghiệm máu",
+        "relation": "Lipid panel được sử dụng để sàng lọc mức cholesterol không lành mạnh",
+        "source": "lipid panel",
+        "target": "unhealthy cholesterol levels"
+      },
+      {
+        "keywords": "nhịn ăn, chuẩn bị xét nghiệm, thời gian",
+        "relation": "Bệnh nhân có thể được yêu cầu nhịn ăn 8 đến 12 giờ trước khi thực hiện lipoprotein panel",
+        "source": "fast for 8 to 12 hours",
+        "target": "lipoprotein panel"
+      }
+    ]
+  },
+  "result_sha256": "4e86ccd0cd74dd8de4fa3b831275b65e92cddcd8289e936f3c70ca24deaad2b8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,1815 @@
+{
+  "result": {
+    "baseline": {
+      "label": "MASS-RAG",
+      "name": "mass_rag",
+      "paper": "Xiao et al., Findings of ACL 2026, arXiv:2604.18509",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T04:03:26+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Dựa trên các tài liệu bằng chứng đã cung cấp:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 47,
+                  "start": 0,
+                  "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG"
+                },
+                {
+                  "citation_id": 3,
+                  "end": 168,
+                  "start": 52,
+                  "text": "Chế độ ăn với khẩu phần đạm xấp xỉ 0,8 g/kg cân nặng/ngày được khuyến cáo cho người bệnh thận do ĐTĐ không lọc thận."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Người đái tháo đường có biến chứng thận (bệnh thận do ĐTĐ không lọc thận): Mức protein khuyến cáo là xấp xỉ 0,8 g/kg cân nặng/ngày."
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 247,
+                  "start": 74,
+                  "text": "Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Mức này có thể được điều chỉnh tùy từng giai đoạn suy thận nhằm đảm bảo đủ acid amin cần thiết nhưng không làm nặng thêm tình trạng suy thận."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_about_sources",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người đái tháo đường không có suy thận: Các tài liệu bằng chứng đã cho không nêu mức protein cụ thể cho nhóm này để so sánh trực tiếp."
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Tài liệu chỉ đưa ra con số 0,8 g/kg/ngày trong mục riêng dành cho \"BN có biến chứng thận\", không áp dụng chung cho toàn bộ người bệnh đái tháo đường."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Kết luận: Từ các bằng chứng hiện có, không đủ thông tin để xác định mức protein khuyến cáo cụ thể cho người đái tháo đường không có suy thận, do đó không thể so sánh trực tiếp sự khác biệt giữa hai nhóm."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 5,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            74,
+            247
+          ]
+        ],
+        "3": [
+          [
+            0,
+            47
+          ],
+          [
+            52,
+            168
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": true
+    },
+    "documents": [
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.8778460621833801,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8685406446456909,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "7211cd2edcc52f52c0cd0799e27fd2697a85f2e3f9b1fb5dce304bb1d7aed4c8",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.8619990348815918,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n4. Chế độ ăn với khẩu phần đạm xấp xỉ 0,8 g/kg cân nặng/ngày được khuyến cáo cho người bệnh thận do ĐTĐ không lọc thận. Hạn chế natri < 2.300 mg/ngày và hạn chế kali.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.8604175448417664,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              215.7,
+              87.1
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              95.5,
+              527.1,
+              110.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              110.6,
+              369.1,
+              125.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              131.3,
+              527.1,
+              145.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              146.5,
+              486.2,
+              160.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              167.2,
+              527.1,
+              181.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              182.4,
+              232.7,
+              196.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              203.2,
+              527.1,
+              217.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              218.3,
+              527.1,
+              262.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              269.0,
+              527.1,
+              283.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              284.1,
+              527.1,
+              313.4
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              87.7,
+              320.4,
+              524.3,
+              334.8
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.8602573871612549,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Biến chứng thận: a) Ít nhất mỗi năm một lần đánh giá albumin niệu và mức lọc cầu thận ở tất cả các BN ĐTĐ típ 2, không kể đang điều trị như thế nào b) BN có albumin niệu > 30 mg/g creatinine và/ hoặc mức lọc cầu thận eGFR< 60 mL/phút/1,73m2 cần đánh giá hai lần một năm nhằm định hướng điều trị c) Cần tối ưu kiểm soát đường huyết để giảm nguy cơ hoặc làm chậm quá trình tiến triển bệnh thận mạn d) Bênh nhân ĐTĐ típ 2 mắc kèm bệnh thận do ĐTĐ, cân nhắc sử dụng Ức chế SGLT2 ở BN có độ lọc cầu thận ≥30 mL/phút/1,73m2 và albumin niệu >30 mg/g creatinine, đặc biệt ở những BN có albumin niệu ≥300 mg/g creatinine, để giảm nguy cơ tiến triển bệnh thận mạn và biến cố tim mạch hoặc cả hai. e) BN có bệnh thận mạn có gia tăng nguy cơ gặp biến cố tim mạch, sử dụng GLP-1 RA có thể giảm nguy cơ tiến triển almumin niệu và biến cố tim mạch hoặc cả hai. Bảng 8. Các xét nghiệm đánh giá và theo dõi biểu hiện của biến chứng thận do",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.2. Biến chứng thận:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.8585423827171326,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Albumin/Protein | Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.8569101095199585,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              113.2,
+              392.7,
+              127.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              133.9,
+              527.0,
+              148.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              148.9,
+              527.1,
+              178.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              184.6,
+              400.9,
+              199.1
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              205.7,
+              527.1,
+              220.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              220.8,
+              527.1,
+              250.0
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              256.6,
+              527.1,
+              271.2
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              271.7,
+              527.1,
+              315.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              322.4,
+              527.1,
+              336.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              337.5,
+              527.1,
+              366.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              373.3,
+              527.1,
+              387.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              388.4,
+              387.2,
+              402.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              409.2,
+              473.1,
+              423.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              430.2,
+              527.1,
+              444.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              445.2,
+              527.1,
+              474.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              481.1,
+              339.1,
+              495.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              502.1,
+              256.5,
+              516.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.8555771112442017,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Nguyên tắc điều trị cho người bệnh đái tháo đường a) Lập kế hoạch toàn diện, tổng thể, lấy người bệnh làm trung tâm, cá nhân hóa cho mỗi người mắc đái tháo đường, phát hiện và dự phòng sớm, tích cực các yếu tố nguy cơ, giảm các tai biến và biến cố. b) Đánh giá tổng thể và quyết định điều trị dựa trên cơ sở: - Tình trạng sức khỏe chung, bệnh lý đi kèm, các chức năng trong hoạt động thường ngày, thói quen sinh hoạt, điều kiện kinh tế, xã hội, yếu tố tâm lý, tiên lượng sống, cá thể hoá mục tiêu điều trị. - Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có. c) Dịch vụ tư vấn dinh dưỡng, hoạt động thể lực, tự theo dõi, hỗ trợ điều trị nên được triển khai, sẵn sàng cung cấp, hỗ trợ cho bác sỹ điều trị, điều dưỡng, nhân viên y tế, người chăm sóc và BN. d) Chất lượng chăm sóc, điều trị BN đái tháo đường cần được thường xuyên giám sát, lượng giá và hiệu chỉnh cho phù hợp 1-2 lần/năm e) Các phương pháp điều trị tổng thể bao gồm một số các biện pháp sau: - Tư vấn, hỗ trợ, can thiệp thay đổi lối sống: không hút thuốc, không uống rượu bia, chế độ ăn và hoạt động thể lực (áp dụng cho tất cả người bệnh, các giai đoạn). - Tư vấn tuân thủ điều trị, kiểm soát cân nặng - Thuốc uống hạ đường huyết",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-015",
+    "method": "dense",
+    "mode": "mass_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6573273860049085,
+        "input_tokens": 3238,
+        "output_tokens": 125,
+        "peak_gpu_gib": 57.905516624450684,
+        "reasoning": "off",
+        "seconds": 14.247875454006135,
+        "stage": "mass_summarizer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.77323783489792
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6581104439974297,
+        "input_tokens": 3228,
+        "output_tokens": 64,
+        "peak_gpu_gib": 57.90325212478638,
+        "reasoning": "off",
+        "seconds": 7.6301147080012015,
+        "stage": "mass_extractor",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.387816232026944
+      },
+      {
+        "complete": false,
+        "first_token_seconds": 0.6575241149985231,
+        "input_tokens": 3233,
+        "output_tokens": 1024,
+        "peak_gpu_gib": 57.90438508987427,
+        "reasoning": "off",
+        "seconds": 111.51073439700122,
+        "stage": "mass_reasoner",
+        "stop_reason": "output_token_limit",
+        "tokens_per_second": 9.182972433437204
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.3296036500032642,
+        "input_tokens": 1467,
+        "output_tokens": 498,
+        "peak_gpu_gib": 57.46365022659302,
+        "reasoning": "low",
+        "seconds": 54.27571862599871,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.175373677345512
+      }
+    ],
+    "model_question": "Mức protein khuyến cáo mỗi ngày cho người đái tháo đường không có suy thận khác gì so với người đã có biến chứng thận?",
+    "omitted": [],
+    "question": "Mức protein khuyến cáo mỗi ngày cho người đái tháo đường không có suy thận khác gì so với người đã có biến chứng thận?",
+    "raw_answer": "Dựa trên các tài liệu bằng chứng đã cung cấp:\n\n- **Người đái tháo đường có biến chứng thận (bệnh thận do ĐTĐ không lọc thận):** Mức protein khuyến cáo là **xấp xỉ 0,8 g/kg cân nặng/ngày** [1, 3]. Mức này có thể được điều chỉnh tùy từng giai đoạn suy thận nhằm đảm bảo đủ acid amin cần thiết nhưng không làm nặng thêm tình trạng suy thận [1].\n\n- **Người đái tháo đường không có suy thận:** Các tài liệu bằng chứng đã cho **không nêu mức protein cụ thể** cho nhóm này để so sánh trực tiếp [1, 3]. Tài liệu [1] chỉ đưa ra con số 0,8 g/kg/ngày trong mục riêng dành cho \"BN có biến chứng thận\", không áp dụng chung cho toàn bộ người bệnh đái tháo đường.\n\n**Kết luận:** Từ các bằng chứng hiện có, không đủ thông tin để xác định mức protein khuyến cáo cụ thể cho người đái tháo đường không có suy thận, do đó không thể so sánh trực tiếp sự khác biệt giữa hai nhóm.",
+    "reasoning": "low",
+    "reasoning_text": "The user asks about the difference in recommended protein levels per day between diabetic patients without kidney disease and those with kidney complications.\n\nLet me review the evidence provided:\n\n1. For patients WITH kidney complications: The recommended protein level is 0.8 g/kg body weight/day [1, 3]. This is specifically for diabetic kidney disease patients not on dialysis. The level may be adjusted depending on the stage of kidney failure to ensure adequate amino acids while not worsening kidney function [1].\n\n2. For patients WITHOUT kidney complications: The provided documents do NOT give a specific protein level for this group. The documents [1], [3] only mention 0.8 g/kg/day in the section specifically for \"patients with kidney complications.\" The other documents [2], [5], [8] focus on glucose targets, medication, monitoring, and general principles but do not provide a specific protein number for the group without kidney complications.\n\nSo the answer should be: The documents only provide the specific recommended protein level (0.8 g/kg/day) for patients WITH kidney complications. For patients WITHOUT kidney complications, the provided documents do not specify a different concrete number. Therefore, I cannot directly compare the two based on the available evidence.\n\nI should be clear and concise, citing the documents appropriately.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "7211cd2edcc52f52c0cd0799e27fd2697a85f2e3f9b1fb5dce304bb1d7aed4c8",
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+      "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 190.671,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 54.283,
+      "mass_extractor": 7.645,
+      "mass_reasoner": 111.526,
+      "mass_summarizer": 14.259,
+      "retrieve": 0.013,
+      "verify": 2.69
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.8778460621833801
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8685406446456909
+          },
+          {
+            "chunk_id": "7211cd2edcc52f52c0cd0799e27fd2697a85f2e3f9b1fb5dce304bb1d7aed4c8",
+            "score": 0.8619990348815918
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.8604175448417664
+          },
+          {
+            "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+            "score": 0.8602573871612549
+          },
+          {
+            "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+            "score": 0.8585423827171326
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8569101095199585
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.8555771112442017
+          }
+        ],
+        "query": "Mức protein khuyến cáo mỗi ngày cho người đái tháo đường không có suy thận khác gì so với người đã có biến chứng thận?",
+        "stage": "retrieve"
+      },
+      {
+        "cut": "output_token_limit",
+        "stage": "mass_reasoner"
+      }
+    ],
+    "variant": "mass_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Dựa trên các tài liệu bằng chứng đã cung cấp:\n\n- **Người đái tháo đường có biến chứng thận (bệnh thận do ĐTĐ không lọc thận):** Mức protein khuyến cáo là **xấp xỉ 0,8 g/kg cân nặng/ngày**. Mức này có thể được điều chỉnh tùy từng giai đoạn suy thận nhằm đảm bảo đủ acid amin cần thiết nhưng không làm nặng thêm tình trạng suy thận.\n\n- **Người đái tháo đường không có suy thận:** Các tài liệu bằng chứng đã cho **không nêu mức protein cụ thể** cho nhóm này để so sánh trực tiếp. Tài liệu chỉ đưa ra con số 0,8 g/kg/ngày trong mục riêng dành cho \"BN có biến chứng thận\", không áp dụng chung cho toàn bộ người bệnh đái tháo đường.\n\n**Kết luận:** Từ các bằng chứng hiện có, không đủ thông tin để xác định mức protein khuyến cáo cụ thể cho người đái tháo đường không có suy thận, do đó không thể so sánh trực tiếp sự khác biệt giữa hai nhóm.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Dựa trên các tài liệu bằng chứng đã cung cấp:",
+          "- **Người đái tháo đường có biến chứng thận (bệnh thận do ĐTĐ không lọc thận):** Mức protein khuyến cáo là **xấp xỉ 0,8 g/kg cân nặng/ngày**.",
+          "Mức này có thể được điều chỉnh tùy từng giai đoạn suy thận nhằm đảm bảo đủ acid amin cần thiết nhưng không làm nặng thêm tình trạng suy thận.",
+          "- **Người đái tháo đường không có suy thận:** Các tài liệu bằng chứng đã cho **không nêu mức protein cụ thể** cho nhóm này để so sánh trực tiếp.",
+          "Tài liệu chỉ đưa ra con số 0,8 g/kg/ngày trong mục riêng dành cho \"BN có biến chứng thận\", không áp dụng chung cho toàn bộ người bệnh đái tháo đường.",
+          "**Kết luận:** Từ các bằng chứng hiện có, không đủ thông tin để xác định mức protein khuyến cáo cụ thể cho người đái tháo đường không có suy thận, do đó không thể so sánh trực tiếp sự khác biệt giữa hai nhóm."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.5361775159835815,
+          "binding": "not_table",
+          "claim": "Dựa trên các tài liệu bằng chứng đã cung cấp: Người đái tháo đường có biến chứng thận (bệnh thận do ĐTĐ không lọc thận): Mức protein khuyến cáo là xấp xỉ 0,8 g/kg cân nặng/ngày.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4029376208782196,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [],
+            "flags": [],
+            "kind": "window",
+            "probs": [
+              0.5361775159835815,
+              0.39786386489868164,
+              0.06595858186483383
+            ],
+            "relation": "closest",
+            "unit_index": null,
+            "unit_indices": [
+              0,
+              1
+            ]
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 95,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 862,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1387,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 515,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 664,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 827,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 921,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.12942568957805634,
+              0.4676366150379181,
+              0.4029376208782196
+            ],
+            "unit_index": 18,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.5361775159835815,
+                0.39786386489868164,
+                0.06595858186483383
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.46859872341156006,
+                0.43773114681243896,
+                0.09367014467716217
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.42209959030151367,
+                0.42419421672821045,
+                0.15370617806911469
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.21479007601737976,
+          "binding": "not_table",
+          "claim": "Dựa trên các tài liệu bằng chứng đã cung cấp: Mức này có thể được điều chỉnh tùy từng giai đoạn suy thận nhằm đảm bảo đủ acid amin cần thiết nhưng không làm nặng thêm tình trạng suy thận.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.06803184747695923,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.012491217814385891,
+              0.9863759875297546,
+              0.0011327901156619191
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 88,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 861,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1386,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 514,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 663,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 826,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 920,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1616722047328949,
+              0.7702959775924683,
+              0.06803184747695923
+            ],
+            "unit_index": 27,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.21479007601737976,
+                0.7538362145423889,
+                0.03137370944023132
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1814594268798828,
+                0.783753514289856,
+                0.03478706255555153
+              ],
+              "unit_index": 21,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.17511208355426788,
+                0.805090606212616,
+                0.019797323271632195
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "about_sources",
+          "claim": "Dựa trên các tài liệu bằng chứng đã cung cấp: Người đái tháo đường không có suy thận: Các tài liệu bằng chứng đã cho không nêu mức protein cụ thể cho nhóm này để so sánh trực tiếp.",
+          "failure": "claim_about_sources",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_about_sources",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.013472119346261024,
+          "binding": "not_table",
+          "claim": "Dựa trên các tài liệu bằng chứng đã cung cấp: Tài liệu chỉ đưa ra con số 0,8 g/kg/ngày trong mục riêng dành cho \"BN có biến chứng thận\", không áp dụng chung cho toàn bộ người bệnh đái tháo đường.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.832217276096344,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 88,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 864,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1389,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 517,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 666,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 829,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 923,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 8,
+            "flags": [
+              "number_not_in_premise",
+              "polarity_flipped",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.003971564583480358,
+              0.1638110876083374,
+              0.832217276096344
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06682030856609344,
+                0.8458636403083801,
+                0.08731604367494583
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06423145532608032,
+                0.8879910111427307,
+                0.047777485102415085
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.03421258553862572,
+                0.9394593238830566,
+                0.02632807567715645
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.6062425374984741,
+          "binding": "not_table",
+          "claim": "Kết luận: Từ các bằng chứng hiện có, không đủ thông tin để xác định mức protein khuyến cáo cụ thể cho người đái tháo đường không có suy thận, do đó không thể so sánh trực tiếp sự khác biệt giữa hai nhóm.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.16325321793556213,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1378,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 655,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 818,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 912,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03632756322622299,
+              0.8004192113876343,
+              0.16325321793556213
+            ],
+            "unit_index": 18,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6062425374984741,
+                0.3403067886829376,
+                0.053450729697942734
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5940716862678528,
+                0.37043750286102295,
+                0.03549080342054367
+              ],
+              "unit_index": 17,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5821068286895752,
+                0.37139153480529785,
+                0.04650162160396576
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_about_sources": 1,
+        "claim_not_verified": 4
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "d59f819a57e6ccc8a91856f0a1a48e5ec5dbb78e02d9e1c8c5cf30c6b9b2aeba",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

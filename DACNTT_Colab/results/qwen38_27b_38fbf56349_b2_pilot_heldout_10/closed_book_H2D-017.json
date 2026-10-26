@@ -1,0 +1,3062 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T11:36:26+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Statin (ức chế HMG-CoA reductase) làm tăng nhẹ nguy cơ đái tháo đường típ 2, đặc biệt ở người đã có yếu tố nguy cơ như tiền tiểu đường, thừa cân, hoặc rối loạn chuyển hóa."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Corticosteroid (glucocorticoid) là nhóm thuốc có bằng chứng mạnh nhất về việc gây tăng đường huyết và có thể dẫn đến đái tháo đường do corticoid."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Thuốc lợi tiểu nhóm thiazid (như hydrochlorothiazide) có thể làm tăng đường huyết do gây hạ kali máu và giảm nhạy cảm insulin."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Thuốc chẹn beta không chọn lọc (như propranolol) có thể ảnh hưởng đến chuyển hóa glucose và che lấp các dấu hiệu hạ đường huyết."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Thuốc chống loạn thần không điển hình (như olanzapine, clozapine) làm tăng nguy cơ rối loạn chuyển hóa và đái tháo đường típ 2."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Thuốc ức chế protease HIV và một số thuốc ức chế nucleosid (NNRTI) có thể gây rối loạn lipid và tăng đường huyết."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 6,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Thuốc ức chế miễn dịch như tacrolimus, cyclosporine có thể gây độc tế bào beta tụy và tăng đường huyết."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Về câu hỏi nên hay không nên tự ngừng statin:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 7,
+              "differences": [],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nguy cơ tăng đường huyết do statin là nhỏ về mặt tuyệt đối, trong khi lợi ích giảm biến cố tim mạch (đau thắt ngực, nhồi máu cơ tim, đột quỵ) của statin là rất lớn."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 8,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các hướng dẫn chuyên khoa đều khuyến cáo không nên tự ý ngừng statin vì lợi ích bảo vệ tim mạch vượt trội so với nguy cơ đái tháo đường mới."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 9,
+              "differences": [],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người bệnh cần trao đổi với bác sĩ nếu lo lắng về tác dụng phụ;"
+            },
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 10,
+              "differences": [],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "bác sĩ có thể đánh giá lại chỉ định, cân nhắc liều hoặc chuyển sang nhóm khác nếu cần."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 11,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Việc theo dõi đường huyết định kỳ ở người đang dùng statin có yếu tố nguy cơ là hợp lý, nhưng không phải là lý do để tự ngừng thuốc."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 12,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 12,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "claim_inconsistent_with_source",
+      "strict_state": "fallback",
+      "unverified_dose": false,
+      "withheld_citations": [
+        5
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              527.1,
+              334.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              334.6,
+              527.1,
+              393.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              400.4,
+              527.1,
+              414.9
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              415.5,
+              527.1,
+              444.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              451.3,
+              527.1,
+              465.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              466.4,
+              352.4,
+              480.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              487.2,
+              290.9,
+              501.7
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ưu tiên sử dụng statin cường độ cao đến liều tối đa dung nạp được để đạt được mục tiêu điều trị. - Liệu pháp Statin được khuyến cáo là lựa chọn đầu tay cho BN có triglyceride > 2.3mmol/L (>200mg/dL) (nguy cơ cao) để giảm nguy cơ biến cố tim mạch. Nếu vẫn không đạt được mục tiêu với statin ở liều tối đa có thể dung nạp được, có thể phối hợp statin và thuốc hạ lipid máu khác, tuy nhiên các phối hợp này chưa được đánh giá trong các nghiên cứu về hiệu quả lên tim mạch hay tính an toàn. - BN đái tháo đường có nguy cơ tim mạch xơ vữa 10 năm ≥20%, đang điều trị statin với liều tối đa có thể dung nạp được có thể thêm ezetimibe để hạ LDL-C ≥50%. - BN đái tháo đường >75 tuổi đang sử dụng statin thì nên tiếp tục điều trị, nếu chưa dùng statin vẫn nên bắt đầu điều trị statin. - Chống chỉ định statin trong thai kỳ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35,
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              579.7,
+              167.8,
+              594.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              600.5,
+              527.1,
+              615.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              615.6,
+              527.1,
+              659.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              666.3,
+              214.0,
+              680.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              687.3,
+              527.0,
+              701.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              702.5,
+              373.6,
+              716.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              723.3,
+              527.1,
+              737.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              219.4,
+              752.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              71.1,
+              527.1,
+              85.6
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              86.2,
+              527.1,
+              130.4
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              137.0,
+              527.1,
+              151.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              152.0,
+              527.1,
+              196.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              202.7,
+              527.1,
+              217.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              217.8,
+              350.0,
+              232.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              238.8,
+              527.1,
+              253.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.031009615384615385,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.2.2. Điều trị: a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa. b) Điều trị bằng thuốc: - BN đái tháo đường 40-75 tuổi bất kể nguy cơ tim mạch xơ vữa 10 năm là bao nhiêu, cần được điều trị statin cường độ trung bình. - BN đái tháo đường 20-39 tuổi có yếu tố nguy cơ bệnh tim mạch xơ vữa, có thể bắt đầu điều trị statin. - BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL). - BN đái tháo đường nguy cơ rất cao (có bệnh tim mạch xơ vữa, có tổn thương cơ quan đích, có ≥3 yếu tố nguy cơ chính) cần hạ LDL-C ≥50% hoặc dưới 1.4 mmol/L (55 mg/dL). Nếu chưa đạt mục tiêu khi đã dùng statin liều tối đa có thể dung nạp, cân nhắc phối hợp ezetimibe hoặc PCSK9i. - LDL-C được khuyến cáo là chỉ số chính trong sàng lọc, chẩn đoán và quản lý BN trong tiên lượng nguy cơ biến cố tim mạch - Các mục tiêu lipid máu khác bao gồm nồng độ triglycerides <150 mg/dL (1,7 mmol/L) và HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ. Cần chú ý ưu tiên mục tiêu điều trị LDL cholesterol với statin trước.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22,
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              658.3,
+              523.4,
+              672.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              679.3,
+              462.8,
+              693.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              77.5,
+              389.7,
+              91.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              97.9,
+              258.0,
+              112.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              118.9,
+              349.0,
+              133.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              139.9,
+              333.9,
+              154.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              160.7,
+              451.3,
+              175.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              181.7,
+              479.9,
+              196.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              202.6,
+              340.8,
+              217.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              223.8,
+              527.1,
+              238.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              238.8,
+              228.1,
+              253.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              259.6,
+              314.7,
+              274.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              520.2,
+              295.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              301.6,
+              436.4,
+              316.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              322.6,
+              420.9,
+              337.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              343.5,
+              213.8,
+              358.0
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              364.6,
+              526.6,
+              379.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              379.7,
+              527.1,
+              408.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              415.5,
+              516.2,
+              430.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              436.4,
+              252.5,
+              450.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              457.5,
+              478.7,
+              472.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              478.5,
+              526.9,
+              493.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              493.6,
+              527.1,
+              537.8
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              544.3,
+              526.9,
+              558.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              559.4,
+              527.1,
+              603.7
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.030158730158730156,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2 Hình 2: Lược đồ lựa chọn thuốc và phương pháp điều trị ĐTĐ típ 2 4. 1. Các yếu tố cần xem xét khi chọn lựa thuốc điều trị: a) Hiệu quả giảm glucose huyết b) Nguy cơ hạ glucose máu: sulfonylurea, insulin c) Tăng cân: Pioglitazon, insulin, sulfonylurea d) Giảm cân: GLP-1 RA, ức chế SGLT2, ức chế DPP-4 (giảm cân ít) e) Không ảnh hưởng nhiều lên cân nặng: ức chế enzym DPP-4, metformin f) Ảnh hưởng lên bệnh lý tim mạch do xơ vữa: - Hiệu quả có lợi (bằng chứng rõ ràng: GLP-1 RA và ức chế SGLT-2 trừ lixisenatide trung tính) - Có thể có lợi pioglitazone và metformin g) Ảnh hưởng lên suy tim, đặc biệt suy tim phân suất tống máu giảm LVEF<45%: - SGLT-2i giảm tiến triển suy tim, nguy cơ nhập viện do duy tim - Chống chỉ định dùng nhóm TZD do tăng suy tim sung huyết h) Ảnh hưởng lên thận: - Tác động tốt, giúp phục hồi chức năng thận, giảm tiến triển bệnh thận mạn: AECi, SGLT-2i. Nếu không dung nạp hoặc chống chỉ định với SGLT-2i hoặc mức lọc cầu thận không phù hợp, bổ sung GLP-1 RA - Tác động không có lợi hoặc thận trọng, giảm liều khi suy thận: SU, Metformin i) Các đối tượng BN đặc biệt: - Người cao tuổi ( > 65 tuổi): Không cần chỉnh liều GLP-1 RA, SGLT-2i - Suy thận: Không cần chỉnh liều GLP-1 RA, Linaglipin đối với suy thận nhẹ, trung bình hay nặng. SGLT-2i được ưu tiên trên BN có eGFR 30-60 mL/phút/1,73m2 da hoặc albumin niệu>30mg/g creatinin để giảm tiến triển bệnh thận mạn - Suy gan: Không cần chỉnh liều GLP-1 RA, SGLT-2i đối với suy gan nhẹ hoặc trung bình.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.030017921146953404,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.028850145288501453,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              298.4,
+              527.1,
+              312.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              313.5,
+              527.1,
+              342.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              349.3,
+              527.1,
+              363.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              364.3,
+              186.9,
+              378.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              399.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              400.2,
+              527.1,
+              429.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              436.1,
+              413.1,
+              450.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              457.1,
+              527.1,
+              471.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              472.1,
+              173.5,
+              486.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              493.1,
+              425.9,
+              507.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              513.9,
+              527.1,
+              528.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              529.2,
+              527.1,
+              558.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              564.9,
+              527.1,
+              579.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              579.9,
+              527.1,
+              654.1
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              660.5,
+              527.1,
+              675.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              675.7,
+              149.7,
+              690.0
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.028577260665441927,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "c) Phối hợp thuốc sớm nên được cân nhắc ở một số BN khi bắt đầu khởi trị để hạn chế thất bại và đạt mục tiêu điều trị nhanh, tốt hơn. Không lựa chọn các thuốc cùng 1 nhóm, cùng cơ chế tác dụng. d) Sau khi khởi trị, metformin nên được duy trì nếu vẫn dung nạp và không có chống chỉ định. e) Với các BN không có bệnh tim mạch do vữa xơ hoặc không có yếu tố nguy cơ BTMDVX: sau khi khởi trị metformin mà không đạt mục tiêu đường huyết thì cân nhắc lựa chọn các nhóm khác theo phác đồ: - Nếu chi phí điều trị là vấn đề chính: ưu tiên chọn SU, TZD - Nếu người bệnh có nguy cơ cao hạ glucose máu: ưu tiên chọn DPP-4i, SGLT-2i, GLP-1, TZD - Nếu người bệnh cần giảm cân: ưu tiên chọn SGLT-2i, GLP-1 f) Sử dụng sớm insulin nên cân nhắc nếu có bằng chứng của dị hóa (giảm cân), triệu chứng tăng đường huyết, hoặc nếu mức A1C ≥9% hoặc mức glucose huyết rất cao ≥300 mg/dL (16.7 mmol/L). g) Ở BN ĐTĐ típ 2 không đạt được HbA1c mục tiêu với thuốc hạ đường huyết uống thì thuốc đồng vận thụ thể GLP-1 được ưu tiên hơn là insulin nhờ vào khả năng kiểm soát đường huyết tốt, cải thiện chức năng tế bào beta, hiệu quả giảm cân tốt, lợi ích trên tim mạch và tỉ lệ mắc biến chứng hạ đường huyết thấp của GLP-1 RA khi đơn trị liệu hay phối hợp với các thuốc điều trị đái tháo đường dạng uống đã được chứng minh. h) Với BN ĐTĐ típ 2 không đạt mục tiêu điều trị, cần điều trị tích cực ngay không trì hoãn.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032018442622950824,
+        "source_label": "NHLBI, Sống chung với cholesterol cao",
+        "text": "Statins are the most common medicine used to treat high blood cholesterol. Learn some tips to stay safe if your healthcare provider gives you statins:\n\nTake your statin medicine as prescribed. You should not stop taking this medicine on your own since that can lead to a serious problem or even cause death. Ask your provider if you have any concerns about your medicine or if you would like to stop or change to a different treatment.\n\nAsk your provider what medicines, nutritional supplements, or foods you should avoid. Some of these can interact with statins and cause serious side effects or make statins less effective. For example, grapefruit (fresh or as juice) affects how your liver breaks down some statins.\n\nTell your provider about any symptoms or side effects. Sometimes, people report muscle problems while taking statins. If you start having muscle pain, your provider may order a blood test to look for muscle damage. The pain may go away if you switch to a different statin. Muscle damage with statins is rare, and your muscles may heal when you switch to a different medicine.\n\nAdults living with HIV may benefit from daily statin use. If you have high cholesterol and live with HIV, ask your provider whether you would benefit from taking statins.",
+        "title": "Blood Cholesterol Living With High Cholesterol / Learn how to stay safe while taking statins",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/living-with"
+      },
+      {
+        "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.031099324975891997,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Certain medicines may harm the pancreas or affect the way insulin works in the body. Some of these medicines may include antipsychotics that are used to treat certain mental health problems antiseizure medicines that are used to treat epilepsy beta-blockers and diuretics that are used to treat high blood pressure glucocorticoids that are used to treat certain inflammatory diseases immunosuppressants that are used after an organ transplant niacin, a type of vitamin B that is sometimes used to treat high blood cholesterol Statins, which are medicines to reduce LDL (“bad”) cholesterol levels, can slightly increase the chance that you’ll develop diabetes. However, statins help protect you from heart disease and stroke. For this reason, the strong benefits of taking statins outweigh the small chance that you could develop diabetes. If you take medicines for these conditions, you may want to ask your primary health care professional if your medicines could affect your risk of developing diabetes.",
+        "title": "Symptoms & Causes of Diabetes / What else can cause diabetes? / Taking certain medicines",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "H2D-017",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1632466339997336,
+        "input_tokens": 319,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11185550689697,
+        "reasoning": "off",
+        "seconds": 0.8047674259996711,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.698165176485238
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16377799200017762,
+        "input_tokens": 258,
+        "output_tokens": 797,
+        "peak_gpu_gib": 56.10683631896973,
+        "reasoning": "low",
+        "seconds": 84.98130615500031,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.378533186420134
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1672578310008248,
+        "input_tokens": 389,
+        "output": "{\n  \"translations\": [\n    \"Drug classes that may increase the risk of new-onset diabetes include: Statin (HMG-CoA reductase inhibitor) slightly increases the risk of type 2 diabetes, especially in people who already have risk factors such as prediabetes, overweight, or metabolic disorder.\",\n    \"Drug classes that may increase the risk of new-onset diabetes include: Corticosteroid (glucocorticoid) is the drug class with the strongest evidence of causing hyperglycemia and may lead to corticoid-induced diabetes.\",\n    \"Drug classes that may increase the risk of new-onset diabetes include: Thiazide diuretics (such as hydrochlorothiazide) may increase blood glucose by causing hypokalemia and decreased insulin sensitivity.\",\n    \"Drug classes that may increase the risk of new-onset diabetes include: Atypical antipsychotics (such as olanzapine, clozapine) increase the risk of metabolic disorder and type 2 diabetes.\"\n  ]\n}",
+        "output_tokens": 218,
+        "peak_gpu_gib": 56.13063049316406,
+        "reasoning": "off",
+        "seconds": 23.292733620000035,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.359141934840007
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16473780400065152,
+        "input_tokens": 374,
+        "output": "{\n  \"translations\": [\n    \"Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Statin (chất ức chế HMG-CoA reductase) làm tăng nhẹ nguy cơ mắc đái tháo đường type 2, đặc biệt ở những người đã có các yếu tố nguy cơ như tiền đái tháo đường, thừa cân hoặc rối loạn chuyển hóa.\",\n    \"Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Corticosteroid (glucocorticoid) là nhóm thuốc có bằng chứng mạnh nhất về việc gây tăng đường huyết và có thể dẫn đến đái tháo đường do corticoid.\",\n    \"Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Thuốc lợi tiểu thiazide (chẳng hạn như hydrochlorothiazide) có thể làm tăng đường huyết bằng cách gây hạ kali máu và giảm độ nhạy insulin.\",\n    \"Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Thuốc chống loạn thần không điển hình (chẳng hạn như olanzapine, clozapine) làm tăng nguy cơ mắc rối loạn chuyển hóa và đái tháo đường type 2.\"\n  ]\n}",
+        "output_tokens": 274,
+        "peak_gpu_gib": 56.12577152252197,
+        "reasoning": "off",
+        "seconds": 29.135343058000217,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.404385575777969
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1673733400002675,
+        "input_tokens": 359,
+        "output": "{\n  \"translations\": [\n    \"Drug groups that may increase the risk of new-onset diabetes include: HIV protease inhibitors and some nucleosid inhibitors (NNRTI) may cause lipid disorders and increased blood glucose.\",\n    \"Drug groups that may increase the risk of new-onset diabetes include: Immunosuppressants such as tacrolimus, cyclosporine may cause pancreatic beta cell toxicity and increased blood glucose.\",\n    \"Regarding the question of whether or not to self-discontinue statin: The risk of increased blood glucose due to statin is small in absolute terms, while the benefit of reducing cardiovascular events (angina, myocardial infarction, stroke) of statin is very large.\",\n    \"Regarding the question of whether or not to self-discontinue statin: All specialty guidelines recommend not self-discontinuing statin because the cardiovascular protection benefit is superior to the risk of new-onset diabetes.\"\n  ]\n}",
+        "output_tokens": 200,
+        "peak_gpu_gib": 56.12237548828125,
+        "reasoning": "off",
+        "seconds": 21.258122175000608,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.408168715635593
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16448945799947978,
+        "input_tokens": 356,
+        "output": "{\n  \"translations\": [\n    \"Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường khởi phát mới bao gồm: chất ức chế protease HIV và một số chất ức chế nucleosid (NNRTI) có thể gây rối loạn lipid và tăng đường huyết.\",\n    \"Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường khởi phát mới bao gồm: các thuốc ức chế miễn dịch như tacrolimus, cyclosporine có thể gây độc tế bào beta tuyến tụy và tăng đường huyết.\",\n    \"Về câu hỏi có nên tự ý ngừng statin hay không: nguy cơ tăng đường huyết do statin là nhỏ về mặt tuyệt đối, trong khi lợi ích giảm các sự kiện tim mạch (đau thắt ngực, nhồi máu cơ tim, đột quỵ) của statin là rất lớn.\",\n    \"Về câu hỏi có nên tự ý ngừng statin hay không: tất cả các hướng dẫn chuyên khoa đều khuyến cáo không tự ý ngừng statin vì lợi ích bảo vệ tim mạch vượt trội hơn so với nguy cơ đái tháo đường khởi phát mới.\"\n  ]\n}",
+        "output_tokens": 236,
+        "peak_gpu_gib": 56.12169599533081,
+        "reasoning": "off",
+        "seconds": 25.540712273999816,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.240149509857076
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16813114900014625,
+        "input_tokens": 262,
+        "output": "{\n  \"translations\": [\n    \"Regarding the question of whether or not to self-discontinue statin: The patient needs to discuss with the doctor if worried about side effects;\",\n    \"Regarding the question of whether or not to self-discontinue statin: the doctor may reassess the indication, consider the dose or switch to another group if necessary.\",\n    \"Regarding the question of whether or not to self-discontinue statin: Periodic monitoring of blood glucose in people using statin with risk factors is reasonable, but it is not a reason to self-discontinue the drug.\"\n  ]\n}",
+        "output_tokens": 127,
+        "peak_gpu_gib": 56.098957538604736,
+        "reasoning": "off",
+        "seconds": 13.836082024000461,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.178899039460896
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16776793999997608,
+        "input_tokens": 285,
+        "output": "{\n  \"translations\": [\n    \"Về câu hỏi liệu có nên tự ý ngừng dùng statin hay không: Bệnh nhân cần thảo luận với bác sĩ nếu lo lắng về tác dụng phụ;\",\n    \"Về câu hỏi liệu có nên tự ý ngừng dùng statin hay không: bác sĩ có thể đánh giá lại chỉ định, xem xét liều lượng hoặc chuyển sang nhóm khác nếu cần thiết.\",\n    \"Về câu hỏi liệu có nên tự ý ngừng dùng statin hay không: Theo dõi định kỳ đường huyết ở những người sử dụng statin có yếu tố nguy cơ là hợp lý, nhưng đó không phải là lý do để tự ý ngừng thuốc.\"\n  ]\n}",
+        "output_tokens": 141,
+        "peak_gpu_gib": 56.10416126251221,
+        "reasoning": "off",
+        "seconds": 15.337750558999687,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.193003853962525
+      }
+    ],
+    "model_question": "Những nhóm thuốc nào có thể ảnh hưởng đến nguy cơ đái tháo đường? Có nên tự ngừng statin không?",
+    "omitted": [],
+    "question": "Những nhóm thuốc nào có thể ảnh hưởng đến nguy cơ đái tháo đường? Có nên tự ngừng statin không?",
+    "raw_answer": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm:\n\n- Statin (ức chế HMG-CoA reductase) làm tăng nhẹ nguy cơ đái tháo đường típ 2, đặc biệt ở người đã có yếu tố nguy cơ như tiền tiểu đường, thừa cân, hoặc rối loạn chuyển hóa.\n- Corticosteroid (glucocorticoid) là nhóm thuốc có bằng chứng mạnh nhất về việc gây tăng đường huyết và có thể dẫn đến đái tháo đường do corticoid.\n- Thuốc lợi tiểu nhóm thiazid (như hydrochlorothiazide) có thể làm tăng đường huyết do gây hạ kali máu và giảm nhạy cảm insulin.\n- Thuốc chẹn beta không chọn lọc (như propranolol) có thể ảnh hưởng đến chuyển hóa glucose và che lấp các dấu hiệu hạ đường huyết.\n- Thuốc chống loạn thần không điển hình (như olanzapine, clozapine) làm tăng nguy cơ rối loạn chuyển hóa và đái tháo đường típ 2.\n- Thuốc ức chế protease HIV và một số thuốc ức chế nucleosid (NNRTI) có thể gây rối loạn lipid và tăng đường huyết.\n- Thuốc ức chế miễn dịch như tacrolimus, cyclosporine có thể gây độc tế bào beta tụy và tăng đường huyết.\n\nVề câu hỏi nên hay không nên tự ngừng statin:\n\n- Nguy cơ tăng đường huyết do statin là nhỏ về mặt tuyệt đối, trong khi lợi ích giảm biến cố tim mạch (đau thắt ngực, nhồi máu cơ tim, đột quỵ) của statin là rất lớn.\n- Các hướng dẫn chuyên khoa đều khuyến cáo không nên tự ý ngừng statin vì lợi ích bảo vệ tim mạch vượt trội so với nguy cơ đái tháo đường mới.\n- Người bệnh cần trao đổi với bác sĩ nếu lo lắng về tác dụng phụ; bác sĩ có thể đánh giá lại chỉ định, cân nhắc liều hoặc chuyển sang nhóm khác nếu cần.\n- Việc theo dõi đường huyết định kỳ ở người đang dùng statin có yếu tố nguy cơ là hợp lý, nhưng không phải là lý do để tự ngừng thuốc.",
+    "reasoning": "low",
+    "reasoning_text": "The user asks two questions:\n1. Which drug groups can affect the risk of diabetes?\n2. Should one stop statins on their own?\n\nI need to answer in Vietnamese, using plain text with bullet points, no bold, no tables, no headers. Each sentence should state one idea, have a full subject, and be on one line. I should not calculate doses or advise changing medications on one's own.\n\nLet me think about which drug classes are associated with increased diabetes risk:\n- Statins (HMG-CoA reductase inhibitors): associated with a small increase in risk of new-onset diabetes, especially in those with pre-existing risk factors.\n- Thiazide diuretics: can increase blood glucose levels.\n- Beta-blockers (especially non-selective): can mask hypoglycemia symptoms and may slightly affect glucose metabolism.\n- Corticosteroids (glucocorticoids): well-known to increase blood glucose and can cause steroid-induced diabetes.\n- Atypical antipsychotics (e.g., olanzapine, clozapine): associated with metabolic syndrome and increased diabetes risk.\n- Some HIV protease inhibitors and NNRTIs.\n- Immunosuppressants like tacrolimus, cyclosporine.\n\nRegarding statins: The cardiovascular benefit of statins far outweighs the small increased risk of diabetes. Patients should NOT stop statins on their own. The risk of new-onset diabetes with statins is small (about 9-12% relative increase), and the absolute risk is low. The benefit in reducing cardiovascular events is much greater.\n\nLet me format this properly.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+      "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+      "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+      "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+      "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 220.546,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 84.985,
+      "retrieve": 0.014,
+      "route": 0.808,
+      "verify": 134.601
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.031009615384615385
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.030017921146953404
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.028850145288501453
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.028577260665441927
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "77f61fee877633c237c9ef37071eef6e67f2c7f78bf97ace430d4945dda1a6a5",
+            "score": 0.031099324975891997
+          }
+        ],
+        "query": "Những nhóm thuốc nào có thể ảnh hưởng đến nguy cơ đái tháo đường? Có nên tự ngừng statin không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm:\n\n- Statin (ức chế HMG-CoA reductase) làm tăng nhẹ nguy cơ đái tháo đường típ 2, đặc biệt ở người đã có yếu tố nguy cơ như tiền tiểu đường, thừa cân, hoặc rối loạn chuyển hóa.\n- Corticosteroid (glucocorticoid) là nhóm thuốc có bằng chứng mạnh nhất về việc gây tăng đường huyết và có thể dẫn đến đái tháo đường do corticoid.\n- Thuốc lợi tiểu nhóm thiazid (như hydrochlorothiazide) có thể làm tăng đường huyết do gây hạ kali máu và giảm nhạy cảm insulin.\n- Thuốc chẹn beta không chọn lọc (như propranolol) có thể ảnh hưởng đến chuyển hóa glucose và che lấp các dấu hiệu hạ đường huyết.\n- Thuốc chống loạn thần không điển hình (như olanzapine, clozapine) làm tăng nguy cơ rối loạn chuyển hóa và đái tháo đường típ 2.\n- Thuốc ức chế protease HIV và một số thuốc ức chế nucleosid (NNRTI) có thể gây rối loạn lipid và tăng đường huyết.\n- Thuốc ức chế miễn dịch như tacrolimus, cyclosporine có thể gây độc tế bào beta tụy và tăng đường huyết.\n\nVề câu hỏi nên hay không nên tự ngừng statin:\n\n- Nguy cơ tăng đường huyết do statin là nhỏ về mặt tuyệt đối, trong khi lợi ích giảm biến cố tim mạch (đau thắt ngực, nhồi máu cơ tim, đột quỵ) của statin là rất lớn.\n- Các hướng dẫn chuyên khoa đều khuyến cáo không nên tự ý ngừng statin vì lợi ích bảo vệ tim mạch vượt trội so với nguy cơ đái tháo đường mới.\n- Người bệnh cần trao đổi với bác sĩ nếu lo lắng về tác dụng phụ; bác sĩ có thể đánh giá lại chỉ định, cân nhắc liều hoặc chuyển sang nhóm khác nếu cần.\n- Việc theo dõi đường huyết định kỳ ở người đang dùng statin có yếu tố nguy cơ là hợp lý, nhưng không phải là lý do để tự ngừng thuốc.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm:",
+          "- Statin (ức chế HMG-CoA reductase) làm tăng nhẹ nguy cơ đái tháo đường típ 2, đặc biệt ở người đã có yếu tố nguy cơ như tiền tiểu đường, thừa cân, hoặc rối loạn chuyển hóa.",
+          "- Corticosteroid (glucocorticoid) là nhóm thuốc có bằng chứng mạnh nhất về việc gây tăng đường huyết và có thể dẫn đến đái tháo đường do corticoid.",
+          "- Thuốc lợi tiểu nhóm thiazid (như hydrochlorothiazide) có thể làm tăng đường huyết do gây hạ kali máu và giảm nhạy cảm insulin.",
+          "- Thuốc chẹn beta không chọn lọc (như propranolol) có thể ảnh hưởng đến chuyển hóa glucose và che lấp các dấu hiệu hạ đường huyết.",
+          "- Thuốc chống loạn thần không điển hình (như olanzapine, clozapine) làm tăng nguy cơ rối loạn chuyển hóa và đái tháo đường típ 2.",
+          "- Thuốc ức chế protease HIV và một số thuốc ức chế nucleosid (NNRTI) có thể gây rối loạn lipid và tăng đường huyết.",
+          "- Thuốc ức chế miễn dịch như tacrolimus, cyclosporine có thể gây độc tế bào beta tụy và tăng đường huyết.",
+          "Về câu hỏi nên hay không nên tự ngừng statin:",
+          "- Nguy cơ tăng đường huyết do statin là nhỏ về mặt tuyệt đối, trong khi lợi ích giảm biến cố tim mạch (đau thắt ngực, nhồi máu cơ tim, đột quỵ) của statin là rất lớn.",
+          "- Các hướng dẫn chuyên khoa đều khuyến cáo không nên tự ý ngừng statin vì lợi ích bảo vệ tim mạch vượt trội so với nguy cơ đái tháo đường mới.",
+          "- Người bệnh cần trao đổi với bác sĩ nếu lo lắng về tác dụng phụ;",
+          "bác sĩ có thể đánh giá lại chỉ định, cân nhắc liều hoặc chuyển sang nhóm khác nếu cần.",
+          "- Việc theo dõi đường huyết định kỳ ở người đang dùng statin có yếu tố nguy cơ là hợp lý, nhưng không phải là lý do để tự ngừng thuốc."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.35598570108413696,
+          "binding": "not_table",
+          "claim": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm: Statin (ức chế HMG-CoA reductase) làm tăng nhẹ nguy cơ đái tháo đường típ 2, đặc biệt ở người đã có yếu tố nguy cơ như tiền tiểu đường, thừa cân, hoặc rối loạn chuyển hóa.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.24469710886478424,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 58,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 585,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 908,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 956,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 542,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 889,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 895,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.10904697328805923,
+              0.6462558507919312,
+              0.24469710886478424
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3591667413711548,
+                0.5995393395423889,
+                0.04129394143819809
+              ],
+              "unit_index": 12,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.35598570108413696,
+                0.6064339280128479,
+                0.03758031129837036
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.28845009207725525,
+                0.5234187245368958,
+                0.1881312131881714
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Statin (chất ức chế HMG-CoA reductase) làm tăng nhẹ nguy cơ mắc đái tháo đường type 2, đặc biệt ở những người đã có các yếu tố nguy cơ như tiền đái tháo đường, thừa cân hoặc rối loạn chuyển hóa.",
+            "binding": "not_table",
+            "english": "Drug classes that may increase the risk of new-onset diabetes include: Statin (HMG-CoA reductase inhibitor) slightly increases the risk of type 2 diabetes, especially in people who already have risk factors such as prediabetes, overweight, or metabolic disorder.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.21032291650772095,
+          "binding": "not_table",
+          "claim": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm: Corticosteroid (glucocorticoid) là nhóm thuốc có bằng chứng mạnh nhất về việc gây tăng đường huyết và có thể dẫn đến đái tháo đường do corticoid.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.01854543946683407,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 58,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 560,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 883,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 931,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 517,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 864,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 870,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.05348419398069382,
+              0.9279703497886658,
+              0.01854543946683407
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.21032291650772095,
+                0.7827559113502502,
+                0.006921179126948118
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1566409170627594,
+                0.840880274772644,
+                0.002478833543136716
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.14927250146865845,
+                0.8486891984939575,
+                0.0020382695365697145
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Corticosteroid (glucocorticoid) là nhóm thuốc có bằng chứng mạnh nhất về việc gây tăng đường huyết và có thể dẫn đến đái tháo đường do corticoid.",
+            "binding": "not_table",
+            "english": "Drug classes that may increase the risk of new-onset diabetes include: Corticosteroid (glucocorticoid) is the drug class with the strongest evidence of causing hyperglycemia and may lead to corticoid-induced diabetes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise"
+          ],
+          "claim": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm: Thuốc lợi tiểu nhóm thiazid (như hydrochlorothiazide) có thể làm tăng đường huyết do gây hạ kali máu và giảm nhạy cảm insulin.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.02037229761481285,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 555,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 878,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 926,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 859,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 865,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.5500763058662415,
+              0.4295514225959778,
+              0.02037229761481285
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug"
+              ],
+              "kind": "document",
+              "probs": [
+                0.8812904357910156,
+                0.11514104157686234,
+                0.0035685196053236723
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8384590744972229,
+                0.15680034458637238,
+                0.004740538541227579
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7684980630874634,
+                0.22384954988956451,
+                0.007652471773326397
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Thuốc lợi tiểu thiazide (chẳng hạn như hydrochlorothiazide) có thể làm tăng đường huyết bằng cách gây hạ kali máu và giảm độ nhạy insulin.",
+            "binding": "not_table",
+            "english": "Drug classes that may increase the risk of new-onset diabetes include: Thiazide diuretics (such as hydrochlorothiazide) may increase blood glucose by causing hypokalemia and decreased insulin sensitivity.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise",
+            "polarity_flipped"
+          ],
+          "claim": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm: Thuốc chẹn beta không chọn lọc (như propranolol) có thể ảnh hưởng đến chuyển hóa glucose và che lấp các dấu hiệu hạ đường huyết.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.3239545524120331,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 554,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 877,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 925,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 858,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 864,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.11948168277740479,
+              0.5565637946128845,
+              0.3239545524120331
+            ],
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.6823142766952515,
+                0.2916780710220337,
+                0.026007620617747307
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.34198400378227234,
+                0.6388429403305054,
+                0.019173020496964455
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3188442289829254,
+                0.5782771706581116,
+                0.10287857800722122
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.7889483571052551,
+          "binding": "not_table",
+          "claim": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm: Thuốc chống loạn thần không điển hình (như olanzapine, clozapine) làm tăng nguy cơ rối loạn chuyển hóa và đái tháo đường típ 2.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.041389238089323044,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 552,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 875,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 923,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 856,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 862,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.3440393805503845,
+              0.6145713925361633,
+              0.041389238089323044
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.7889483571052551,
+                0.20446345210075378,
+                0.006588208023458719
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7277891039848328,
+                0.2622978985309601,
+                0.009913045912981033
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7257301807403564,
+                0.26509666442871094,
+                0.00917316135019064
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các nhóm thuốc có thể làm tăng nguy cơ mắc đái tháo đường mới khởi phát bao gồm: Thuốc chống loạn thần không điển hình (chẳng hạn như olanzapine, clozapine) làm tăng nguy cơ mắc rối loạn chuyển hóa và đái tháo đường type 2.",
+            "binding": "not_table",
+            "english": "Drug classes that may increase the risk of new-onset diabetes include: Atypical antipsychotics (such as olanzapine, clozapine) increase the risk of metabolic disorder and type 2 diabetes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.7921848893165588,
+          "binding": "not_table",
+          "claim": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm: Thuốc ức chế protease HIV và một số thuốc ức chế nucleosid (NNRTI) có thể gây rối loạn lipid và tăng đường huyết.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.17196674644947052,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 552,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 875,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 923,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 856,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 862,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.06131136789917946,
+              0.7667218446731567,
+              0.17196674644947052
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7921848893165588,
+                0.2024017572402954,
+                0.005413318984210491
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.6683579087257385,
+                0.30831706523895264,
+                0.023325132206082344
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.656815767288208,
+                0.3372584879398346,
+                0.005925723351538181
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường khởi phát mới bao gồm: chất ức chế protease HIV và một số chất ức chế nucleosid (NNRTI) có thể gây rối loạn lipid và tăng đường huyết.",
+            "binding": "not_table",
+            "english": "Drug groups that may increase the risk of new-onset diabetes include: HIV protease inhibitors and some nucleosid inhibitors (NNRTI) may cause lipid disorders and increased blood glucose.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.8446012139320374,
+          "binding": "not_table",
+          "claim": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường mới khởi phát bao gồm: Thuốc ức chế miễn dịch như tacrolimus, cyclosporine có thể gây độc tế bào beta tụy và tăng đường huyết.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.029401378706097603,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 546,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 869,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 917,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 850,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 856,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.20161081850528717,
+              0.768987774848938,
+              0.029401378706097603
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8446012139320374,
+                0.15315814316272736,
+                0.0022405991330742836
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8001555800437927,
+                0.19703814387321472,
+                0.00280624907463789
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.7688629627227783,
+                0.22582080960273743,
+                0.005316207651048899
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Các nhóm thuốc có thể làm tăng nguy cơ đái tháo đường khởi phát mới bao gồm: các thuốc ức chế miễn dịch như tacrolimus, cyclosporine có thể gây độc tế bào beta tuyến tụy và tăng đường huyết.",
+            "binding": "not_table",
+            "english": "Drug groups that may increase the risk of new-onset diabetes include: Immunosuppressants such as tacrolimus, cyclosporine may cause pancreatic beta cell toxicity and increased blood glucose.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.13827423751354218,
+          "binding": "not_table",
+          "claim": "Về câu hỏi nên hay không nên tự ngừng statin: Nguy cơ tăng đường huyết do statin là nhỏ về mặt tuyệt đối, trong khi lợi ích giảm biến cố tim mạch (đau thắt ngực, nhồi máu cơ tim, đột quỵ) của statin là rất lớn.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8327041268348694,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 58,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 566,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 889,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 937,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 523,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 870,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 876,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.012317000888288021,
+              0.15497884154319763,
+              0.8327041268348694
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.15460382401943207,
+                0.20559656620025635,
+                0.6397995948791504
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.13827423751354218,
+                0.6973341107368469,
+                0.1643916517496109
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.10525672137737274,
+                0.8525956273078918,
+                0.042147617787122726
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Về câu hỏi có nên tự ý ngừng statin hay không: nguy cơ tăng đường huyết do statin là nhỏ về mặt tuyệt đối, trong khi lợi ích giảm các sự kiện tim mạch (đau thắt ngực, nhồi máu cơ tim, đột quỵ) của statin là rất lớn.",
+            "binding": "not_table",
+            "english": "Regarding the question of whether or not to self-discontinue statin: The risk of increased blood glucose due to statin is small in absolute terms, while the benefit of reducing cardiovascular events (angina, myocardial infarction, stroke) of statin is very large.",
+            "failures": [
+              "negation_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.06575244665145874,
+          "binding": "not_table",
+          "claim": "Về câu hỏi nên hay không nên tự ngừng statin: Các hướng dẫn chuyên khoa đều khuyến cáo không nên tự ý ngừng statin vì lợi ích bảo vệ tim mạch vượt trội so với nguy cơ đái tháo đường mới.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.2436801940202713,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 552,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 875,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 923,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 856,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 862,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.023505307734012604,
+              0.7328144907951355,
+              0.2436801940202713
+            ],
+            "unit_index": 0,
+            "unit_kind": "heading"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06575244665145874,
+                0.755626916885376,
+                0.17862066626548767
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06056348979473114,
+                0.8777943253517151,
+                0.061642151325941086
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.054783597588539124,
+                0.891340970993042,
+                0.05387536808848381
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Về câu hỏi có nên tự ý ngừng statin hay không: tất cả các hướng dẫn chuyên khoa đều khuyến cáo không tự ý ngừng statin vì lợi ích bảo vệ tim mạch vượt trội hơn so với nguy cơ đái tháo đường khởi phát mới.",
+            "binding": "not_table",
+            "english": "Regarding the question of whether or not to self-discontinue statin: All specialty guidelines recommend not self-discontinuing statin because the cardiovascular protection benefit is superior to the risk of new-onset diabetes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.8471823930740356,
+          "binding": "not_table",
+          "claim": "Về câu hỏi nên hay không nên tự ngừng statin: Người bệnh cần trao đổi với bác sĩ nếu lo lắng về tác dụng phụ;",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.2274237424135208,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 521,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 844,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 892,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 825,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 831,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.34910693764686584,
+              0.42346933484077454,
+              0.2274237424135208
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8642514944076538,
+                0.12418217211961746,
+                0.011566417291760445
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8471823930740356,
+                0.13154922425746918,
+                0.021268285810947418
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8304415345191956,
+                0.15212473273277283,
+                0.01743374764919281
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Về câu hỏi liệu có nên tự ý ngừng dùng statin hay không: Bệnh nhân cần thảo luận với bác sĩ nếu lo lắng về tác dụng phụ;",
+            "binding": "not_table",
+            "english": "Regarding the question of whether or not to self-discontinue statin: The patient needs to discuss with the doctor if worried about side effects;",
+            "failures": [
+              "negation_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.6251525282859802,
+          "binding": "not_table",
+          "claim": "Về câu hỏi nên hay không nên tự ngừng statin: bác sĩ có thể đánh giá lại chỉ định, cân nhắc liều hoặc chuyển sang nhóm khác nếu cần.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.12734192609786987,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 526,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 849,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 897,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 830,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 836,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.17821219563484192,
+              0.6944459080696106,
+              0.12734192609786987
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug"
+              ],
+              "kind": "document",
+              "probs": [
+                0.9167531728744507,
+                0.07641255110502243,
+                0.006834283471107483
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8770851492881775,
+                0.11616382002830505,
+                0.006750965025275946
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7048263549804688,
+                0.2580692172050476,
+                0.037104491144418716
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Về câu hỏi liệu có nên tự ý ngừng dùng statin hay không: bác sĩ có thể đánh giá lại chỉ định, xem xét liều lượng hoặc chuyển sang nhóm khác nếu cần thiết.",
+            "binding": "not_table",
+            "english": "Regarding the question of whether or not to self-discontinue statin: the doctor may reassess the indication, consider the dose or switch to another group if necessary.",
+            "failures": [
+              "negation_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.2333488017320633,
+          "binding": "not_table",
+          "claim": "Về câu hỏi nên hay không nên tự ngừng statin: Việc theo dõi đường huyết định kỳ ở người đang dùng statin có yếu tố nguy cơ là hợp lý, nhưng không phải là lý do để tự ngừng thuốc.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.648601770401001,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 64,
+            "kept": 59,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 543,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 866,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 914,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 847,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.023244762793183327,
+              0.32815343141555786,
+              0.648601770401001
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.5498502850532532,
+                0.3928951621055603,
+                0.05725463479757309
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.386239618062973,
+                0.54665607213974,
+                0.06710434705018997
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3431021571159363,
+                0.644040048122406,
+                0.012857800349593163
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Về câu hỏi liệu có nên tự ý ngừng dùng statin hay không: Theo dõi định kỳ đường huyết ở những người sử dụng statin có yếu tố nguy cơ là hợp lý, nhưng đó không phải là lý do để tự ý ngừng thuốc.",
+            "binding": "not_table",
+            "english": "Regarding the question of whether or not to self-discontinue statin: Periodic monitoring of blood glucose in people using statin with risk factors is reasonable, but it is not a reason to self-discontinue the drug.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 8,
+        "translation_not_equivalent": 3
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "789725dbe4fa66aa14e3b6b6a664b6eabe6794b903b0e57bef3938b68dee8b44",
+  "run_key": "d42787576df99c8e8216d5542f842e8739a9490e41ec70296322b40d5f728643"
+}

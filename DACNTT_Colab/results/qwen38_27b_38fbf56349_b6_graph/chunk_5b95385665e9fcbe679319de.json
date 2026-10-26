@@ -1,0 +1,108 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 317,
+        "output_tokens": 997,
+        "seconds": 107.75638708800034
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số xét nghiệm được khuyến cáo thực hiện lần đầu cho người bệnh đái tháo đường",
+        "name": "ABI",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số xét nghiệm được khuyến cáo thực hiện lần đầu cho người bệnh đái tháo đường",
+        "name": "CK",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số xét nghiệm được khuyến cáo thực hiện lần đầu cho người bệnh đái tháo đường",
+        "name": "CKMB",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số xét nghiệm được khuyến cáo thực hiện lần đầu cho người bệnh đái tháo đường",
+        "name": "BNP",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số xét nghiệm được khuyến cáo thực hiện lần đầu cho người bệnh đái tháo đường",
+        "name": "Pro-BNP",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm đối tượng cần thực hiện các xét nghiệm theo hướng dẫn",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "ABI được chỉ định thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "ABI",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "CK được chỉ định thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "CK",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "CKMB được chỉ định thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "CKMB",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "BNP được chỉ định thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "BNP",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "Pro-BNP được chỉ định thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "Pro-BNP",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, tùy tình trạng, đái tháo đường",
+        "relation": "ABI được thực hiện khi tái khám tùy tình trạng người bệnh",
+        "source": "ABI",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, tùy tình trạng, đái tháo đường",
+        "relation": "CK được thực hiện khi tái khám tùy tình trạng người bệnh",
+        "source": "CK",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, tùy tình trạng, đái tháo đường",
+        "relation": "CKMB được thực hiện khi tái khám tùy tình trạng người bệnh",
+        "source": "CKMB",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, tùy tình trạng, đái tháo đường",
+        "relation": "BNP được thực hiện khi tái khám tùy tình trạng người bệnh",
+        "source": "BNP",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, tùy tình trạng, đái tháo đường",
+        "relation": "Pro-BNP được thực hiện khi tái khám tùy tình trạng người bệnh",
+        "source": "Pro-BNP",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "c7fd3874a42db441109ad60daf79a8ef5a24357ce9bd6d5d75456adf4fc3737d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

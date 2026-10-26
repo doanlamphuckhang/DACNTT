@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 685,
+        "output_tokens": 1280,
+        "seconds": 137.8575436329993
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biện pháp điều chỉnh giảm khối lượng tuần hoàn, tăng áp lực thẩm thấu và giảm đường huyết.",
+        "name": "Bù dịch",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Muối đẳng trương dùng để khởi đầu bù dịch.",
+        "name": "NaCl 0,9%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng bệnh lý cần truyền thêm glucose và insulin đồng thời.",
+        "name": "Nhiễm toan ketone đẳng đường huyết",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng lâm sàng yêu cầu truyền dịch càng nhanh càng tốt qua catheter tĩnh mạch trung tâm.",
+        "name": "Shock giảm thể tích",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng không có shock, truyền với tốc độ 15-20mL/kg/h trong giờ đầu.",
+        "name": "Giảm thể tích tuần hoàn",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chỉ số nồng độ natri dùng để quyết định loại dịch truyền tiếp theo.",
+        "name": "Na hiệu chỉnh",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Dịch nhược trương dùng khi Na hiệu chỉnh ≥ 135 mmol/L.",
+        "name": "NaCl 0,45%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Dịch đường truyền thêm khi đường huyết đạt ngưỡng nhất định.",
+        "name": "Glucose 5%",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số quyết định thời điểm truyền thêm glucose 5%.",
+        "name": "Đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Yếu tố theo dõi để đánh giá bù đủ dịch.",
+        "name": "Huyết động",
+        "type": "xét nghiệm"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "khởi đầu, muối đẳng trương",
+        "relation": "Nên khởi đầu bù dịch bằng NaCl 0,9%.",
+        "source": "Bù dịch",
+        "target": "NaCl 0,9%"
+      },
+      {
+        "keywords": "nhiễm toan, insulin, glucose",
+        "relation": "Nếu có nhiễm toan ketone đẳng đường huyết cần truyền thêm đồng thời cả glucose và insulin.",
+        "source": "Nhiễm toan ketone đẳng đường huyết",
+        "target": "Glucose 5%"
+      },
+      {
+        "keywords": "shock, catheter trung tâm, tốc độ nhanh",
+        "relation": "Có shock giảm thể tích thì truyền dịch càng nhanh càng tốt, tốt nhất qua catheter tĩnh mạch trung tâm.",
+        "source": "Shock giảm thể tích",
+        "target": "Bù dịch"
+      },
+      {
+        "keywords": "tốc độ truyền, 15-20mL/kg/h, không shock",
+        "relation": "Có giảm thể tích tuần hoàn nhưng không có shock thì truyền với tốc độ 15-20mL/kg/h trong những giờ đầu tiên, tối đa < 50mL/kg trong giờ đầu.",
+        "source": "Giảm thể tích tuần hoàn",
+        "target": "Bù dịch"
+      },
+      {
+        "keywords": "Na < 135, NaCl 0.9%, tốc độ 250-500mL/h",
+        "relation": "Nếu Na hiệu chỉnh < 135 mmol/L thì tiếp tục truyền NaCl 0,9% với tốc độ 250 – 500mL/h.",
+        "source": "Na hiệu chỉnh",
+        "target": "NaCl 0,9%"
+      },
+      {
+        "keywords": "Na ≥ 135, NaCl 0.45%, chuyển dịch",
+        "relation": "Nếu Na hiệu chỉnh ≥ 135 mmol/L thì chuyển sang truyền NaCl 0,45% với tốc độ 250 – 500mL/h.",
+        "source": "Na hiệu chỉnh",
+        "target": "NaCl 0,45%"
+      },
+      {
+        "keywords": "ngưỡng đường huyết, 250mg/dL, 200mg/dL",
+        "relation": "Khi đường huyết xuống 250mg/dL ở BN tăng áp lực thẩm thấu hoặc 200mg/dL ở BN nhiễm toan ketone thì cần truyền thêm glucose 5%.",
+        "source": "Đường huyết",
+        "target": "Glucose 5%"
+      },
+      {
+        "keywords": "đánh giá, theo dõi, huyết động",
+        "relation": "Đánh giá bù đủ dịch dựa vào theo dõi huyết động và xét nghiệm.",
+        "source": "Bù dịch",
+        "target": "Huyết động"
+      },
+      {
+        "keywords": "mục tiêu, 24h, điều chỉnh dịch",
+        "relation": "Mục tiêu là điều chỉnh lượng dịch thiếu ước tính trong vòng 24h.",
+        "source": "Bù dịch",
+        "target": "Bù dịch"
+      }
+    ]
+  },
+  "result_sha256": "68720b307402b3271726aa02076ed797b8fb45df339bff4db225c37ecfe55c39",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

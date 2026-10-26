@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 315,
+        "output_tokens": 563,
+        "seconds": 60.98969125199801
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng cholesterol trong máu cao, có thể do di truyền hoặc lối sống.",
+        "name": "high blood cholesterol",
+        "type": "bệnh"
+      },
+      {
+        "description": "Lịch sử gia đình có người mắc chứng cholesterol máu cao.",
+        "name": "family history of high blood cholesterol",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Lối sống lành mạnh cho tim mạch giúp ngăn ngừa bệnh tật.",
+        "name": "heart-healthy lifestyle",
+        "type": "lối sống"
+      },
+      {
+        "description": "Cơn đau tim, một dạng bệnh tim mạch.",
+        "name": "heart attack",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đột quỵ, một dạng bệnh mạch máu.",
+        "name": "stroke",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các bệnh lý liên quan đến tim và mạch máu.",
+        "name": "heart and blood vessel diseases",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ngăn ngừa, cholesterol, lối sống",
+        "relation": "Lối sống lành mạnh cho tim giúp ngăn ngừa mức cholesterol máu không lành mạnh, ngay cả khi có tiền sử gia đình.",
+        "source": "heart-healthy lifestyle",
+        "target": "high blood cholesterol"
+      },
+      {
+        "keywords": "ngăn ngừa, bệnh tim mạch, thói quen",
+        "relation": "Thói quen lành mạnh cho tim giúp ngăn ngừa các bệnh tim và mạch máu.",
+        "source": "heart-healthy lifestyle",
+        "target": "heart and blood vessel diseases"
+      },
+      {
+        "keywords": "bao gồm, đau tim, bệnh tim",
+        "relation": "Bệnh tim và mạch máu bao gồm các dạng như đau tim.",
+        "source": "heart and blood vessel diseases",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "bao gồm, đột quỵ, bệnh mạch máu",
+        "relation": "Bệnh tim và mạch máu bao gồm các dạng như đột quỵ.",
+        "source": "heart and blood vessel diseases",
+        "target": "stroke"
+      }
+    ]
+  },
+  "result_sha256": "12b780e5ad7c6943ac53132cc5aaa874310bb756687334372c1a7f33e5bf7749",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

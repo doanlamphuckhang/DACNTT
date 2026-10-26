@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 457,
+        "output_tokens": 684,
+        "seconds": 73.89985827700002
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số phản ánh giá trị glucose huyết trung bình trong 3 tháng",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nồng độ đường huyết trung bình được tương quan với HbA1c",
+        "name": "glucose huyết trung bình",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm người bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp tự đo đường huyết nhiều lần trong ngày",
+        "name": "đo đường huyết",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Việc đo nồng độ glucose huyết khi đã ổn định",
+        "name": "đo glucose huyết",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Mục tiêu theo dõi tình trạng kiểm soát đường huyết",
+        "name": "kiểm soát glucose huyết",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tương quan, 3 tháng, giá trị trung bình",
+        "relation": "HbA1c là giá trị glucose huyết trung bình trong 3 tháng",
+        "source": "HbA1c",
+        "target": "glucose huyết trung bình"
+      },
+      {
+        "keywords": "tần suất đo, thời điểm đo, dao động đường huyết",
+        "relation": "Người bệnh ĐTĐ típ 2 nên tự đo đường huyết nhiều lần trong ngày (lúc đói, sau ăn, trước khi đi ngủ)",
+        "source": "ĐTĐ típ 2",
+        "target": "đo đường huyết"
+      },
+      {
+        "keywords": "dao động, ảnh hưởng bữa ăn, theo dõi",
+        "relation": "Đo đường huyết nhiều lần giúp biết sự dao động và ảnh hưởng của bữa ăn lên glucose huyết",
+        "source": "đo đường huyết",
+        "target": "glucose huyết trung bình"
+      },
+      {
+        "keywords": "ổn định, tần suất thưa, điều kiện",
+        "relation": "Khi glucose huyết ổn định, có thể đo glucose huyết với tần suất thưa hơn",
+        "source": "glucose huyết trung bình",
+        "target": "đo glucose huyết"
+      },
+      {
+        "keywords": "khuyến cáo, 3 tháng một lần, theo dõi sát",
+        "relation": "HbA1c được khuyến cáo đo 3 tháng một lần để theo dõi sát tình trạng kiểm soát glucose huyết",
+        "source": "HbA1c",
+        "target": "kiểm soát glucose huyết"
+      }
+    ]
+  },
+  "result_sha256": "5dbafdea6e28b42f3e5f43de10650a62ebcc4e322a645856c76200b2cb24f100",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

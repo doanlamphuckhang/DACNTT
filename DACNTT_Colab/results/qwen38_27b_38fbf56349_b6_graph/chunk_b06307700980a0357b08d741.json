@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 345,
+        "output_tokens": 901,
+        "seconds": 96.69433375200015
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc điều trị đái tháo đường, có thể dùng qua đường hít.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thiết bị dùng để hít insulin dạng bột vào miệng.",
+        "name": "inhaler",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh đái tháo đường type 1.",
+        "name": "type 1 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường type 2.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Người trưởng thành, đối tượng được chỉ định dùng insulin hít.",
+        "name": "adults",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Cơ quan tiếp nhận insulin sau khi hít.",
+        "name": "lungs",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Máu, nơi insulin di chuyển nhanh sau khi vào phổi.",
+        "name": "blood",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Kim tiêm, phương pháp truyền thống để dùng insulin.",
+        "name": "needles",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bơm tiêm, thiết bị đi kèm kim để dùng insulin.",
+        "name": "syringe",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "insulin, inhaler, hít, bột",
+        "relation": "Insulin có thể được hít vào miệng từ thiết bị inhaler.",
+        "source": "insulin",
+        "target": "inhaler"
+      },
+      {
+        "keywords": "insulin, phổi, hít",
+        "relation": "Insulin đi vào phổi sau khi hít.",
+        "source": "insulin",
+        "target": "lungs"
+      },
+      {
+        "keywords": "insulin, máu, di chuyển nhanh",
+        "relation": "Insulin di chuyển nhanh vào máu sau khi vào phổi.",
+        "source": "insulin",
+        "target": "blood"
+      },
+      {
+        "keywords": "inhaler, kim tiêm, tránh",
+        "relation": "Sử dụng inhaler giúp tránh việc dùng kim tiêm.",
+        "source": "inhaler",
+        "target": "needles"
+      },
+      {
+        "keywords": "insulin, người trưởng thành, chỉ định",
+        "relation": "Insulin hít chỉ dành cho người trưởng thành.",
+        "source": "insulin",
+        "target": "adults"
+      },
+      {
+        "keywords": "insulin, đái tháo đường type 1, chỉ định",
+        "relation": "Insulin hít chỉ dành cho người bệnh đái tháo đường type 1.",
+        "source": "insulin",
+        "target": "type 1 diabetes"
+      },
+      {
+        "keywords": "insulin, đái tháo đường type 2, chỉ định",
+        "relation": "Insulin hít chỉ dành cho người bệnh đái tháo đường type 2.",
+        "source": "insulin",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "inhaler, bơm tiêm, ít phổ biến",
+        "relation": "Việc dùng insulin qua inhaler ít phổ biến hơn so với dùng kim và bơm tiêm.",
+        "source": "inhaler",
+        "target": "syringe"
+      }
+    ]
+  },
+  "result_sha256": "a34bceb8f1414c679c3fdc9d5931cb4a2942cd1af40dda4b747825738e1ecae8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

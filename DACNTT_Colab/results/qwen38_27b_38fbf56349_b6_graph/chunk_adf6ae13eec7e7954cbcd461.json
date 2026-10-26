@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 412,
+        "output_tokens": 1026,
+        "seconds": 110.5197117050011
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường type 2 có thể phát triển ở bất kỳ độ tuổi nào, kể cả thời thơ ấu.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng thừa cân hoặc béo phì làm tăng khả năng mắc bệnh.",
+        "name": "overweight or have obesity",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm người từ 35 tuổi trở lên có nguy cơ cao hơn.",
+        "name": "age 35 or older",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tiền sử gia đình mắc bệnh tiểu đường.",
+        "name": "family history of diabetes",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các nhóm dân tộc cụ thể có nguy cơ cao.",
+        "name": "African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thiếu hoạt động thể chất do hạn chế thể chất, lối sống ít vận động hoặc công việc ngồi lâu.",
+        "name": "not physically active",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tình trạng tiền tiểu đường.",
+        "name": "prediabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Loại tiểu đường phát triển trong thời kỳ mang thai.",
+        "name": "gestational diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Sinh con nặng 9 pound hoặc hơn.",
+        "name": "gave birth to a baby weighing 9 pounds or more",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ, thừa cân, béo phì",
+        "relation": "Thừa cân hoặc béo phì làm tăng khả năng phát triển type 2 diabetes.",
+        "source": "overweight or have obesity",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "tuổi tác, nguy cơ",
+        "relation": "Người từ 35 tuổi trở lên có khả năng cao hơn phát triển type 2 diabetes.",
+        "source": "age 35 or older",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "di truyền, tiền sử gia đình",
+        "relation": "Tiền sử gia đình mắc tiểu đường làm tăng nguy cơ phát triển type 2 diabetes.",
+        "source": "family history of diabetes",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "dân tộc, nguy cơ",
+        "relation": "Các nhóm dân tộc này có nguy cơ cao phát triển type 2 diabetes.",
+        "source": "African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "lối sống, ít vận động",
+        "relation": "Thiếu hoạt động thể chất làm tăng nguy cơ phát triển type 2 diabetes.",
+        "source": "not physically active",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "tiền tiểu đường, nguy cơ",
+        "relation": "Mắc prediabetes làm tăng nguy cơ phát triển type 2 diabetes.",
+        "source": "prediabetes",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "tiểu đường thai kỳ, tiền sử",
+        "relation": "Tiền sử mắc gestational diabetes làm tăng nguy cơ phát triển type 2 diabetes.",
+        "source": "gestational diabetes",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "sản khoa, cân nặng trẻ sơ sinh",
+        "relation": "Sinh con nặng 9 pound hoặc hơn làm tăng nguy cơ phát triển type 2 diabetes.",
+        "source": "gave birth to a baby weighing 9 pounds or more",
+        "target": "type 2 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "04cd2480ad011bd5d562e65cdafb055400b3f2982c57b3a3ad25f06eae237db8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

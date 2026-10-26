@@ -1,0 +1,1901 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T19:05:00+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1233,
+                  "start": 1155,
+                  "text": "c) Glucagon: Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1233,
+                  "start": 1155,
+                  "text": "c) Glucagon: Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon."
+                },
+                {
+                  "citation_id": 1,
+                  "end": 1374,
+                  "start": 1234,
+                  "text": "Thời gian đáp ứng vào khoảng 10 – 15 phút, và buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Thời gian đáp ứng của glucagon vào khoảng 10 – 15 phút."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1374,
+                  "start": 1234,
+                  "text": "Thời gian đáp ứng vào khoảng 10 – 15 phút, và buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến khi dùng glucagon."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                5
+              ],
+              "claim": 3,
+              "evidence": [
+                {
+                  "citation_id": 5,
+                  "end": 1530,
+                  "start": 1466,
+                  "text": "c) Gliclazide: Thuốc có hàm lượng 80mg, tác dụng kéo dài 12 giờ."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Những bệnh nhân uống thuốc sulfonylurea gây hạ đường huyết thì cần phải được theo dõi trong bệnh viện."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 3,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            1155,
+            1233
+          ],
+          [
+            1234,
+            1374
+          ]
+        ],
+        "5": [
+          [
+            1466,
+            1530
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "853d76a316ba125e8f222b213f088d9aa69e8a9702580e13651ab7d7211a4e7b",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              135.5,
+              85.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              409.5,
+              106.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              293.9,
+              127.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              134.1,
+              527.1,
+              165.8
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              168.6,
+              527.1,
+              217.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              220.2,
+              527.1,
+              251.7
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              254.5,
+              527.1,
+              372.8
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              375.2,
+              527.1,
+              424.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              427.0,
+              527.1,
+              527.5
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3. Xử trí Thực hiện các biện pháp cấp cứu ban đầu theo các bước ABC Các biện pháp điều trị cấp cứu đặc hiệu a) Truyền glucose tĩnh mạch - Nếu đã có đường truyền tĩnh mạch, tiêm 50 ml dung dịch glucose 50% (chứa đựng xấp xỉ 25g glucose, có thể giải quyết được hầu hết các giai đoạn hạ đường máu). - Theo dõi tình trạng ý thức bệnh nhân và kiểm tra lại đường máu mao mạch 15 – 30 phút sau tiêm glucose 50%. - Nhắc lại các liều dung dịch glucose 50% hoặc truyền tĩnh mạch dung dịch glucose 5 – 10% có thể cần thiết để duy trì nồng độ glucose máu phù hợp. Thiếu glucose não (rối loạn ý thức, các biểu hiện giống co giật, các tổn thương thần kinh trung ương) có thể phải mất một thời gian mới hồi phục hoàn toàn được. Nếu các bất thường vẫn còn tồn tại trên 30 phút sau khi truyền glucose và hạ đường máu không trở lại (không còn hạ đường máu) thì phải tìm kiếm các nguyên nhân khác bằng chụp CT sọ não và các xét nghiệm phù hợp b) Ăn uống đường miệng: Ngay khi bệnh nhân tỉnh lại (hoặc bệnh nhân còn tỉnh), nước hoa quả (vd: nước táo, nước nho; 300 ml chứa khoảng 15g glucose) là sự lựa chọn tốt để duy trì nồng độ glucose máu, hoặc một bữa ăn nhẹ là phù hợp c) Glucagon: Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon. Thời gian đáp ứng vào khoảng 10 – 15 phút, và buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến.",
+        "title": "PHẦN 6 / 3. Xử trí",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              427.0,
+              527.1,
+              527.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              85.1,
+              530.5,
+              527.1,
+              562.0
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              103.1,
+              564.8,
+              527.1,
+              682.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.03225806451612903,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Vì glucagon có thể tiêm bắp nên tất cả bệnh nhân đái tháo đường đang dung insulin (hoăc gia đình họ) cần luôn mang theo glucagon và biết cách tiêm nếu cần. d) Theo dõi - Chú ý thời gian tác dụng của insulin hoặc các thuốc uống hạ đường máu mà bệnh nhân đã sử dụng. - Kiểm tra đường máu mao mạch mỗi giờ cho tới khi nồng độ glucose máu ổn định. Nói chung bệnh nhân cần được theo dõi qua thời gian tác dụng đỉnh của insulin, cụ thể như khoảng từ 30 phút tới 1-2 giờ đối với insulin lispro hoặc insulin aspart, 2 – 4 giờ đối với regular insulin, hoặc 6 – 8 giờ đối với NPH. Insulin glargine không có hoạt động đỉnh và nói chung bản thân nó không gây hạ đường máu. Những bệnh nhân dùng insulin tác dụng chậm có thời gian tác dụng đỉnh như lente hoặc ultralente, hoặc bệnh nhân uống thuốc sulfonylurea thì cần phải được theo dõi trong bệnh viện.",
+        "title": "PHẦN 6 / 3. Xử trí",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          42
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              164.3,
+              171.7,
+              178.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              184.6,
+              527.1,
+              199.1
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              199.8,
+              515.6,
+              214.1
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              220.5,
+              527.1,
+              235.0
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              235.7,
+              527.1,
+              279.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              286.4,
+              527.1,
+              300.9
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              301.5,
+              527.1,
+              375.7
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              382.1,
+              522.6,
+              396.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              403.1,
+              527.1,
+              417.6
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              418.1,
+              527.1,
+              447.5
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              453.8,
+              527.1,
+              468.3
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              469.0,
+              527.1,
+              498.3
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              85.1,
+              504.7,
+              527.1,
+              519.2
+            ],
+            "page": 42
+          },
+          {
+            "bbox": [
+              103.1,
+              519.9,
+              467.7,
+              534.2
+            ],
+            "page": 42
+          }
+        ],
+        "retrieval_score": 0.03177805800756621,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Khuyến cáo: a) Với các BN có nguy cơ hạ đường huyết: cần hỏi bệnh kỹ các cơn hạ đường huyết có triệu chứng và hạ đường huyết không triệu chứng mỗi lần thăm khám b) Với người bệnh dùng các nhóm thuốc có nguy cơ hạ đường huyết (insulin, SU) cần theo dõi, đánh giá, sàng lọc và hướng dẫn nhận biết nguy cơ và sự tái xuất hiện những cơn hạ đường huyết do người bệnh có thể không biết cơn hạ đường huyết c) Điều trị cơn hạ đường huyết cho người bệnh tỉnh táo, tự uống được (Glucose huyết <3,9 mmol/L hay 70mg/dL) bằng 15-20g glucose pha nước uống, hoặc bất cứ loại thực phẩm nào chứa carbonhydrate có glucose dùng thay thế. Thử lại glucose huyết mao mạch sau 15 phút. Nếu vẫn còn thấp, điều trị nhắc lại liều như trên. Nếu glucose huyết về bình thường: cho người bệnh ăn nhẹ ngay để tránh nguy cơ tái xuất hiện hạ glucose huyết. d) Người bệnh hạ glucose huyết mức độ 2 trở lên cần được tiêm glucagon (nếu có) e) Người bệnh có nhiều cơn hạ đường huyết, hạ đường huyết không triệu chứng hoặc hạ đường huyết nặng cần được rà soát lại phác đồ điều trị, tìm nguyên nhân và có kế hoạch điều trị phù hợp. f) Với những BN đang điều trị bằng insulin mà xuất hiện hạ đường huyết không nhận biết, hạ đường huyết mức độ nặng thì cần điều chỉnh nới lỏng mục tiêu kiểm soát đường huyết trong vài tuần, nhằm giảm nguy cơ hạ đường huyết. g) Cần đánh giá chức năng nhận thức cho những BN có nhiều cơn hạ đường huyết hoặc cơn hạ đường huyết nặng để kịp thời điều chỉnh phác đồ điều trị",
+        "title": "PHẦN 6 / 1. Khuyến cáo:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          60,
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              534.8,
+              527.1,
+              609.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              615.4,
+              527.1,
+              629.9
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              630.6,
+              527.1,
+              689.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              696.3,
+              455.9,
+              710.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              717.7,
+              135.6,
+              732.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              738.2,
+              527.0,
+              782.4
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              526.7,
+              115.4
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              526.7,
+              151.3
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.030090497737556562,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Dạng phóng thích chậm có hàm lượng 30-60mg, liều khuyến cáo tối đa của dạng phóng thích chậm là 120 mg/ngày. Thuốc được chuyển hóa hoàn toàn ở gan thành chất dẫn xuất bất hoạt. Thuốc ít gây hạ glucose máu hơn các loại sulfonylurea khác và được chọn vào danh sách các thuốc thiết yếu để điều trị ĐTĐ của Tổ Chức Y tế Thế giới. d) Glipizide: Thuốc có 2 hàm lượng 5-10mg. Để thuốc phát huy tác dụng tối đa sau ăn, cần uống 30 phút trước khi ăn. Liều khởi đầu 2,5-5mg, liều tối đa có thể dùng là 40 mg/ngày nhưng liều tối đa khuyên dùng là 20mg/ngày. Thuốc được chuyển hóa 90% ở gan, phần còn lại thải qua thận. Chống chỉ định khi có suy gan. Do thời gian bán hủy ngắn, có thể dùng ở người già, suy thận nhẹ. Thuốc cũng có dạng phóng thích chậm với hàm lượng 2,5-5-10mg. Tóm lại: Cơ chế tác dụng chính của sulfonylurea là tăng tiết insulin ở tế bào beta tụy. Do đó tác dụng phụ chính của thuốc là hạ glucose máu và tăng cân. Cần chú ý khi dùng cho BN lớn tuổi vì có nguy cơ hạ glucose máu cao hơn do BN dễ bỏ ăn, ăn kém và có chức năng thận suy giảm. Đa số các thuốc thải qua thận nên cần chú ý giảm liều hay ngưng thuốc khi BN có suy thận. Nếu thuốc được chuyển hóa ở gan, cần ngưng khi có suy tế bào gan. Thuốc được dùng trước ăn 30 phút. Hiệu quả hạ glucose máu tối ưu của thuốc đạt ở liều bằng nửa liều tối đa cho phép. Cần thận trọng khi dùng liều cao hơn vì có thể làm tăng tác dụng phụ.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 1. Sulfonylurea",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          60
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              128.4,
+              172.8,
+              142.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              148.9,
+              527.1,
+              253.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              259.6,
+              330.5,
+              273.9
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              526.7,
+              309.8
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              316.3,
+              527.1,
+              330.8
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              331.3,
+              527.1,
+              360.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              367.3,
+              527.1,
+              426.5
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              433.1,
+              312.4,
+              447.5
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              453.8,
+              527.1,
+              468.3
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              469.0,
+              527.1,
+              513.2
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              519.7,
+              527.1,
+              534.2
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              534.8,
+              527.1,
+              609.0
+            ],
+            "page": 60
+          }
+        ],
+        "retrieval_score": 0.0293236301369863,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Sulfonylurea Cơ chế tác dụng: Nhóm sulfonylurea có chứa nhân sulfonic acid urea, khi thay đổi cấu trúc hóa học sẽ cho ra các loại chế phẩm khác nhau về hoạt tính. Thuốc kích thích tế bào beta tụy tiết insulin. Thuốc gắn vào kênh kali phụ thuộc ATP (KATP) nằm trên màng tế bào beta tụy làm đóng kênh này, do đó làm phân cực màng tế bào. Khi màng tế bào beta phân cực, kênh calci phụ thuộc điện thế sẽ mở ra, calci sẽ đi vào trong tế bào làm phóng thích insulin từ các hạt dự trữ. Thuốc làm giảm HbA1c từ 1 – 1,5%. Các thuốc thế hệ 1 hiện nay không được dùng. Các thuốc thế hệ 2 (như Glyburide/glibenclamide, Gliclazide, Glimepiride, Glipizide) được ưa dùng hơn các thuốc thế hệ 1. a) Glyburide/glibenclamide: Viên 1,25-2,5-5mg. Liều khởi đầu 2,5mg/ngày, liều trung bình thường dùng 5-10 mg/ngày uống 1 lần vào buổi sáng. Không khuyến cáo dùng đến liều 20 mg/ngày vì tác dụng hạ glucose máu không tăng hơn. Glyburide được chuyển hóa ở gan thành chất dẫn xuất kém hoạt tính trừ khi BN có suy thận. Tác dụng sinh học của glyburide kéo dài đến 24 giờ sau khi uống 1 liều vào buổi sáng, do đó nguy cơ hạ glucose máu cao, nhất là ở người già, suy gan, suy thận. Chống chỉ định: suy thận, dị ứng thuốc. b) Glimepiride: Thuốc có các hàm lượng 1mg, 2mg, 4mg. Liều thường được khuyến cáo 1mg-8mg /ngày.Thuốc có tác dụng kéo dài, thời gian bán hủy 5 giờ, do đó có thể uống ngày 1 lần vào buổi sáng. Thuốc được chuyển hóa hoàn toàn ở gan thành chất không còn nhiều hoạt tính. c) Gliclazide: Thuốc có hàm lượng 80mg, tác dụng kéo dài 12 giờ. Liều khởi đầu 40-80mg/ngày. Liều tối đa 320 mg/ngày.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 1. Sulfonylurea",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              298.4,
+              527.1,
+              312.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              313.5,
+              527.1,
+              342.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              349.3,
+              527.1,
+              363.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              364.3,
+              186.9,
+              378.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              399.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              400.2,
+              527.1,
+              429.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              436.1,
+              413.1,
+              450.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              457.1,
+              527.1,
+              471.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              472.1,
+              173.5,
+              486.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              493.1,
+              425.9,
+              507.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              513.9,
+              527.1,
+              528.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              529.2,
+              527.1,
+              558.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              564.9,
+              527.1,
+              579.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              579.9,
+              527.1,
+              654.1
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              660.5,
+              527.1,
+              675.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              675.7,
+              149.7,
+              690.0
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.025937081659973226,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "c) Phối hợp thuốc sớm nên được cân nhắc ở một số BN khi bắt đầu khởi trị để hạn chế thất bại và đạt mục tiêu điều trị nhanh, tốt hơn. Không lựa chọn các thuốc cùng 1 nhóm, cùng cơ chế tác dụng. d) Sau khi khởi trị, metformin nên được duy trì nếu vẫn dung nạp và không có chống chỉ định. e) Với các BN không có bệnh tim mạch do vữa xơ hoặc không có yếu tố nguy cơ BTMDVX: sau khi khởi trị metformin mà không đạt mục tiêu đường huyết thì cân nhắc lựa chọn các nhóm khác theo phác đồ: - Nếu chi phí điều trị là vấn đề chính: ưu tiên chọn SU, TZD - Nếu người bệnh có nguy cơ cao hạ glucose máu: ưu tiên chọn DPP-4i, SGLT-2i, GLP-1, TZD - Nếu người bệnh cần giảm cân: ưu tiên chọn SGLT-2i, GLP-1 f) Sử dụng sớm insulin nên cân nhắc nếu có bằng chứng của dị hóa (giảm cân), triệu chứng tăng đường huyết, hoặc nếu mức A1C ≥9% hoặc mức glucose huyết rất cao ≥300 mg/dL (16.7 mmol/L). g) Ở BN ĐTĐ típ 2 không đạt được HbA1c mục tiêu với thuốc hạ đường huyết uống thì thuốc đồng vận thụ thể GLP-1 được ưu tiên hơn là insulin nhờ vào khả năng kiểm soát đường huyết tốt, cải thiện chức năng tế bào beta, hiệu quả giảm cân tốt, lợi ích trên tim mạch và tỉ lệ mắc biến chứng hạ đường huyết thấp của GLP-1 RA khi đơn trị liệu hay phối hợp với các thuốc điều trị đái tháo đường dạng uống đã được chứng minh. h) Với BN ĐTĐ típ 2 không đạt mục tiêu điều trị, cần điều trị tích cực ngay không trì hoãn.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "86a586b4f000ec7f9f77ba944b4be37beab30cc86f96f955631b20fe92761d42",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          74
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.3,
+              183.6,
+              85.9
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              92.2,
+              202.0,
+              106.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.7,
+              157.3
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              163.9,
+              527.1,
+              282.9
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              289.5,
+              526.5,
+              318.8
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              325.3,
+              186.7,
+              339.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              346.2,
+              527.1,
+              360.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              103.1,
+              361.3,
+              454.9,
+              375.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              382.1,
+              527.0,
+              396.6
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              103.1,
+              397.2,
+              527.1,
+              441.5
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              448.2,
+              415.6,
+              462.7
+            ],
+            "page": 74
+          },
+          {
+            "bbox": [
+              85.1,
+              469.0,
+              527.1,
+              588.0
+            ],
+            "page": 74
+          }
+        ],
+        "retrieval_score": 0.02581612258494337,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Tác dụng phụ a) Hạ glucose máu: Hạ glucose máu là biến chứng thường gặp nhất khi tiêm insulin. Có thể gặp trong các trường hợp: tiêm quá liều insulin, bỏ bữa ăn hoặc ăn muộn sau tiêm insulin, vận động nhiều… Cần chỉ dẫn cho BN cách phát hiện các triệu chứng sớm của hạ glucose máu: đói, bồn chồn, hoa mắt, vã mồ hôi, tay chân lạnh. Khi glucose huyết xuống đến khoảng 54 mg/dL (3 mmol/L) BN thường có các triệu chứng cường giao cảm (tim đập nhanh, hồi hộp, đổ mồ hôi, lạnh run) và đối giao cảm (buồn nôn, đói). Nếu các triệu chứng này không được nhận biết và xử trí kịp thời, glucose huyết giảm xuống dưới 50 mg/dL (2,8 mmol/L) sẽ xuất hiện các triệu chứng thần kinh như bứt rứt, lú lẫn, nhìn mờ, mệt mỏi, nhức đầu, nói khó. Glucose huyết giảm hơn nữa có thể dẫn đến hôn mê, co giật. Khi có biểu hiện thần kinh tự chủ, cần đo glucose huyết mao mạch ngay (nếu có máy) và ăn 1-2 viên đường (hoặc 1 miếng bánh ngọt hoặc 1 ly sữa...) Cách phòng ngừa: - Giáo dục BN, người nhà, người chăm sóc nhận biết các triệu chứng của hạ glucose máu và phòng tránh các tình huống có thể hạ glucose máu. - Không nên chọn cách dùng insulin tích cực trong các trường hợp sau: không có khả năng tự theo dõi glucose huyết, thí dụ người già, không có máy thử đường, rối loạn tâm thần, nhiều bệnh đi kèm, biến chứng nặng (suy thận mạn giai đoạn cuối, tai biến mạch máu não…). b) Hiện tượng Somogyi (tăng glucose huyết do phản ứng): Do quá liều insulin.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 7. Tác dụng phụ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              224.5,
+              340.5
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              527.1,
+              361.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              361.7,
+              483.6,
+              376.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              382.7,
+              527.1,
+              397.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              397.7,
+              527.1,
+              426.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              433.5,
+              432.8,
+              448.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              454.5,
+              485.1,
+              469.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              475.5,
+              527.1,
+              490.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              490.6,
+              527.1,
+              519.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              526.5,
+              527.1,
+              541.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              541.5,
+              527.1,
+              570.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              577.5,
+              387.7,
+              592.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              598.5,
+              476.0,
+              613.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              619.5,
+              527.1,
+              634.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              634.5,
+              418.1,
+              648.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              655.3,
+              438.7,
+              669.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              676.3,
+              527.0,
+              690.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              691.4,
+              223.0,
+              705.8
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              712.4,
+              318.1,
+              726.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              733.4,
+              409.5,
+              747.9
+            ],
+            "page": 16
+          }
+        ],
+        "retrieval_score": 0.025481764612199396,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.1. Bệnh sử - Lâm sàng: - Tuổi, đặc điểm lúc khởi phát đái tháo đường (nhiễm toan ceton đái tháo đường, phát hiện đái tháo đường bằng xét nghiệm nhưng không có triệu chứng). - Cách ăn uống, tình trạng dinh dưỡng, tiền sử cân nặng, thói quen luyện tập thể lực, đặc điểm công việc hàng ngày, trình độ học vấn, sự hiểu biết về chăm sóc sức khoẻ, bệnh ĐTĐ, tiền sử và nhu cầu về hỗ trợ tâm lý - Tiền sử sử dụng thuốc lá, đồ uống có cồn và thuốc gây nghiện. - Tìm hiểu BN có tham gia các chương trình giáo dục về ĐTĐ, tự quản lý - Rà soát lại các phác đồ điều trị trước và đáp ứng điều trị (dựa vào các số liệu HbA1c, cơn hạ đường huyết). Đánh giá sự tuân thủ điều trị thuốc uống, thuốc tiêm và các rào cản đối với sự tuân thủ điều trị. - Khai thác việc sử dụng các thuốc bổ sung và thay thế: Các thực phẩm chức năng, thuốc cổ truyền đã sử dụng. Các loại thuốc điều trị bệnh khác, thí dụ thuốc điều trị đau khớp… - Các bệnh đồng mắc và bệnh về răng miệng đang mắc. - Tầm soát trầm cảm, lo âu, các khó khăn về tài chính, sự trợ giúp xã hội - Nếu BN có máy thử glucose huyết cá nhân hoặc sổ theo dõi khám bệnh, kiểm tra lại các thông số theo dõi glucose huyết và xử trí của BN. - Tiền sử nhiễm toan ceton, tần suất, độ trầm trọng, nguyên nhân. - Tiền sử các cơn hạ glucose máu, khả năng nhận biết và cách xử trí lúc có cơn, tần suất, nguyên nhân. - Tiền sử tăng huyết áp, rối loạn lipid máu - Các biến chứng mạch máu nhỏ: võng mạc, thận, thần kinh",
+        "title": "PHẦN 3: KHÁM VÀ ĐÁNH GIÁ TOÀN DIỆN NGƯỜI BỆNH ĐTĐ / 2.1. Bệnh sử - Lâm sàng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "MLT-008",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16549933300120756,
+        "input_tokens": 353,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.12101888656616,
+        "reasoning": "off",
+        "seconds": 0.8089664130020537,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.653016846550129
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.9189196020015515,
+        "input_tokens": 4516,
+        "output_tokens": 384,
+        "peak_gpu_gib": 57.15849018096924,
+        "reasoning": "low",
+        "seconds": 42.31248602699998,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.075335345575445
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2020, khi xử trí hạ đường huyết nặng mà chưa có đường truyền tĩnh mạch thì dùng glucagon thế nào và thời gian đáp ứng bao lâu, và người bệnh hạ đường huyết do uống sulfonylurea cần được theo dõi ở đâu?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2020, khi xử trí hạ đường huyết nặng mà chưa có đường truyền tĩnh mạch thì dùng glucagon thế nào và thời gian đáp ứng bao lâu, và người bệnh hạ đường huyết do uống sulfonylurea cần được theo dõi ở đâu?",
+    "raw_answer": "Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon. [1]\nThời gian đáp ứng của glucagon vào khoảng 10 – 15 phút. [1]\nBuồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến khi dùng glucagon. [1]\nNhững bệnh nhân uống thuốc sulfonylurea gây hạ đường huyết thì cần phải được theo dõi trong bệnh viện. [2]",
+    "reasoning": "low",
+    "reasoning_text": "The user asks two specific questions based on the provided documents:\n1. How to use glucagon when there's no IV access for severe hypoglycemia, and what is the response time?\n2. Where should patients with hypoglycemia from sulfonylurea be monitored?\n\nLet me find the relevant evidence:\n\nFor question 1 (glucagon without IV access):\n- Source [1] states: \"Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon. Thời gian đáp ứng vào khoảng 10 – 15 phút, và buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến.\"\n\nFor question 2 (monitoring location for sulfonylurea-induced hypoglycemia):\n- Source [2] states: \"Những bệnh nhân dùng insulin tác dụng chậm có thời gian tác dụng đỉnh như lente hoặc ultralente, hoặc bệnh nhân uống thuốc sulfonylurea thì cần phải được theo dõi trong bệnh viện.\"\n\nNow let me compose the answer following the rules:\n- Each point on one line\n- Quote the relevant sentences closely\n- Add citation codes\n- Write in Vietnamese\n- No headings, no bold, no tables\n- Start with a direct answer",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "853d76a316ba125e8f222b213f088d9aa69e8a9702580e13651ab7d7211a4e7b",
+      "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+      "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+      "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+      "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+      "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+      "86a586b4f000ec7f9f77ba944b4be37beab30cc86f96f955631b20fe92761d42",
+      "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 45.685,
+    "source_usage": {
+      "retrieved_by_language": {
+        "vi": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 2
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 42.332,
+      "retrieve": 0.016,
+      "route": 0.812,
+      "verify": 2.297
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "853d76a316ba125e8f222b213f088d9aa69e8a9702580e13651ab7d7211a4e7b",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.03225806451612903
+          },
+          {
+            "chunk_id": "23591a5e5bb85bbdeb34984109dce5b05ff14f6d7f0dd5a73c404dc5851605e1",
+            "score": 0.03177805800756621
+          },
+          {
+            "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+            "score": 0.030090497737556562
+          },
+          {
+            "chunk_id": "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+            "score": 0.0293236301369863
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.025937081659973226
+          },
+          {
+            "chunk_id": "86a586b4f000ec7f9f77ba944b4be37beab30cc86f96f955631b20fe92761d42",
+            "score": 0.02581612258494337
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.025481764612199396
+          }
+        ],
+        "query": "Theo Bộ Y tế 2020, khi xử trí hạ đường huyết nặng mà chưa có đường truyền tĩnh mạch thì dùng glucagon thế nào và thời gian đáp ứng bao lâu, và người bệnh hạ đường huyết do uống sulfonylurea cần được theo dõi ở đâu?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon.\nThời gian đáp ứng của glucagon vào khoảng 10 – 15 phút.\nBuồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến khi dùng glucagon.\nNhững bệnh nhân uống thuốc sulfonylurea gây hạ đường huyết thì cần phải được theo dõi trong bệnh viện.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon.",
+          "Thời gian đáp ứng của glucagon vào khoảng 10 – 15 phút.",
+          "Buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến khi dùng glucagon.",
+          "Những bệnh nhân uống thuốc sulfonylurea gây hạ đường huyết thì cần phải được theo dõi trong bệnh viện."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.8947513699531555,
+          "binding": "not_table",
+          "claim": "Nếu chưa có đường truyền tĩnh mạch, có thể tiêm bắp 1mg glucagon.",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "restates_unit",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.5840972065925598,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 102,
+            "kept": 95,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 728,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 758,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 799,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 870,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 804,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 784,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 893,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "restated_source_unit",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.10864432156085968,
+              0.3072585165500641,
+              0.5840972065925598
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              9
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "restates_unit"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8947513699531555,
+                0.05871338024735451,
+                0.04653524234890938
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8700640797615051,
+                0.12311478704214096,
+                0.006821139715611935
+              ],
+              "unit_index": 14,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.8310576677322388,
+                0.06510445475578308,
+                0.10383784025907516
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9160635471343994,
+          "binding": "not_table",
+          "claim": "Thời gian đáp ứng của glucagon vào khoảng 10 – 15 phút.",
+          "contradicted_elsewhere": [
+            2,
+            5
+          ],
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.9247815012931824,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 102,
+            "kept": 95,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 722,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 752,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 793,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 864,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 798,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 778,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 887,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "names_other_drug"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.06370101124048233,
+              0.011517447419464588,
+              0.9247815012931824
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              9
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9160635471343994,
+                0.059074826538562775,
+                0.024861689656972885
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                9,
+                10
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8069197535514832,
+                0.1493651419878006,
+                0.04371509701013565
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5689769387245178,
+                0.03619833663105965,
+                0.39482468366622925
+              ],
+              "unit_index": 15,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.5384396314620972,
+          "binding": "not_table",
+          "claim": "Buồn nôn và nôn do sự điều chỉnh quá mức nồng độ glucose máu (quá liều glucagon) khá phổ biến khi dùng glucagon.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.1945163756608963,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.5384396314620972,
+              0.44786766171455383,
+              0.013692713342607021
+            ],
+            "relation": "closest",
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 101,
+            "kept": 94,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 751,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 781,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 822,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 893,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 827,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 807,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 916,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.016469134017825127,
+              0.7890145182609558,
+              0.1945163756608963
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.5384396314620972,
+                0.44786766171455383,
+                0.013692713342607021
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4555470645427704,
+                0.5258141160011292,
+                0.018638839945197105
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1708248108625412,
+                0.7216883897781372,
+                0.10748676210641861
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.8503146171569824,
+          "binding": "not_table",
+          "claim": "Những bệnh nhân uống thuốc sulfonylurea gây hạ đường huyết thì cần phải được theo dõi trong bệnh viện.",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.6888204216957092,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 101,
+            "kept": 94,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 741,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 771,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 812,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 883,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 797,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 906,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1551099717617035,
+              0.1560695767402649,
+              0.6888204216957092
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            5
+          ],
+          "supporting_units": [
+            [
+              5,
+              17
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9644543528556824,
+                0.031931307166814804,
+                0.0036143760662525892
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.931537389755249,
+                0.06300685554742813,
+                0.005455791484564543
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8503146171569824,
+                0.1338500827550888,
+                0.015835314989089966
+              ],
+              "unit_index": 17,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 1,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        0,
+        1,
+        3
+      ],
+      "spans": {
+        "1": [
+          [
+            1155,
+            1233
+          ],
+          [
+            1234,
+            1374
+          ]
+        ],
+        "5": [
+          [
+            1466,
+            1530
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "ad84e358df20a7842f5a08bedfd0e34cc4b9b3d0f691f52048d4704eeb9aa8e2",
+  "run_key": "5c651d502c73f46fba97437954bab6cad1636241b94910151b7c61455e480b07"
+}

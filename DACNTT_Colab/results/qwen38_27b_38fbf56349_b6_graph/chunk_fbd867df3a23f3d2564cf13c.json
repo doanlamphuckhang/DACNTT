@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 388,
+        "output_tokens": 1220,
+        "seconds": 131.98440241299977
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc điều trị đái tháo đường cần bảo quản đúng nhiệt độ",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhiệt độ lý tưởng để bảo quản insulin",
+        "name": "2–8°C",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhiệt độ cho phép khi không có tủ lạnh",
+        "name": "nhiệt phòng <30°C",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời gian bảo quản tối đa ở nhiệt độ phòng",
+        "name": "1 tháng",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Loại insulin có thể bảo quản ở nhiệt độ phòng",
+        "name": "insulin sản xuất bằng phương pháp tái tổ hợp DNA",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhiệt độ gây giảm tác dụng của insulin",
+        "name": "nhiệt độ > 30°C",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hậu quả khi bảo quản insulin sai nhiệt độ",
+        "name": "giảm tác dụng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Yếu tố môi trường cần tránh khi bảo quản insulin",
+        "name": "ánh sáng mặt trời",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Phương tiện làm mát cần sử dụng cẩn thận",
+        "name": "đá lạnh",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng hư hỏng do làm lạnh quá mức",
+        "name": "đông lạnh insulin",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nơi bảo quản cấm dùng cho insulin",
+        "name": "ngăn đá",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng mất tác dụng do bảo quản sai cách",
+        "name": "hỏng insulin",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "bảo quản, nhiệt độ, hạn sử dụng",
+        "relation": "Bảo quản ở 2–8°C giúp giữ insulin tới hết hạn sử dụng",
+        "source": "insulin",
+        "target": "2–8°C"
+      },
+      {
+        "keywords": "tái tổ hợp DNA, nhiệt độ phòng, điều kiện bảo quản",
+        "relation": "Có thể để ở nhiệt phòng <30°C nếu không có tủ lạnh",
+        "source": "insulin sản xuất bằng phương pháp tái tổ hợp DNA",
+        "target": "nhiệt phòng <30°C"
+      },
+      {
+        "keywords": "thời gian, hiệu quả, nhiệt độ phòng",
+        "relation": "Giữ được 1 tháng ở nhiệt độ phòng mà không giảm tác dụng",
+        "source": "insulin sản xuất bằng phương pháp tái tổ hợp DNA",
+        "target": "1 tháng"
+      },
+      {
+        "keywords": "nhiệt độ cao, giảm hiệu quả",
+        "relation": "Để ở nhiệt độ > 30°C sẽ gây giảm tác dụng",
+        "source": "insulin",
+        "target": "nhiệt độ > 30°C"
+      },
+      {
+        "keywords": "ánh sáng, bảo quản, tránh nắng",
+        "relation": "Không được tiếp xúc trực tiếp với ánh sáng mặt trời",
+        "source": "insulin",
+        "target": "ánh sáng mặt trời"
+      },
+      {
+        "keywords": "đá lạnh, cảnh báo, bảo quản",
+        "relation": "Khi dùng đá lạnh cần chú ý không được làm đông lạnh",
+        "source": "insulin",
+        "target": "đá lạnh"
+      },
+      {
+        "keywords": "ngăn đá, cấm, bảo quản",
+        "relation": "Không được để trong ngăn đá",
+        "source": "insulin",
+        "target": "ngăn đá"
+      },
+      {
+        "keywords": "ngăn đá, hư hỏng, hậu quả",
+        "relation": "Để trong ngăn đá sẽ làm hỏng insulin",
+        "source": "ngăn đá",
+        "target": "hỏng insulin"
+      },
+      {
+        "keywords": "đá lạnh, đông lạnh, rủi ro",
+        "relation": "Dùng đá lạnh không đúng cách có thể dẫn đến đông lạnh insulin",
+        "source": "đá lạnh",
+        "target": "đông lạnh insulin"
+      },
+      {
+        "keywords": "nhiệt độ cao, giảm hiệu quả",
+        "relation": "Nhiệt độ trên 30°C dẫn đến giảm tác dụng của insulin",
+        "source": "nhiệt độ > 30°C",
+        "target": "giảm tác dụng"
+      }
+    ]
+  },
+  "result_sha256": "58419d9ab2157b0d1c1f2b5f8f8d7cc4013e232247d8e9e104ad23debcf4c54e",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

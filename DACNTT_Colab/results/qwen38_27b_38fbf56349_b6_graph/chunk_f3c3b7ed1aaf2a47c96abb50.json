@@ -1,0 +1,132 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 661,
+        "output_tokens": 1207,
+        "seconds": 131.12853405600617
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc hạ glucose, liều cao có thể giữ muối và tăng thể tích dịch.",
+        "name": "Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc hạ glucose, cần chú ý chức năng thận.",
+        "name": "Metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc hạ glucose, chống chỉ định trong suy tim.",
+        "name": "Thiazolidinedion",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng bệnh lý liên quan đến tim, ảnh hưởng đến việc dùng thuốc.",
+        "name": "Suy tim",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng giảm tưới máu não gây chết tế bào và triệu chứng thần kinh.",
+        "name": "Đột quị",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường, làm tăng nguy cơ đột quị.",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý mạch máu, khả năng bị tăng do ĐTĐ.",
+        "name": "Xơ vữa động mạch",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng thường kết hợp với ĐTĐ, tăng nguy cơ bệnh tim mạch.",
+        "name": "Béo phì",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tăng huyết áp, tình trạng thường kết hợp với ĐTĐ.",
+        "name": "THA",
+        "type": "bệnh"
+      },
+      {
+        "description": "Rối loạn chuyển hóa, thường kết hợp với ĐTĐ.",
+        "name": "Rối loạn chuyển hóa lipid",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tim, có thể gây thuyên tắc do cục máu đông.",
+        "name": "Rung nhĩ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp cần thực hiện khi dùng Insulin liều cao.",
+        "name": "Hạn chế muối",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "Insulin, liều cao, giữ muối, thể tích dịch",
+        "relation": "Người bệnh dùng Insulin liều cao cần hạn chế muối do nguy cơ giữ muối và tăng thể tích dịch.",
+        "source": "Insulin",
+        "target": "Hạn chế muối"
+      },
+      {
+        "keywords": "Metformin, FDA, suy tim, cảnh báo",
+        "relation": "FDA không còn cảnh báo về suy tim trong thông tin kê đơn của Metformin.",
+        "source": "Metformin",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "Thiazolidinedion, suy tim, chống chỉ định",
+        "relation": "Không dùng Thiazolidinedion khi người bệnh suy tim hoặc có tiền sử suy tim.",
+        "source": "Thiazolidinedion",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "ĐTĐ, đột quị, nguy cơ, 2-5 lần",
+        "relation": "ĐTĐ làm tăng nguy cơ đột quị lên khoảng 2-5 lần.",
+        "source": "ĐTĐ",
+        "target": "Đột quị"
+      },
+      {
+        "keywords": "ĐTĐ, xơ vữa động mạch, nguy cơ",
+        "relation": "ĐTĐ tăng khả năng bị xơ vữa động mạch.",
+        "source": "ĐTĐ",
+        "target": "Xơ vữa động mạch"
+      },
+      {
+        "keywords": "ĐTĐ, béo phì, bệnh tim mạch",
+        "relation": "ĐTĐ thường kết hợp với béo phì, làm tăng nguy cơ bệnh tim mạch.",
+        "source": "ĐTĐ",
+        "target": "Béo phì"
+      },
+      {
+        "keywords": "ĐTĐ, THA, bệnh tim mạch",
+        "relation": "ĐTĐ thường kết hợp với THA, làm tăng nguy cơ bệnh tim mạch.",
+        "source": "ĐTĐ",
+        "target": "THA"
+      },
+      {
+        "keywords": "ĐTĐ, rối loạn chuyển hóa lipid, bệnh tim mạch",
+        "relation": "ĐTĐ thường kết hợp với rối loạn chuyển hóa lipid, làm tăng nguy cơ bệnh tim mạch.",
+        "source": "ĐTĐ",
+        "target": "Rối loạn chuyển hóa lipid"
+      },
+      {
+        "keywords": "Rung nhĩ, thuyên tắc, cục máu đông, đột quị",
+        "relation": "Rung nhĩ có thể gây thuyên tắc do cục máu đông từ tim dẫn đến đột quị.",
+        "source": "Rung nhĩ",
+        "target": "Đột quị"
+      }
+    ]
+  },
+  "result_sha256": "e76d6571290c02147e5b14d31f8497f8d9bd274fcccb5065d8685c634f216d46",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

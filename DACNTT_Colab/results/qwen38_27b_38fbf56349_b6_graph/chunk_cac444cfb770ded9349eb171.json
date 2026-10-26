@@ -1,0 +1,123 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 562,
+        "output_tokens": 1040,
+        "seconds": 112.64928946700093
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chất bột đường, nguồn cung cấp năng lượng chính.",
+        "name": "Glucid",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thực phẩm bao gồm gạo, bún, phở, ngô, bánh mỳ.",
+        "name": "Ngũ cốc",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nhóm thực phẩm bao gồm khoai tây, khoai lang, sắn, dong.",
+        "name": "Khoai củ",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nhóm thực phẩm bao gồm chuối, lê, nho, mận.",
+        "name": "Hoa quả",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thành phần dinh dưỡng nên sử dụng trong bữa ăn.",
+        "name": "Chất xơ",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thực phẩm như gạo lứt, gạo lật, bánh mỳ đen.",
+        "name": "Ngũ cốc nguyên hạt",
+        "type": "lối sống"
+      },
+      {
+        "description": "Thành phần nên hạn chế trong các thức ăn như bánh kẹo, mứt.",
+        "name": "Đường",
+        "type": "lối sống"
+      },
+      {
+        "description": "Khả năng làm tăng đường huyết sau khi ăn của một loại thức ăn.",
+        "name": "Chỉ số tăng đường huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức đường trong máu thay đổi sau khi ăn.",
+        "name": "Đường huyết",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguồn gốc, dinh dưỡng",
+        "relation": "Ngũ cốc là một nguồn gốc cung cấp Glucid.",
+        "source": "Glucid",
+        "target": "Ngũ cốc"
+      },
+      {
+        "keywords": "nguồn gốc, dinh dưỡng",
+        "relation": "Khoai củ là một nguồn gốc cung cấp Glucid.",
+        "source": "Glucid",
+        "target": "Khoai củ"
+      },
+      {
+        "keywords": "nguồn gốc, dinh dưỡng",
+        "relation": "Hoa quả là một nguồn gốc cung cấp Glucid.",
+        "source": "Glucid",
+        "target": "Hoa quả"
+      },
+      {
+        "keywords": "nhu cầu, tỷ lệ",
+        "relation": "Lượng Glucid ăn vào nên chiếm 50 – 60% tổng số năng lượng.",
+        "source": "Glucid",
+        "target": "năng lượng"
+      },
+      {
+        "keywords": "nhu cầu, liều lượng",
+        "relation": "Nhu cầu tối thiểu là 130g Glucid/ngày.",
+        "source": "Glucid",
+        "target": "năng lượng"
+      },
+      {
+        "keywords": "khuyến cáo, lựa chọn thực phẩm",
+        "relation": "Bữa ăn nên sử dụng các thực phẩm chứa nhiều chất xơ.",
+        "source": "bữa ăn",
+        "target": "Chất xơ"
+      },
+      {
+        "keywords": "khuyến cáo, lựa chọn thực phẩm",
+        "relation": "Bữa ăn nên sử dụng các loại ngũ cốc nguyên hạt.",
+        "source": "bữa ăn",
+        "target": "Ngũ cốc nguyên hạt"
+      },
+      {
+        "keywords": "khuyến cáo, hạn chế",
+        "relation": "Nên hạn chế các thức ăn chứa nhiều đường.",
+        "source": "bữa ăn",
+        "target": "Đường"
+      },
+      {
+        "keywords": "định nghĩa, sinh lý",
+        "relation": "Chỉ số tăng đường huyết phản ánh khả năng làm tăng mức đường huyết sau khi ăn.",
+        "source": "Chỉ số tăng đường huyết",
+        "target": "Đường huyết"
+      },
+      {
+        "keywords": "phân loại, so sánh",
+        "relation": "Các loại thực phẩm có cùng lượng Glucid nhưng có chỉ số tăng đường huyết khác nhau.",
+        "source": "thực phẩm",
+        "target": "Chỉ số tăng đường huyết"
+      }
+    ]
+  },
+  "result_sha256": "b27c0c23f4f27eb02940b1a07a0fa07d475ba2bdb026fff5ad664a8cb6082acb",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

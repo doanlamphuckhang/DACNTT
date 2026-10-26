@@ -1,0 +1,1523 @@
+{
+  "result": {
+    "baseline": {
+      "label": "Naive RAG",
+      "name": "naive_rag",
+      "paper": "Lewis et al., NeurIPS 2020; Gao et al., arXiv:2312.10997",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T04:43:11+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                2,
+                3
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 905,
+                  "start": 853,
+                  "text": "Không phối hợp ức chế men chuyển với ức chế thụ thể."
+                },
+                {
+                  "citation_id": 2,
+                  "end": 981,
+                  "start": 906,
+                  "text": "Chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể ở phụ nữ có thai."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Không nên phối hợp thuốc ức chế men chuyển (ACEi) với thuốc ức chế thụ thể angiotensin II (ARB)."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Các tài liệu hướng dẫn đều nêu rõ:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 905,
+                  "start": 853,
+                  "text": "Không phối hợp ức chế men chuyển với ức chế thụ thể."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "\"Không phối hợp ức chế men chuyển với ức chế thụ thể.\""
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 5,
+                  "end": 192,
+                  "start": 9,
+                  "text": "- Thuốc được chọn lựa đầu tiên để điều trị là nhóm ức chế hệ renin angiotensin (gồm ức chế men chuyển, ức chế thụ thể angiotensin II), lựa chọn tiếp theo là lợi tiểu, chẹn kênh calci."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "\"Không kết hợp hai thuốc\" (ức chế men chuyển và ức chế thụ thể angiotensin II)."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Như vậy, ở người bệnh đái tháo đường có tăng huyết áp, chỉ nên chọn một trong hai nhóm (ACEi hoặc ARB) làm lựa chọn đầu tiên, không được dùng đồng thời cả hai nhóm cùng lúc."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "2": [
+          [
+            853,
+            905
+          ],
+          [
+            906,
+            981
+          ]
+        ],
+        "5": [
+          [
+            9,
+            192
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "omitted_claim_qualifies_answer",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.8980264663696289,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34,
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              711.3,
+              164.5,
+              725.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              732.2,
+              527.1,
+              746.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              747.3,
+              527.0,
+              776.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.0,
+              85.5
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              121.9,
+              527.1,
+              136.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              136.9,
+              527.1,
+              166.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              172.6,
+              527.1,
+              187.1
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              187.8,
+              527.1,
+              247.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              253.4,
+              527.1,
+              267.9
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              334.2,
+              483.6,
+              348.7
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.8928525447845459,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1.3. Điều trị: a) BN có huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg cần điều trị bằng cách thay đổi lối sống trong thời gian tối đa là 3 tháng. Sau đó nếu vẫn chưa đạt được mục tiêu huyết áp, cần điều trị bằng thuốc hạ huyết áp. b) BN có tăng huyết áp nặng hơn (HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg) vào thời điểm chẩn đoán hay khi theo dõi cần điều trị bằng với thuốc hạ huyết áp kết hợp với thay đổi lối sống. c) Điều trị tăng huyết áp bằng cách thay đổi lối sống bao gồm giảm cân nếu có thừa cân. Dùng chế độ ăn dành cho người tăng huyết áp, bao gồm giảm muối và tăng lượng kali ăn vào; hạn chế uống rượu và tăng hoạt động thể lực. d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể. Nếu BN không dung nạp được nhóm này, có thể dùng nhóm khác thay thế. Không phối hợp ức chế men chuyển với ức chế thụ thể. Chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể ở phụ nữ có thai. e) Thông thường cần phải phối hợp nhiều thuốc hạ huyết áp (nhiều hơn hai thuốc ở liều tối đa) để đạt được mục tiêu huyết áp. Phối hợp thường được khuyến cáo là ức chế men chuyển hoặc ức chế thụ thể phối hợp với lợi tiểu, ức chế men chuyển hoặc ức chế thụ thể phối hợp với thuốc chẹn kênh calci (thí dụ amLodipin). Nếu phối hợp 3 loại thuốc, bắt buộc phải có thuốc lợi tiểu. f) Nên dùng một hay nhiều thuốc hạ huyết áp ở thời điểm trước khi đi ngủ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cf5b07375462033ab2f1fcfa90d2491f2e0cb78cbcd0eef459a35f71029234b3",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.8910624980926514,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n3. Thuốc ức chế men chuyển hay ức chế thụ thể angiotensin II được chỉ định trên người bệnh có tăng huyết áp có/không có albumin niệu. Không kết hợp hai thuốc và không khuyến cáo trên người bệnh không tăng huyết áp để phòng ngừa nguyên phát bệnh thận do ĐTĐ. Kiểm tra định kỳ creatinine huyết thanh và kali ở người bệnh có dùng ức chế men chuyển hay ức chế thụ thể angiotensin II.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.8885709643363953,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          214
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              58.6,
+              104.4,
+              70.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              76.8,
+              484.9,
+              116.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              125.2,
+              485.0,
+              151.0
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              159.6,
+              484.9,
+              185.5
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              194.1,
+              456.6,
+              206.2
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              214.7,
+              487.9,
+              240.7
+            ],
+            "page": 214
+          }
+        ],
+        "retrieval_score": 0.8736768960952759,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "3. Thuốc - Thuốc được chọn lựa đầu tiên để điều trị là nhóm ức chế hệ renin angiotensin (gồm ức chế men chuyển, ức chế thụ thể angiotensin II), lựa chọn tiếp theo là lợi tiểu, chẹn kênh calci.\n- Dùng thuốc lợi tiểu nhóm thiazid khi độ lọc cầu thận ước tính (ĐLCT ước tính) ≥ 30mL/phút/1,73m2 và lợi tiểu quai khi ĐLCT ước tính < 30mL/phút/1,73m2.\n- Người bệnh ĐTĐ có THA thường cần đến 2-3 loại thuốc hạ áp để đạt mục tiêu điều trị huyết áp < 130 mmHg.\n- Thuốc chẹn beta được sử dụng khi người bệnh có bệnh cơ tim thiếu máu.\n- Hiện nay có viên phối hợp cố định ức chế men chuyển (hoặc ức chế thụ thể) với liều thấp lợi tiểu, hoặc ức chế men chuyển (hoặc ức chế thụ thể) với chẹn kênh calci.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 3. Thuốc",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          44
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              122.4,
+              158.5,
+              136.7
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              142.9,
+              527.1,
+              157.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              157.9,
+              469.2,
+              172.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              178.9,
+              527.1,
+              193.4
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              193.9,
+              485.0,
+              208.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              229.3
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              229.8,
+              527.1,
+              318.9
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              85.1,
+              325.5,
+              527.1,
+              340.0
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              103.1,
+              340.6,
+              527.1,
+              384.8
+            ],
+            "page": 44
+          }
+        ],
+        "retrieval_score": 0.870793342590332,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Đại cương - Đái tháo đường có nhiễm toan ketone, toan lactic và tăng đường huyết có tăng áp lực thẩm thấu là những biến chứng cấp tính đe dọa tính mạng BN. - Tỷ lệ BN đái tháo đường nhập viện vì nhiễm toan ketone cao hơn nhưng tỷ lệ tử vong lại thấp hơn (bằng 1/10) so với BN ĐTĐ có tăng áp lực thẩm thấu. - Cơ chế bệnh sinh của đái tháo đường nhiễm toan ketone và đái tháo đường có tăng áp lực thẩm thấu đều do hậu quả của thiếu insulin (tuyệt đối hoặc tương đối) và tăng các hormone đối nghịch (như glucagon, cortisol, GH, catecholamine…). Các yếu tố thúc đẩy sự xuất hiện đái tháo đường có nhiễm toan ketone và/hoặc có tăng áp lực thẩm thấu phổ biến là không tuân thủ điều trị insulin, nhiễm trùng, nhồi máu cơ tim, tai biến mạch não hoặc do dùng các thuốc như corticoid, lợi tiểu… - Nhiễm toan lactic là tình trạng toan chuyển hóa với tăng khoảng trống anion do tăng lactate máu > 5 mmol/L. Nhiễm toan lactic ở BN đái tháo đường chủ yếu có liên quan với điều trị thuốc biaguanide. Tuy hiếm gặp nhưng toan lactic do metformin có tỷ lệ tử vong rất cao, có thể đến 45-50%.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 1. Đại cương",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              527.0,
+              100.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              527.1,
+              211.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              217.5,
+              524.5,
+              232.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              238.5,
+              527.1,
+              253.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              253.6,
+              335.2,
+              267.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              274.4,
+              440.0,
+              288.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              295.3,
+              473.4,
+              309.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              316.3,
+              248.2,
+              330.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              337.2,
+              319.4,
+              351.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              527.1,
+              372.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              116.7,
+              373.4,
+              527.1,
+              402.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              297.9,
+              423.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              430.1,
+              527.1,
+              444.6
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              445.2,
+              527.1,
+              519.3
+            ],
+            "page": 65
+          }
+        ],
+        "retrieval_score": 0.8688814640045166,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2) Glucose được lọc qua cầu thận sau đó được tái hấp thu chủ yếu ở ống thận gần dưới tác dụng của kênh đồng vận chuyển Natri-glucose (Sodium Glucose CoTransporters (SGlT). SGLT2 giúp tái hấp thu khoảng 90% glucose lọc qua cầu thận, do đó ức chế tác dụng kênh này ở BN ĐTĐ típ 2 sẽ làm tăng thải glucose qua đường tiểu và giúp giảm glucose huyết. Thuốc có cơ chế tác dụng hoàn toàn mới so với các thuốc hạ đường huyết trước đây là tăng thải đường qua thận và hoàn toàn độc lập với insulin nên có thể: - Kiểm soát đường huyết hiệu quả và lâu dài ở mọi giai đoạn của bệnh ĐTĐ típ 2. - Phối hợp lý tưởng với các thuốc điều trị ĐTĐ có cơ chế phụ thuộc insulin, để giúp kiểm soát đường huyết cho BN tốt hơn - Khi phối hợp cùng với Insulin có tác dụng làm giảm liều insulin - Ổn định đường huyết trước ăn và sau ăn sớm, chỉ sau một tuần điều trị - Không gây hạ đường huyết - Kiểm soát các yếu tố nguy cơ tim mạch: + Kiểm soát và cải thiện được cân nặng, thuốc gây giảm cân khoảng 3kg (khoảng 3% trọng lượng cơ thể), trong đó chủ yếu là mỡ và mỡ tạng nhiều hơn mỡ dưới da + Giảm huyết áp khoảng 2-4 mmHg - Bên cạnh tác dụng kiểm soát đường huyết, thuốc còn có tác dụng trên hệ thống tim mạch- thận.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          24,
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              199.5,
+              681.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              687.9,
+              527.1,
+              702.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              703.1,
+              527.1,
+              762.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              527.1,
+              136.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              137.0,
+              527.1,
+              226.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              232.6,
+              530.4,
+              247.2
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              527.1,
+              291.9
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.8685484528541565,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.2. Lựa chọn cụ thể a) Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2 cùng với thay đổi lối sống (bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực). Có thể kết hợp thay đổi lối sống và metformin ngay từ đầu. Thay đổi lối sống đơn thuần chỉ thực hiện ở những BN mới chẩn đoán, chưa có biến chứng mạn và mức đường huyết gần bình thường. b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). - Đối tượng mắc kèm suy tim hoặc bệnh thận mạn: cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim và/hoặc tiến triển bệnh thận mạn. Nếu SGLT-2i không dung nạp hoặc chống chỉ định hoặc eGFR không phù hợp thì bổ sung GLP-1 RA đã được chứng minh lợi ích trên tim mạch.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-021",
+    "method": "dense",
+    "mode": "naive_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.7395778700010851,
+        "input_tokens": 3487,
+        "output_tokens": 375,
+        "peak_gpu_gib": 57.96773290634155,
+        "reasoning": "low",
+        "seconds": 41.64018264999322,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.005724185987956
+      }
+    ],
+    "model_question": "Người đái tháo đường bị tăng huyết áp có nên dùng phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể không?",
+    "omitted": [],
+    "question": "Người đái tháo đường bị tăng huyết áp có nên dùng phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể không?",
+    "raw_answer": "**Không nên phối hợp thuốc ức chế men chuyển (ACEi) với thuốc ức chế thụ thể angiotensin II (ARB).**\n\nCác tài liệu hướng dẫn đều nêu rõ:\n\n- \"Không phối hợp ức chế men chuyển với ức chế thụ thể.\" [2]\n- \"Không kết hợp hai thuốc\" (ức chế men chuyển và ức chế thụ thể angiotensin II). [3]\n\nNhư vậy, ở người bệnh đái tháo đường có tăng huyết áp, chỉ nên chọn **một trong hai nhóm** (ACEi hoặc ARB) làm lựa chọn đầu tiên, không được dùng đồng thời cả hai nhóm cùng lúc. [2, 3, 4, 5]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether a diabetic patient with hypertension should combine ACE inhibitors with ARBs (angiotensin receptor blockers).\n\nLet me look through the documents for relevant information:\n\n[2] states: \"Không phối hợp ức chế men chuyển với ức chế thụ thể.\" (Do not combine ACE inhibitors with ARBs.)\n\n[3] states: \"Không kết hợp hai thuốc và không khuyến cáo trên người bệnh không tăng huyết áp để phòng ngừa nguyên phát bệnh thận do ĐTĐ.\" (Do not combine two drugs and not recommended in patients without hypertension for primary prevention of diabetic nephropathy.)\n\n[5] mentions: \"Hiện nay có viên phối hợp cố định ức chế men chuyển (hoặc ức chế thụ thể) với liều thấp lợi tiểu, hoặc ức chế men chuyển (hoặc ức chế thụ thể) với chẹn kênh calci.\" - This mentions fixed-dose combinations of ACEi (or ARB) with diuretics or calcium channel blockers, but NOT ACEi + ARB combinations.\n\nSo the answer is clear: No, ACE inhibitors should NOT be combined with ARBs.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+      "cf5b07375462033ab2f1fcfa90d2491f2e0cb78cbcd0eef459a35f71029234b3",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+      "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+      "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+      "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 44.381,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 41.655,
+      "retrieve": 0.011,
+      "verify": 2.507
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.8980264663696289
+          },
+          {
+            "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+            "score": 0.8928525447845459
+          },
+          {
+            "chunk_id": "cf5b07375462033ab2f1fcfa90d2491f2e0cb78cbcd0eef459a35f71029234b3",
+            "score": 0.8910624980926514
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8885709643363953
+          },
+          {
+            "chunk_id": "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+            "score": 0.8736768960952759
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.870793342590332
+          },
+          {
+            "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+            "score": 0.8688814640045166
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.8685484528541565
+          }
+        ],
+        "query": "Người đái tháo đường bị tăng huyết áp có nên dùng phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "naive_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "**Không nên phối hợp thuốc ức chế men chuyển (ACEi) với thuốc ức chế thụ thể angiotensin II (ARB).**\n\nCác tài liệu hướng dẫn đều nêu rõ:\n\n- \"Không phối hợp ức chế men chuyển với ức chế thụ thể.\"\n- \"Không kết hợp hai thuốc\" (ức chế men chuyển và ức chế thụ thể angiotensin II).\n\nNhư vậy, ở người bệnh đái tháo đường có tăng huyết áp, chỉ nên chọn **một trong hai nhóm** (ACEi hoặc ARB) làm lựa chọn đầu tiên, không được dùng đồng thời cả hai nhóm cùng lúc.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "**Không nên phối hợp thuốc ức chế men chuyển (ACEi) với thuốc ức chế thụ thể angiotensin II (ARB).**",
+          "Các tài liệu hướng dẫn đều nêu rõ:",
+          "- \"Không phối hợp ức chế men chuyển với ức chế thụ thể.\"",
+          "- \"Không kết hợp hai thuốc\" (ức chế men chuyển và ức chế thụ thể angiotensin II).",
+          "Như vậy, ở người bệnh đái tháo đường có tăng huyết áp, chỉ nên chọn **một trong hai nhóm** (ACEi hoặc ARB) làm lựa chọn đầu tiên, không được dùng đồng thời cả hai nhóm cùng lúc."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9668226838111877,
+          "binding": "not_table",
+          "claim": "Không nên phối hợp thuốc ức chế men chuyển (ACEi) với thuốc ức chế thụ thể angiotensin II (ARB).",
+          "contradicted_elsewhere": [
+            8
+          ],
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.852667510509491,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 831,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 1334,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 668,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 780,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 799,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 8,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.008911225013434887,
+              0.13842123746871948,
+              0.852667510509491
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            2,
+            3
+          ],
+          "supporting_units": [
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              9
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9668226838111877,
+                0.029946940019726753,
+                0.003230310045182705
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.943977952003479,
+                0.044279396533966064,
+                0.011742712929844856
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9265785813331604,
+                0.06589747965335846,
+                0.007523868698626757
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.3314163386821747,
+          "binding": "not_table",
+          "claim": "Các tài liệu hướng dẫn đều nêu rõ: \"Không phối hợp ức chế men chuyển với ức chế thụ thể.\"",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9558649659156799,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.1799394190311432,
+              0.6728495955467224,
+              0.1472110152244568
+            ],
+            "relation": "closest",
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.9558649659156799,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 833,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 1336,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 670,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 782,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 801,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.01383446715772152,
+              0.030300628393888474,
+              0.9558649659156799
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.3314163386821747,
+                0.34581539034843445,
+                0.32276830077171326
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.28633052110671997,
+                0.3871394693851471,
+                0.32652997970581055
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.1799394190311432,
+                0.6728495955467224,
+                0.1472110152244568
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.3591771721839905,
+          "binding": "not_table",
+          "claim": "Các tài liệu hướng dẫn đều nêu rõ: \"Không kết hợp hai thuốc\" (ức chế men chuyển và ức chế thụ thể angiotensin II).",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9191306829452515,
+          "nearest": {
+            "citation_id": 5,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.22634832561016083,
+              0.4260421395301819,
+              0.3476094901561737
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.8826241493225098,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 842,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 1345,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 679,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 791,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 810,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 8,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.004302414134144783,
+              0.07656681537628174,
+              0.9191306829452515
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.3591771721839905,
+                0.6120976209640503,
+                0.028725188225507736
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3206492066383362,
+                0.33437249064445496,
+                0.34497833251953125
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3113929331302643,
+                0.4411087930202484,
+                0.2474982738494873
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.4523967206478119,
+          "binding": "not_table",
+          "claim": "Như vậy, ở người bệnh đái tháo đường có tăng huyết áp, chỉ nên chọn một trong hai nhóm (ACEi hoặc ARB) làm lựa chọn đầu tiên, không được dùng đồng thời cả hai nhóm cùng lúc.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.34067222476005554,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 88,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 871,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 1374,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 530,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 708,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 820,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 839,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 8,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.20667535066604614,
+              0.45265236496925354,
+              0.34067222476005554
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.4523967206478119,
+                0.48575371503829956,
+                0.061849601566791534
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.39136236906051636,
+                0.5694254040718079,
+                0.0392121747136116
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.20667535066604614,
+                0.45265236496925354,
+                0.34067222476005554
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 3
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "omitted_claim_qualifies_answer",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "4f97f7d1b1157be98ecbf975dc957b871f259e5eb44997b04cb2a8cafd60f50a",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

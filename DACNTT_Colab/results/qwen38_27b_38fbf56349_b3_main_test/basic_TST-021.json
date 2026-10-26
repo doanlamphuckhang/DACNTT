@@ -1,0 +1,1244 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T12:43:15+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 783,
+                  "start": 666,
+                  "text": "d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Không, người bệnh tăng huyết áp không được phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 783,
+                  "start": 666,
+                  "text": "d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Thuốc điều trị hạ áp ở bệnh nhân tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể, và không phối hợp ức chế men chuyển với ức chế thụ thể."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1,
+                3
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 905,
+                  "start": 853,
+                  "text": "Không phối hợp ức chế men chuyển với ức chế thụ thể."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Thuốc ức chế men chuyển hay ức chế thụ thể angiotensin II không được kết hợp hai thuốc với nhau."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            666,
+            783
+          ],
+          [
+            853,
+            905
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34,
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              711.3,
+              164.5,
+              725.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              732.2,
+              527.1,
+              746.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              747.3,
+              527.0,
+              776.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.0,
+              85.5
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              121.9,
+              527.1,
+              136.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              136.9,
+              527.1,
+              166.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              172.6,
+              527.1,
+              187.1
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              187.8,
+              527.1,
+              247.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              253.4,
+              527.1,
+              267.9
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              334.2,
+              483.6,
+              348.7
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1.3. Điều trị: a) BN có huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg cần điều trị bằng cách thay đổi lối sống trong thời gian tối đa là 3 tháng. Sau đó nếu vẫn chưa đạt được mục tiêu huyết áp, cần điều trị bằng thuốc hạ huyết áp. b) BN có tăng huyết áp nặng hơn (HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg) vào thời điểm chẩn đoán hay khi theo dõi cần điều trị bằng với thuốc hạ huyết áp kết hợp với thay đổi lối sống. c) Điều trị tăng huyết áp bằng cách thay đổi lối sống bao gồm giảm cân nếu có thừa cân. Dùng chế độ ăn dành cho người tăng huyết áp, bao gồm giảm muối và tăng lượng kali ăn vào; hạn chế uống rượu và tăng hoạt động thể lực. d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể. Nếu BN không dung nạp được nhóm này, có thể dùng nhóm khác thay thế. Không phối hợp ức chế men chuyển với ức chế thụ thể. Chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể ở phụ nữ có thai. e) Thông thường cần phải phối hợp nhiều thuốc hạ huyết áp (nhiều hơn hai thuốc ở liều tối đa) để đạt được mục tiêu huyết áp. Phối hợp thường được khuyến cáo là ức chế men chuyển hoặc ức chế thụ thể phối hợp với lợi tiểu, ức chế men chuyển hoặc ức chế thụ thể phối hợp với thuốc chẹn kênh calci (thí dụ amLodipin). Nếu phối hợp 3 loại thuốc, bắt buộc phải có thuốc lợi tiểu. f) Nên dùng một hay nhiều thuốc hạ huyết áp ở thời điểm trước khi đi ngủ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              355.2,
+              527.1,
+              369.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              370.2,
+              343.8,
+              384.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              391.1,
+              527.1,
+              405.6
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              406.1,
+              527.1,
+              480.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              486.7,
+              527.1,
+              501.2
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              501.9,
+              527.1,
+              531.1
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "g) Nếu đang dùng thuốc ức chế men chuyển, ức chế thụ thể hay lợi tiểu, cần phải theo dõi chức năng thận và nồng độ kali máu. h) BN bị đái tháo đường thường có tăng huyết áp, với tần suất vào khoảng 50-70%, thay đổi tùy thuộc loại đái tháo đường, tuổi, béo phì … Tăng huyết áp là yếu tố nguy cơ chính của bệnh mạch vành, đột quị và biến chứng mạch máu nhỏ. Ở BN bị đái tháo đường típ 1 tăng huyết áp là hậu quả của biến chứng thận, ngược lại ở BN đái tháo đường típ 2 tăng huyết áp thường có sẵn cùng với các yếu tố nguy cơ tim mạch chuyển hóa khác. i) Trong các thuốc hạ đường huyết, nhóm thuốc GLP-1 RA và Ức chế SGLT2 ngoài kiểm soát đường huyết còn có tác dụng giảm nhẹ huyết áp, có thể cân nhắc trong điều trị.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cf5b07375462033ab2f1fcfa90d2491f2e0cb78cbcd0eef459a35f71029234b3",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.03200204813108039,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n3. Thuốc ức chế men chuyển hay ức chế thụ thể angiotensin II được chỉ định trên người bệnh có tăng huyết áp có/không có albumin niệu. Không kết hợp hai thuốc và không khuyến cáo trên người bệnh không tăng huyết áp để phòng ngừa nguyên phát bệnh thận do ĐTĐ. Kiểm tra định kỳ creatinine huyết thanh và kali ở người bệnh có dùng ức chế men chuyển hay ức chế thụ thể angiotensin II.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          214
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              58.6,
+              104.4,
+              70.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              76.8,
+              484.9,
+              116.6
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              125.2,
+              485.0,
+              151.0
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              159.6,
+              484.9,
+              185.5
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              85.0,
+              194.1,
+              456.6,
+              206.2
+            ],
+            "page": 214
+          },
+          {
+            "bbox": [
+              56.6,
+              214.7,
+              487.9,
+              240.7
+            ],
+            "page": 214
+          }
+        ],
+        "retrieval_score": 0.031009615384615385,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "3. Thuốc - Thuốc được chọn lựa đầu tiên để điều trị là nhóm ức chế hệ renin angiotensin (gồm ức chế men chuyển, ức chế thụ thể angiotensin II), lựa chọn tiếp theo là lợi tiểu, chẹn kênh calci.\n- Dùng thuốc lợi tiểu nhóm thiazid khi độ lọc cầu thận ước tính (ĐLCT ước tính) ≥ 30mL/phút/1,73m2 và lợi tiểu quai khi ĐLCT ước tính < 30mL/phút/1,73m2.\n- Người bệnh ĐTĐ có THA thường cần đến 2-3 loại thuốc hạ áp để đạt mục tiêu điều trị huyết áp < 130 mmHg.\n- Thuốc chẹn beta được sử dụng khi người bệnh có bệnh cơ tim thiếu máu.\n- Hiện nay có viên phối hợp cố định ức chế men chuyển (hoặc ức chế thụ thể) với liều thấp lợi tiểu, hoặc ức chế men chuyển (hoặc ức chế thụ thể) với chẹn kênh calci.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 3. Thuốc",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              527.0,
+              100.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              527.1,
+              211.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              217.5,
+              524.5,
+              232.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              238.5,
+              527.1,
+              253.0
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              253.6,
+              335.2,
+              267.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              274.4,
+              440.0,
+              288.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              295.3,
+              473.4,
+              309.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              316.3,
+              248.2,
+              330.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              337.2,
+              319.4,
+              351.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              527.1,
+              372.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              116.7,
+              373.4,
+              527.1,
+              402.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              297.9,
+              423.7
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              430.1,
+              527.1,
+              444.6
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              445.2,
+              527.1,
+              519.3
+            ],
+            "page": 65
+          }
+        ],
+        "retrieval_score": 0.029631255487269532,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2) Glucose được lọc qua cầu thận sau đó được tái hấp thu chủ yếu ở ống thận gần dưới tác dụng của kênh đồng vận chuyển Natri-glucose (Sodium Glucose CoTransporters (SGlT). SGLT2 giúp tái hấp thu khoảng 90% glucose lọc qua cầu thận, do đó ức chế tác dụng kênh này ở BN ĐTĐ típ 2 sẽ làm tăng thải glucose qua đường tiểu và giúp giảm glucose huyết. Thuốc có cơ chế tác dụng hoàn toàn mới so với các thuốc hạ đường huyết trước đây là tăng thải đường qua thận và hoàn toàn độc lập với insulin nên có thể: - Kiểm soát đường huyết hiệu quả và lâu dài ở mọi giai đoạn của bệnh ĐTĐ típ 2. - Phối hợp lý tưởng với các thuốc điều trị ĐTĐ có cơ chế phụ thuộc insulin, để giúp kiểm soát đường huyết cho BN tốt hơn - Khi phối hợp cùng với Insulin có tác dụng làm giảm liều insulin - Ổn định đường huyết trước ăn và sau ăn sớm, chỉ sau một tuần điều trị - Không gây hạ đường huyết - Kiểm soát các yếu tố nguy cơ tim mạch: + Kiểm soát và cải thiện được cân nặng, thuốc gây giảm cân khoảng 3kg (khoảng 3% trọng lượng cơ thể), trong đó chủ yếu là mỡ và mỡ tạng nhiều hơn mỡ dưới da + Giảm huyết áp khoảng 2-4 mmHg - Bên cạnh tác dụng kiểm soát đường huyết, thuốc còn có tác dụng trên hệ thống tim mạch- thận.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          24,
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              199.5,
+              681.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              687.9,
+              527.1,
+              702.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              703.1,
+              527.1,
+              762.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              527.1,
+              136.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              137.0,
+              527.1,
+              226.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              232.6,
+              530.4,
+              247.2
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              527.1,
+              291.9
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.02919863597612958,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.2. Lựa chọn cụ thể a) Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2 cùng với thay đổi lối sống (bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực). Có thể kết hợp thay đổi lối sống và metformin ngay từ đầu. Thay đổi lối sống đơn thuần chỉ thực hiện ở những BN mới chẩn đoán, chưa có biến chứng mạn và mức đường huyết gần bình thường. b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). - Đối tượng mắc kèm suy tim hoặc bệnh thận mạn: cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim và/hoặc tiến triển bệnh thận mạn. Nếu SGLT-2i không dung nạp hoặc chống chỉ định hoặc eGFR không phù hợp thì bổ sung GLP-1 RA đã được chứng minh lợi ích trên tim mạch.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "When healthy lifestyle changes alone do not control or lower high blood pressure, your provider may prescribe blood pressure medicines. These medicines act in different ways to lower blood pressure. When prescribing medicines, your provider also considers their effects on other conditions you may have, such as heart or kidney disease.\n\nKeep up your healthy lifestyle changes while taking these medicines. The combination of medicines and heart-healthy lifestyle changes can help control and lower your high blood pressure and prevent heart disease.\n\nTalk to your provider if you have any concerns about side effects from the medicines. Your provider may change the dose or give you a new medicine. To manage high blood pressure, many people need to take two or more medicines.\n\nThere are several common high blood pressure medicines your provider can prescribe:\n\nAngiotensin-converting enzyme inhibitors keep your blood vessels from narrowing as much.\n\nAngiotensin II receptor blockers also keep blood vessels from narrowing.\n\nCalcium channel blockers prevent calcium from entering the muscle cells of your heart and blood vessels. This allows blood vessels to relax.\n\nDiuretics remove extra water and sodium (salt) from your body, lowering the amount of fluid in your blood. The main diuretic for high blood pressure treatment is thiazide. Diuretics are often used with other high blood pressure medicines, sometimes in one combined pill.",
+        "title": "High Blood Pressure Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      },
+      {
+        "chunk_id": "7b3d51d45dc69d74e2c74484f24da298a3df9dfef0cb2dcc53edf09e10f61bf3",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.028484848484848488,
+        "source_label": "NHLBI, Sống chung với tăng huyết áp",
+        "text": "Keep up your treatment plan, including healthy lifestyle changes, to help control your blood pressure and prevent heart disease. Making lifestyle changes and remembering your medicine every day can be hard, but there are tools to help you.\n\nAsk your provider or pharmacist about apps for monitoring and tracking your blood pressure. They also may know how to set up text messages that remind you to take your medicine every day and notify you when it is time to fill your prescription.\n\nGet support from loved ones and others in your community. You can share the Supporting Your Loved One with High Blood Pressure tip sheet with them.\n\nHave regular medical checkups and tests, as advised by your provider. Ask questions and talk about your progress. Tell your provider about any new conditions or if you have been taking new medicines since your last appointment.\n\nYour provider may want you to check your blood pressure at home or at other locations that have blood pressure equipment. The Self-Measured Blood Pressure Fact Sheet includes information on how to take your blood pressure yourself.",
+        "title": "High Blood Pressure Living With High Blood Pressure / Manage your condition",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/living-with"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-021",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16494249099923763,
+        "input_tokens": 322,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.114001750946045,
+        "reasoning": "off",
+        "seconds": 0.8059424579987535,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.685483598148922
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.7396495740013052,
+        "input_tokens": 3576,
+        "output_tokens": 267,
+        "peak_gpu_gib": 56.92375564575195,
+        "reasoning": "low",
+        "seconds": 29.32281564799996,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.10553758565172
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1647610750005697,
+        "input_tokens": 223,
+        "output": "{\n  \"translations\": [\n    \"No, hypertensive patients must not combine angiotensin-converting enzyme inhibitors with receptor blockers.\",\n    \"Antihypertensive drugs in hypertensive patients with diabetes must include angiotensin-converting enzyme inhibitors or receptor blockers, and angiotensin-converting enzyme inhibitors must not be combined with receptor blockers.\"\n  ]\n}",
+        "output_tokens": 82,
+        "peak_gpu_gib": 56.08866262435913,
+        "reasoning": "off",
+        "seconds": 8.795264459000464,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.323198908031342
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16305098500015447,
+        "input_tokens": 242,
+        "output": "{\n  \"translations\": [\n    \"Không, bệnh nhân tăng huyết áp không được kết hợp các chất ức chế men chuyển angiotensin với các chất chẹn thụ thể.\",\n    \"Các thuốc hạ huyết áp ở bệnh nhân tăng huyết áp có đái tháo đường phải bao gồm các chất ức chế men chuyển angiotensin hoặc các chất chẹn thụ thể, và các chất ức chế men chuyển angiotensin không được kết hợp với các chất chẹn thụ thể.\"\n  ]\n}",
+        "output_tokens": 108,
+        "peak_gpu_gib": 56.09296369552612,
+        "reasoning": "off",
+        "seconds": 11.806967532000272,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.147141271227264
+      }
+    ],
+    "model_question": "Người đái tháo đường bị tăng huyết áp có nên dùng phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể không?",
+    "omitted": [],
+    "question": "Người đái tháo đường bị tăng huyết áp có nên dùng phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể không?",
+    "raw_answer": "Không, người bệnh tăng huyết áp không được phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể. [1]\nThuốc điều trị hạ áp ở bệnh nhân tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể, và không phối hợp ức chế men chuyển với ức chế thụ thể. [1]\nThuốc ức chế men chuyển hay ức chế thụ thể angiotensin II không được kết hợp hai thuốc với nhau. [3]",
+    "reasoning": "low",
+    "reasoning_text": "The question asks: Should patients with diabetes and hypertension combine ACE inhibitors with ARBs?\n\nLet me look at the documents:\n\n[1] states: \"Không phối hợp ức chế men chuyển với ức chế thụ thể.\" (Do not combine ACE inhibitors with ARBs.)\n\n[3] states: \"Không kết hợp hai thuốc và không khuyến cáo trên người bệnh không tăng huyết áp để phòng ngừa nguyên phát bệnh thận do ĐTĐ.\" (Do not combine the two drugs and not recommended in patients without hypertension for primary prevention of diabetic kidney disease.)\n\nSo the answer is clear: No, they should not be combined.\n\nLet me write the answer following the rules:\n- Answer directly first\n- Quote the relevant sentences\n- Each sentence on one line\n- Cite sources",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+      "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+      "cf5b07375462033ab2f1fcfa90d2491f2e0cb78cbcd0eef459a35f71029234b3",
+      "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+      "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+      "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+      "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+      "7b3d51d45dc69d74e2c74484f24da298a3df9dfef0cb2dcc53edf09e10f61bf3"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 52.527,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "vi": 2
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 29.34,
+      "retrieve": 0.015,
+      "route": 0.809,
+      "verify": 22.168
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "d4a0da18041b1f9e9d2489a27af508efba497985f8e33f0b306897c727e77b8a",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "cf5b07375462033ab2f1fcfa90d2491f2e0cb78cbcd0eef459a35f71029234b3",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "b57817768afaf19648093b198029799582ea638e430372b517496797cc89246f",
+            "score": 0.031009615384615385
+          },
+          {
+            "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+            "score": 0.029631255487269532
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.02919863597612958
+          },
+          {
+            "chunk_id": "5d5cc12da797be5d3f73d532bd1b971fdac3a2a7e02a445c60cd29417ec7ca8e",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "7b3d51d45dc69d74e2c74484f24da298a3df9dfef0cb2dcc53edf09e10f61bf3",
+            "score": 0.028484848484848488
+          }
+        ],
+        "query": "Người đái tháo đường bị tăng huyết áp có nên dùng phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Không, người bệnh tăng huyết áp không được phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể.\nThuốc điều trị hạ áp ở bệnh nhân tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể, và không phối hợp ức chế men chuyển với ức chế thụ thể.\nThuốc ức chế men chuyển hay ức chế thụ thể angiotensin II không được kết hợp hai thuốc với nhau.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Không, người bệnh tăng huyết áp không được phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể.",
+          "Thuốc điều trị hạ áp ở bệnh nhân tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể, và không phối hợp ức chế men chuyển với ức chế thụ thể.",
+          "Thuốc ức chế men chuyển hay ức chế thụ thể angiotensin II không được kết hợp hai thuốc với nhau."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.8063623309135437,
+          "binding": "not_table",
+          "claim": "Không, người bệnh tăng huyết áp không được phối hợp thuốc ức chế men chuyển với thuốc ức chế thụ thể.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9651734232902527,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.04854565113782883,
+              0.34420913457870483,
+              0.6072452664375305
+            ],
+            "relation": "closest",
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.9566904306411743,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 54,
+            "kept": 51,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 833,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 782,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 801,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.009294156916439533,
+              0.025532420724630356,
+              0.9651734232902527
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8063623309135437,
+                0.12195494771003723,
+                0.07168266177177429
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6661513447761536,
+                0.1982351690530777,
+                0.13561353087425232
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.3877998888492584,
+                0.06940164417028427,
+                0.5427984595298767
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Không, bệnh nhân tăng huyết áp không được kết hợp các chất ức chế men chuyển angiotensin với các chất chẹn thụ thể.",
+            "binding": "not_table",
+            "english": "No, hypertensive patients must not combine angiotensin-converting enzyme inhibitors with receptor blockers.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.7092334628105164,
+          "binding": "not_table",
+          "claim": "Thuốc điều trị hạ áp ở bệnh nhân tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể, và không phối hợp ức chế men chuyển với ức chế thụ thể.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8558253049850464,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.07921405881643295,
+              0.5304515361785889,
+              0.3903343975543976
+            ],
+            "relation": "closest",
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.8558253049850464,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 54,
+            "kept": 50,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 873,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 532,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 822,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 841,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.05128495395183563,
+              0.09288965910673141,
+              0.8558253049850464
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.7092334628105164,
+                0.26971155405044556,
+                0.021054955199360847
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.6766407489776611,
+                0.18761193752288818,
+                0.13574734330177307
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.6239337921142578,
+                0.08959857374429703,
+                0.28646761178970337
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Các thuốc hạ huyết áp ở bệnh nhân tăng huyết áp có đái tháo đường phải bao gồm các chất ức chế men chuyển angiotensin hoặc các chất chẹn thụ thể, và các chất ức chế men chuyển angiotensin không được kết hợp với các chất chẹn thụ thể.",
+            "binding": "not_table",
+            "english": "Antihypertensive drugs in hypertensive patients with diabetes must include angiotensin-converting enzyme inhibitors or receptor blockers, and angiotensin-converting enzyme inhibitors must not be combined with receptor blockers.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9778252243995667,
+          "binding": "not_table",
+          "claim": "Thuốc ức chế men chuyển hay ức chế thụ thể angiotensin II không được kết hợp hai thuốc với nhau.",
+          "contradicted_elsewhere": [
+            4,
+            6
+          ],
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.9565971493721008,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 54,
+            "kept": 51,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 828,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 777,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 796,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.006236996501684189,
+              0.0371658056974411,
+              0.9565971493721008
+            ],
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1,
+            3
+          ],
+          "supporting_units": [
+            [
+              1,
+              8
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9778252243995667,
+                0.02010667696595192,
+                0.002068073721602559
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.9664708971977234,
+                0.023900682106614113,
+                0.009628425352275372
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.94782555103302,
+                0.024686312302947044,
+                0.02748815529048443
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 2,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        2
+      ],
+      "spans": {
+        "1": [
+          [
+            853,
+            905
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "d66bba09bd733d8c9e9fd2d0a37967609f2a0e3bd1c63821325fa52904cb6c46",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

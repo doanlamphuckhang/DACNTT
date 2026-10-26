@@ -1,0 +1,1269 @@
+{
+  "result": {
+    "baseline": {
+      "label": "HippoRAG 2",
+      "name": "hipporag2",
+      "paper": "Gutierrez et al., ICML 2025, arXiv:2502.14802",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T05:08:31+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo tài liệu Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 163,
+                  "start": 45,
+                  "text": "Phòng ngừa tiên phát: ở BN ĐTĐ có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Không khuyến cáo sử dụng aspirin để dự phòng tiên phát ở bệnh nhân đái tháo đường có nguy cơ tim mạch trung bình."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 259,
+                  "start": 164,
+                  "text": "Có thể cân nhắc sử dụng aspirin để dự phòng tiên phát ở BN ĐTĐ có nguy cơ tim mạch cao/rất cao."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Aspirin chỉ được cân nhắc sử dụng để dự phòng tiên phát ở bệnh nhân ĐTĐ có nguy cơ tim mạch cao hoặc rất cao."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            45,
+            163
+          ],
+          [
+            164,
+            259
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "bba94a5b047d33978ec4cb51efb66c388048946c62dafebb0f1588788c526fda",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              508.7,
+              307.5,
+              523.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              529.3,
+              520.9,
+              573.5
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.0017856838510753805,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "7. Sử dụng thuốc chống kết tập tiểu cầu 7.1. Phòng ngừa tiên phát: ở BN ĐTĐ có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát. Có thể cân nhắc sử dụng aspirin để dự phòng tiên phát ở BN ĐTĐ có nguy cơ tim mạch cao/rất cao.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 7. Sử dụng thuốc chống kết tập tiểu cầu",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          50
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              119.4,
+              243.3,
+              134.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              143.3,
+              549.1,
+              157.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              158.5,
+              138.9,
+              172.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              179.3,
+              527.1,
+              193.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              194.4,
+              527.1,
+              223.7
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              230.4,
+              527.1,
+              276.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              283.0,
+              290.2,
+              297.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              303.6,
+              541.5,
+              319.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              326.0,
+              412.0,
+              340.5
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              346.9,
+              522.9,
+              361.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              362.1,
+              439.2,
+              376.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              382.8,
+              527.1,
+              397.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              398.0,
+              193.4,
+              412.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              418.7,
+              527.1,
+              433.2
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              433.8,
+              527.1,
+              478.1
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              95.5,
+              485.6,
+              517.4,
+              499.9
+            ],
+            "page": 50
+          }
+        ],
+        "retrieval_score": 0.0013609608191634903,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Biến chứng mắt ĐTĐ: a) Biến chứng nặng là bệnh võng mạc tăng sinh do ĐTĐ. Có 2 thể bệnh võng mạc chính: - Bệnh võng mạc không tăng sinh (viêm võng mạc tổn thương nền): giai đoạn sớm : Vi phình mạch, xuất huyết hình chấm, xuất huyết - phù võng mạc có thể gây tổn thương tại hoàng điểm và gây mù Bệnh võng mạc tăng sinh do ĐTĐ: Tăng sinh mao mạch, tổ chức xơ tại võng mạc → tắc mạch máu nhỏ → thiếu ôxy tại võng mạc kích thích sự phát triển mạch máu mới. Nặng xuất huyết dịch kính, bong võng mạc → mù. b) Đục thuỷ tinh thể: Biểu hiện 2 thể: - Thể dưới vỏ: tiến triển nhanh cả 2 mắt → hình ảnh bông tuyết dưới vỏ thuỷ tinh thể - Thể lão hoá: thường gặp ở người lớn, ở nhân thuỷ tinh thể. c) Glaucoma: Xảy ra ở 6 % BN ĐTĐ, thường là Glaucoma góc mở. Glaucoma góc đóng ít gặp, gặp trong trường hợp có tân mạch ở mống mắt. d) BN ĐTĐ típ 2 cần được khám mắt toàn diện, đo thị lực tại thời điểm được chẩn đoán bệnh ĐTĐ. e) Nếu không có bằng chứng về bệnh võng mạc ở một hoặc nhiều lần khám mắt hàng năm và đường huyết được kiểm soát tốt, có thể xem xét khám mắt 2 năm một lần. Nếu bệnh võng mạc đang tiến triển hoặc đe dọa đến thị lực, phải khám mắt thường xuyên hơn. KHUYẾN CÁO VỀ BIẾN CHỨNG VÕNG MẠC DO ĐÁI THÁO ĐƯỜNG",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.1. Biến chứng mắt ĐTĐ:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d54c8531e8a7bafb8d5ecaf94e199154c210bad2192229dd312e58778e102627",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          37
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              169.6,
+              85.9
+            ],
+            "page": 37
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              526.8,
+              121.4
+            ],
+            "page": 37
+          }
+        ],
+        "retrieval_score": 0.0013547655351834752,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "8. Tiêm vacxin BN ĐTĐ cần được tiêm vacxin phòng cúm, phế cầu trùng hàng năm. Ngoài ra cũng nên tiêm vacxin phòng viêm gan siêu vi B.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 8. Tiêm vacxin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "2027a9ea46c26d228d78ddf83c47d0a7e1915f341f268cfa6a1d34e06ef8bec4",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          53
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              391.7,
+              527.1,
+              406.2
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              103.1,
+              406.7,
+              303.2,
+              421.1
+            ],
+            "page": 53
+          },
+          {
+            "bbox": [
+              85.1,
+              427.5,
+              490.1,
+              457.1
+            ],
+            "page": 53
+          }
+        ],
+        "retrieval_score": 0.0012613956044611088,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "d) Thực hiện đánh giá bàn chân toàn diện ít nhất mỗi năm một lần để xác định các yếu tố nguy cơ của loét và cắt cụt chi. e) Tất cả các BN ĐTĐ phải được kiểm tra bàn chân vào mỗi lần khám bệnh.",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 4. Bàn chân người ĐTĐ:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0010326096145407563,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          24,
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              199.5,
+              681.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              687.9,
+              527.1,
+              702.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              703.1,
+              527.1,
+              762.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              527.1,
+              136.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              137.0,
+              527.1,
+              226.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              232.6,
+              530.4,
+              247.2
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              527.1,
+              291.9
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.0010275626677912232,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.2. Lựa chọn cụ thể a) Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2 cùng với thay đổi lối sống (bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực). Có thể kết hợp thay đổi lối sống và metformin ngay từ đầu. Thay đổi lối sống đơn thuần chỉ thực hiện ở những BN mới chẩn đoán, chưa có biến chứng mạn và mức đường huyết gần bình thường. b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). - Đối tượng mắc kèm suy tim hoặc bệnh thận mạn: cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim và/hoặc tiến triển bệnh thận mạn. Nếu SGLT-2i không dung nạp hoặc chống chỉ định hoặc eGFR không phù hợp thì bổ sung GLP-1 RA đã được chứng minh lợi ích trên tim mạch.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              445.2,
+              527.1,
+              519.3
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              525.9,
+              527.1,
+              540.4
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              540.9,
+              527.1,
+              674.9
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              85.1,
+              681.3,
+              527.1,
+              695.8
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              696.5,
+              527.1,
+              770.6
+            ],
+            "page": 65
+          }
+        ],
+        "retrieval_score": 0.0010255497923245878,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Các nghiên cứu cho thấy các thuốc nhóm ức chế SGLT2 (canagliflozin, dapagliflozin và empagliflozin) có khả năng làm giảm biến cố tim mạch lớn ở những BN ĐTĐ típ 2 đã có bệnh lý tim mạch do xơ vữa hoặc có nguy cơ tim mạch cao/ rất cao. Empagliflozin được chỉ định làm giảm nguy cơ tử vong tim mạch ở BN trưởng thành ĐTĐ típ 2 và có sẵn bệnh lý tim mạch. - Tác dụng trên suy tim: Kết quả các thử nghiệm dự hậu tim mạch (CVOTs) ghi nhận các thuốc ức chế SGLT2 ngăn ngừa tái nhập viện do suy tim trên phổ rộng BN ĐTĐ típ 2. Hướng dẫn phòng ngừa bệnh lý tim mạch tiên phát của ACC/AHA cập nhật dữ liệu từ nghiên cứu DECLARE (dapagliflozin) đã khuyến cáo mức độ IIb cho việc sử dụng thuốc Ức chế SGLT2 để dự phòng bệnh lý tim mạch tiên phát ở BN ĐTĐ típ 2 sau khi điều trị với metformin. Đặc biệt nghiên cứu DAPA-HF cho thấy trên nền điều trị chuẩn, dapagliflozin làm giảm tỷ lệ suy tim nặng lên, giảm tử vong do nguyên nhân tim mạch và tử vong do mọi nguyên nhân ở các BN suy tim phân suất tống máu giảm, có hoặc không có mắc kèm ĐTĐ típ 2. - Tác dụng trên thận: Các nghiên cứu CREDENCE (canagliflozin), EMPA-REG OUTCOME (empagliflozin), và DECLARE-TIMI 58 (dapagliflozin) chứng minh rằng các thuốc ức chế SGLT2 có tác dụng bảo vệ thận ( giảm albumin niệu và giảm tiến triển của bệnh thận mạn, giảm tử vong do bệnh thận), độc lập với tác dụng kiểm soát đường huyết ở các BN ĐTĐ típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "59c70afb8c69223f90eaab1b1de109de7a4004a6b3aa085eb92ad7485346b228",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              200.3,
+              383.1,
+              214.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              220.8,
+              527.0,
+              265.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              88.5,
+              271.5,
+              527.0,
+              286.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              106.5,
+              286.7,
+              130.7,
+              301.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              307.5,
+              325.8,
+              322.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              328.4,
+              258.9,
+              342.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              349.4,
+              527.1,
+              363.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              121.1,
+              364.5,
+              446.1,
+              378.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              385.4,
+              412.0,
+              399.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              406.3,
+              409.0,
+              420.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              427.3,
+              527.1,
+              441.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              121.1,
+              442.4,
+              361.9,
+              456.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              88.5,
+              463.2,
+              336.9,
+              477.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              484.2,
+              526.6,
+              513.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              520.1,
+              527.1,
+              534.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              535.3,
+              354.2,
+              549.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              556.1,
+              526.8,
+              570.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              571.2,
+              313.6,
+              585.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              592.1,
+              527.0,
+              606.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              607.2,
+              527.0,
+              651.4
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.001017556768271724,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3. Phân tầng nguy cơ tim mạch, thận ở BN ĐTĐ típ 2 Trong lựa chọn thuốc và phương pháp điều trị cho BN ĐTĐ típ 2 cần đánh giá nguy cơ cao hay tiền sử bệnh lý tim mạch do xơ vữa (BTMDXV) và bệnh lý suy tim, suy thận để có thể ra quyết định điều trị hợp lý. a) Phân nhóm BN có nguy cơ cao hoặc đã có BTMDXV, bệnh thận mạn hay suy tim: - BN có BTMDXV chiếm ưu thế bao gồm: + BN có tiền sử BTMDXV + BN có nguy cơ BTMDXV cao: BN ≥ 55 tuổi có hẹp động mạch vành, động mạch cảnh hoặc động mạch chi dưới > 50% hoặc dày thất trái - BN có Suy tim hay bệnh thận mạn chiếm ưu thế bao gồm: + BN suy tim phân suất tống máu thất trái LVEF<45%, + BN có bệnh thận mạn (đặc biệt nếu eGFR 30-60 mL/phút/1,73m2 hoặc UACR >30 mg/g, đặc biệt UACR>300 mg/g) b) Phân tầng nguy cơ tim mạch trên BN ĐTĐ: Các yếu tố nguy cơ (YTNC) tim mạch chính bao gồm: Tuổi, tăng huyết áp, rối loạn lipid máu, hút thuốc lá, béo phì - Nguy cơ trung bình: BN trẻ (ĐTĐ típ 1, <35 tuổi hoặc típ 2, <50 tuổi), có thời gian bệnh ĐTĐ <10 năm không có YTNC khác - Nguy cơ cao: Thời gian phát hiện bệnh ĐTĐ ≥10 năm chưa có tổn thương cơ quan đích và có thêm bất kỳ YTNC nào - Nguy cơ rất cao: BN ĐTĐ kèm bệnh tim mạch hoặc tổn thương cơ quan đích (có đạm niệu hay suy thận được định nghĩa khi eGFR <30 mL/ph/1.73m2, phì đại thất trái hoặc có bệnh võng mạc) hoặc có ≥ 3 YTNC chính hoặc ĐTĐ típ 1 khởi phát sớm, có thời gian mắc bệnh >20 năm",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 3. Phân tầng nguy cơ tim mạch, thận ở BN ĐTĐ típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-023",
+    "method": "graph",
+    "mode": "hipporag2",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.185437277003075,
+        "input_tokens": 330,
+        "output": "{\"facts\": [\"F1\"]}",
+        "output_tokens": 8,
+        "peak_gpu_gib": 57.18139696121216,
+        "reasoning": "off",
+        "seconds": 0.9365928619954502,
+        "stage": "hipporag_filter",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.541598302335624
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6763835619931342,
+        "input_tokens": 3292,
+        "output_tokens": 250,
+        "peak_gpu_gib": 57.91920280456543,
+        "reasoning": "low",
+        "seconds": 27.923773959992104,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.952944553919842
+      }
+    ],
+    "model_question": "Người đái tháo đường có nguy cơ tim mạch trung bình có nên uống aspirin hằng ngày để phòng ngừa tiên phát không?",
+    "omitted": [],
+    "question": "Người đái tháo đường có nguy cơ tim mạch trung bình có nên uống aspirin hằng ngày để phòng ngừa tiên phát không?",
+    "raw_answer": "Theo tài liệu Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020:\n\n- **Không khuyến cáo** sử dụng aspirin để dự phòng tiên phát ở bệnh nhân đái tháo đường có **nguy cơ tim mạch trung bình**.\n- Aspirin chỉ được cân nhắc sử dụng để dự phòng tiên phát ở bệnh nhân ĐTĐ có **nguy cơ tim mạch cao hoặc rất cao**.\n\n[1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether a diabetic patient with intermediate cardiovascular risk should take aspirin daily for primary prevention.\n\nLooking at the provided documents, document [1] directly addresses this question:\n\n\"7.1. Phòng ngừa tiên phát: ở BN ĐTĐ có nguy cơ tim mạch trung bình, không khuyến cáo sử dụng aspirin để dự phòng tiên phát. Có thể cân nhắc sử dụng aspirin để dự phòng tiên phát ở BN ĐTĐ có nguy cơ tim mạch cao/rất cao.\"\n\nThis clearly states that for diabetic patients with intermediate cardiovascular risk, aspirin is NOT recommended for primary prevention. It may be considered for those with high/very high cardiovascular risk.\n\nI'll provide a clear answer based on this document.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "bba94a5b047d33978ec4cb51efb66c388048946c62dafebb0f1588788c526fda",
+      "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+      "d54c8531e8a7bafb8d5ecaf94e199154c210bad2192229dd312e58778e102627",
+      "2027a9ea46c26d228d78ddf83c47d0a7e1915f341f268cfa6a1d34e06ef8bec4",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+      "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+      "59c70afb8c69223f90eaab1b1de109de7a4004a6b3aa085eb92ad7485346b228"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 30.337,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 27.936,
+      "hipporag_filter": 0.941,
+      "verify": 1.242
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "bba94a5b047d33978ec4cb51efb66c388048946c62dafebb0f1588788c526fda",
+            "score": 0.0017856838510753805
+          },
+          {
+            "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+            "score": 0.0013609608191634903
+          },
+          {
+            "chunk_id": "d54c8531e8a7bafb8d5ecaf94e199154c210bad2192229dd312e58778e102627",
+            "score": 0.0013547655351834752
+          },
+          {
+            "chunk_id": "2027a9ea46c26d228d78ddf83c47d0a7e1915f341f268cfa6a1d34e06ef8bec4",
+            "score": 0.0012613956044611088
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.0010326096145407563
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.0010275626677912232
+          },
+          {
+            "chunk_id": "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+            "score": 0.0010255497923245878
+          },
+          {
+            "chunk_id": "59c70afb8c69223f90eaab1b1de109de7a4004a6b3aa085eb92ad7485346b228",
+            "score": 0.001017556768271724
+          }
+        ],
+        "query": "Người đái tháo đường có nguy cơ tim mạch trung bình có nên uống aspirin hằng ngày để phòng ngừa tiên phát không?",
+        "stage": "retrieve"
+      },
+      {
+        "candidates": 5,
+        "facts": 1,
+        "stage": "hipporag"
+      }
+    ],
+    "variant": "hipporag2",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo tài liệu Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020:\n\n- **Không khuyến cáo** sử dụng aspirin để dự phòng tiên phát ở bệnh nhân đái tháo đường có **nguy cơ tim mạch trung bình**.\n- Aspirin chỉ được cân nhắc sử dụng để dự phòng tiên phát ở bệnh nhân ĐTĐ có **nguy cơ tim mạch cao hoặc rất cao**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo tài liệu Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020:",
+          "- **Không khuyến cáo** sử dụng aspirin để dự phòng tiên phát ở bệnh nhân đái tháo đường có **nguy cơ tim mạch trung bình**.",
+          "- Aspirin chỉ được cân nhắc sử dụng để dự phòng tiên phát ở bệnh nhân ĐTĐ có **nguy cơ tim mạch cao hoặc rất cao**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.8448129296302795,
+          "binding": "not_table",
+          "claim": "Theo tài liệu Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020: Không khuyến cáo sử dụng aspirin để dự phòng tiên phát ở bệnh nhân đái tháo đường có nguy cơ tim mạch trung bình.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9331331849098206,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.8448129296302795,
+              0.13960248231887817,
+              0.015584645792841911
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.9118384122848511,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 79,
+            "kept": 74,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 848,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 1389,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 854,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 918,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 1018,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.013316143304109573,
+              0.05355065315961838,
+              0.9331331849098206
+            ],
+            "unit_index": 16,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8448129296302795,
+                0.13960248231887817,
+                0.015584645792841911
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6719682216644287,
+                0.21914108097553253,
+                0.10889068245887756
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6549451351165771,
+                0.29589414596557617,
+                0.04916074499487877
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.10919658839702606,
+          "binding": "not_table",
+          "claim": "Theo tài liệu Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế 2020: Aspirin chỉ được cân nhắc sử dụng để dự phòng tiên phát ở bệnh nhân ĐTĐ có nguy cơ tim mạch cao hoặc rất cao.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9670520424842834,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.05988427624106407,
+              0.8828312754631042,
+              0.0572843998670578
+            ],
+            "relation": "closest",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "nli_contradiction": 0.9670520424842834,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 79,
+            "kept": 74,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 1394,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 859,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 923,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 1023,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.007638780400156975,
+              0.025309111922979355,
+              0.9670520424842834
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4223933219909668,
+                0.4394340515136719,
+                0.13817265629768372
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1792292445898056,
+                0.6834561824798584,
+                0.1373145580291748
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1282259225845337,
+                0.6953085064888,
+                0.17646551132202148
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "7d60afc13efc17a77296caf0ec05c01898ed36fb89a4418b6f6844d1c747c053",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

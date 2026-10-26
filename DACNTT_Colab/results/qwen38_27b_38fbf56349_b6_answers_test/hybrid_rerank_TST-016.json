@@ -1,0 +1,1590 @@
+{
+  "result": {
+    "baseline": {
+      "label": "Hybrid RAG + reranker",
+      "name": "hybrid_rerank",
+      "paper": "Gao et al., arXiv:2312.10997 (Advanced RAG); Chen et al., arXiv:2402.03216 (BGE M3)",
+      "retrieval": "rerank",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T04:04:38+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1123,
+                  "start": 1019,
+                  "text": "- Chất xơ có nhiều trong các phần như vỏ, dây, lá, hạt, … của các loại cây lấy quả, rau xanh và ngũ cốc."
+                },
+                {
+                  "citation_id": 1,
+                  "end": 1149,
+                  "start": 1124,
+                  "text": "- Nhu cầu: 20 – 30g/ngày."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế (2020), nhu cầu chất xơ đối với người bệnh đái tháo đường là 20 – 30g/ngày."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 1,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            1019,
+            1123
+          ],
+          [
+            1124,
+            1149
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              420.2,
+              361.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              367.5,
+              527.9,
+              382.0
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              382.7,
+              193.7,
+              397.1
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              403.4,
+              362.8,
+              417.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              424.4,
+              527.7,
+              438.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              439.6,
+              143.1,
+              453.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              460.8,
+              220.0,
+              475.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              481.3,
+              527.1,
+              495.8
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              496.4,
+              527.1,
+              540.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              547.1,
+              526.5,
+              561.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              562.3,
+              153.5,
+              576.6
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              583.5,
+              154.3,
+              597.9
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              604.0,
+              527.0,
+              618.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              619.0,
+              527.1,
+              678.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              684.8,
+              527.1,
+              699.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              699.8,
+              239.6,
+              714.2
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              720.6,
+              234.5,
+              735.2
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 2.494140625,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Nên ăn nhạt tương đối, < 5g muối/ngày (2,000 mg Na/ngày) - Hạn chế các thực phẩm chế biến sẵn chứa nhiều muối: dưa muối, cà muối, mỳ tôm, xúc xích, ... - Hạn chế cho thêm nước mắm, gia vị khi ăn uống. - BN có tăng huyết áp và suy thận nên hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng. f) Đồ uống có chứa cồn: - Rượu, bia: có nguy cơ làm hạ đường huyết. Người nghiện rượu có nguy cơ xơ gan. Người bị bệnh ĐTĐ vẫn được uống rượu nhưng không quá 1-2 đơn vị rượu. Một đơn vị rượu chứa 10g cồn, tương đương 120 mL rượu vang, 300 mL bia, hoặc 30mL rượu mạnh. - Các loại nước ngọt, nước giải khát có ga: chỉ sử dụng các loại nước không hoặc ít đường. g) Chất xơ : - Chất xơ có tác dụng giúp thức ăn ở dạ dày lâu hơn, ngăn cản men tiêu hóa tác dụng với thức ăn => chậm tốc độ tiêu hóa, giải phóng Glucose vào máu từ từ. Ngoài ra, chất xơ còn có tác dụng giảm hấp thu Cholesterol, chống xơ vữa động mạch, điều hòa nhu động ruột, tác dụng hữu ích trong giảm táo bón và hạn chế các tác nhân ung thư trực tràng và đường ruột, …. - Chất xơ có nhiều trong các phần như vỏ, dây, lá, hạt, … của các loại cây lấy quả, rau xanh và ngũ cốc. - Nhu cầu: 20 – 30g/ngày.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          32,
+          33
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              508.8,
+              527.1,
+              523.3
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              523.8,
+              527.1,
+              568.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              595.6,
+              328.0,
+              610.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              616.6,
+              298.5,
+              631.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              637.6,
+              239.9,
+              652.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              658.6,
+              511.3,
+              673.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              679.6,
+              454.4,
+              694.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              700.6,
+              527.1,
+              715.1
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              121.1,
+              715.7,
+              322.4,
+              730.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              736.7,
+              399.5,
+              751.0
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              85.1,
+              757.4,
+              527.8,
+              771.9
+            ],
+            "page": 32
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              206.8,
+              85.5
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              362.9,
+              106.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              303.0,
+              127.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              134.9,
+              148.7
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              154.9,
+              302.0,
+              169.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              175.9,
+              527.1,
+              190.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              190.9,
+              499.8,
+              205.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              211.9,
+              527.1,
+              226.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              226.9,
+              474.3,
+              241.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              247.8,
+              461.3,
+              262.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              268.8,
+              446.5,
+              283.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              103.1,
+              289.9,
+              527.1,
+              304.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              121.1,
+              304.9,
+              235.2,
+              319.3
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              135.6,
+              340.5
+            ],
+            "page": 33
+          }
+        ],
+        "retrieval_score": 0.394287109375,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ BN có biến chứng thận, khuyến cáo mức protein là 0,8g/kg cân nặng/ngày. Tùy từng giai đoạn suy thận, mức protein sẽ được điều chỉnh phù hợp nhằm đảm bảo cung cấp đủ lượng a. amin cần thiết cho cơ thể nhưng không làm nặng lên tình trạng suy thận. + Tăng cường sử dụng cá và thủy hải sản + Ăn các loại thịt bò, thịt lợn ít mỡ + Ăn thịt gia cầm bỏ da + Hạn chế các thực phẩm giàu Cholesterol: phủ tạng động vật, chocolate, … + Có thể sử dụng trứng 2-4 quả/tuần, ăn cả lòng đỏ và lòng trắng. + Chọn các thực phẩm có nhiều chất béo chưa bão hòa có lợi cho sức khỏe: đậu đỗ, lạc, vừng, dầu oliu, dầu cá, … d) Vi chất dinh dưỡng: Bao gồm: vitamin và muối khoáng - Người bệnh đái tháo đường cần được cung cấp các vi chất dinh dưỡng như người bình thường. - Vi chất dinh dưỡng có nhiều trong rau và trái cây - Nên sử dụng vi chất có trong tự nhiên Trái cây + Là nguồn cung cấp vitamin chính. + Ăn trái cây nên ăn nguyên múi, nguyên miếng không nên ăn nước ép trái cây vì quá trình chế biến đã bị mất chất xơ nên đường bị hấp thu nhanh hơn. + Không nên ăn hoa quả quá 20% mức năng lượng hàng ngày, vì quá mức sẽ gây ảnh hưởng không tốt đến chuyển hóa chất béo, chất bột đường. + Chọn những trái cây có chỉ số đường huyết thấp: ổi, lê, táo, cam. + Ăn vừa phải trái cây có đường huyết trung bình: chuối, đu đủ. + Hạn chế trái cây có chỉ số tăng đường huyết nhanh: dưa hấu, vải, nhãn, xoài (xem thêm ở Bảng 2) e) Muối:",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.3. Nguồn cung cấp năng lượng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e8d7dbdcfff0a0d29adccc77b41f5eddf1c1e7b34daca5ec5d5996b8d2edd047",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          32
+        ],
+        "regions": [
+          {
+            "bbox": [
+              71.9,
+              91.1,
+              315.1,
+              764.5
+            ],
+            "page": 32
+          }
+        ],
+        "retrieval_score": -0.08245849609375,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Giảm muối bằng cách: a) Cho bớt muối (mắm và các gia vị mặn khác, kể cả mì chính) khi nấu ăn, b) Bỏ/giảm việc để muối và gia vị mặn trên bàn ăn. c) Hạn chế ăn các thực phẩm mặn như dưa/cà muối, cá muối, thức ăn nhanh, thực phẩm chế biến sẵn, thực phẩm đóng hộp. (Thực hiện giảm một nửa lượng muối ăn hàng ngày để phòng, chống bệnh THA, TBMMN và ĐTĐ trong Phụ lục 3.2). 2. Duy trì cân nặng lý tưởng thông qua chế độ ăn uống giảm năng lượng và tăng hoạt động thể lực. Cân nặng lý tưởng khi BMI = 22. 3. Dinh dưỡng với BN ĐTĐ (ngoài giảm muối): chi tiết trong Phụ lục 3.3 a) Ăn đủ và đa dạng các nhóm thực phẩm. b) Duy trì ổn định chất bột đường và nên sử dụng các loại thực phẩm có chỉ số đường huyết thấp (<55%) như thực phẩm nguyên hạt hoặc nhiều chất xơ: gạo lức, gạo giã dối, bánh mì đen các loại khoai, củ; Biết chuyển đổi thực phẩm trong cùng nhóm. c) Tăng cường ăn rau quả để cung cấp chất xơ, vitamin và muối khoáng, bảo đảm ăn đủ 5 đơn vị chuẩn (400g)/ngày. Mỗi đơn vị chuẩn là 80g, tương đương với ½ bát con (bát/chén ăn cơm) rau đã nấu hoặc 1 quả cam nhỏ hoặc 01 quả chuối cỡ vừa. d) Hạn chế thực phẩm nguồn gốc động vật nhiều mỡ. Nên ăn đậu, vừng, lạc, cá. Nếu ăn thịt gà, vịt nên bỏ da. 4. Tăng cường hoạt động thể lực (chi tiết trong Phụ lục 3.4): Bảo đảm tối thiểu hoạt động thể lực ở mức độ vừa (có tăng nhịp tim) và ≥ 30 phút/ngày x 5 ngày/tuần; Cần tập luyện đối kháng ít nhất 2 lần/tuần (nếu sức khỏe cho phép). Không ngồi tĩnh tại quá lâu.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Giảm muối bằng cách:",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e49b06d9c9e7e4b42b4e66ba3d3dd50f055e6a295818916bf81ddc4a442cab5e",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          33,
+          34
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              742.1,
+              241.4,
+              756.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              762.9,
+              279.0,
+              777.4
+            ],
+            "page": 33
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              502.5,
+              85.5
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              451.3,
+              106.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              112.9,
+              527.1,
+              127.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              128.0,
+              522.8,
+              142.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              148.7,
+              527.1,
+              163.3
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              163.9,
+              429.2,
+              178.3
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              184.6,
+              527.1,
+              199.1
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              199.8,
+              246.9,
+              214.1
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              220.9,
+              204.7,
+              235.4
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              241.5,
+              527.1,
+              256.0
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              256.7,
+              214.5,
+              271.0
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              277.4,
+              527.1,
+              291.9
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              292.6,
+              227.0,
+              306.9
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              313.3,
+              527.1,
+              327.8
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              328.5,
+              127.6,
+              342.8
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              349.2,
+              527.1,
+              363.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              364.3,
+              382.6,
+              378.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              399.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              400.2,
+              527.1,
+              429.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              435.9,
+              527.1,
+              450.5
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              451.1,
+              487.9,
+              465.5
+            ],
+            "page": 34
+          }
+        ],
+        "retrieval_score": -2.240234375,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.2.4. Cách phân bố bữa ăn: a) Cơ cấu bữa ăn cần cá nhân hóa - BN cần duy trì 3 bữa ăn chính trong ngày. Bữa phụ của BN cần cá nhân hóa - BN kiểm soát tốt đường huyết không khuyến cáo chia nhỏ bữa ăn. - Những BN sử dụng thuốc kích thích insulin, tiêm insulin nếu có nguy cơ bị hạ đường huyết vào thời điểm nào trong ngày thì nên có bữa phụ vào thời điểm đó. - BN tập thể dục thể thao cường độ cao nên có bữa phụ trước khi tập luyện, bổ sung thêm trong khi tập luyện nếu thời gian tập luyện kéo dài. - BN có bệnh lý gan, thận nên hỏi bác sĩ hoặc chuyên gia dinh dưỡng để được hướng dẫn bữa phụ hợp lý. b) Sử dụng bữa phụ: - Không sử dụng các thực phẩm tăng đường huyết nhanh trong bữa phụ như: bánh mỳ, khoai nướng, … - BN có thói quen ăn bữa phụ khi đường huyết cao nên lựa chọn dưa chuột (nhiều xơ, nước, ít bột đường) - Nên sử dụng các sản phẩm dành cho BN đái tháo đường như: bánh, sữa, ngũ cốc. - BN thừa cân hoặc đang trong quá trình giảm cân, nếu giữa các bữa ăn có đường huyết thấp nên báo bác sĩ để điều chỉnh cho phù hợp. - Mức năng lượng bữa phụ phải nằm trong tổng mức năng lượng hàng ngày của người bệnh. Nếu dư thừa có thể gây tăng cân, tăng đường huyết. Thông thường, bữa phụ chỉ nên chiếm 10-15% tổng số năng lượng trong ngày. - Thời điểm bữa phụ: bữa phụ vào cuối buổi chiều hoặc trước khi đi ngủ chỉ được thực hiện nếu có nguy cơ hạ đường huyết cuối buổi chiều hoặc nửa đêm.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.4. Cách phân bố bữa ăn:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          11
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              134.4,
+              255.9,
+              148.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              154.9,
+              467.1,
+              169.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              175.7,
+              445.2,
+              190.3
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              196.6,
+              527.1,
+              211.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              211.8,
+              416.7,
+              226.1
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              232.5,
+              527.0,
+              247.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              373.9,
+              262.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              268.5,
+              527.1,
+              283.0
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              283.6,
+              527.1,
+              312.9
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              526.8,
+              363.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              370.3,
+              126.5,
+              384.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              391.2,
+              527.1,
+              405.7
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              406.2,
+              527.1,
+              435.6
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              85.1,
+              441.9,
+              527.1,
+              456.5
+            ],
+            "page": 11
+          },
+          {
+            "bbox": [
+              103.1,
+              457.1,
+              527.1,
+              531.2
+            ],
+            "page": 11
+          }
+        ],
+        "retrieval_score": -3.06640625,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Chẩn đoán đái tháo đường Tiêu chuẩn chẩn đoán đái tháo đường dựa vào 1 trong 4 tiêu chí sau đây: a) Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7 mmol/L) hoặc: b) Glucose huyết tương ở thời điểm sau 2 giờ làm nghiệm pháp dung nạp với 75g glucose bằng đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) c) HbA1c ≥ 6,5% (48 mmol/mol). Xét nghiệm HbA1c phải được thực hiện bằng phương pháp đã chuẩn hóa theo tiêu chuẩn quốc tế. d) BN có triệu chứng kinh điển của tăng glucose huyết hoặc của cơn tăng glucose huyết cấp kèm mức glucose huyết tương bất kỳ ≥ 200 mg/dL (hay 11,1 mmol/L). Chẩn đoán xác định nếu có 2 kết quả trên ngưỡng chẩn đoán trong cùng 1 mẫu máu xét nghiệm hoặc ở 2 thời điểm khác nhau đối với tiêu chí a, b, hoặc c; riêng tiêu chí d: chỉ cần một lần xét nghiệm duy nhất. Lưu ý: - Glucose huyết đói được đo khi BN nhịn ăn (không uống nước ngọt, có thể uống nước lọc, nước đun sôi để nguội) ít nhất 8 giờ (thường phải nhịn đói qua đêm từ 8 -14 giờ). - Nghiệm pháp dung nạp glucose bằng đường uống phải được thực hiện theo hướng dẫn của Tổ chức Y tế thế giới: BN nhịn đói từ nửa đêm trước khi làm nghiệm pháp, dùng một lượng 75g glucose, hòa trong 250-300 mL nước, uống trong 5 phút; trong 3 ngày trước đó BN ăn khẩu phần có khoảng 150-200 gam carbohydrat mỗi ngày, không mắc các bệnh lý cấp tính và không sử dụng các thuốc làm tăng glucose huyết. Định lượng glucose huyết tương tĩnh mạch.",
+        "title": "PHẦN 2: CHẨN ĐOÁN VÀ PHÂN LOẠI ĐÁI THÁO ĐƯỜNG / 1.1. Chẩn đoán đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              113.2,
+              392.7,
+              127.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              133.9,
+              527.0,
+              148.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              148.9,
+              527.1,
+              178.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              184.6,
+              400.9,
+              199.1
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              205.7,
+              527.1,
+              220.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              220.8,
+              527.1,
+              250.0
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              256.6,
+              527.1,
+              271.2
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              271.7,
+              527.1,
+              315.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              322.4,
+              527.1,
+              336.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              337.5,
+              527.1,
+              366.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              373.3,
+              527.1,
+              387.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              388.4,
+              387.2,
+              402.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              409.2,
+              473.1,
+              423.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              430.2,
+              527.1,
+              444.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              445.2,
+              527.1,
+              474.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              481.1,
+              339.1,
+              495.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              502.1,
+              256.5,
+              516.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": -3.408203125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Nguyên tắc điều trị cho người bệnh đái tháo đường a) Lập kế hoạch toàn diện, tổng thể, lấy người bệnh làm trung tâm, cá nhân hóa cho mỗi người mắc đái tháo đường, phát hiện và dự phòng sớm, tích cực các yếu tố nguy cơ, giảm các tai biến và biến cố. b) Đánh giá tổng thể và quyết định điều trị dựa trên cơ sở: - Tình trạng sức khỏe chung, bệnh lý đi kèm, các chức năng trong hoạt động thường ngày, thói quen sinh hoạt, điều kiện kinh tế, xã hội, yếu tố tâm lý, tiên lượng sống, cá thể hoá mục tiêu điều trị. - Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có. c) Dịch vụ tư vấn dinh dưỡng, hoạt động thể lực, tự theo dõi, hỗ trợ điều trị nên được triển khai, sẵn sàng cung cấp, hỗ trợ cho bác sỹ điều trị, điều dưỡng, nhân viên y tế, người chăm sóc và BN. d) Chất lượng chăm sóc, điều trị BN đái tháo đường cần được thường xuyên giám sát, lượng giá và hiệu chỉnh cho phù hợp 1-2 lần/năm e) Các phương pháp điều trị tổng thể bao gồm một số các biện pháp sau: - Tư vấn, hỗ trợ, can thiệp thay đổi lối sống: không hút thuốc, không uống rượu bia, chế độ ăn và hoạt động thể lực (áp dụng cho tất cả người bệnh, các giai đoạn). - Tư vấn tuân thủ điều trị, kiểm soát cân nặng - Thuốc uống hạ đường huyết",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "0cf6fd6eafc76494696c1516416027c01c57c0479e7502036a1ddc8a9938f6d8",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          213
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              493.2,
+              136.2,
+              505.2
+            ],
+            "page": 213
+          },
+          {
+            "bbox": [
+              56.6,
+              510.8,
+              484.9,
+              568.2
+            ],
+            "page": 213
+          }
+        ],
+        "retrieval_score": -3.458984375,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "1. Dinh dưỡng Hạn chế Natri khoảng 2 gam/ngày. Dinh dưỡng DASH (dietary to stop hypertension) thường được khuyến cáo: ăn nhiều trái cây, rau, sữa giảm béo, ít lipid và ít acid béo bão hòa, uống rượu vừa phải (2 suất với nam và 1 suất với nữ mỗi ngày).",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 1. Dinh dưỡng",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              328.8,
+              437.1,
+              343.2
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              349.2,
+              489.0,
+              363.7
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              370.2,
+              527.9,
+              384.7
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              385.4,
+              121.8,
+              399.7
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              406.1,
+              307.1,
+              420.6
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              427.1,
+              233.1,
+              441.6
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              447.9,
+              527.8,
+              462.5
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              463.1,
+              163.3,
+              477.5
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              483.8,
+              468.2,
+              498.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              504.8,
+              260.9,
+              519.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              525.9,
+              324.3,
+              540.4
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": -3.796875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.2.1. Nguyên tắc cơ bản trong chế độ ăn bệnh Đái tháo đường. - Đảm bảo cung cấp đủ dinh dưỡng cân bằng cả về số lượng và chất lượng. - Không làm tăng đường huyết nhiều sau ăn, không làm hạ đường huyết xa bữa ăn. - Duy trì hoạt động thể lực bình thường. - Duy trì cân nặng hợp lý. - Không làm tăng các yếu tố nguy cơ như: tăng huyết áp, rối loạn chuyển hóa Lipid máu. - Không thay đổi quá nhanh và quá nhiều cơ cấu và khối lượng bữa ăn. - Đơn giản không quá đắt tiền. - Phù hợp với tập quán địa phương dân tộc.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5.2.1. Nguyên tắc cơ bản trong chế độ ăn bệnh Đái tháo đường.",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-016",
+    "method": "rerank",
+    "mode": "hybrid_rerank",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6789193980002892,
+        "input_tokens": 3325,
+        "output_tokens": 167,
+        "peak_gpu_gib": 57.92667102813721,
+        "reasoning": "low",
+        "seconds": 18.889722694999364,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.840786214622915
+      }
+    ],
+    "model_question": "Người đái tháo đường cần bao nhiêu gam chất xơ mỗi ngày theo hướng dẫn dinh dưỡng của Bộ Y tế?",
+    "omitted": [],
+    "question": "Người đái tháo đường cần bao nhiêu gam chất xơ mỗi ngày theo hướng dẫn dinh dưỡng của Bộ Y tế?",
+    "raw_answer": "Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế (2020), nhu cầu chất xơ đối với người bệnh đái tháo đường là **20 – 30g/ngày** [1].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about how many grams of fiber per day a diabetic patient needs according to the Ministry of Health's nutritional guidelines.\n\nLooking at the provided documents, in document [1], under the section about fiber (Chất xơ), it clearly states:\n\"Nhu cầu: 20 – 30g/ngày.\"\n\nThis is from the Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2.\n\nSo the answer is 20-30g/day, referencing document [1].",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+      "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+      "e8d7dbdcfff0a0d29adccc77b41f5eddf1c1e7b34daca5ec5d5996b8d2edd047",
+      "e49b06d9c9e7e4b42b4e66ba3d3dd50f055e6a295818916bf81ddc4a442cab5e",
+      "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+      "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+      "0cf6fd6eafc76494696c1516416027c01c57c0479e7502036a1ddc8a9938f6d8",
+      "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6"
+    ],
+    "review_state": "verified_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 19.953,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 18.903,
+      "rerank": 0.093,
+      "retrieve": 0.015,
+      "verify": 0.743
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.030776515151515152
+          },
+          {
+            "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+            "score": 0.03021353930031804
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": 0.02967032967032967
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.029418126757516764
+          },
+          {
+            "chunk_id": "2be691e899d866f3b968e2a016e6e5ac23d0f363c788f945913fac2076f9ed1e",
+            "score": 0.0288981288981289
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.027529761904761904
+          },
+          {
+            "chunk_id": "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+            "score": 0.02603648424543947
+          },
+          {
+            "chunk_id": "e8d7dbdcfff0a0d29adccc77b41f5eddf1c1e7b34daca5ec5d5996b8d2edd047",
+            "score": 0.025937081659973226
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.02393753200204813
+          },
+          {
+            "chunk_id": "e49b06d9c9e7e4b42b4e66ba3d3dd50f055e6a295818916bf81ddc4a442cab5e",
+            "score": 0.02389418290428104
+          },
+          {
+            "chunk_id": "0cf6fd6eafc76494696c1516416027c01c57c0479e7502036a1ddc8a9938f6d8",
+            "score": 0.023196163711386195
+          },
+          {
+            "chunk_id": "b4682518135ecc208109dab6771524d81df9a09ff3ee0e2926877dd3676ffea3",
+            "score": 0.02318840579710145
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.023132592401137242
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.022970345162858532
+          },
+          {
+            "chunk_id": "e8b2108f5c86ff7073280565d9cfe6a83c4067cdbefe95cbc09d8d6f01b4d6dd",
+            "score": 0.02245078522450785
+          },
+          {
+            "chunk_id": "2a6359839fc34cf0b2d9b5879f0e341e9c40170369ec575fadd3165abc204ad3",
+            "score": 0.02230392156862745
+          },
+          {
+            "chunk_id": "08ea99f1abeff3b5c7f630a46a7cba753315186ab2b13f5d1543cb6ea275f45f",
+            "score": 0.021567717996289426
+          },
+          {
+            "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "5c6f480f371666a7bcf8bb533190bc978804358861257f7e382fb00175be20b9",
+            "score": 0.032018442622950824
+          }
+        ],
+        "query": "Người đái tháo đường cần bao nhiêu gam chất xơ mỗi ngày theo hướng dẫn dinh dưỡng của Bộ Y tế?",
+        "stage": "retrieve"
+      },
+      {
+        "candidates": 20,
+        "kept": [
+          {
+            "chunk_id": "6027affb32d71c7a09cebe10989b596c5c2246ca4fe19f149b1ef78d0b83e18f",
+            "score": 2.4941
+          },
+          {
+            "chunk_id": "09eddd46a15b23963ed5b4dd0204996348ed3ed22f8eb207b8b7d0534f7c1ef8",
+            "score": 0.3943
+          },
+          {
+            "chunk_id": "e8d7dbdcfff0a0d29adccc77b41f5eddf1c1e7b34daca5ec5d5996b8d2edd047",
+            "score": -0.0825
+          },
+          {
+            "chunk_id": "e49b06d9c9e7e4b42b4e66ba3d3dd50f055e6a295818916bf81ddc4a442cab5e",
+            "score": -2.2402
+          },
+          {
+            "chunk_id": "6fb76789a5f3fbe8ce27d86226bdab604751ebe89a78edcbedb14db8e15904c0",
+            "score": -3.0664
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": -3.4082
+          },
+          {
+            "chunk_id": "0cf6fd6eafc76494696c1516416027c01c57c0479e7502036a1ddc8a9938f6d8",
+            "score": -3.459
+          },
+          {
+            "chunk_id": "fcfe0af51684ba07732c4e7adee3064604cdc271896bcf3a42b31d481021e6c6",
+            "score": -3.7969
+          }
+        ],
+        "stage": "rerank"
+      }
+    ],
+    "variant": "hybrid_rerank",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế (2020), nhu cầu chất xơ đối với người bệnh đái tháo đường là **20 – 30g/ngày**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế (2020), nhu cầu chất xơ đối với người bệnh đái tháo đường là **20 – 30g/ngày**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9937753677368164,
+          "binding": "not_table",
+          "claim": "Theo Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 của Bộ Y tế (2020), nhu cầu chất xơ đối với người bệnh đái tháo đường là 20 – 30g/ngày.",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.6537118554115295,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 101,
+            "kept": 95,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 745,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 839,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 977,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 876,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 848,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 898,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.10437185317277908,
+              0.24191629886627197,
+              0.6537118554115295
+            ],
+            "unit_index": 0,
+            "unit_kind": "heading"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              10
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9937753677368164,
+                0.0056149219162762165,
+                0.000609779148362577
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                10,
+                11
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.7805156707763672,
+                0.16645433008670807,
+                0.053029995411634445
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7355567216873169,
+                0.20173868536949158,
+                0.06270454823970795
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0
+      ],
+      "spans": {
+        "1": [
+          [
+            1019,
+            1123
+          ],
+          [
+            1124,
+            1149
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "a4b796f084a05d89e280db5f85b47e6b25710cdecb8e1eedf5687b35a573616e",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

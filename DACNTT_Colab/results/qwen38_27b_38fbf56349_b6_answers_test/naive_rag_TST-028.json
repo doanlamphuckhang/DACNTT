@@ -1,0 +1,1408 @@
+{
+  "result": {
+    "baseline": {
+      "label": "Naive RAG",
+      "name": "naive_rag",
+      "paper": "Lewis et al., NeurIPS 2020; Gao et al., arXiv:2312.10997",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T05:51:25+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo tài liệu:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [
+                "comparator_mismatch",
+                "unit_mismatch"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 7,
+                  "end": 299,
+                  "start": 153,
+                  "text": "b) BN có albumin niệu > 30 mg/g creatinine và/ hoặc mức lọc cầu thận eGFR< 60 mL/phút/1,73m2 cần đánh giá hai lần một năm nhằm định hướng điều trị"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Chống chỉ định: khi độ lọc cầu thận ước tính eGFR < 30 mL/phút"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Giảm liều: khi độ lọc cầu thận ước tính trong khoảng 30–45 mL/phút"
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Ngoài ra, nếu người bệnh đái tháo đường mới chẩn đoán đã có eGFR < 45 mL/phút, cần cân nhắc cẩn thận việc dùng metformin."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 1,
+      "claims_supported": 0,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "7": [
+          [
+            153,
+            299
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false,
+      "withheld_citations": [
+        1,
+        5,
+        8
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              158.3,
+              162.0,
+              172.6
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              178.8,
+              527.1,
+              208.1
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              273.9
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              527.1,
+              369.7
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              376.2,
+              527.0,
+              435.5
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              442.0,
+              527.1,
+              501.2
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              507.9,
+              526.6,
+              537.1
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.8856201171875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2. Metformin Là thuốc duy nhất trong nhóm biguanide còn được sử dụng hiện nay. Thuốc khác trong nhóm là phenformin đã bị cấm dùng vì tăng nguy cơ nhiễm acid lactic. Cơ chế tác dụng: giảm sản xuất glucose ở gan. Có tác dụng yếu trên tăng hiệu ứng incretin. Thuốc làm giảm HbA1c khoảng 1 – 1,5%. Liều thường dùng 500-2000 mg/ngày. Ít khi cần dùng đến liều 2500mg/ngày, ở liều này tác dụng giảm glucose huyết không tăng nhiều nhưng tác dụng phụ sẽ nhiều hơn. Chống chỉ định: BN suy thận (độ lọc cầu thận ước tính eGFR < 30 mL/phút, giảm liều khi độ lọc cầu thận ước tính trong khoảng 30-45 mL/phút), suy tim nặng, các tình huống giảm lượng máu đến tổ chức (mô) và/hoặc giảm oxy đến các tổ chức (mô) như choáng, bệnh phổi tắc nghẽn mạn tính. Nếu BN đái tháo đường mới chẩn đoán đã có độ lọc cầu thận ước tính <45mL/phút, nên cân nhắc cẩn thận việc dùng metformin. Thận trọng khi dùng Metformin ở BN > 80 tuổi, những BN có nguy cơ nhiễm acid lactic như suy thận, nghiện rượu mạn. Ngưng Metformin 24 giờ trước khi chụp hình với thuốc cản quang, phẫu thuật. Cho BN uống đủ nước hay truyền dịch để phòng ngừa suy thận do thuốc cản quang. Thuốc dùng đơn độc không gây hạ glucose máu, không làm thay đổi cân nặng hoặc có thể giảm cân nhẹ, làm giảm hấp thu vitamin B12 nhưng ít khi gây thiếu máu. Tác dụng phụ thường gặp là buồn nôn, đau bụng, tiêu chảy, có thể hạn chế bằng cách dùng liều thấp tăng dần, uống sau bữa ăn hoặc dùng dạng phóng thích chậm. Thuốc có thể làm giảm nguy cơ tim mạch và nguy cơ ung thư, tuy nhiên bằng chứng chưa rõ ràng.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              349.9,
+              524.6,
+              783.7
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.8778387308120728,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG\n\n2. Kiểm soát đường huyết chặt chẽ là nền tảng để phòng ngừa và làm chậm biến chứng thận do ĐTĐ. Metformin là thuốc lựa chọn đầu tay trừ khi có chống chỉ định (eGFR < 30mL/ph/1,73m2 da). Ức chế SGLT-2 được chỉ định là thuốc hàng thứ nhì khi có tỷ số A/C > 30 mg/g. Nếu có nguy cơ cao tim mạch kèm theo, đồng vận thụ thể GLP-1 được xem xét chỉ định.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / KHUYẾN CÁO VỀ BIẾN CHỨNG THẬN DO ĐÁI THÁO ĐƯỜNG",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              543.8,
+              526.9,
+              588.0
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              527.1,
+              623.9
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.8638958930969238,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Cách dùng: dùng trước hoặc sau ăn, nên khởi đầu ở liều thấp và tăng liều từ từ mỗi 5 – 7 ngày để làm giảm tác dụng phụ trên đường tiêu hóa, dạng bào chế phóng thích chậm (XR) có thể giảm tác dụng phụ trên đường tiêu hóa Metformin thường được lựa chọn là thuốc khởi đầu điều trị ở BN đái tháo đường típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          24,
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              199.5,
+              681.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              687.9,
+              527.1,
+              702.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              703.1,
+              527.1,
+              762.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              527.1,
+              136.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              137.0,
+              527.1,
+              226.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              232.6,
+              530.4,
+              247.2
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              247.7,
+              527.1,
+              291.9
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.8600893616676331,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4.2. Lựa chọn cụ thể a) Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2 cùng với thay đổi lối sống (bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực). Có thể kết hợp thay đổi lối sống và metformin ngay từ đầu. Thay đổi lối sống đơn thuần chỉ thực hiện ở những BN mới chẩn đoán, chưa có biến chứng mạn và mức đường huyết gần bình thường. b) Khi các vấn đề BTMDXV, Suy tim và Bệnh thận mạn đã xuất hiện ở người bệnh đái tháo đường thì chúng ta cần hành động ngay theo chỉ định mới, ưu tiên, không phụ thuộc phác đồ thuốc hạ đường huyết vẫn đang được điều trị cho BN: - Nếu BN có bệnh ĐMDVX hoặc nguy cơ cao ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 với các lợi ích rõ ràng trên tim mạch hoặc thuốc ức chế kênh đồng vận chuyển natri-glucose (Ức chế SGLT2) với mức lọc cầu thận phù hợp. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). - Đối tượng mắc kèm suy tim hoặc bệnh thận mạn: cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim và/hoặc tiến triển bệnh thận mạn. Nếu SGLT-2i không dung nạp hoặc chống chỉ định hoặc eGFR không phù hợp thì bổ sung GLP-1 RA đã được chứng minh lợi ích trên tim mạch.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68,
+          69
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              47.9,
+              71.1,
+              574.6,
+              544.7
+            ],
+            "page": 69
+          }
+        ],
+        "retrieval_score": 0.8592953681945801,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Saxagliptin | Hàm lượng: 2,5-5mg | Liều mỗi ngày: 2,5- 5mg/ngày, uống 1 lần Giảm liều đến 2,5 mg/ngày khi độ lọc cầu thận ≤ 50mL/1phút hoặc dùng cùng thuốc ức chế CYP3A4/5 mạnh thí dụ ketoconazole | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22,
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              658.3,
+              523.4,
+              672.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              679.3,
+              462.8,
+              693.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              77.5,
+              389.7,
+              91.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              97.9,
+              258.0,
+              112.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              118.9,
+              349.0,
+              133.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              139.9,
+              333.9,
+              154.4
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              160.7,
+              451.3,
+              175.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              181.7,
+              479.9,
+              196.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              202.6,
+              340.8,
+              217.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              223.8,
+              527.1,
+              238.3
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              238.8,
+              228.1,
+              253.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              259.6,
+              314.7,
+              274.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              520.2,
+              295.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              301.6,
+              436.4,
+              316.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              322.6,
+              420.9,
+              337.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              343.5,
+              213.8,
+              358.0
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              364.6,
+              526.6,
+              379.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              379.7,
+              527.1,
+              408.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              415.5,
+              516.2,
+              430.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              436.4,
+              252.5,
+              450.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              457.5,
+              478.7,
+              472.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              478.5,
+              526.9,
+              493.1
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              493.6,
+              527.1,
+              537.8
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              85.1,
+              544.3,
+              526.9,
+              558.9
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              103.1,
+              559.4,
+              527.1,
+              603.7
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.8591769933700562,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2 Hình 2: Lược đồ lựa chọn thuốc và phương pháp điều trị ĐTĐ típ 2 4. 1. Các yếu tố cần xem xét khi chọn lựa thuốc điều trị: a) Hiệu quả giảm glucose huyết b) Nguy cơ hạ glucose máu: sulfonylurea, insulin c) Tăng cân: Pioglitazon, insulin, sulfonylurea d) Giảm cân: GLP-1 RA, ức chế SGLT2, ức chế DPP-4 (giảm cân ít) e) Không ảnh hưởng nhiều lên cân nặng: ức chế enzym DPP-4, metformin f) Ảnh hưởng lên bệnh lý tim mạch do xơ vữa: - Hiệu quả có lợi (bằng chứng rõ ràng: GLP-1 RA và ức chế SGLT-2 trừ lixisenatide trung tính) - Có thể có lợi pioglitazone và metformin g) Ảnh hưởng lên suy tim, đặc biệt suy tim phân suất tống máu giảm LVEF<45%: - SGLT-2i giảm tiến triển suy tim, nguy cơ nhập viện do duy tim - Chống chỉ định dùng nhóm TZD do tăng suy tim sung huyết h) Ảnh hưởng lên thận: - Tác động tốt, giúp phục hồi chức năng thận, giảm tiến triển bệnh thận mạn: AECi, SGLT-2i. Nếu không dung nạp hoặc chống chỉ định với SGLT-2i hoặc mức lọc cầu thận không phù hợp, bổ sung GLP-1 RA - Tác động không có lợi hoặc thận trọng, giảm liều khi suy thận: SU, Metformin i) Các đối tượng BN đặc biệt: - Người cao tuổi ( > 65 tuổi): Không cần chỉnh liều GLP-1 RA, SGLT-2i - Suy thận: Không cần chỉnh liều GLP-1 RA, Linaglipin đối với suy thận nhẹ, trung bình hay nặng. SGLT-2i được ưu tiên trên BN có eGFR 30-60 mL/phút/1,73m2 da hoặc albumin niệu>30mg/g creatinin để giảm tiến triển bệnh thận mạn - Suy gan: Không cần chỉnh liều GLP-1 RA, SGLT-2i đối với suy gan nhẹ hoặc trung bình.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4. Lựa chọn thuốc kiểm soát đường huyết cho người bệnh đái tháo đường típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          51
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              215.7,
+              87.1
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              95.5,
+              527.1,
+              110.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              110.6,
+              369.1,
+              125.0
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              131.3,
+              527.1,
+              145.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              146.5,
+              486.2,
+              160.9
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              167.2,
+              527.1,
+              181.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              182.4,
+              232.7,
+              196.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              203.2,
+              527.1,
+              217.7
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              218.3,
+              527.1,
+              262.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              85.1,
+              269.0,
+              527.1,
+              283.5
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              103.1,
+              284.1,
+              527.1,
+              313.4
+            ],
+            "page": 51
+          },
+          {
+            "bbox": [
+              87.7,
+              320.4,
+              524.3,
+              334.8
+            ],
+            "page": 51
+          }
+        ],
+        "retrieval_score": 0.8587717413902283,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Biến chứng thận: a) Ít nhất mỗi năm một lần đánh giá albumin niệu và mức lọc cầu thận ở tất cả các BN ĐTĐ típ 2, không kể đang điều trị như thế nào b) BN có albumin niệu > 30 mg/g creatinine và/ hoặc mức lọc cầu thận eGFR< 60 mL/phút/1,73m2 cần đánh giá hai lần một năm nhằm định hướng điều trị c) Cần tối ưu kiểm soát đường huyết để giảm nguy cơ hoặc làm chậm quá trình tiến triển bệnh thận mạn d) Bênh nhân ĐTĐ típ 2 mắc kèm bệnh thận do ĐTĐ, cân nhắc sử dụng Ức chế SGLT2 ở BN có độ lọc cầu thận ≥30 mL/phút/1,73m2 và albumin niệu >30 mg/g creatinine, đặc biệt ở những BN có albumin niệu ≥300 mg/g creatinine, để giảm nguy cơ tiến triển bệnh thận mạn và biến cố tim mạch hoặc cả hai. e) BN có bệnh thận mạn có gia tăng nguy cơ gặp biến cố tim mạch, sử dụng GLP-1 RA có thể giảm nguy cơ tiến triển almumin niệu và biến cố tim mạch hoặc cả hai. Bảng 8. Các xét nghiệm đánh giá và theo dõi biểu hiện của biến chứng thận do",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.2. Biến chứng thận:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          60,
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              534.8,
+              527.1,
+              609.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              615.4,
+              527.1,
+              629.9
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              630.6,
+              527.1,
+              689.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              103.1,
+              696.3,
+              455.9,
+              710.7
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              717.7,
+              135.6,
+              732.0
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              738.2,
+              527.0,
+              782.4
+            ],
+            "page": 60
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              526.7,
+              115.4
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              122.0,
+              526.7,
+              151.3
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.8567302823066711,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Dạng phóng thích chậm có hàm lượng 30-60mg, liều khuyến cáo tối đa của dạng phóng thích chậm là 120 mg/ngày. Thuốc được chuyển hóa hoàn toàn ở gan thành chất dẫn xuất bất hoạt. Thuốc ít gây hạ glucose máu hơn các loại sulfonylurea khác và được chọn vào danh sách các thuốc thiết yếu để điều trị ĐTĐ của Tổ Chức Y tế Thế giới. d) Glipizide: Thuốc có 2 hàm lượng 5-10mg. Để thuốc phát huy tác dụng tối đa sau ăn, cần uống 30 phút trước khi ăn. Liều khởi đầu 2,5-5mg, liều tối đa có thể dùng là 40 mg/ngày nhưng liều tối đa khuyên dùng là 20mg/ngày. Thuốc được chuyển hóa 90% ở gan, phần còn lại thải qua thận. Chống chỉ định khi có suy gan. Do thời gian bán hủy ngắn, có thể dùng ở người già, suy thận nhẹ. Thuốc cũng có dạng phóng thích chậm với hàm lượng 2,5-5-10mg. Tóm lại: Cơ chế tác dụng chính của sulfonylurea là tăng tiết insulin ở tế bào beta tụy. Do đó tác dụng phụ chính của thuốc là hạ glucose máu và tăng cân. Cần chú ý khi dùng cho BN lớn tuổi vì có nguy cơ hạ glucose máu cao hơn do BN dễ bỏ ăn, ăn kém và có chức năng thận suy giảm. Đa số các thuốc thải qua thận nên cần chú ý giảm liều hay ngưng thuốc khi BN có suy thận. Nếu thuốc được chuyển hóa ở gan, cần ngưng khi có suy tế bào gan. Thuốc được dùng trước ăn 30 phút. Hiệu quả hạ glucose máu tối ưu của thuốc đạt ở liều bằng nửa liều tối đa cho phép. Cần thận trọng khi dùng liều cao hơn vì có thể làm tăng tác dụng phụ.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 1. Sulfonylurea",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-028",
+    "method": "dense",
+    "mode": "naive_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6559401120030088,
+        "input_tokens": 3169,
+        "output_tokens": 251,
+        "peak_gpu_gib": 57.888434410095215,
+        "reasoning": "low",
+        "seconds": 28.073146208000253,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.940928748786636
+      }
+    ],
+    "model_question": "Metformin chống chỉ định khi độ lọc cầu thận ước tính dưới bao nhiêu, và cần giảm liều trong khoảng nào?",
+    "omitted": [],
+    "question": "Metformin chống chỉ định khi độ lọc cầu thận ước tính dưới bao nhiêu, và cần giảm liều trong khoảng nào?",
+    "raw_answer": "Theo tài liệu:\n\n- **Chống chỉ định:** khi độ lọc cầu thận ước tính eGFR **< 30 mL/phút** [1]\n- **Giảm liều:** khi độ lọc cầu thận ước tính trong khoảng **30–45 mL/phút** [1]\n\nNgoài ra, nếu người bệnh đái tháo đường mới chẩn đoán đã có eGFR < 45 mL/phút, cần cân nhắc cẩn thận việc dùng metformin [1].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about Metformin's contraindication regarding estimated glomerular filtration rate (eGFR) and the range where dose reduction is needed.\n\nFrom document [1]: \"Chống chỉ định: BN suy thận (độ lọc cầu thận ước tính eGFR < 30 mL/phút, giảm liều khi độ lọc cầu thận ước tính trong khoảng 30-45 mL/phút)\"\n\nSo:\n- Contraindicated when eGFR < 30 mL/phút\n- Dose reduction needed when eGFR is in the range of 30-45 mL/phút\n\nThis is clearly stated in document [1].",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+      "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+      "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+      "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+      "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+      "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+      "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+      "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 29.697,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 28.085,
+      "retrieve": 0.011,
+      "verify": 1.427
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+            "score": 0.8856201171875
+          },
+          {
+            "chunk_id": "175a3e8133f3e5e1f1bcf82ed3b718125559d967a82fe51f547fb564e4cf3ae0",
+            "score": 0.8778387308120728
+          },
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.8638958930969238
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.8600893616676331
+          },
+          {
+            "chunk_id": "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+            "score": 0.8592953681945801
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.8591769933700562
+          },
+          {
+            "chunk_id": "5b43c1bbc58f8346cce5e32a5f8f63d6cc257976380c95e28920cf9882f73ffe",
+            "score": 0.8587717413902283
+          },
+          {
+            "chunk_id": "6f9e00df77dea0e636e160506292ea0a8fe7abdebc432d1b117ef9acdbb2a880",
+            "score": 0.8567302823066711
+          }
+        ],
+        "query": "Metformin chống chỉ định khi độ lọc cầu thận ước tính dưới bao nhiêu, và cần giảm liều trong khoảng nào?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "naive_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo tài liệu:\n\n- **Chống chỉ định:** khi độ lọc cầu thận ước tính eGFR **< 30 mL/phút**\n- **Giảm liều:** khi độ lọc cầu thận ước tính trong khoảng **30–45 mL/phút**\n\nNgoài ra, nếu người bệnh đái tháo đường mới chẩn đoán đã có eGFR < 45 mL/phút, cần cân nhắc cẩn thận việc dùng metformin.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo tài liệu:",
+          "- **Chống chỉ định:** khi độ lọc cầu thận ước tính eGFR **< 30 mL/phút**",
+          "- **Giảm liều:** khi độ lọc cầu thận ước tính trong khoảng **30–45 mL/phút**",
+          "Ngoài ra, nếu người bệnh đái tháo đường mới chẩn đoán đã có eGFR < 45 mL/phút, cần cân nhắc cẩn thận việc dùng metformin."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.2843492329120636,
+          "binding": "not_table",
+          "claim": "Theo tài liệu: Chống chỉ định: khi độ lọc cầu thận ước tính eGFR < 30 mL/phút",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.823442816734314,
+          "nearest": {
+            "citation_id": 7,
+            "differences": [
+              "comparator_mismatch",
+              "unit_mismatch"
+            ],
+            "flags": [
+              "comparator_mismatch",
+              "unit_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03675825521349907,
+              0.17050392925739288,
+              0.7927379012107849
+            ],
+            "relation": "differs",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 81,
+            "kept": 76,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 884,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 797,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 874,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 609,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 808,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0558517687022686,
+              0.1207054853439331,
+              0.823442816734314
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "document",
+              "probs": [
+                0.5097378492355347,
+                0.11440231651067734,
+                0.3758598268032074
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.500757098197937,
+                0.19758184254169464,
+                0.30166101455688477
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.46805986762046814,
+                0.23661081492900848,
+                0.29532942175865173
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.07325577735900879,
+          "binding": "not_table",
+          "claim": "Theo tài liệu: Giảm liều: khi độ lọc cầu thận ước tính trong khoảng 30–45 mL/phút",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.30196985602378845,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.07325577735900879,
+              0.8860743045806885,
+              0.040669918060302734
+            ],
+            "relation": "closest",
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 80,
+            "kept": 75,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 885,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 798,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 875,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 610,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 809,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "comparator_mismatch",
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.2723248302936554,
+              0.42570528388023376,
+              0.30196985602378845
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4386236369609833,
+                0.27382490038871765,
+                0.2875514626502991
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "document",
+              "probs": [
+                0.36838579177856445,
+                0.5368945002555847,
+                0.09471967071294785
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.344677597284317,
+                0.5520251393318176,
+                0.10329733043909073
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.6170477271080017,
+          "binding": "not_table",
+          "claim": "Ngoài ra, nếu người bệnh đái tháo đường mới chẩn đoán đã có eGFR < 45 mL/phút, cần cân nhắc cẩn thận việc dùng metformin.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.1778830736875534,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.6170477271080017,
+              0.2050691694021225,
+              0.1778830736875534
+            ],
+            "relation": "closest",
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 79,
+            "kept": 74,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 904,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 894,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 629,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 828,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.6170477271080017,
+              0.2050691694021225,
+              0.1778830736875534
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.6170477271080017,
+                0.2050691694021225,
+                0.1778830736875534
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.30671533942222595,
+                0.6458554863929749,
+                0.047429200261831284
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.2729756534099579,
+                0.5927877426147461,
+                0.1342366486787796
+              ],
+              "unit_index": null
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 3
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "fa35958966e98adafa2a62e9ef586f696a1d62dac757af8944fcbc84afabdc52",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

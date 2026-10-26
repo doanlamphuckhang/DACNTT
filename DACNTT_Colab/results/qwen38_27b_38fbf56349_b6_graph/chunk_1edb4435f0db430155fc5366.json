@@ -1,0 +1,132 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 613,
+        "output_tokens": 1156,
+        "seconds": 124.8562287579989
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc điều trị đái tháo đường với các loại khác nhau về tốc độ tác dụng và thời gian duy trì.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin tác dụng nhanh và siêu nhanh, bắt đầu tác dụng sau 15 phút.",
+        "name": "rapid-acting/ ultra rapid-acting",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin tác dụng nhanh dạng hít, bắt đầu tác dụng sau 10-15 phút.",
+        "name": "rapid-acting, inhaled",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin tác dụng ngắn (thường), bắt đầu tác dụng sau 30 phút.",
+        "name": "regular, also called short-acting",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin tác dụng trung gian, bắt đầu tác dụng sau 2-4 giờ.",
+        "name": "intermediate-acting",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin tác dụng dài, bắt đầu tác dụng sau 2 giờ và không có đỉnh.",
+        "name": "long-acting",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Loại insulin tác dụng siêu dài, bắt đầu tác dụng sau 6 giờ và không có đỉnh.",
+        "name": "ultra long-acting",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thời gian bắt đầu tác dụng của insulin.",
+        "name": "onset",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời gian tác dụng kéo dài của insulin.",
+        "name": "duration",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời điểm insulin đạt tác dụng mạnh nhất.",
+        "name": "peak",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức đường huyết cần được quản lý tốt.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bác sĩ tư vấn và xem xét các lựa chọn thuốc cho bệnh nhân.",
+        "name": "doctor",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "insulin, tốc độ tác dụng",
+        "relation": "Bắt đầu tác dụng sau 15 phút",
+        "source": "rapid-acting/ ultra rapid-acting",
+        "target": "onset"
+      },
+      {
+        "keywords": "insulin, thời gian tác dụng",
+        "relation": "Kéo dài 2-4 giờ (rapid) hoặc 5-7 giờ (ultra)",
+        "source": "rapid-acting/ ultra rapid-acting",
+        "target": "duration"
+      },
+      {
+        "keywords": "insulin hít, tốc độ tác dụng",
+        "relation": "Bắt đầu tác dụng sau 10 đến 15 phút",
+        "source": "rapid-acting, inhaled",
+        "target": "onset"
+      },
+      {
+        "keywords": "insulin ngắn, đỉnh tác dụng",
+        "relation": "Đạt đỉnh sau 2 đến 3 giờ",
+        "source": "regular, also called short-acting",
+        "target": "peak"
+      },
+      {
+        "keywords": "insulin trung gian, thời gian tác dụng",
+        "relation": "Kéo dài 12 đến 18 giờ",
+        "source": "intermediate-acting",
+        "target": "duration"
+      },
+      {
+        "keywords": "insulin dài, đặc điểm tác dụng",
+        "relation": "Không đạt đỉnh (does not peak)",
+        "source": "long-acting",
+        "target": "peak"
+      },
+      {
+        "keywords": "insulin siêu dài, thời gian tác dụng",
+        "relation": "Kéo dài 36 giờ hoặc lâu hơn",
+        "source": "ultra long-acting",
+        "target": "duration"
+      },
+      {
+        "keywords": "tư vấn y tế, cá nhân hóa điều trị",
+        "relation": "Xem xét các lựa chọn thuốc dựa trên mức đường huyết, lối sống và tuổi tác",
+        "source": "doctor",
+        "target": "insulin"
+      },
+      {
+        "keywords": "điều trị đái tháo đường, kiểm soát đường huyết",
+        "relation": "Dùng để quản lý mức đường huyết",
+        "source": "insulin",
+        "target": "blood glucose levels"
+      }
+    ]
+  },
+  "result_sha256": "243ef1dc55639dc90f9801cf75ba515b238cd18fc704cc1b7ad8dcca439507fe",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

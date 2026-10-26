@@ -1,0 +1,95 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 419,
+        "output_tokens": 865,
+        "seconds": 93.33413045599809
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biến chứng liên quan đến thận do đái tháo đường",
+        "name": "biến chứng thận",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đái tháo đường típ 1",
+        "name": "ĐTĐ típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Xét nghiệm tầm soát hiệu quả nhất cho biến chứng thận",
+        "name": "Tỷ số A/C niệu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tốc độ lọc cầu thận ước tính",
+        "name": "eGFR",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng bệnh thận được định nghĩa dựa trên tỷ số A/C và eGFR",
+        "name": "bệnh thận do ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp phát hiện sớm biến chứng thận",
+        "name": "tầm soát",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ĐTĐ típ 1, tầm soát, 5 năm",
+        "relation": "Cần tầm soát biến chứng thận cho người bệnh ĐTĐ típ 1 sau 5 năm",
+        "source": "tầm soát",
+        "target": "biến chứng thận"
+      },
+      {
+        "keywords": "ĐTĐ típ 2, tầm soát, chẩn đoán",
+        "relation": "Cần tầm soát biến chứng thận cho người bệnh ĐTĐ típ 2 ngay khi chẩn đoán",
+        "source": "tầm soát",
+        "target": "biến chứng thận"
+      },
+      {
+        "keywords": "xét nghiệm, hiệu quả, tầm soát",
+        "relation": "Tỷ số A/C niệu là xét nghiệm tầm soát hiệu quả nhất cho biến chứng thận",
+        "source": "Tỷ số A/C niệu",
+        "target": "biến chứng thận"
+      },
+      {
+        "keywords": "tần suất, 6-12 tháng, đánh giá",
+        "relation": "Tầm soát và đánh giá lại tối thiểu 6-12 tháng một lần",
+        "source": "tầm soát",
+        "target": "biến chứng thận"
+      },
+      {
+        "keywords": "định nghĩa, > 30mg/g, A/C",
+        "relation": "BN có tỷ số A/C > 30mg/g được định nghĩa là bệnh thận do ĐTĐ",
+        "source": "bệnh thận do ĐTĐ",
+        "target": "Tỷ số A/C niệu"
+      },
+      {
+        "keywords": "định nghĩa, < 60mL/ph/1,73m2, eGFR",
+        "relation": "BN có eGFR < 60mL/ph/1,73m2 da được định nghĩa là bệnh thận do ĐTĐ",
+        "source": "bệnh thận do ĐTĐ",
+        "target": "eGFR"
+      },
+      {
+        "keywords": "theo dõi, 6 tháng, bệnh thận",
+        "relation": "BN được định nghĩa là bệnh thận do ĐTĐ cần theo dõi sát hơn mỗi 6 tháng",
+        "source": "bệnh thận do ĐTĐ",
+        "target": "tầm soát"
+      }
+    ]
+  },
+  "result_sha256": "b05a44916ff84ec3bae1c86cbe21fd2bc585a8a001e2cee2ef045981b1a9e811",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

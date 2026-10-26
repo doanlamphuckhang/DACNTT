@@ -1,0 +1,133 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 345,
+        "output_tokens": 1147,
+        "seconds": 122.62682929699986
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường type 2 cần được quản lý thông qua nhiều biện pháp.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số đường huyết cần được kiểm soát.",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp cần được kiểm soát.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số cholesterol cần được kiểm soát.",
+        "name": "cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biện pháp bỏ thuốc lá nếu có hút.",
+        "name": "quitting smoking",
+        "type": "lối sống"
+      },
+      {
+        "description": "Lập kế hoạch bữa ăn lành mạnh.",
+        "name": "planning healthy meals",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hạn chế calo nếu thừa cân.",
+        "name": "limiting calories",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động thể chất.",
+        "name": "physically active",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các loại thuốc được kê đơn.",
+        "name": "prescribed medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Kế hoạch chăm sóc tiểu đường được tạo với đội ngũ y tế.",
+        "name": "diabetes care plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Kế hoạch ăn uống giúp quản lý bệnh.",
+        "name": "meal plan",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "quản lý, đường huyết, tiểu đường",
+        "relation": "Quản lý blood glucose là cách quan trọng để quản lý type 2 diabetes.",
+        "source": "blood glucose",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "quản lý, huyết áp, tiểu đường",
+        "relation": "Quản lý blood pressure là cách quan trọng để quản lý type 2 diabetes.",
+        "source": "blood pressure",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "quản lý, cholesterol, tiểu đường",
+        "relation": "Quản lý cholesterol là cách quan trọng để quản lý type 2 diabetes.",
+        "source": "cholesterol",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "bỏ thuốc lá, tiểu đường, điều kiện",
+        "relation": "Quitting smoking là cách quan trọng để quản lý type 2 diabetes nếu người bệnh hút thuốc.",
+        "source": "quitting smoking",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "bữa ăn lành mạnh, lối sống, tiểu đường",
+        "relation": "Planning healthy meals là một phần của việc quản lý type 2 diabetes.",
+        "source": "planning healthy meals",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "hạn chế calo, thừa cân, tiểu đường",
+        "relation": "Limiting calories là một phần của việc quản lý type 2 diabetes nếu người bệnh thừa cân.",
+        "source": "limiting calories",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "hoạt động thể chất, lối sống, tiểu đường",
+        "relation": "Being physically active là một phần của việc quản lý type 2 diabetes.",
+        "source": "physically active",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "thuốc kê đơn, điều trị, tiểu đường",
+        "relation": "Taking prescribed medicines là một phần của việc quản lý type 2 diabetes.",
+        "source": "prescribed medicines",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "kế hoạch chăm sóc, y tế, tiểu đường",
+        "relation": "Tạo diabetes care plan với đội ngũ y tế giúp quản lý type 2 diabetes.",
+        "source": "diabetes care plan",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "kế hoạch ăn uống, quản lý, tiểu đường",
+        "relation": "Following meal plan giúp quản lý type 2 diabetes.",
+        "source": "meal plan",
+        "target": "type 2 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "e43a03dcca48aafed42a094243d6bf1421e2dd064d84b9e4888328030eb1ceaf",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

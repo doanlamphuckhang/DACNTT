@@ -1,0 +1,11 @@
+{
+  "chunks": "47a44c8d13f9675c425931306c007719abadab8b89dca9858091a9a8352e19e8",
+  "kind": "graph_extraction",
+  "model": {
+    "precision": "bf16",
+    "repo": "Qwen/Qwen3.8-27B",
+    "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+  },
+  "prompt": "887dee8a806acbf98194c5c983bbe56bc892357608ce4ab88dff9f0875a421d0",
+  "version": "graph_extract"
+}

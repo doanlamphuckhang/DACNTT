@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 328,
+        "output_tokens": 486,
+        "seconds": 52.60707019799884
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc viên hạ glucose máu uống",
+        "name": "Linagliptin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Liều dùng mỗi ngày của Linagliptin",
+        "name": "5 mg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tần suất dùng thuốc Linagliptin",
+        "name": "1 lần/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thời gian tác dụng của Linagliptin",
+        "name": "24 giờ",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "liều dùng, hàm lượng",
+        "relation": "Liều mỗi ngày của Linagliptin là 5 mg",
+        "source": "Linagliptin",
+        "target": "5 mg"
+      },
+      {
+        "keywords": "tần suất, cách dùng",
+        "relation": "Linagliptin được uống 1 lần/ngày",
+        "source": "Linagliptin",
+        "target": "1 lần/ngày"
+      },
+      {
+        "keywords": "thời gian tác dụng, dược động học",
+        "relation": "Thời gian tác dụng của Linagliptin là 24 giờ",
+        "source": "Linagliptin",
+        "target": "24 giờ"
+      },
+      {
+        "keywords": "điều trị, hạ glucose máu",
+        "relation": "Linagliptin là thuốc viên hạ glucose máu uống dùng trong hướng dẫn điều trị ĐTĐ típ 2",
+        "source": "Linagliptin",
+        "target": "ĐTĐ típ 2"
+      }
+    ]
+  },
+  "result_sha256": "9d2bd9a9f22ac68f1df6591f8fcf26839ddb68efe863a499431b5ab4e90ba6fc",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

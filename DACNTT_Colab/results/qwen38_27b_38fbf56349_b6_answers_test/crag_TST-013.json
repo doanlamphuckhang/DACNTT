@@ -1,0 +1,924 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T03:38:26+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1185,
+                  "start": 972,
+                  "text": "Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động làm tăng huyết áp nhiều, cụ thể như cử tạ và thể thao đối kháng mạnh."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1185,
+                  "start": 972,
+                  "text": "Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Lý do: Các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 457,
+                  "start": 79,
+                  "text": "Có 2 thể bệnh võng mạc chính: - Bệnh võng mạc không tăng sinh (viêm võng mạc tổn thương nền): giai đoạn sớm : Vi phình mạch, xuất huyết hình chấm, xuất huyết - phù võng mạc có thể gây tổn thương tại hoàng điểm và gây mù Bệnh võng mạc tăng sinh do ĐTĐ: Tăng sinh mao mạch, tổ chức xơ tại võng mạc → tắc mạch máu nhỏ → thiếu ôxy tại võng mạc kích thích sự phát triển mạch máu mới."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Điều này phù hợp với cơ chế bệnh sinh của bệnh võng mạc tăng sinh do ĐTĐ: tăng sinh mao mạch và tổ chức xơ tại võng mạc dẫn đến thiếu ôxy, kích thích phát triển mạch máu mới, và ở giai đoạn nặng có thể gây xuất huyết dịch kính, bong võng mạc → mù."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            972,
+            1185
+          ]
+        ],
+        "2": [
+          [
+            79,
+            457
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          50
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              119.4,
+              243.3,
+              134.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              143.3,
+              549.1,
+              157.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              158.5,
+              138.9,
+              172.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              179.3,
+              527.1,
+              193.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              194.4,
+              527.1,
+              223.7
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              230.4,
+              527.1,
+              276.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              283.0,
+              290.2,
+              297.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              303.6,
+              541.5,
+              319.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              326.0,
+              412.0,
+              340.5
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              346.9,
+              522.9,
+              361.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              362.1,
+              439.2,
+              376.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              382.8,
+              527.1,
+              397.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              398.0,
+              193.4,
+              412.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              418.7,
+              527.1,
+              433.2
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              433.8,
+              527.1,
+              478.1
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              95.5,
+              485.6,
+              517.4,
+              499.9
+            ],
+            "page": 50
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Biến chứng mắt ĐTĐ: a) Biến chứng nặng là bệnh võng mạc tăng sinh do ĐTĐ. Có 2 thể bệnh võng mạc chính: - Bệnh võng mạc không tăng sinh (viêm võng mạc tổn thương nền): giai đoạn sớm : Vi phình mạch, xuất huyết hình chấm, xuất huyết - phù võng mạc có thể gây tổn thương tại hoàng điểm và gây mù Bệnh võng mạc tăng sinh do ĐTĐ: Tăng sinh mao mạch, tổ chức xơ tại võng mạc → tắc mạch máu nhỏ → thiếu ôxy tại võng mạc kích thích sự phát triển mạch máu mới. Nặng xuất huyết dịch kính, bong võng mạc → mù. b) Đục thuỷ tinh thể: Biểu hiện 2 thể: - Thể dưới vỏ: tiến triển nhanh cả 2 mắt → hình ảnh bông tuyết dưới vỏ thuỷ tinh thể - Thể lão hoá: thường gặp ở người lớn, ở nhân thuỷ tinh thể. c) Glaucoma: Xảy ra ở 6 % BN ĐTĐ, thường là Glaucoma góc mở. Glaucoma góc đóng ít gặp, gặp trong trường hợp có tân mạch ở mống mắt. d) BN ĐTĐ típ 2 cần được khám mắt toàn diện, đo thị lực tại thời điểm được chẩn đoán bệnh ĐTĐ. e) Nếu không có bằng chứng về bệnh võng mạc ở một hoặc nhiều lần khám mắt hàng năm và đường huyết được kiểm soát tốt, có thể xem xét khám mắt 2 năm một lần. Nếu bệnh võng mạc đang tiến triển hoặc đe dọa đến thị lực, phải khám mắt thường xuyên hơn. KHUYẾN CÁO VỀ BIẾN CHỨNG VÕNG MẠC DO ĐÁI THÁO ĐƯỜNG",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.1. Biến chứng mắt ĐTĐ:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-013",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.5363410819991259,
+        "input_tokens": 2592,
+        "output": "{\"grades\": {\"1\": \"dung\", \"2\": \"sai\", \"3\": \"mo_ho\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 60,
+        "peak_gpu_gib": 57.744648456573486,
+        "reasoning": "off",
+        "seconds": 7.150686936998682,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.390802244404153
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.20072223999886774,
+        "input_tokens": 810,
+        "output_tokens": 278,
+        "peak_gpu_gib": 57.300293922424316,
+        "reasoning": "low",
+        "seconds": 30.614713615002984,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.080601030471959
+      }
+    ],
+    "model_question": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh những hoạt động thể lực nào, và vì sao?",
+    "omitted": [],
+    "question": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh những hoạt động thể lực nào, và vì sao?",
+    "raw_answer": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động làm tăng huyết áp nhiều, cụ thể như **cử tạ** và **thể thao đối kháng mạnh** [1].\n\n**Lý do:** Các hoạt động này làm tăng khả năng **xuất huyết dịch kính** và **bong võng mạc** [1].\n\nĐiều này phù hợp với cơ chế bệnh sinh của bệnh võng mạc tăng sinh do ĐTĐ: tăng sinh mao mạch và tổ chức xơ tại võng mạc dẫn đến thiếu ôxy, kích thích phát triển mạch máu mới, và ở giai đoạn nặng có thể gây xuất huyết dịch kính, bong võng mạc → mù [2].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about what physical activities patients with proliferative retinopathy should avoid, and why.\n\nLooking at the provided documents:\n\nFrom [1], section b) \"Tập thể dục cho BN có biến chứng\":\n\"Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc.\"\n\nThis directly answers the question. The source is [1].",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 38.44,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.163,
+      "generate": 30.62,
+      "retrieve": 0.011,
+      "verify": 0.53
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.8808243274688721
+          },
+          {
+            "chunk_id": "47295f92445d9da7a6cd4ec5dd999c27a6eb89c57f93545ddf9ed02eac5ffe7a",
+            "score": 0.8548543453216553
+          },
+          {
+            "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+            "score": 0.8511778712272644
+          },
+          {
+            "chunk_id": "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+            "score": 0.8492258787155151
+          },
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.848336935043335
+          },
+          {
+            "chunk_id": "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+            "score": 0.8425393104553223
+          },
+          {
+            "chunk_id": "4a80b989466aa1b2f069a596919c74b2958e95f996716b9df8719cb08f0c1cb0",
+            "score": 0.8418861627578735
+          },
+          {
+            "chunk_id": "b2b2a1af46cc8c1dd14e66f7c0dae2858243f4803bc95f7597f69f9b63a13e53",
+            "score": 0.841110110282898
+          }
+        ],
+        "query": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh những hoạt động thể lực nào, và vì sao?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "dung",
+          "sai",
+          "mo_ho",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động làm tăng huyết áp nhiều, cụ thể như **cử tạ** và **thể thao đối kháng mạnh**.\n\n**Lý do:** Các hoạt động này làm tăng khả năng **xuất huyết dịch kính** và **bong võng mạc**.\n\nĐiều này phù hợp với cơ chế bệnh sinh của bệnh võng mạc tăng sinh do ĐTĐ: tăng sinh mao mạch và tổ chức xơ tại võng mạc dẫn đến thiếu ôxy, kích thích phát triển mạch máu mới, và ở giai đoạn nặng có thể gây xuất huyết dịch kính, bong võng mạc → mù.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động làm tăng huyết áp nhiều, cụ thể như **cử tạ** và **thể thao đối kháng mạnh**.",
+          "**Lý do:** Các hoạt động này làm tăng khả năng **xuất huyết dịch kính** và **bong võng mạc**.",
+          "Điều này phù hợp với cơ chế bệnh sinh của bệnh võng mạc tăng sinh do ĐTĐ: tăng sinh mao mạch và tổ chức xơ tại võng mạc dẫn đến thiếu ôxy, kích thích phát triển mạch máu mới, và ở giai đoạn nặng có thể gây xuất huyết dịch kính, bong võng mạc → mù."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.8870454430580139,
+          "binding": "not_table",
+          "claim": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động làm tăng huyết áp nhiều, cụ thể như cử tạ và thể thao đối kháng mạnh.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9502018690109253,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.8412925004959106,
+              0.14779356122016907,
+              0.010913912206888199
+            ],
+            "relation": "closest",
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 24,
+            "kept": 22,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 833,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "polarity_flipped",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.013075713999569416,
+              0.0367223359644413,
+              0.9502018690109253
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8870454430580139,
+                0.07214108109474182,
+                0.04081340879201889
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.8412925004959106,
+                0.14779356122016907,
+                0.010913912206888199
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7676618695259094,
+                0.19005638360977173,
+                0.042281802743673325
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9903616905212402,
+          "binding": "not_table",
+          "claim": "Lý do: Các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc.",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.9699298739433289,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 24,
+            "kept": 22,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 805,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 789,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.005053664557635784,
+              0.025016406551003456,
+              0.9699298739433289
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              8
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9903616905212402,
+                0.006125975865870714,
+                0.0035122702829539776
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.49795064330101013,
+                0.37074604630470276,
+                0.1313033401966095
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.41009217500686646,
+                0.5573331713676453,
+                0.032574623823165894
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.3226090967655182,
+          "binding": "not_table",
+          "claim": "Điều này phù hợp với cơ chế bệnh sinh của bệnh võng mạc tăng sinh do ĐTĐ: tăng sinh mao mạch và tổ chức xơ tại võng mạc dẫn đến thiếu ôxy, kích thích phát triển mạch máu mới, và ở giai đoạn nặng có thể gây xuất huyết dịch kính, bong võng mạc → mù.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.2590181231498718,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.1629095822572708,
+              0.8305330276489258,
+              0.006557330954819918
+            ],
+            "relation": "closest",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 24,
+            "kept": 22,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 932,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 916,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.040830276906490326,
+              0.7001516222953796,
+              0.2590181231498718
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3226090967655182,
+                0.6683748364448547,
+                0.00901605375111103
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.23310871422290802,
+                0.7509185075759888,
+                0.015972789376974106
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.16464996337890625,
+                0.8046042919158936,
+                0.03074570558965206
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 2,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            972,
+            1185
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "58aff642ed9f0ea060666cdd1605c24c13421d8c60fc7d3964c03e7f22cddade",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

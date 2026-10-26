@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 494,
+        "output_tokens": 1146,
+        "seconds": 123.22544578300221
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc điều trị đái tháo đường, có các nồng độ khác nhau trong lọ 10 mL.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nồng độ insulin U40, một lọ 10 mL chứa 400 đơn vị.",
+        "name": "40 IU/mL",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nồng độ insulin U100, một lọ 10 mL chứa 1000 đơn vị.",
+        "name": "100 IU/mL",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Loại ống tiêm phù hợp cho insulin U40.",
+        "name": "ống tiêm insulin 1mL = 40 IU",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Loại ống tiêm phù hợp cho insulin U100.",
+        "name": "ống tiêm 1mL=100IU",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tổ chức Y tế Thế giới, đưa ra khuyến cáo về chuẩn hóa nồng độ insulin.",
+        "name": "WHO",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Hệ quả do dùng nhầm ống và kim tiêm.",
+        "name": "phản ứng không mong muốn",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thiết bị tiêm insulin, có loại chứa 300 hoặc 450 đơn vị.",
+        "name": "bút tiêm insulin",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Loại insulin được sử dụng với bút tiêm.",
+        "name": "human insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin tương tự được sử dụng với bút tiêm.",
+        "name": "insulin analog",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nồng độ, U40, 400 đơn vị",
+        "relation": "Insulin có nồng độ 40 IU/mL (U40) với 400 đơn vị trong 10 mL.",
+        "source": "insulin",
+        "target": "40 IU/mL"
+      },
+      {
+        "keywords": "nồng độ, U100, 1000 đơn vị",
+        "relation": "Insulin có nồng độ 100 IU/mL (U100) với 1000 đơn vị trong 10 mL.",
+        "source": "insulin",
+        "target": "100 IU/mL"
+      },
+      {
+        "keywords": "phù hợp, ống tiêm, U40",
+        "relation": "Insulin U40 phải dùng ống tiêm 1mL = 40 IU.",
+        "source": "40 IU/mL",
+        "target": "ống tiêm insulin 1mL = 40 IU"
+      },
+      {
+        "keywords": "phù hợp, ống tiêm, U100",
+        "relation": "Insulin U100 phải dùng ống tiêm 1mL = 100 IU.",
+        "source": "100 IU/mL",
+        "target": "ống tiêm 1mL=100IU"
+      },
+      {
+        "keywords": "khuyến cáo, chuẩn hóa, WHO",
+        "relation": "WHO khuyến cáo chuẩn hóa hàm lượng 100 IU/mL.",
+        "source": "WHO",
+        "target": "100 IU/mL"
+      },
+      {
+        "keywords": "tránh, nhầm lẫn, an toàn",
+        "relation": "Chuẩn hóa 100 IU/mL giúp tránh phản ứng không mong muốn do dùng nhầm.",
+        "source": "WHO",
+        "target": "phản ứng không mong muốn"
+      },
+      {
+        "keywords": "thiết bị, human insulin, analog",
+        "relation": "Bút tiêm insulin được dùng cho human insulin và insulin analog.",
+        "source": "insulin",
+        "target": "bút tiêm insulin"
+      },
+      {
+        "keywords": "chứa, human insulin",
+        "relation": "Bút tiêm insulin chứa human insulin.",
+        "source": "bút tiêm insulin",
+        "target": "human insulin"
+      },
+      {
+        "keywords": "chứa, analog",
+        "relation": "Bút tiêm insulin chứa insulin analog.",
+        "source": "bút tiêm insulin",
+        "target": "insulin analog"
+      }
+    ]
+  },
+  "result_sha256": "ea567c741810abd693755a58616b0a318d479fa15bcd9440054c657e4c0713d5",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

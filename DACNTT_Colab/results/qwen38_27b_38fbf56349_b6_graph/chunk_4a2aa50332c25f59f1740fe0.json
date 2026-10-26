@@ -1,0 +1,106 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 437,
+        "output_tokens": 951,
+        "seconds": 102.8241808849998
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh lý cần kiểm soát đường huyết theo danh mục thuốc thiết yếu.",
+        "name": "đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Lựa chọn điều trị đầu tay để kiểm soát đường huyết.",
+        "name": "chế độ ăn uống",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Lựa chọn điều trị đầu tay để kiểm soát đường huyết.",
+        "name": "hoạt động thể chất",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thuốc điều trị đầu tay cho đái tháo đường típ 2.",
+        "name": "metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc điều trị hàng hai hoặc đầu tay nếu metformin chống chỉ định.",
+        "name": "sulfonylurea",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc điều trị hàng thứ ba.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Gói điều trị thiết yếu cho các bệnh không lây nhiễm của WHO.",
+        "name": "WHO PEN",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Văn bản quy định Danh mục thiết yếu tân dược lần VI.",
+        "name": "Thông tư 45/2013/TT-BYT",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị đầu tay, kiểm soát đường huyết",
+        "relation": "là lựa chọn điều trị đầu tay để kiểm soát đường huyết",
+        "source": "chế độ ăn uống",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "điều trị đầu tay, kiểm soát đường huyết",
+        "relation": "là lựa chọn điều trị đầu tay để kiểm soát đường huyết",
+        "source": "hoạt động thể chất",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "điều trị đầu tay, metformin",
+        "relation": "là lựa chọn điều trị đầu tay",
+        "source": "metformin",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "điều trị hàng hai, sulfonylurea",
+        "relation": "là điều trị hàng hai",
+        "source": "sulfonylurea",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "điều trị đầu tay, chống chỉ định metformin",
+        "relation": "là điều trị đầu tay nếu metformin chống chỉ định",
+        "source": "sulfonylurea",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "điều trị hàng thứ ba, insulin",
+        "relation": "là điều trị hàng thứ ba",
+        "source": "insulin",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "WHO PEN, gói điều trị thiết yếu",
+        "relation": "cập nhật gói điều trị thiết yếu để kiểm soát đường huyết",
+        "source": "WHO PEN",
+        "target": "đái tháo đường típ 2"
+      },
+      {
+        "keywords": "Thông tư 45/2013/TT-BYT, danh mục thiết yếu",
+        "relation": "cập nhật danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết",
+        "source": "Thông tư 45/2013/TT-BYT",
+        "target": "đái tháo đường típ 2"
+      }
+    ]
+  },
+  "result_sha256": "1b81b68df328469a74a75a9173433cd32fef6580bc78b09b6995436988dfd4ca",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

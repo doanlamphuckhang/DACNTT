@@ -1,0 +1,1786 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T12:19:45+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động gây tăng áp lực nội nhãn đột ngột như nhấc vật nặng, rặn mạnh (ví dụ khi táo bón), và các bài tập gây manơ Valsalva."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các mạch máu tân sinh trong võng mạc tăng sinh rất mong manh, thiếu thành mạch bình thường, nên khi áp lực máu đột ngột tăng cao dễ bị vỡ gây xuất huyết vào buồng dịch kính."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người bệnh nên tránh các môn thể thao đối kháng như bóng rổ, bóng đá, quyền anh vì nguy cơ chấn thương trực tiếp vào nhãn cầu."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Chấn thương có thể làm rách võng mạc hoặc làm đứt các sợi cơ học đang kéo võng mạc, dẫn đến bong võng mạc."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người bệnh nên tránh các tư thế cúi đầu xuống dưới mức thân trong thời gian dài như yoga tư thế đầu dưới, vì làm tăng áp lực tĩnh mạch ở vùng mắt."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Lý do chung là các mạch tân sinh ở giai đoạn tăng sinh dễ vỡ, và mô xơ co kéo có thể gây bong võng mạc, nên mọi hoạt động làm tăng áp lực hoặc gây chấn động lên nhãn cầu đều cần hạn chế."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 6,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Người bệnh nên tham khảo ý kiến bác sĩ nhãn khoa trước khi bắt đầu bất kỳ chương trình tập luyện nào để được tư vấn mức độ an toàn cụ thể."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 7,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 7,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false,
+      "withheld_citations": [
+        3
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              92.4,
+              289.0,
+              106.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              526.8,
+              142.4
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              149.3,
+              211.4,
+              163.6
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              169.9,
+              526.6,
+              214.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              220.7,
+              260.0,
+              235.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              241.7,
+              527.1,
+              315.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              322.5,
+              287.1,
+              336.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              343.2,
+              527.9,
+              357.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              358.3,
+              427.6,
+              372.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              379.2,
+              527.6,
+              393.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              394.2,
+              527.8,
+              438.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              445.1,
+              342.1,
+              459.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              465.8,
+              527.8,
+              480.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              481.0,
+              527.8,
+              510.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5. Tư vấn và hỗ trợ thay đổi lối sống Thay đổi lối sống hay điều trị không dùng thuốc bao gồm luyện tập thể lực, dinh dưỡng và thay đổi lối sống. 5. 1. Hoạt động thể lực Tăng hoạt động thể lực giúp làm cải thiện đường huyết, kiểm soát cân nặng và giảm nguy cơ bệnh tim mạch. Kết hợp luyện tập thể lực với can thiệp dinh dưỡng sẽ có hiệu quả giảm HbA1c nhiều hơn. a) Đánh giá trước khi tập thể dục Trước khi bắt đầu chương trình luyện tập thể lực, BN đái tháo đường nên được kiểm tra các biến chứng có thể ảnh hưởng bởi vận động thể lực cường độ cao: bệnh mạch vành, bệnh võng mạc, bệnh thần kinh ngoại biên và biến chứng bàn chân đái tháo đường. Không tập thể dục nếu glucose huyết >14,0 hoặc <5,5 mmol/L, hoặc cảm thấy đói, mệt. b) Tập thể dục cho BN có biến chứng - BN có biến chứng thần kinh ngoại biên, nên mang giày phù hợp khi tập thể dục, tự khám chân hàng ngày để ngăn ngừa và phát hiện loét chân. - Thể dục không làm nặng lên biến chứng võng mạc không tăng sinh. Tuy nhiên, với BN có biến chứng võng mạc tăng sinh, nên tránh các hoạt động làm tăng huyết áp nhiều như cử tạ, thể thao đối kháng mạnh, vì các hoạt động này làm tăng khả năng xuất huyết dịch kính và bong võng mạc. c) Tác dụng của thuốc đái tháo đường và thể dục - Bệnh đang dùng insulin hoặc thuốc kích thích tiết insulin, hoạt động thể lực làm tăng nguy cơ hạ đường huyết. Do đó cần chú ý theo dõi đường huyết trước và sau tập.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          50
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              119.4,
+              243.3,
+              134.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              143.3,
+              549.1,
+              157.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              158.5,
+              138.9,
+              172.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              179.3,
+              527.1,
+              193.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              194.4,
+              527.1,
+              223.7
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              230.4,
+              527.1,
+              276.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              283.0,
+              290.2,
+              297.6
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              303.6,
+              541.5,
+              319.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              326.0,
+              412.0,
+              340.5
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              346.9,
+              522.9,
+              361.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              362.1,
+              439.2,
+              376.4
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              382.8,
+              527.1,
+              397.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              398.0,
+              193.4,
+              412.3
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              85.1,
+              418.7,
+              527.1,
+              433.2
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              103.1,
+              433.8,
+              527.1,
+              478.1
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              95.5,
+              485.6,
+              517.4,
+              499.9
+            ],
+            "page": 50
+          }
+        ],
+        "retrieval_score": 0.03200204813108039,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.1. Biến chứng mắt ĐTĐ: a) Biến chứng nặng là bệnh võng mạc tăng sinh do ĐTĐ. Có 2 thể bệnh võng mạc chính: - Bệnh võng mạc không tăng sinh (viêm võng mạc tổn thương nền): giai đoạn sớm : Vi phình mạch, xuất huyết hình chấm, xuất huyết - phù võng mạc có thể gây tổn thương tại hoàng điểm và gây mù Bệnh võng mạc tăng sinh do ĐTĐ: Tăng sinh mao mạch, tổ chức xơ tại võng mạc → tắc mạch máu nhỏ → thiếu ôxy tại võng mạc kích thích sự phát triển mạch máu mới. Nặng xuất huyết dịch kính, bong võng mạc → mù. b) Đục thuỷ tinh thể: Biểu hiện 2 thể: - Thể dưới vỏ: tiến triển nhanh cả 2 mắt → hình ảnh bông tuyết dưới vỏ thuỷ tinh thể - Thể lão hoá: thường gặp ở người lớn, ở nhân thuỷ tinh thể. c) Glaucoma: Xảy ra ở 6 % BN ĐTĐ, thường là Glaucoma góc mở. Glaucoma góc đóng ít gặp, gặp trong trường hợp có tân mạch ở mống mắt. d) BN ĐTĐ típ 2 cần được khám mắt toàn diện, đo thị lực tại thời điểm được chẩn đoán bệnh ĐTĐ. e) Nếu không có bằng chứng về bệnh võng mạc ở một hoặc nhiều lần khám mắt hàng năm và đường huyết được kiểm soát tốt, có thể xem xét khám mắt 2 năm một lần. Nếu bệnh võng mạc đang tiến triển hoặc đe dọa đến thị lực, phải khám mắt thường xuyên hơn. KHUYẾN CÁO VỀ BIẾN CHỨNG VÕNG MẠC DO ĐÁI THÁO ĐƯỜNG",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 1.1. Biến chứng mắt ĐTĐ:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "47295f92445d9da7a6cd4ec5dd999c27a6eb89c57f93545ddf9ed02eac5ffe7a",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          50
+        ],
+        "regions": [
+          {
+            "bbox": [
+              90.5,
+              705.4,
+              522.5,
+              719.9
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              106.6,
+              720.5,
+              522.4,
+              779.7
+            ],
+            "page": 50
+          }
+        ],
+        "retrieval_score": 0.0315136476426799,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Kiểm soát tốt đường huyết và huyết áp giúp ngăn ngừa và làm chậm diễn tiến của biến chứng võng mạc. Nếu có bằng chứng biến chứng võng mạc không tăng sinh mức độ nhẹ, fenofibrate 145-200 mg/ngày được chỉ định mà không cần có tăng triglycerides. Laser quang đông và anti- VEGF được chỉ định và thực hiện bởi bác sĩ chuyên khoa mắt.",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 4. Kiểm soát tốt đường huyết và huyết áp giúp ngăn ngừa và làm chậm diễn tiến",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4a80b989466aa1b2f069a596919c74b2958e95f996716b9df8719cb08f0c1cb0",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          50
+        ],
+        "regions": [
+          {
+            "bbox": [
+              90.5,
+              654.0,
+              522.5,
+              668.5
+            ],
+            "page": 50
+          },
+          {
+            "bbox": [
+              106.6,
+              669.1,
+              522.4,
+              698.4
+            ],
+            "page": 50
+          }
+        ],
+        "retrieval_score": 0.030798389007344232,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "3. Kỹ thuật viên hay bác sĩ chuyên khoa ĐTĐ được đào tạo và huấn luyện có thể tầm soát bệnh lý võng mạc định kỳ. Bác sĩ chuyên khoa mắt sẽ hội ý và cho ý kiến trong những trường hợp khó hay có biến chứng võng mạc nặng.",
+        "title": "PHẦN 8: PHÕNG NGỪA VÀ KIỂM SOÁT BIẾN CHỨNG MẠN TÍNH / 3. Kỹ thuật viên hay bác sĩ chuyên khoa ĐTĐ được đào tạo và huấn luyện có thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              58.2,
+              491.1,
+              72.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              100.1,
+              137.8,
+              114.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              120.7,
+              525.2,
+              164.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              171.5,
+              535.8,
+              200.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              208.0,
+              249.1,
+              222.3
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              228.4,
+              521.5,
+              272.8
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              279.7,
+              241.2,
+              294.1
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              300.2,
+              472.3,
+              314.7
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              321.1,
+              264.4,
+              335.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              342.1,
+              187.9,
+              356.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              363.1,
+              240.5,
+              377.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              384.0,
+              265.5,
+              398.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              405.0,
+              496.2,
+              419.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              425.8,
+              417.0,
+              440.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              447.3,
+              201.2,
+              462.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.030776515151515152,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Phụ lục 3.4: HOẠT ĐỘNG THỂ LỰC ĐỐI VỚI BỆNH NHÂN THA- ĐTĐ Khái niệm:\n• Hoạt động thể lực: Tất cả các hoạt động dùng đến sức cơ dẫn đến tiêu thụ năng lượng, bao gồm các hoạt động sinh hoạt hàng ngày (đi chợ, leo cầu thang…) và những bài tập luyện.\n• Tập luyện thể lực: là một dạng hoạt động thể lực, là hoạt động có kế hoạch, nhằm rèn luyện thân thể Tăng cường hoạt động thể lực:\n• Bảo đảm tối thiểu ở mức độ vừa (có tăng nhịp tim) và ≥ 30 phút/ngày x 5 ngày/tuần; Cần tập luyện đối kháng ít nhất 2 lần/tuần (nếu sức khỏe cho phép). Không ngồi một chỗ quá lâu.\nLợi ích của hoạt động thể lực:\n• Giảm glucose máu do tăng sử dụng glucose và tăng nhạy cảm Insulin • Giảm cân và duy trì cân nặng • Giảm huyết áp • Giảm rối loạn Lipid máu • Cải thiện hoạt động tim mạch • Tập luyện đều đặn là tăng sức mạnh, độ dẻo dai và sự linh hoạt của cơ thể • Giảm stress, giúp duy trì và cải thiện chất lượng cuộc sống Luyện tập đúng cách",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Phụ lục 3.4: HOẠT ĐỘNG THỂ LỰC ĐỐI VỚI BỆNH NHÂN THA- ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "b2b2a1af46cc8c1dd14e66f7c0dae2858243f4803bc95f7597f69f9b63a13e53",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          262
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              342.7,
+              245.9,
+              354.7
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              85.0,
+              362.2,
+              469.0,
+              374.2
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              56.6,
+              382.8,
+              487.9,
+              408.7
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              56.6,
+              417.3,
+              485.0,
+              443.2
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              56.6,
+              451.7,
+              487.7,
+              491.4
+            ],
+            "page": 262
+          }
+        ],
+        "retrieval_score": 0.029631255487269532,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "V. TIẾN TRIỂN VÀ BIẾN CHỨNG Rối loạn lipid máu không được điều trị có thể gây ra biến chứng ở các cơ quan:\n- Một số dấu chứng đặc hiệu ở ngoại biên của tăng lipid máu: cung giác mạc, các ban vàng ở mi mắt, u vàng ở gân khuỷu tay, đầu gối, bàn tay, gót chân, màng xương.\n- Một số dấu chứng nội tạng của tăng lipid máu: nhiễm lipid võng mạc (lipemia retinalis), gan nhiễm mỡ, có thể gây viêm tụy cấp.\n- Xơ vữa động mạch: tổn thương động mạch có khẩu kính trung bình và lớn như tổn thương động mạch vành gây nhồi máu cơ tim, tổn thương mạch máu não gây tai biến mạch não, tổn thương động mạch hai chi dưới gây viêm tắc thiếu máu hoại tử bàn chân.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / V. TIẾN TRIỂN VÀ BIẾN CHỨNG",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "0dc59cdda3aeac70561c242bff6bef6f17f2dbe6921fcfae862d94f8c6da43fc",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "Taking less insulin before physical activity may help prevent low blood glucose, but it may also make you more likely to have high blood glucose. If your body does not have enough insulin, it can’t use glucose as a source of energy and will use fat instead. When your body uses fat for energy, your body makes chemicals called ketones. High levels of ketones in your blood can lead to a condition called diabetic ketoacidosis (DKA). DKA is a medical emergency that should be treated right away. DKA is most common in people with type 1 diabetes. Occasionally, DKA may affect people with type 2 diabetes who have lost their ability to produce insulin. Ask your health care professional how much insulin you should take before physical activity, whether you need to test your urine for ketones, and what level of ketones is dangerous for you.",
+        "title": "Healthy Living with Diabetes / How can physical activity help manage my diabetes? / Stay safe during physical activity / Avoid high blood glucose and ketoacidosis",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      },
+      {
+        "chunk_id": "12e25beb597f38ea0d2946847681af0f8a858a249a8e58571d2909fc9b3055d5",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_healthy_living",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03131881575727918,
+        "source_label": "NIDDK, Sống khỏe với đái tháo đường",
+        "text": "Balance and stretching activities may help you move better and have stronger muscles and bones. You may want to try standing on one leg or stretching your legs when sitting on the floor. Try to do these kinds of activities two or three times a week.1 Some activities that need balance may be unsafe for people with nerve damage or vision problems caused by diabetes. Ask your health care professional or health care team about activities that are safe for you. If you can, try to do different types of physical activities. Start slowly with activities you enjoy.",
+        "title": "Healthy Living with Diabetes / How can physical activity help manage my diabetes? / Do different types of physical activity / Balance and stretching activities",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-013",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16372712999964278,
+        "input_tokens": 318,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.1116304397583,
+        "reasoning": "off",
+        "seconds": 0.8067408110000542,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.676888418874757
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16488429699984408,
+        "input_tokens": 257,
+        "output_tokens": 559,
+        "peak_gpu_gib": 56.09782600402832,
+        "reasoning": "low",
+        "seconds": 59.768828975999895,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.352701225323752
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16534277999926417,
+        "input_tokens": 311,
+        "output": "{\n  \"translations\": [\n    \"Patients with proliferative retinopathy should avoid activities that cause a sudden increase in intraocular pressure, such as lifting heavy objects, straining hard (e.g., when constipated), and exercises that cause the Valsalva maneuver.\",\n    \"The neovascular vessels in proliferative retinopathy are very fragile, lacking a normal vessel wall, so when blood pressure suddenly increases, they are easily ruptured, causing hemorrhage into the vitreous cavity.\",\n    \"Patients should avoid contact sports such as basketball, soccer, and boxing due to the risk of direct trauma to the eyeball.\",\n    \"Trauma can tear the retina or break the mechanical fibers pulling on the retina, leading to retinal detachment.\"\n  ]\n}",
+        "output_tokens": 164,
+        "peak_gpu_gib": 56.11004590988159,
+        "reasoning": "off",
+        "seconds": 17.502249295999718,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.37022420526735
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16330275899963453,
+        "input_tokens": 320,
+        "output": "{\n  \"translations\": [\n    \"Bệnh nhân có bệnh võng mạc tân sinh nên tránh các hoạt động gây tăng đột ngột áp lực nội nhãn, chẳng hạn như nhấc các vật nặng, rặn mạnh (ví dụ: khi bị táo bón), và các bài tập gây ra động tác Valsalva.\",\n    \"Các mạch máu tân sinh trong bệnh võng mạc tân sinh rất dễ vỡ, thiếu thành mạch bình thường, do đó khi huyết áp tăng đột ngột, chúng dễ bị vỡ, gây xuất huyết vào buồng dịch kính.\",\n    \"Bệnh nhân nên tránh các môn thể thao tiếp xúc như bóng rổ, bóng đá và quyền Anh do nguy cơ chấn thương trực tiếp lên nhãn cầu.\",\n    \"Chấn thương có thể làm rách võng mạc hoặc làm đứt các sợi cơ học kéo trên võng mạc, dẫn đến bong võng mạc.\"\n  ]\n}",
+        "output_tokens": 189,
+        "peak_gpu_gib": 56.112080574035645,
+        "reasoning": "off",
+        "seconds": 20.16445518799992,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.37292866273302
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16350631099976454,
+        "input_tokens": 274,
+        "output": "{\n  \"translations\": [\n    \"Patients should avoid head-down positions below the level of the body for long periods, such as the head-down yoga pose, because this increases venous pressure in the eye region.\",\n    \"The common reason is that the neovascular vessels in the proliferative stage are fragile, and fibrous tissue traction can cause retinal detachment, so all activities that increase pressure or cause vibration to the eyeball need to be limited.\",\n    \"Patients should consult an ophthalmologist before starting any exercise program to be advised on specific safety levels.\"\n  ]\n}",
+        "output_tokens": 124,
+        "peak_gpu_gib": 56.10167217254639,
+        "reasoning": "off",
+        "seconds": 13.198138140000083,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.395264596010602
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16302649200042652,
+        "input_tokens": 282,
+        "output": "{\n  \"translations\": [\n    \"Bệnh nhân nên tránh các tư thế đầu thấp dưới mức của cơ thể trong thời gian dài, chẳng hạn như tư thế yoga đầu thấp, vì điều này làm tăng áp lực tĩnh mạch ở vùng mắt.\",\n    \"Lý do phổ biến là các mạch máu tân sinh ở giai đoạn tăng sinh rất dễ vỡ, và lực kéo của mô sợi có thể gây bong võng mạc, do đó tất cả các hoạt động làm tăng áp lực hoặc gây rung động cho nhãn cầu cần phải được hạn chế.\",\n    \"Bệnh nhân nên tham khảo ý kiến bác sĩ nhãn khoa trước khi bắt đầu bất kỳ chương trình tập luyện nào để được tư vấn về các mức độ an toàn cụ thể.\"\n  ]\n}",
+        "output_tokens": 158,
+        "peak_gpu_gib": 56.10348176956177,
+        "reasoning": "off",
+        "seconds": 16.810889590000443,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.398669782114478
+      }
+    ],
+    "model_question": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh những hoạt động thể lực nào, và vì sao?",
+    "omitted": [],
+    "question": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh những hoạt động thể lực nào, và vì sao?",
+    "raw_answer": "- Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động gây tăng áp lực nội nhãn đột ngột như nhấc vật nặng, rặn mạnh (ví dụ khi táo bón), và các bài tập gây manơ Valsalva.\n- Các mạch máu tân sinh trong võng mạc tăng sinh rất mong manh, thiếu thành mạch bình thường, nên khi áp lực máu đột ngột tăng cao dễ bị vỡ gây xuất huyết vào buồng dịch kính.\n- Người bệnh nên tránh các môn thể thao đối kháng như bóng rổ, bóng đá, quyền anh vì nguy cơ chấn thương trực tiếp vào nhãn cầu.\n- Chấn thương có thể làm rách võng mạc hoặc làm đứt các sợi cơ học đang kéo võng mạc, dẫn đến bong võng mạc.\n- Người bệnh nên tránh các tư thế cúi đầu xuống dưới mức thân trong thời gian dài như yoga tư thế đầu dưới, vì làm tăng áp lực tĩnh mạch ở vùng mắt.\n- Lý do chung là các mạch tân sinh ở giai đoạn tăng sinh dễ vỡ, và mô xơ co kéo có thể gây bong võng mạc, nên mọi hoạt động làm tăng áp lực hoặc gây chấn động lên nhãn cầu đều cần hạn chế.\n- Người bệnh nên tham khảo ý kiến bác sĩ nhãn khoa trước khi bắt đầu bất kỳ chương trình tập luyện nào để được tư vấn mức độ an toàn cụ thể.",
+    "reasoning": "low",
+    "reasoning_text": "The question asks about what physical activities a patient with proliferative diabetic retinopathy should avoid, and why.\n\nProliferative diabetic retinopathy (PDR) involves the growth of new, fragile blood vessels on the retina. These new vessels are weak and can bleed easily. The concern with physical activities is that activities that significantly raise blood pressure or cause Valsalva maneuvers can increase the risk of vitreous hemorrhage or retinal detachment.\n\nActivities to avoid:\n- Heavy lifting (lifting heavy weights)\n- Straining (e.g., during constipation)\n- Contact sports (risk of trauma to the eye)\n- Activities that cause significant Valsalva maneuvers\n- Inversions (head-down positions)\n- Bending over for prolonged periods\n\nThe reason: The new neovascular vessels in PDR are fragile and lack proper structural support. Increased intraocular pressure, sudden changes in blood pressure, or mechanical trauma can cause these vessels to rupture, leading to vitreous hemorrhage. Additionally, traction on the retina from fibrous tissue can lead to retinal detachment, especially with activities that cause sudden pressure changes.\n\nLet me write this in Vietnamese, following the format rules: plain text, bullet points with \"- \", no bold, no headers, each sentence on one line with full subject.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+      "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+      "47295f92445d9da7a6cd4ec5dd999c27a6eb89c57f93545ddf9ed02eac5ffe7a",
+      "4a80b989466aa1b2f069a596919c74b2958e95f996716b9df8719cb08f0c1cb0",
+      "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+      "b2b2a1af46cc8c1dd14e66f7c0dae2858243f4803bc95f7597f69f9b63a13e53",
+      "0dc59cdda3aeac70561c242bff6bef6f17f2dbe6921fcfae862d94f8c6da43fc",
+      "12e25beb597f38ea0d2946847681af0f8a858a249a8e58571d2909fc9b3055d5"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 131.449,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 59.772,
+      "retrieve": 0.014,
+      "route": 0.81,
+      "verify": 70.72
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "9390cc2394a051f801a5f0c24f51e940f3db6ace1af3ffb13f98b5f958efeec8",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "70f982af1564e92caa59b994f4cb6d0e69a1b16dc64bbb39e758a190fb48fcd3",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "47295f92445d9da7a6cd4ec5dd999c27a6eb89c57f93545ddf9ed02eac5ffe7a",
+            "score": 0.0315136476426799
+          },
+          {
+            "chunk_id": "4a80b989466aa1b2f069a596919c74b2958e95f996716b9df8719cb08f0c1cb0",
+            "score": 0.030798389007344232
+          },
+          {
+            "chunk_id": "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+            "score": 0.030776515151515152
+          },
+          {
+            "chunk_id": "b2b2a1af46cc8c1dd14e66f7c0dae2858243f4803bc95f7597f69f9b63a13e53",
+            "score": 0.029631255487269532
+          },
+          {
+            "chunk_id": "0dc59cdda3aeac70561c242bff6bef6f17f2dbe6921fcfae862d94f8c6da43fc",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "12e25beb597f38ea0d2946847681af0f8a858a249a8e58571d2909fc9b3055d5",
+            "score": 0.03131881575727918
+          }
+        ],
+        "query": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh những hoạt động thể lực nào, và vì sao?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động gây tăng áp lực nội nhãn đột ngột như nhấc vật nặng, rặn mạnh (ví dụ khi táo bón), và các bài tập gây manơ Valsalva.\n- Các mạch máu tân sinh trong võng mạc tăng sinh rất mong manh, thiếu thành mạch bình thường, nên khi áp lực máu đột ngột tăng cao dễ bị vỡ gây xuất huyết vào buồng dịch kính.\n- Người bệnh nên tránh các môn thể thao đối kháng như bóng rổ, bóng đá, quyền anh vì nguy cơ chấn thương trực tiếp vào nhãn cầu.\n- Chấn thương có thể làm rách võng mạc hoặc làm đứt các sợi cơ học đang kéo võng mạc, dẫn đến bong võng mạc.\n- Người bệnh nên tránh các tư thế cúi đầu xuống dưới mức thân trong thời gian dài như yoga tư thế đầu dưới, vì làm tăng áp lực tĩnh mạch ở vùng mắt.\n- Lý do chung là các mạch tân sinh ở giai đoạn tăng sinh dễ vỡ, và mô xơ co kéo có thể gây bong võng mạc, nên mọi hoạt động làm tăng áp lực hoặc gây chấn động lên nhãn cầu đều cần hạn chế.\n- Người bệnh nên tham khảo ý kiến bác sĩ nhãn khoa trước khi bắt đầu bất kỳ chương trình tập luyện nào để được tư vấn mức độ an toàn cụ thể.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "- Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động gây tăng áp lực nội nhãn đột ngột như nhấc vật nặng, rặn mạnh (ví dụ khi táo bón), và các bài tập gây manơ Valsalva.",
+          "- Các mạch máu tân sinh trong võng mạc tăng sinh rất mong manh, thiếu thành mạch bình thường, nên khi áp lực máu đột ngột tăng cao dễ bị vỡ gây xuất huyết vào buồng dịch kính.",
+          "- Người bệnh nên tránh các môn thể thao đối kháng như bóng rổ, bóng đá, quyền anh vì nguy cơ chấn thương trực tiếp vào nhãn cầu.",
+          "- Chấn thương có thể làm rách võng mạc hoặc làm đứt các sợi cơ học đang kéo võng mạc, dẫn đến bong võng mạc.",
+          "- Người bệnh nên tránh các tư thế cúi đầu xuống dưới mức thân trong thời gian dài như yoga tư thế đầu dưới, vì làm tăng áp lực tĩnh mạch ở vùng mắt.",
+          "- Lý do chung là các mạch tân sinh ở giai đoạn tăng sinh dễ vỡ, và mô xơ co kéo có thể gây bong võng mạc, nên mọi hoạt động làm tăng áp lực hoặc gây chấn động lên nhãn cầu đều cần hạn chế.",
+          "- Người bệnh nên tham khảo ý kiến bác sĩ nhãn khoa trước khi bắt đầu bất kỳ chương trình tập luyện nào để được tư vấn mức độ an toàn cụ thể."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.927255392074585,
+          "binding": "not_table",
+          "claim": "Người bệnh có biến chứng võng mạc tăng sinh nên tránh các hoạt động gây tăng áp lực nội nhãn đột ngột như nhấc vật nặng, rặn mạnh (ví dụ khi táo bón), và các bài tập gây manơ Valsalva.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.367443323135376,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 51,
+            "kept": 47,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 859,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 843,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 734,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 525,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.15467195212841034,
+              0.4778847396373749,
+              0.367443323135376
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.927255392074585,
+                0.04519784450531006,
+                0.027546728029847145
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8573073148727417,
+                0.12523335218429565,
+                0.017459360882639885
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8572744727134705,
+                0.10878366976976395,
+                0.033941883593797684
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh nhân có bệnh võng mạc tân sinh nên tránh các hoạt động gây tăng đột ngột áp lực nội nhãn, chẳng hạn như nhấc các vật nặng, rặn mạnh (ví dụ: khi bị táo bón), và các bài tập gây ra động tác Valsalva.",
+            "binding": "not_table",
+            "english": "Patients with proliferative retinopathy should avoid activities that cause a sudden increase in intraocular pressure, such as lifting heavy objects, straining hard (e.g., when constipated), and exercises that cause the Valsalva maneuver.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.5954203605651855,
+          "binding": "not_table",
+          "claim": "Các mạch máu tân sinh trong võng mạc tăng sinh rất mong manh, thiếu thành mạch bình thường, nên khi áp lực máu đột ngột tăng cao dễ bị vỡ gây xuất huyết vào buồng dịch kính.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.19374601542949677,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 51,
+            "kept": 48,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 844,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 828,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 719,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03405037149786949,
+              0.7722035646438599,
+              0.19374601542949677
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5954203605651855,
+                0.40363240242004395,
+                0.0009471996454522014
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.07413569837808609,
+                0.916511595249176,
+                0.009352674707770348
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.049395374953746796,
+                0.9276723265647888,
+                0.022932231426239014
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các mạch máu tân sinh trong bệnh võng mạc tân sinh rất dễ vỡ, thiếu thành mạch bình thường, do đó khi huyết áp tăng đột ngột, chúng dễ bị vỡ, gây xuất huyết vào buồng dịch kính.",
+            "binding": "not_table",
+            "english": "The neovascular vessels in proliferative retinopathy are very fragile, lacking a normal vessel wall, so when blood pressure suddenly increases, they are easily ruptured, causing hemorrhage into the vitreous cavity.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.25220516324043274,
+          "binding": "not_table",
+          "claim": "Người bệnh nên tránh các môn thể thao đối kháng như bóng rổ, bóng đá, quyền anh vì nguy cơ chấn thương trực tiếp vào nhãn cầu.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4656679630279541,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 51,
+            "kept": 48,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 826,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 810,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 701,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.02916032448410988,
+              0.5051717162132263,
+              0.4656679630279541
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.25220516324043274,
+                0.7251763343811035,
+                0.022618504241108894
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2427576631307602,
+                0.7243524193763733,
+                0.03288986533880234
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.22395466268062592,
+                0.7680863738059998,
+                0.00795895978808403
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh nhân nên tránh các môn thể thao tiếp xúc như bóng rổ, bóng đá và quyền Anh do nguy cơ chấn thương trực tiếp lên nhãn cầu.",
+            "binding": "not_table",
+            "english": "Patients should avoid contact sports such as basketball, soccer, and boxing due to the risk of direct trauma to the eyeball.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.873360812664032,
+          "binding": "not_table",
+          "claim": "Chấn thương có thể làm rách võng mạc hoặc làm đứt các sợi cơ học đang kéo võng mạc, dẫn đến bong võng mạc.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.18920931220054626,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 51,
+            "kept": 48,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 821,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 805,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 696,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.11035159230232239,
+              0.7004390358924866,
+              0.18920931220054626
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.873360812664032,
+                0.12442556023597717,
+                0.002213639672845602
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.865006685256958,
+                0.12993283569812775,
+                0.00506049208343029
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8409225940704346,
+                0.15212278068065643,
+                0.0069546992890536785
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Chấn thương có thể làm rách võng mạc hoặc làm đứt các sợi cơ học kéo trên võng mạc, dẫn đến bong võng mạc.",
+            "binding": "not_table",
+            "english": "Trauma can tear the retina or break the mechanical fibers pulling on the retina, leading to retinal detachment.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.4900089204311371,
+          "binding": "not_table",
+          "claim": "Người bệnh nên tránh các tư thế cúi đầu xuống dưới mức thân trong thời gian dài như yoga tư thế đầu dưới, vì làm tăng áp lực tĩnh mạch ở vùng mắt.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.35874316096305847,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 51,
+            "kept": 48,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 839,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 823,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 714,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.02393658459186554,
+              0.6173202395439148,
+              0.35874316096305847
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4900089204311371,
+                0.44984492659568787,
+                0.06014614552259445
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2963545620441437,
+                0.664118766784668,
+                0.03952658176422119
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.17114736139774323,
+                0.8150349855422974,
+                0.013817636296153069
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh nhân nên tránh các tư thế đầu thấp dưới mức của cơ thể trong thời gian dài, chẳng hạn như tư thế yoga đầu thấp, vì điều này làm tăng áp lực tĩnh mạch ở vùng mắt.",
+            "binding": "not_table",
+            "english": "Patients should avoid head-down positions below the level of the body for long periods, such as the head-down yoga pose, because this increases venous pressure in the eye region.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9775355458259583,
+          "binding": "not_table",
+          "claim": "Lý do chung là các mạch tân sinh ở giai đoạn tăng sinh dễ vỡ, và mô xơ co kéo có thể gây bong võng mạc, nên mọi hoạt động làm tăng áp lực hoặc gây chấn động lên nhãn cầu đều cần hạn chế.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.050434812903404236,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 51,
+            "kept": 47,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 862,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 846,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 737,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 528,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.03591177240014076,
+              0.9136533737182617,
+              0.050434812903404236
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9775355458259583,
+                0.021876810118556023,
+                0.0005876903887838125
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2154615819454193,
+                0.7679651975631714,
+                0.01657322235405445
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.16491761803627014,
+                0.8199132680892944,
+                0.015169162303209305
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Lý do phổ biến là các mạch máu tân sinh ở giai đoạn tăng sinh rất dễ vỡ, và lực kéo của mô sợi có thể gây bong võng mạc, do đó tất cả các hoạt động làm tăng áp lực hoặc gây rung động cho nhãn cầu cần phải được hạn chế.",
+            "binding": "not_table",
+            "english": "The common reason is that the neovascular vessels in the proliferative stage are fragile, and fibrous tissue traction can cause retinal detachment, so all activities that increase pressure or cause vibration to the eyeball need to be limited.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.8066620826721191,
+          "binding": "not_table",
+          "claim": "Người bệnh nên tham khảo ý kiến bác sĩ nhãn khoa trước khi bắt đầu bất kỳ chương trình tập luyện nào để được tư vấn mức độ an toàn cụ thể.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.10366138070821762,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 51,
+            "kept": 48,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 832,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 816,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 707,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.04880480095744133,
+              0.8475337624549866,
+              0.10366138070821762
+            ],
+            "unit_index": 9,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8066620826721191,
+                0.19237160682678223,
+                0.0009663553792051971
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.7347353100776672,
+                0.26410964131355286,
+                0.0011549779446795583
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.34985581040382385,
+                0.6089858412742615,
+                0.04115838184952736
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Bệnh nhân nên tham khảo ý kiến bác sĩ nhãn khoa trước khi bắt đầu bất kỳ chương trình tập luyện nào để được tư vấn về các mức độ an toàn cụ thể.",
+            "binding": "not_table",
+            "english": "Patients should consult an ophthalmologist before starting any exercise program to be advised on specific safety levels.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 7
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "a2228375f39e6c7a5869f7b2b430a2449fe523c48ddc02384465d15d7c0e63a3",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

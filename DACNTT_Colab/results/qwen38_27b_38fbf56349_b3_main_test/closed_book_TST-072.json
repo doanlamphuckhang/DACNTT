@@ -1,0 +1,973 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T15:17:22+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Semaglutide dạng uống (Rybelsus) được dùng một lần mỗi ngày lúc đói, ngay khi thức dậy, trước khi ăn hoặc uống bất cứ thứ gì."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "value_not_in_row"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 246,
+                  "start": 63,
+                  "text": "Thuốc: Empagliflozin | Hàm lượng: 10-25 mg | Liều mỗi ngày: Liều khởi đầu 10 mg/ngày, có thể tăng lên 25mg/ngày, uống 1 lần Suy gan nặng: Không khuyến cáo | Thời gian tác dụng: 24 giờ"
+                }
+              ],
+              "reason": "table_binding_failed",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Liều khởi đầu là 3 mg mỗi ngày trong 4 tuần."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "7"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Sau 4 tuần, liều duy trì thường dùng là 7 mg mỗi ngày."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "7"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [
+                "value_not_in_row"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 246,
+                  "start": 63,
+                  "text": "Thuốc: Empagliflozin | Hàm lượng: 10-25 mg | Liều mỗi ngày: Liều khởi đầu 10 mg/ngày, có thể tăng lên 25mg/ngày, uống 1 lần Suy gan nặng: Không khuyến cáo | Thời gian tác dụng: 24 giờ"
+                }
+              ],
+              "reason": "table_binding_failed",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Nếu kiểm soát đường huyết chưa đạt mục tiêu sau ít nhất 4 tuần dùng liều 7 mg, có thể tăng lên 14 mg mỗi ngày."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "7"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các liều được sản xuất sẵn là 3 mg, 7 mg và 14 mg, không có liều trung gian nào khác."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 2,
+      "claims_supported": 0,
+      "claims_total": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "2": [
+          [
+            63,
+            246
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": true
+    },
+    "documents": [
+      {
+        "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Gliclazide | Hàm lượng: 80 mg | Liều mỗi ngày: 40mg-320 mg viên thường, chia uống 2-3 lần | Thời gian tác dụng: 12 giờ\n\nThuốc: Gliclazide | Hàm lượng: 30-60 mg dạng phóng thích chậm | Liều mỗi ngày: 30-120 mg dạng phóng thích chậm, uống 1 lần/ngày | Thời gian tác dụng: 24 giờ, dạng phóng thích chậm",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68,
+          69
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              47.9,
+              71.1,
+              574.6,
+              544.7
+            ],
+            "page": 69
+          }
+        ],
+        "retrieval_score": 0.030886196246139225,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Empagliflozin | Hàm lượng: 10-25 mg | Liều mỗi ngày: Liều khởi đầu 10 mg/ngày, có thể tăng lên 25mg/ngày, uống 1 lần Suy gan nặng: Không khuyến cáo | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.030834914611005692,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Glimepiride | Hàm lượng: 1-2 và 4 mg | Liều mỗi ngày: 1-4 mg/ngày liều thông thường. Liều tối đa 8mg/ngày | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          64
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              439.4,
+              495.7,
+              453.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              454.5,
+              379.9,
+              468.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              475.3,
+              495.7,
+              489.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              490.4,
+              496.2,
+              564.6
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              571.0,
+              527.1,
+              585.5
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              586.2,
+              527.1,
+              630.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              636.9,
+              527.1,
+              651.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              651.9,
+              331.0,
+              666.3
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              672.7,
+              527.1,
+              687.3
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              687.8,
+              527.1,
+              732.0
+            ],
+            "page": 64
+          }
+        ],
+        "retrieval_score": 0.030303030303030304,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ Giảm huyết áp tâm thu trung bình 2,3 đến 6,7 mmHg so với ban đầu, giảm 1,9 đến 4,5 mmHg so với thuốc đối chứng. + Giảm đáng kể 13% có ý nghĩa thống kê nguy cơ mắc biến cố tim mạch chính (tử vong liên quan đến tim mạch, nhồi máu cơ tim không, tử vong và đột quị không tử vong); giảm 12% biến cổ tim mạch mở rộng (biến cô tim mạch chính, đau thắt ngực không ổn định, thủ thuật thông mạch vành, hoặc nhập viện do suy tim) và giảm 15% tử vong do mọi nguyên nhân. - Tác dụng phụ chính của liraglutide là buồn nôn, nôn gặp khoảng 10% trường hợp, tiêu chảy. Có thể gặp viêm tụy cấp nhưng hiếm. Liraglutide nên được sử dụng thận trọng ở người có tiền sử cá nhân hoặc gia đình bị ung thư giáp dạng tủy hoặc bệnh đa u tuyến nội tiết loại 2. - Liều sử dụng liraglutide: 0,6 mg tiêm dưới da mỗi ngày, sau 1 tuần có thể tăng đến 1,2 mg/ngày. Liều tối đa 1,8 mg/ngày. - Không cần chỉnh liều liraglutide trên các đối tượng BN đặc biệt bao gồm BN > 65 tuổi hoặc suy thận nhẹ, trung bình, nặng hoặc suy gan nhẹ, trung bình. Liraglutide có thể sử dụng khi mức lọc cầu thận ước tính eGFR≥15 mL/phút/1.73m2",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 6. Thuốc có tác dụng Incretin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.03028233151183971,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Glipizide | Hàm lượng: 5-10 mg | Liều mỗi ngày: Viên thường 2,5-40 mg uống 30 phút trước khi ăn 1 hoặc 2 lần/ngày | Thời gian tác dụng: 6-12 giờ\n\nThuốc: Glipizide | Hàm lượng: 2,5-5-10 mg dạng phóng thích chậm | Liều mỗi ngày: Dạng phóng thích chậm 2,5 -10 mg/ngày uống 1 lần. Liều tối đa 20 mg/ngày uống 1 lần | Thời gian tác dụng: Dạng phóng thích chậm 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.030158730158730156,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Repaglinide | Hàm lượng: 0,5-1-2 mg | Liều mỗi ngày: 0,5-4 mg/ngày chia uống trước các bữa ăn | Thời gian tác dụng: 3 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_low_blood_glucose",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.030017921146953404,
+        "source_label": "NIDDK, Hạ đường huyết",
+        "text": "If you begin to feel one or more symptoms of low blood glucose, check your blood glucose level. If your blood glucose level is below your target or less than 70 mg/dL, follow these steps Eat or drink 15 to 20 grams of glucose or carbohydrates right away. Examples include four glucose tablets or one tube of glucose gel. 1/2 cup (4 ounces) of fruit juice—not low-calorie or reduced-sugar juice. If you have kidney disease, don’t drink orange juice because it has a lot of potassium. Apple, grape, or cranberry juice are good options. 1/2 can (4 to 6 ounces) of soda—not low-calorie or reduced-sugar soda. 1 tablespoon of sugar, honey, or corn syrup. Wait 15 minutes and check your blood glucose level again. If your glucose level is still low, eat or drink another 15 to 20 grams of glucose or carbohydrates. Check your blood glucose level again after another 15 minutes. Repeat these steps until your glucose level is back to your target range. If your next meal is more than 1 hour away, have a snack to keep your blood glucose level within a range that is healthy for you. Try crackers or a piece of fruit.",
+        "title": "Low Blood Glucose (Hypoglycemia) / How do I treat low blood glucose?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-072",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16269266200106358,
+        "input_tokens": 310,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.10982084274292,
+        "reasoning": "off",
+        "seconds": 0.8178922580009385,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.558584497558563
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1674959910014877,
+        "input_tokens": 249,
+        "output_tokens": 300,
+        "peak_gpu_gib": 56.09454822540283,
+        "reasoning": "low",
+        "seconds": 32.086540611999226,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.349714686531543
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16430882799977553,
+        "input_tokens": 257,
+        "output": "{\n  \"translations\": [\n    \"Oral Semaglutide (Rybelsus) is used once daily on an empty stomach, immediately upon waking, before eating or drinking anything.\",\n    \"The starting dose is 3 mg daily for 4 weeks.\",\n    \"After 4 weeks, the usual maintenance dose is 7 mg daily.\",\n    \"If blood glucose control has not reached the target after at least 4 weeks of using the 7 mg dose, it may be increased to 14 mg daily.\"\n  ]\n}",
+        "output_tokens": 118,
+        "peak_gpu_gib": 56.09782600402832,
+        "reasoning": "off",
+        "seconds": 12.671116932000587,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.31251764412291
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16609763599990401,
+        "input_tokens": 274,
+        "output": "{\n  \"translations\": [\n    \"Semaglutide đường uống (Rybelsus) được sử dụng một lần mỗi ngày khi bụng đói, ngay khi thức dậy, trước khi ăn hoặc uống bất cứ thứ gì.\",\n    \"Liều khởi đầu là 3 mg mỗi ngày trong 4 tuần.\",\n    \"Sau 4 tuần, liều duy trì thông thường là 7 mg mỗi ngày.\",\n    \"Nếu kiểm soát đường huyết chưa đạt mục tiêu sau ít nhất 4 tuần sử dụng liều 7 mg, liều có thể được tăng lên 14 mg mỗi ngày.\"\n  ]\n}",
+        "output_tokens": 130,
+        "peak_gpu_gib": 56.10167217254639,
+        "reasoning": "off",
+        "seconds": 13.922173768001812,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.33762228272046
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1642324770000414,
+        "input_tokens": 182,
+        "output": "{\"translations\": [\"The pre-manufactured doses are 3 mg, 7 mg and 14 mg, with no other intermediate doses.\"]}",
+        "output_tokens": 32,
+        "peak_gpu_gib": 56.077919483184814,
+        "reasoning": "off",
+        "seconds": 3.4804903989970626,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.194106672215247
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16488752100121928,
+        "input_tokens": 204,
+        "output": "{\n  \"translations\": [\n    \"Các liều tiền sản xuất là 3 mg, 7 mg và 14 mg, không có liều trung gian nào khác.\"\n  ]\n}",
+        "output_tokens": 43,
+        "peak_gpu_gib": 56.08436346054077,
+        "reasoning": "off",
+        "seconds": 4.642181264000101,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.26288689618025
+      }
+    ],
+    "model_question": "Semaglutide dạng uống được dùng với liều bao nhiêu mỗi ngày?",
+    "omitted": [],
+    "question": "Semaglutide dạng uống được dùng với liều bao nhiêu mỗi ngày?",
+    "raw_answer": "Semaglutide dạng uống (Rybelsus) được dùng một lần mỗi ngày lúc đói, ngay khi thức dậy, trước khi ăn hoặc uống bất cứ thứ gì.\nLiều khởi đầu là 3 mg mỗi ngày trong 4 tuần.\nSau 4 tuần, liều duy trì thường dùng là 7 mg mỗi ngày.\nNếu kiểm soát đường huyết chưa đạt mục tiêu sau ít nhất 4 tuần dùng liều 7 mg, có thể tăng lên 14 mg mỗi ngày.\nCác liều được sản xuất sẵn là 3 mg, 7 mg và 14 mg, không có liều trung gian nào khác.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the daily dose of oral semaglutide. Let me recall what I know about this.\n\nOral semaglutide (brand name Rybelsus) is a GLP-1 receptor agonist taken once daily. The dosing schedule is:\n- Starting dose: 3 mg once daily for 4 weeks\n- Maintenance dose: 7 mg once daily\n- If additional glycemic control is needed after at least 4 weeks at 7 mg, the dose may be increased to 14 mg once daily\n\nSo the available doses are 3 mg, 7 mg, and 14 mg, taken once daily.\n\nI should present this clearly in Vietnamese, one point per line, with subject, no bold, no tables, no headers.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+      "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+      "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+      "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+      "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+      "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+      "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 68.365,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 32.09,
+      "retrieve": 0.013,
+      "route": 0.821,
+      "verify": 35.329
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+            "score": 0.030886196246139225
+          },
+          {
+            "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+            "score": 0.030834914611005692
+          },
+          {
+            "chunk_id": "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+            "score": 0.030303030303030304
+          },
+          {
+            "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+            "score": 0.03028233151183971
+          },
+          {
+            "chunk_id": "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+            "score": 0.030017921146953404
+          }
+        ],
+        "query": "Semaglutide dạng uống được dùng với liều bao nhiêu mỗi ngày?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Semaglutide dạng uống (Rybelsus) được dùng một lần mỗi ngày lúc đói, ngay khi thức dậy, trước khi ăn hoặc uống bất cứ thứ gì.\nLiều khởi đầu là 3 mg mỗi ngày trong 4 tuần.\nSau 4 tuần, liều duy trì thường dùng là 7 mg mỗi ngày.\nNếu kiểm soát đường huyết chưa đạt mục tiêu sau ít nhất 4 tuần dùng liều 7 mg, có thể tăng lên 14 mg mỗi ngày.\nCác liều được sản xuất sẵn là 3 mg, 7 mg và 14 mg, không có liều trung gian nào khác.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "7"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "Semaglutide dạng uống (Rybelsus) được dùng một lần mỗi ngày lúc đói, ngay khi thức dậy, trước khi ăn hoặc uống bất cứ thứ gì.",
+          "Liều khởi đầu là 3 mg mỗi ngày trong 4 tuần.",
+          "Sau 4 tuần, liều duy trì thường dùng là 7 mg mỗi ngày.",
+          "Nếu kiểm soát đường huyết chưa đạt mục tiêu sau ít nhất 4 tuần dùng liều 7 mg, có thể tăng lên 14 mg mỗi ngày.",
+          "Các liều được sản xuất sẵn là 3 mg, 7 mg và 14 mg, không có liều trung gian nào khác."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "name_not_in_premise"
+          ],
+          "claim": "Semaglutide dạng uống (Rybelsus) được dùng một lần mỗi ngày lúc đói, ngay khi thức dậy, trước khi ăn hoặc uống bất cứ thứ gì.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9608321785926819,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 26,
+            "kept": 25,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 705,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.01290806569159031,
+              0.026259692385792732,
+              0.9608321785926819
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.09405830502510071,
+                0.6467524170875549,
+                0.25918927788734436
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.051284972578287125,
+                0.4613414406776428,
+                0.48737359046936035
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.04338882118463516,
+                0.3420030474662781,
+                0.6146081686019897
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Semaglutide đường uống (Rybelsus) được sử dụng một lần mỗi ngày khi bụng đói, ngay khi thức dậy, trước khi ăn hoặc uống bất cứ thứ gì.",
+            "binding": "not_table",
+            "english": "Oral Semaglutide (Rybelsus) is used once daily on an empty stomach, immediately upon waking, before eating or drinking anything.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Liều khởi đầu là 3 mg mỗi ngày trong 4 tuần.",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [
+              "value_not_in_row"
+            ],
+            "flags": [],
+            "kind": "named_row",
+            "relation": "differs",
+            "unit_index": 1
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Liều khởi đầu là 3 mg mỗi ngày trong 4 tuần.",
+            "binding": "not_table",
+            "english": "The starting dose is 3 mg daily for 4 weeks.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Sau 4 tuần, liều duy trì thường dùng là 7 mg mỗi ngày.",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "7"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Sau 4 tuần, liều duy trì thông thường là 7 mg mỗi ngày.",
+            "binding": "not_table",
+            "english": "After 4 weeks, the usual maintenance dose is 7 mg daily.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Nếu kiểm soát đường huyết chưa đạt mục tiêu sau ít nhất 4 tuần dùng liều 7 mg, có thể tăng lên 14 mg mỗi ngày.",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [
+              "value_not_in_row"
+            ],
+            "flags": [],
+            "kind": "named_row",
+            "relation": "differs",
+            "unit_index": 1
+          },
+          "numbers_not_in_evidence": [
+            "7"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Nếu kiểm soát đường huyết chưa đạt mục tiêu sau ít nhất 4 tuần sử dụng liều 7 mg, liều có thể được tăng lên 14 mg mỗi ngày.",
+            "binding": "not_table",
+            "english": "If blood glucose control has not reached the target after at least 4 weeks of using the 7 mg dose, it may be increased to 14 mg daily.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Các liều được sản xuất sẵn là 3 mg, 7 mg và 14 mg, không có liều trung gian nào khác.",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "7"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Các liều tiền sản xuất là 3 mg, 7 mg và 14 mg, không có liều trung gian nào khác.",
+            "binding": "not_table",
+            "english": "The pre-manufactured doses are 3 mg, 7 mg and 14 mg, with no other intermediate doses.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1,
+        "table_binding_failed": 4
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "2fd60a1c7df0e9f998fa93dbec55b2eeb26aacbeb553d2fc4bb4a9b8ee3eefd1",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

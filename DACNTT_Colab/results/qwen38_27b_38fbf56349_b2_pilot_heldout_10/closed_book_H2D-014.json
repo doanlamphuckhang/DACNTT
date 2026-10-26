@@ -1,0 +1,464 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T11:34:17+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "102"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo NIDDK, vòng eo lớn hơn 102 cm (40 inch) ở nam giới cho thấy nguy cơ đái tháo đường típ 2 cao hơn."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "88"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Theo NIDDK, vòng eo lớn hơn 88 cm (35 inch) ở nữ giới không mang thai cho thấy nguy cơ đái tháo đường típ 2 cao hơn."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 2,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "ca908fcbe8d51fa1ae2a39010978668b5e8f0fdf0235bd97311b003449012640",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "niddk_hbp_kidney",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.007204011741682974,
+        "source_label": "NIDDK, Tăng huyết áp và bệnh thận",
+        "text": "The NIDDK has supported many research projects to learn more about the effects of high blood pressure on kidney disease including identifying genes related to a cholesterol protein that causes African Americans to be at higher risk for kidney disease.",
+        "title": "High Blood Pressure & Kidney Disease / Clinical Trials for Kidney Disease / What have we learned about high blood pressure and kidney disease from NIDDK-funded research?",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/high-blood-pressure"
+      },
+      {
+        "chunk_id": "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.006172502818079342,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "The NIDDK conducts and supports clinical trials in many diseases and conditions, including diabetes. The trials look to find new ways to prevent, detect, or treat disease and improve quality of life.",
+        "title": "Diabetes, Heart Disease, & Stroke / Clinical Trials for Diabetes, Heart Disease, & Stroke",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "78e117e77809fbb9539a50db209f330bda151528e38856e07bf41a5c5bdd845f",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "niddk_hbp_kidney",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005859002858050175,
+        "source_label": "NIDDK, Tăng huyết áp và bệnh thận",
+        "text": "The NIDDK conducts and supports clinical trials in many diseases and conditions, including kidney diseases. The trials look to find new ways to prevent, detect, or treat disease and improve quality of life.",
+        "title": "High Blood Pressure & Kidney Disease / Clinical Trials for Kidney Disease",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/high-blood-pressure"
+      },
+      {
+        "chunk_id": "293be3a73739b643c24311523292b5d7bf9396663b66ce85d99fb04bb2aa279b",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.00514686867285216,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "Clinical trials—and other types of clinical studies—are part of medical research and involve people like you. When you volunteer to take part in a clinical study, you help doctors and researchers learn more about disease and improve health care for people in the future.\n\nResearchers are studying many aspects of diabetes, heart disease, and stroke, such as\n\nrisk factors for heart disease and stroke in specific populations, such as Black Americans with diabetes\n\nimproved imaging techniques and tests to help diagnose and treat conditions that lead to heart attacks and stroke\n\nthe role of genetics in diabetes, heart disease, and stroke\n\nFind out if clinical studies are right for you.\n\nWatch a video of NIDDK Director Dr. Griffin P. Rodgers explaining the importance of participating in clinical trials.",
+        "title": "Diabetes, Heart Disease, & Stroke / Clinical Trials for Diabetes, Heart Disease, & Stroke / What are clinical trials for diabetes, heart disease, and stroke?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "4eb31f371fe1f135de8e891b8f7015fc56af0ccdc4cda75ef7e98d71b964870a",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_risk_factors",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.005,
+        "source_label": "NIDDK, Yếu tố nguy cơ",
+        "text": "Another way to estimate your risk of developing diabetes is to measure your waist circumference. Men have a higher risk of developing diabetes if their waist circumference is more than 40 inches, while women who are not pregnant have a higher risk if their waist circumference is more than 35 inches.6,7 Waist circumference is an indirect measurement of the amount of fat in your abdomen. Having a large waist circumference is a risk factor for diabetes and heart disease, even if you have a normal BMI.",
+        "title": "Risk Factors for Type 2 Diabetes / Does your weight put you at risk for type 2 diabetes? / Waist circumference",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+      },
+      {
+        "chunk_id": "e2bb0836716a6a039f812fe120b80c3b2a4ee7644e8e06a60a79050f0859a866",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.004739336492890996,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "Your risk for heart disease is greater if you are male rather than female, whether you have diabetes or not.2 If you do have diabetes, other factors add to your chances of developing heart disease or having a stroke.",
+        "title": "Diabetes, Heart Disease, & Stroke / What else increases my chances of heart disease or stroke if I have diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "9b00af2c967316c889a8de1cd0591b14af65357a2f7f263812edc77d23e02488",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0035971223021582736,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "Being overweight or having obesity can make it harder to manage your diabetes and raise your risk for many health problems, including heart disease and high blood pressure. If you are overweight, a healthy eating plan with fewer calories and more physical activity often will lower your blood glucose levels and reduce your need for medicines.\n\nExcess belly fat around your waist, even if you are not overweight, can raise your chances of developing heart disease.\n\nYou have excess belly fat if your waist measures\n\nmore than 40 inches and you are a man\n\nmore than 35 inches and you are a woman",
+        "title": "Diabetes, Heart Disease, & Stroke / What else increases my chances of heart disease or stroke if I have diabetes? / Obesity and belly fat",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.003389830508474576,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Type 2 diabetes is the most common form of diabetes. Type 2 diabetes develops when your pancreas doesn’t produce enough insulin, and your body has trouble using insulin, a condition called insulin resistance. Insulin resistance is when the cells in your muscles, fat, and liver don’t respond well to insulin. When there isn’t enough insulin to balance blood glucose levels, they begin to rise. When blood glucose levels are higher than normal but not high enough to be diagnosed as type 2 diabetes, you have a condition called prediabetes. You have type 2 diabetes when health care professionals diagnose your blood glucose level as being too high. Researchers don’t fully know what causes problems with insulin production and insulin resistance in type 2 diabetes. However, people are more likely to develop type 2 diabetes if they have overweight, obesity, or a large waist size. are age 35 or older. Children and teens can also develop type 2 diabetes, but the risk increases as a person gets older. have a family history of type 2 diabetes. are African American, American Indian, Asian American, Hispanic, Latino, or Pacific Islander. are not physically active, because of a job that requires sitting for long periods of time or because of difficulty moving their body. smoke, including tobacco products and e-cigarettes, or are exposed to secondhand smoke. have prediabetes. have a history of gestational diabetes, a type of diabetes that develops during pregnancy, or gave birth to a baby weighing 9 pounds or more. You can’t change some of these risk factors, such as your age, family history, or race. However, you may be able to change some risk factors and prevent or delay type 2 diabetes by maintaining a healthy weight, being physically active, and stopping smoking. You may be able to prevent type 2 diabetes by maintaining a healthy weight and being physically active.",
+        "title": "Symptoms & Causes of Diabetes / What causes type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "H2D-014",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16569604000051186,
+        "input_tokens": 323,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11422872543335,
+        "reasoning": "off",
+        "seconds": 0.8128005100006703,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.612199320586335
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16465059100028157,
+        "input_tokens": 262,
+        "output_tokens": 249,
+        "peak_gpu_gib": 56.098957538604736,
+        "reasoning": "low",
+        "seconds": 26.604697329999908,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.359249493104489
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16198511499987944,
+        "input_tokens": 231,
+        "output": "{\n  \"translations\": [\n    \"According to NIDDK, a waist circumference greater than 102 cm (40 inch) in men indicates a higher risk of type 2 diabetes.\",\n    \"According to NIDDK, a waist circumference greater than 88 cm (35 inch) in non-pregnant women indicates a higher risk of type 2 diabetes.\"\n  ]\n}",
+        "output_tokens": 88,
+        "peak_gpu_gib": 56.090474128723145,
+        "reasoning": "off",
+        "seconds": 9.386420378999901,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.375245988010626
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16498074399987672,
+        "input_tokens": 248,
+        "output": "{\n  \"translations\": [\n    \"Theo NIDDK, vòng eo lớn hơn 102 cm (40 inch) ở nam giới cho thấy nguy cơ cao hơn về bệnh tiểu đường type 2.\",\n    \"Theo NIDDK, vòng eo lớn hơn 88 cm (35 inch) ở phụ nữ không mang thai cho thấy nguy cơ cao hơn về bệnh tiểu đường type 2.\"\n  ]\n}",
+        "output_tokens": 95,
+        "peak_gpu_gib": 56.09432029724121,
+        "reasoning": "off",
+        "seconds": 10.131375333000506,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.37681182243446
+      }
+    ],
+    "model_question": "Theo NIDDK, vòng eo bao nhiêu thì nguy cơ đái tháo đường cao hơn ở nam và ở nữ không mang thai?",
+    "omitted": [],
+    "question": "Theo NIDDK, vòng eo bao nhiêu thì nguy cơ đái tháo đường cao hơn ở nam và ở nữ không mang thai?",
+    "raw_answer": "Theo NIDDK, vòng eo lớn hơn 102 cm (40 inch) ở nam giới cho thấy nguy cơ đái tháo đường típ 2 cao hơn.\n- Theo NIDDK, vòng eo lớn hơn 88 cm (35 inch) ở nữ giới không mang thai cho thấy nguy cơ đái tháo đường típ 2 cao hơn.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the NIDDK (National Institute of Diabetes and Digestive and Kidney Diseases) criteria for waist circumference that indicates higher risk of type 2 diabetes in men and non-pregnant women.\n\nAccording to NIDDK, the threshold for increased risk of type 2 diabetes based on waist circumference is:\n- Men: >102 cm (40 inches)\n- Women: >88 cm (35 inches)\n\nThese are the standard cutoffs used by NIDDK for central obesity that indicates higher risk of type 2 diabetes and heart disease.\n\nLet me format the answer according to the instructions: straight to the point, one idea per sentence, with full subject, on one line, plain text with bullet points allowed, no bold, no headers, no tables.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "ca908fcbe8d51fa1ae2a39010978668b5e8f0fdf0235bd97311b003449012640",
+      "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+      "78e117e77809fbb9539a50db209f330bda151528e38856e07bf41a5c5bdd845f",
+      "293be3a73739b643c24311523292b5d7bf9396663b66ce85d99fb04bb2aa279b",
+      "4eb31f371fe1f135de8e891b8f7015fc56af0ccdc4cda75ef7e98d71b964870a",
+      "e2bb0836716a6a039f812fe120b80c3b2a4ee7644e8e06a60a79050f0859a866",
+      "9b00af2c967316c889a8de1cd0591b14af65357a2f7f263812edc77d23e02488",
+      "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 47.459,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 26.608,
+      "retrieve": 0.016,
+      "route": 0.816,
+      "verify": 19.941
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "ca908fcbe8d51fa1ae2a39010978668b5e8f0fdf0235bd97311b003449012640",
+            "score": 0.007204011741682974
+          },
+          {
+            "chunk_id": "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+            "score": 0.006172502818079342
+          },
+          {
+            "chunk_id": "78e117e77809fbb9539a50db209f330bda151528e38856e07bf41a5c5bdd845f",
+            "score": 0.005859002858050175
+          },
+          {
+            "chunk_id": "293be3a73739b643c24311523292b5d7bf9396663b66ce85d99fb04bb2aa279b",
+            "score": 0.00514686867285216
+          },
+          {
+            "chunk_id": "4eb31f371fe1f135de8e891b8f7015fc56af0ccdc4cda75ef7e98d71b964870a",
+            "score": 0.005
+          },
+          {
+            "chunk_id": "e2bb0836716a6a039f812fe120b80c3b2a4ee7644e8e06a60a79050f0859a866",
+            "score": 0.004739336492890996
+          },
+          {
+            "chunk_id": "9b00af2c967316c889a8de1cd0591b14af65357a2f7f263812edc77d23e02488",
+            "score": 0.0035971223021582736
+          },
+          {
+            "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+            "score": 0.003389830508474576
+          }
+        ],
+        "query": "Theo NIDDK, vòng eo bao nhiêu thì nguy cơ đái tháo đường cao hơn ở nam và ở nữ không mang thai?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo NIDDK, vòng eo lớn hơn 102 cm (40 inch) ở nam giới cho thấy nguy cơ đái tháo đường típ 2 cao hơn.\n- Theo NIDDK, vòng eo lớn hơn 88 cm (35 inch) ở nữ giới không mang thai cho thấy nguy cơ đái tháo đường típ 2 cao hơn.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "102",
+          "88"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "Theo NIDDK, vòng eo lớn hơn 102 cm (40 inch) ở nam giới cho thấy nguy cơ đái tháo đường típ 2 cao hơn.",
+          "- Theo NIDDK, vòng eo lớn hơn 88 cm (35 inch) ở nữ giới không mang thai cho thấy nguy cơ đái tháo đường típ 2 cao hơn."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, vòng eo lớn hơn 102 cm (40 inch) ở nam giới cho thấy nguy cơ đái tháo đường típ 2 cao hơn.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "102"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Theo NIDDK, vòng eo lớn hơn 102 cm (40 inch) ở nam giới cho thấy nguy cơ cao hơn về bệnh tiểu đường type 2.",
+            "binding": "not_table",
+            "english": "According to NIDDK, a waist circumference greater than 102 cm (40 inch) in men indicates a higher risk of type 2 diabetes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "claim": "Theo NIDDK, vòng eo lớn hơn 88 cm (35 inch) ở nữ giới không mang thai cho thấy nguy cơ đái tháo đường típ 2 cao hơn.",
+          "failure": "claim_not_verified",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "numbers_not_in_evidence": [
+            "88"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [],
+          "translation": {
+            "back_translation": "Theo NIDDK, vòng eo lớn hơn 88 cm (35 inch) ở phụ nữ không mang thai cho thấy nguy cơ cao hơn về bệnh tiểu đường type 2.",
+            "binding": "not_table",
+            "english": "According to NIDDK, a waist circumference greater than 88 cm (35 inch) in non-pregnant women indicates a higher risk of type 2 diabetes.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "899fce90c05039b394a13d7ae7e9fa9f4210fe50074b8c3d93fbaab8d2f12d29",
+  "run_key": "d42787576df99c8e8216d5542f842e8739a9490e41ec70296322b40d5f728643"
+}

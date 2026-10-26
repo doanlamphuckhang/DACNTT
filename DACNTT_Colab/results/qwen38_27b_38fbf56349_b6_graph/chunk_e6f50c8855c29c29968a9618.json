@@ -1,0 +1,101 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 439,
+        "output_tokens": 926,
+        "seconds": 100.13234096900123
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số phản ánh giá trị glucose huyết trung bình trong 3 tháng",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nồng độ glucose huyết trung bình tương quan với HbA1c",
+        "name": "glucose huyết trung bình",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp theo dõi nồng độ glucose huyết tại nhà",
+        "name": "tự đo đường huyết",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời điểm đo đường huyết cụ thể cho bệnh nhân ĐTĐ típ 2",
+        "name": "đo lúc đói",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời điểm đo đường huyết cụ thể cho bệnh nhân ĐTĐ típ 2",
+        "name": "đo sau ăn",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời điểm đo đường huyết cụ thể cho bệnh nhân ĐTĐ típ 2",
+        "name": "đo trước khi đi ngủ",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tương quan, thời gian 3 tháng",
+        "relation": "HbA1c là giá trị glucose huyết trung bình trong 3 tháng",
+        "source": "HbA1c",
+        "target": "glucose huyết trung bình"
+      },
+      {
+        "keywords": "số liệu, bảng 3",
+        "relation": "HbA1c 8% tương ứng với glucose huyết trung bình 10 mmol/L",
+        "source": "HbA1c",
+        "target": "glucose huyết trung bình"
+      },
+      {
+        "keywords": "số liệu, đơn vị mmol/mol",
+        "relation": "HbA1c 64 mmol/mol tương ứng với glucose huyết trung bình 10 mmol/L",
+        "source": "HbA1c",
+        "target": "glucose huyết trung bình"
+      },
+      {
+        "keywords": "khuyến cáo, dao động nhanh",
+        "relation": "Tốt nhất là tự đo đường huyết nhiều lần trong ngày để biết sự dao động của đường huyết",
+        "source": "glucose huyết trung bình",
+        "target": "tự đo đường huyết"
+      },
+      {
+        "keywords": "nhóm người bệnh, thời điểm đo",
+        "relation": "Đối với ĐTĐ típ 2 có thể đo đường huyết lúc đói",
+        "source": "ĐTĐ típ 2",
+        "target": "đo lúc đói"
+      },
+      {
+        "keywords": "nhóm người bệnh, thời điểm đo",
+        "relation": "Đối với ĐTĐ típ 2 có thể đo đường huyết sau ăn",
+        "source": "ĐTĐ típ 2",
+        "target": "đo sau ăn"
+      },
+      {
+        "keywords": "nhóm người bệnh, thời điểm đo",
+        "relation": "Đối với ĐTĐ típ 2 có thể đo đường huyết trước khi đi ngủ",
+        "source": "ĐTĐ típ 2",
+        "target": "đo trước khi đi ngủ"
+      },
+      {
+        "keywords": "điều kiện ổn định, tần suất",
+        "relation": "Khi glucose huyết đã tương đối ổn định, có thể đo glucose huyết với tần suất thưa hơn",
+        "source": "glucose huyết trung bình",
+        "target": "tự đo đường huyết"
+      }
+    ]
+  },
+  "result_sha256": "4ef28552feb41778b63d09608464c18dbccc1c736b6ec567797598e1f827d423",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

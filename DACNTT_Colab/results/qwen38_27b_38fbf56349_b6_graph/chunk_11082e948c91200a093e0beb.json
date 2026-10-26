@@ -1,0 +1,94 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 348,
+        "output_tokens": 783,
+        "seconds": 84.38623790999918
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc được sử dụng trong điều trị, cần giáo dục cách dùng cho bệnh nhân.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Bệnh nhân được giáo dục về việc sử dụng insulin.",
+        "name": "BN",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Người thân của bệnh nhân được giáo dục về việc sử dụng insulin.",
+        "name": "người nhà",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Kỹ thuật tiêm insulin tại nhà bằng bút tiêm hoặc ống tiêm.",
+        "name": "tự tiêm insulin tại nhà",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp, là yếu tố nguy cơ cần phòng tránh và xử trí.",
+        "name": "hạ glucose máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số đường huyết cần được theo dõi tại nhà.",
+        "name": "glucose huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hoạt động theo dõi chỉ số đường huyết tại nhà.",
+        "name": "tự theo dõi glucose huyết tại nhà",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biện pháp can thiệp sớm khi xảy ra cơn hạ đường huyết.",
+        "name": "xử trí sớm cơn hạ glucose máu",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "giáo dục, sử dụng, insulin",
+        "relation": "BN được giáo dục về cách sử dụng insulin.",
+        "source": "BN",
+        "target": "insulin"
+      },
+      {
+        "keywords": "giáo dục, sử dụng, insulin",
+        "relation": "Người nhà được giáo dục về cách sử dụng insulin.",
+        "source": "người nhà",
+        "target": "insulin"
+      },
+      {
+        "keywords": "tự tiêm, tại nhà, bút tiêm",
+        "relation": "BN được hướng dẫn cách tự tiêm insulin tại nhà.",
+        "source": "BN",
+        "target": "tự tiêm insulin tại nhà"
+      },
+      {
+        "keywords": "nhận biết, phòng tránh, yếu tố nguy cơ",
+        "relation": "BN được giáo dục nhận biết và phòng tránh các yếu tố nguy cơ gây hạ glucose máu.",
+        "source": "BN",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "tự theo dõi, glucose huyết, tại nhà",
+        "relation": "BN được hướng dẫn cách tự theo dõi glucose huyết tại nhà.",
+        "source": "BN",
+        "target": "tự theo dõi glucose huyết tại nhà"
+      },
+      {
+        "keywords": "xử trí sớm, cơn hạ glucose máu",
+        "relation": "BN được hướng dẫn cách xử trí sớm cơn hạ glucose máu.",
+        "source": "BN",
+        "target": "xử trí sớm cơn hạ glucose máu"
+      }
+    ]
+  },
+  "result_sha256": "b0065f17cd26e0cf78c981e7575ca5092bd19ae61bf010c87ec5c1eb01a528c0",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

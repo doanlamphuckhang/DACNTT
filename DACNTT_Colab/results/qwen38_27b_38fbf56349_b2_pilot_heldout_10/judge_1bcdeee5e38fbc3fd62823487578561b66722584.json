@@ -1,0 +1,36 @@
+{
+  "result": {
+    "failed": false,
+    "grades": {
+      "Y1": {
+        "grade": "du",
+        "sentences": [
+          1
+        ]
+      },
+      "Y2": {
+        "grade": "du",
+        "sentences": [
+          1,
+          4
+        ]
+      },
+      "Y3": {
+        "grade": "du",
+        "sentences": [
+          3
+        ]
+      }
+    },
+    "parts": [
+      0,
+      1,
+      1
+    ],
+    "retries": 0,
+    "sentences": 6,
+    "violations": []
+  },
+  "result_sha256": "1bd741ccbb2f17e493e8518771ac4e42facce06f80ef19871217d71e62fd0d95",
+  "run_key": "d42787576df99c8e8216d5542f842e8739a9490e41ec70296322b40d5f728643"
+}

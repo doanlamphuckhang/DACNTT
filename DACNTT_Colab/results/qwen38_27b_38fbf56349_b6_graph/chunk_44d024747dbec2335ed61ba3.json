@@ -1,0 +1,101 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 416,
+        "output_tokens": 861,
+        "seconds": 92.59504316699895
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thiết bị đo huyết áp được khuyến cáo sử dụng",
+        "name": "huyết áp kế thủy ngân",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thiết bị đo huyết áp được khuyến cáo sử dụng",
+        "name": "huyết áp kế đồng hồ",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thiết bị đo huyết áp loại đo ở cánh tay",
+        "name": "huyết áp kế điện tử",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Bệnh lý là đối tượng của hướng dẫn chẩn đoán và điều trị",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số đo để xác định kích thước bao đo phù hợp",
+        "name": "chu vi cánh tay",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bộ phận của huyết áp kế tiếp xúc với cánh tay",
+        "name": "bao đo",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Vị trí mốc để đặt máy đo ngang mức",
+        "name": "tim",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, thiết bị đo",
+        "relation": "Sử dụng huyết áp kế thủy ngân để chẩn đoán và điều trị",
+        "source": "tăng huyết áp",
+        "target": "huyết áp kế thủy ngân"
+      },
+      {
+        "keywords": "chẩn đoán, thiết bị đo",
+        "relation": "Sử dụng huyết áp kế đồng hồ để chẩn đoán và điều trị",
+        "source": "tăng huyết áp",
+        "target": "huyết áp kế đồng hồ"
+      },
+      {
+        "keywords": "chẩn đoán, thiết bị đo",
+        "relation": "Sử dụng huyết áp kế điện tử loại đo ở cánh tay để chẩn đoán và điều trị",
+        "source": "tăng huyết áp",
+        "target": "huyết áp kế điện tử"
+      },
+      {
+        "keywords": "kích thước, chuẩn đo",
+        "relation": "Bề dài bao đo tối thiểu bằng 80% chu vi cánh tay",
+        "source": "huyết áp kế thủy ngân",
+        "target": "chu vi cánh tay"
+      },
+      {
+        "keywords": "kích thước, chuẩn đo",
+        "relation": "Bề rộng bao đo tối thiểu bằng 40% chu vi cánh tay",
+        "source": "huyết áp kế thủy ngân",
+        "target": "chu vi cánh tay"
+      },
+      {
+        "keywords": "kích thước, chuẩn đo",
+        "relation": "Bề dài bao đo tối thiểu bằng 80% chu vi cánh tay",
+        "source": "huyết áp kế đồng hồ",
+        "target": "chu vi cánh tay"
+      },
+      {
+        "keywords": "kích thước, chuẩn đo",
+        "relation": "Bề dài bao đo tối thiểu bằng 80% chu vi cánh tay",
+        "source": "huyết áp kế điện tử",
+        "target": "chu vi cánh tay"
+      },
+      {
+        "keywords": "vị trí, kỹ thuật đo",
+        "relation": "Đặt máy hoặc mốc 0 của thang đo ngang mức với tim",
+        "source": "bao đo",
+        "target": "tim"
+      }
+    ]
+  },
+  "result_sha256": "b8e7ae685f61ce624569b03cc45d1e422b1a84aa037c016ceee84523f1bb7e3c",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 342,
+        "output_tokens": 563,
+        "seconds": 60.73451549699894
+      }
+    ],
+    "entities": [
+      {
+        "description": "Quy trình kiểm tra sức khỏe định kỳ",
+        "name": "tầm soát",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Trạng thái không phát hiện bất thường trong lần tầm soát đầu",
+        "name": "kết quả bình thường",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biến chứng mắt do đái tháo đường",
+        "name": "biến chứng võng mạc do ĐTĐ",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đối tượng được thực hiện tầm soát",
+        "name": "người bệnh",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tần suất tầm soát định kỳ",
+        "name": "mỗi 1-2 năm một lần",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chuyên gia quyết định tần suất theo dõi",
+        "name": "bác sĩ chuyên khoa mắt",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tầm soát đầu, kết quả",
+        "relation": "Lần tầm soát đầu tiên có thể cho kết quả bình thường",
+        "source": "tầm soát",
+        "target": "kết quả bình thường"
+      },
+      {
+        "keywords": "không có biến chứng, võng mạc",
+        "relation": "Kết quả bình thường đồng nghĩa với không có biến chứng võng mạc do ĐTĐ",
+        "source": "kết quả bình thường",
+        "target": "biến chứng võng mạc do ĐTĐ"
+      },
+      {
+        "keywords": "tần suất, định kỳ",
+        "relation": "Người bệnh được tầm soát mỗi 1-2 năm một lần nếu kết quả đầu bình thường",
+        "source": "người bệnh",
+        "target": "mỗi 1-2 năm một lần"
+      },
+      {
+        "keywords": "quyết định, theo dõi",
+        "relation": "Bác sĩ chuyên khoa mắt quyết định việc theo dõi sát hơn",
+        "source": "bác sĩ chuyên khoa mắt",
+        "target": "tầm soát"
+      }
+    ]
+  },
+  "result_sha256": "e1f50c55325f1af97c3cb66a2d41d1db0dcfe708225d605e45aefffa940f255d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

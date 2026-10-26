@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 466,
+        "output_tokens": 1353,
+        "seconds": 145.9946213539988
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc có thể tiêm bắp, cần mang theo cho bệnh nhân đái tháo đường dùng insulin.",
+        "name": "glucagon",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm bệnh nhân cần mang theo glucagon và biết cách tiêm.",
+        "name": "bệnh nhân đái tháo đường đang dung insulin",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số cần kiểm tra mỗi giờ cho tới khi ổn định.",
+        "name": "đường máu mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Loại insulin có thời gian tác dụng đỉnh từ 30 phút tới 1-2 giờ.",
+        "name": "insulin lispro",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin có thời gian tác dụng đỉnh từ 30 phút tới 1-2 giờ.",
+        "name": "insulin aspart",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin có thời gian tác dụng đỉnh từ 2 – 4 giờ.",
+        "name": "regular insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin có thời gian tác dụng đỉnh từ 6 – 8 giờ.",
+        "name": "NPH",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin không có hoạt động đỉnh và không gây hạ đường máu.",
+        "name": "insulin glargine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin tác dụng chậm có thời gian tác dụng đỉnh.",
+        "name": "lente",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin tác dụng chậm có thời gian tác dụng đỉnh.",
+        "name": "ultralente",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc uống hạ đường máu, bệnh nhân dùng cần theo dõi trong bệnh viện.",
+        "name": "thuốc sulfonylurea",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng cần theo dõi và xử trí, không do insulin glargine gây ra.",
+        "name": "hạ đường máu",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đái tháo đường, insulin, glucagon, tiêm bắp",
+        "relation": "Cần luôn mang theo glucagon và biết cách tiêm nếu cần.",
+        "source": "bệnh nhân đái tháo đường đang dung insulin",
+        "target": "glucagon"
+      },
+      {
+        "keywords": "theo dõi, đường máu, glucose, ổn định",
+        "relation": "Cần kiểm tra đường máu mao mạch mỗi giờ cho tới khi nồng độ glucose máu ổn định.",
+        "source": "bệnh nhân đái tháo đường đang dung insulin",
+        "target": "đường máu mao mạch"
+      },
+      {
+        "keywords": "insulin lispro, thời gian tác dụng, đỉnh",
+        "relation": "Có thời gian tác dụng đỉnh từ 30 phút tới 1-2 giờ, cần theo dõi qua khoảng thời gian này.",
+        "source": "insulin lispro",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "insulin aspart, thời gian tác dụng, đỉnh",
+        "relation": "Có thời gian tác dụng đỉnh từ 30 phút tới 1-2 giờ, cần theo dõi qua khoảng thời gian này.",
+        "source": "insulin aspart",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "regular insulin, thời gian tác dụng, đỉnh",
+        "relation": "Có thời gian tác dụng đỉnh từ 2 – 4 giờ, cần theo dõi qua khoảng thời gian này.",
+        "source": "regular insulin",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "NPH, thời gian tác dụng, đỉnh",
+        "relation": "Có thời gian tác dụng đỉnh từ 6 – 8 giờ, cần theo dõi qua khoảng thời gian này.",
+        "source": "NPH",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "insulin glargine, không gây, hạ đường máu",
+        "relation": "Không có hoạt động đỉnh và nói chung bản thân nó không gây hạ đường máu.",
+        "source": "insulin glargine",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "lente, tác dụng chậm, theo dõi bệnh viện",
+        "relation": "Là insulin tác dụng chậm có thời gian tác dụng đỉnh, bệnh nhân dùng cần được theo dõi trong bệnh viện.",
+        "source": "lente",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "ultralente, tác dụng chậm, theo dõi bệnh viện",
+        "relation": "Là insulin tác dụng chậm có thời gian tác dụng đỉnh, bệnh nhân dùng cần được theo dõi trong bệnh viện.",
+        "source": "ultralente",
+        "target": "hạ đường máu"
+      },
+      {
+        "keywords": "sulfonylurea, theo dõi bệnh viện, hạ đường máu",
+        "relation": "Bệnh nhân uống thuốc này cần phải được theo dõi trong bệnh viện.",
+        "source": "thuốc sulfonylurea",
+        "target": "hạ đường máu"
+      }
+    ]
+  },
+  "result_sha256": "fb2c829baa9e08aa421e3abf668d73e54d07d01a6e9c486a8197c07a773c9d6a",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 323,
+        "output_tokens": 589,
+        "seconds": 63.75537313899986
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm người bệnh được áp dụng quy trình khám và đánh giá toàn diện.",
+        "name": "Người bệnh ĐTĐ",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng bệnh lý hoặc giai đoạn điều trị cụ thể của người bệnh.",
+        "name": "Giai đoạn mới phát hiện, đang điều chỉnh thuốc",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm người bệnh có tình trạng bệnh ổn định.",
+        "name": "BN ổn định",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tần suất tái khám áp dụng cho giai đoạn mới phát hiện hoặc đang điều chỉnh thuốc.",
+        "name": "Tái khám 0,5-1 tháng/lần",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tần suất khám định kỳ áp dụng cho người bệnh ổn định.",
+        "name": "Khám định kỳ mỗi 1-2 tháng/lần",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ĐTĐ, giai đoạn điều trị",
+        "relation": "Người bệnh ĐTĐ có thể ở giai đoạn mới phát hiện hoặc đang điều chỉnh thuốc.",
+        "source": "Người bệnh ĐTĐ",
+        "target": "Giai đoạn mới phát hiện, đang điều chỉnh thuốc"
+      },
+      {
+        "keywords": "tần suất tái khám, điều chỉnh thuốc",
+        "relation": "Ở giai đoạn mới phát hiện hoặc đang điều chỉnh thuốc, người bệnh cần tái khám 0,5-1 tháng/lần.",
+        "source": "Giai đoạn mới phát hiện, đang điều chỉnh thuốc",
+        "target": "Tái khám 0,5-1 tháng/lần"
+      },
+      {
+        "keywords": "ĐTĐ, tình trạng ổn định",
+        "relation": "Người bệnh ĐTĐ có thể thuộc nhóm BN ổn định.",
+        "source": "Người bệnh ĐTĐ",
+        "target": "BN ổn định"
+      },
+      {
+        "keywords": "tần suất khám, bệnh nhân ổn định",
+        "relation": "BN ổn định cần khám định kỳ mỗi 1-2 tháng/lần.",
+        "source": "BN ổn định",
+        "target": "Khám định kỳ mỗi 1-2 tháng/lần"
+      }
+    ]
+  },
+  "result_sha256": "b78fc47cbdf8e8a308413650ea688ac2e07b40925b4bc186bf55127d6ade9594",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

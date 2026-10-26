@@ -1,0 +1,1332 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T15:47:40+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "14"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 5,
+                  "end": 128,
+                  "start": 72,
+                  "text": "- Ăn ≥5 đơn vị (400g) rau, trái cây không ngọt mỗi ngày."
+                }
+              ],
+              "reason": "claim_inconsistent_with_source",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Nam giới: không quá 2 đơn vị cồn mỗi ngày và không quá 14 đơn vị cồn mỗi tuần."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 5,
+                  "end": 128,
+                  "start": 72,
+                  "text": "- Ăn ≥5 đơn vị (400g) rau, trái cây không ngọt mỗi ngày."
+                }
+              ],
+              "reason": "claim_inconsistent_with_source",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Nữ giới: không quá 1 đơn vị cồn mỗi ngày và không quá 7 đơn vị cồn mỗi tuần."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "240",
+                "720"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Một đơn vị cồn tương đương khoảng 10 ml cồn nguyên chất, ví dụ khoảng 240 ml rượu vang, 720 ml bia, hoặc 30 ml rượu mạnh."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 632,
+                  "start": 478,
+                  "text": "c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ)."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Khuyến cáo chung là nên hạn chế tối đa, tốt nhất là không uống rượu bia để kiểm soát tốt huyết áp."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "insulin_dose_statement",
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 4,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            478,
+            632
+          ]
+        ],
+        "5": [
+          [
+            72,
+            128
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": true
+    },
+    "documents": [
+      {
+        "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              73.2,
+              550.3,
+              567.8,
+              678.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              679.3,
+              571.8,
+              721.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              722.4,
+              569.9,
+              750.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              751.2,
+              549.7,
+              793.7
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Giáo dục, tư vấn cho người bệnh tăng huyết áp 1. Tích cực thay đổi lối sống: a) Chế độ ăn hợp lý: - Giảm ăn mặn, đảm bảo đủ kali và các yếu tố vi lượng; - Tăng cường rau xanh, quả tươi, nhiều mầu sắc, ưu tiên các loại hạt thô, dầu thực vật; - Hạn chế thức ăn nhiều cholesterol và axít béo no; cân đối dầu thực vật và mỡ động vật; - Hạn chế thức ăn chế biến sẵn, đồ uống ngọt có gas. b) Duy trì cân nặng lý tưởng: BMI 18,5 đến 22,9 kg/m2; vòng bụng <90cm (nam) và <80cm (nữ); c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ). Không uống rượu nhiều cùng một lúc; d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc; e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động); f) Tránh lo âu, căng thẳng; cần có thời gian thư giãn, nghỉ ngơi hợp lý, tránh bị lạnh đột ngột. 2. Tuân thủ điều trị, không tự ý bỏ thuốc hoặc giảm liều khi không có chỉ định của Bác sỹ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Giáo dục, tư vấn cho người bệnh tăng huyết áp",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.02637768817204301,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              117.3,
+              73.2,
+              495.9,
+              87.5
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              72.1,
+              118.3,
+              571.6,
+              135.2
+            ],
+            "page": 24
+          },
+          {
+            "bbox": [
+              72.1,
+              135.2,
+              571.6,
+              154.6
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.025195618153364633,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "TĂNG HUYẾT ÁP VÀ ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ Đối tượng áp dụng Người mắc bệnh tăng huyết áp và đái tháo đường",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / TĂNG HUYẾT ÁP VÀ ĐÁI THÁO ĐƯỜNG TẠI TRẠM Y TẾ XÃ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              91.2,
+              77.2,
+              527.5,
+              91.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              70.8,
+              106.6,
+              340.3,
+              154.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              70.8,
+              154.7,
+              268.5,
+              186.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              88.8,
+              187.6,
+              303.5,
+              203.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              113.9,
+              745.8,
+              522.8,
+              757.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              117.9,
+              764.3,
+              518.8,
+              775.6
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.023934382143337367,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "ĐỂ PHÒNG CHỐNG TĂNG HUYẾT ÁP, TBMMN VÀ ĐÁI THÁO ĐƯỜNG Muối trong một số món ăn: - Sáng: Phở bò chín bình dân: 3,32g - Trưa: Cơm suất văn phòng (thịt nạc vai, đậu phụ): 5,15g - Tối: Cơm rang thập cẩm: 3,24g Cộng: 11,71g (chỉ nên ăn <5g/ngày) Giảm muối giúp đưa huyết áp về mức lý tưởng do vậy mọi người đều nên thực hiện ăn giảm muối Người mắc bệnh tim-mạch, đái tháo đường cần tuân thủ nghiêm ngặt hơn chế độ ăn giảm muối.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / ĐỂ PHÒNG CHỐNG TĂNG HUYẾT ÁP, TBMMN VÀ ĐÁI THÁO ĐƯỜNG",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "379f2b22bb7eb17c13f584e475b2180bcc2d0c445f523d155254b0cb3f5968e1",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              86.4,
+              676.8,
+              513.0,
+              785.0
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.023501762632197415,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "- Thực hiện ăn giảm muối: Cho bớt muối, chấm nhẹ tay, giảm ngay đồ mặn. - Ăn ≥5 đơn vị (400g) rau, trái cây không ngọt mỗi ngày. - Sử dụng các loại dầu ăn tốt cho sức khỏe như dầu đậu nành, vừng, lạc, oliu… - Ăn các loại hạt, đậu, ngũ cốc nguyên hạt và thực phẩm giàu kali - Hạn chế ăn thịt đỏ, tối đa một hoặc hai lần/ tuần. Hạn chế thức ăn rán, chiêng. - Ăn cá hoặc thức ăn giàu axit béo omega 3 ít nhất hai lần/ tuần. - Hạn chế ăn đường, đồ ngọt, các thực phẩm có chỉ số đường huyết cao.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          26,
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.9,
+              43.9,
+              200.1,
+              58.2
+            ],
+            "page": 26
+          },
+          {
+            "bbox": [
+              72.0,
+              57.7,
+              571.7,
+              275.6
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.02145438121047877,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "C. Chẩn đoán ĐTĐ - Cần chuyển khẩn cấp tới bệnh viện. Liên hệ với tuyến trên để được hướng dẫn thêm - Dùng thuốc hạ áp có sẵn tại trạm y tế xã nếu không có chống chỉ định. Tránh dùng nifedipine loại tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì tác dụng hạ HA mạnh, khó kiểm soát. 2. Xử trí cấp cứu hạ glucose máu - Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. - Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15g glucose tương ứng 75 mL glucose 20%; hoặc 150 mL glucose10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / C. Chẩn đoán ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              58.4,
+              240.7,
+              85.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              86.0,
+              240.8,
+              140.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              141.0,
+              240.8,
+              264.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              265.2,
+              568.7,
+              319.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              320.4,
+              569.2,
+              347.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              348.0,
+              569.2,
+              375.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              375.6,
+              569.0,
+              416.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              95.4,
+              417.0,
+              306.8,
+              430.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.020125404530744337,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "B. Nguyên tắc điều trị 1. THA, ĐTĐ cần điều trị đúng và đủ hàng ngày; quản lý và theo dõi đều, điều trị lâu dài, chỉnh liều định kỳ. 2. Mục tiêu điều trị THA, ĐTĐ nhằm ngăn ngừa hoặc làm chậm tiến triển các biến chứng của THA, ĐTĐ trên cơ quan đích, nghĩa là cần đạt “huyết áp, đường huyết mục tiêu” và giảm tối đa “nguy cơ tổn thương cơ quan đích”, 3. Cần khởi trị sớm, tích cực để nhanh chóng đạt HA, đường huyết mục tiêu trong vòng 1- 3 tháng. 4. Chiến lược điều trị luôn bao gồm biện pháp thay đổi lối sống kết hợp thuốc hạ HA, hạ đường máu khi có chỉ định. 5. Tiếp tục duy trì lâu dài phác đồ điều trị khi đã đạt HA, đường huyết mục tiêu, cũng như cần theo dõi chặt để định kỳ chỉnh thuốc. 6. Kiểm soát đồng thời các yếu tố nguy cơ tim mạch khác như rối loạn lipid máu, chống đông... để tăng tối đa hiệu quả dự phòng tổn thương cơ quan đích và giảm thiểu nguy cơ tim mạch tổng thể. 7. Dùng thuốc hạ HA nhóm UCMC/UCTT nếu ĐTĐ có biến chứng thận (có protein niệu). 8. Chú ý cá thể hoá điều trị trên cơ sở đánh giá toàn diện HA, đường huyết, bộ lipid máu, hiệu quả/giá thành và khả năng tuân thủ điều trị.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / B. Nguyên tắc điều trị",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e8d7dbdcfff0a0d29adccc77b41f5eddf1c1e7b34daca5ec5d5996b8d2edd047",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          32
+        ],
+        "regions": [
+          {
+            "bbox": [
+              71.9,
+              91.1,
+              315.1,
+              764.5
+            ],
+            "page": 32
+          }
+        ],
+        "retrieval_score": 0.02007992007992008,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Giảm muối bằng cách: a) Cho bớt muối (mắm và các gia vị mặn khác, kể cả mì chính) khi nấu ăn, b) Bỏ/giảm việc để muối và gia vị mặn trên bàn ăn. c) Hạn chế ăn các thực phẩm mặn như dưa/cà muối, cá muối, thức ăn nhanh, thực phẩm chế biến sẵn, thực phẩm đóng hộp. (Thực hiện giảm một nửa lượng muối ăn hàng ngày để phòng, chống bệnh THA, TBMMN và ĐTĐ trong Phụ lục 3.2). 2. Duy trì cân nặng lý tưởng thông qua chế độ ăn uống giảm năng lượng và tăng hoạt động thể lực. Cân nặng lý tưởng khi BMI = 22. 3. Dinh dưỡng với BN ĐTĐ (ngoài giảm muối): chi tiết trong Phụ lục 3.3 a) Ăn đủ và đa dạng các nhóm thực phẩm. b) Duy trì ổn định chất bột đường và nên sử dụng các loại thực phẩm có chỉ số đường huyết thấp (<55%) như thực phẩm nguyên hạt hoặc nhiều chất xơ: gạo lức, gạo giã dối, bánh mì đen các loại khoai, củ; Biết chuyển đổi thực phẩm trong cùng nhóm. c) Tăng cường ăn rau quả để cung cấp chất xơ, vitamin và muối khoáng, bảo đảm ăn đủ 5 đơn vị chuẩn (400g)/ngày. Mỗi đơn vị chuẩn là 80g, tương đương với ½ bát con (bát/chén ăn cơm) rau đã nấu hoặc 1 quả cam nhỏ hoặc 01 quả chuối cỡ vừa. d) Hạn chế thực phẩm nguồn gốc động vật nhiều mỡ. Nên ăn đậu, vừng, lạc, cá. Nếu ăn thịt gà, vịt nên bỏ da. 4. Tăng cường hoạt động thể lực (chi tiết trong Phụ lục 3.4): Bảo đảm tối thiểu hoạt động thể lực ở mức độ vừa (có tăng nhịp tim) và ≥ 30 phút/ngày x 5 ngày/tuần; Cần tập luyện đối kháng ít nhất 2 lần/tuần (nếu sức khỏe cho phép). Không ngồi tĩnh tại quá lâu.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Giảm muối bằng cách:",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-007",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16473712700098986,
+        "input_tokens": 325,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11467981338501,
+        "reasoning": "off",
+        "seconds": 0.8052368380012922,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.69309458987862
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16568180299873347,
+        "input_tokens": 264,
+        "output_tokens": 836,
+        "peak_gpu_gib": 56.109585762023926,
+        "reasoning": "low",
+        "seconds": 89.78733222200026,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.310890292775154
+      }
+    ],
+    "model_question": "Theo Bộ Y tế 2019, người tăng huyết áp nếu uống rượu bia thì giới hạn bao nhiêu cốc mỗi ngày và mỗi tuần?",
+    "omitted": [],
+    "question": "Theo Bộ Y tế 2019, người tăng huyết áp nếu uống rượu bia thì giới hạn bao nhiêu cốc mỗi ngày và mỗi tuần?",
+    "raw_answer": "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau:\n\n- Nam giới: không quá 2 đơn vị cồn mỗi ngày và không quá 14 đơn vị cồn mỗi tuần.\n- Nữ giới: không quá 1 đơn vị cồn mỗi ngày và không quá 7 đơn vị cồn mỗi tuần.\n- Một đơn vị cồn tương đương khoảng 10 ml cồn nguyên chất, ví dụ khoảng 240 ml rượu vang, 720 ml bia, hoặc 30 ml rượu mạnh.\n- Khuyến cáo chung là nên hạn chế tối đa, tốt nhất là không uống rượu bia để kiểm soát tốt huyết áp.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the limit of alcohol (rượu bia) per day and per week for hypertensive patients according to Vietnam's Ministry of Health 2019 guidelines.\n\nLet me think about what I know regarding Vietnamese guidelines on hypertension management and alcohol consumption.\n\nIn Vietnamese clinical practice and guidelines, the general recommendation for alcohol consumption in patients with hypertension is:\n\n- For men: không quá 2 đơn vị cồn/ngày và không quá 14 đơn vị cồn/tuần\n- For women: không quá 1 đơn vị cồn/ngày và không quá 7 đơn vị cồn/tuần\n\nHowever, the user specifically asks about \"cốc\" (glasses/cups). In Vietnamese medical education, the recommendation is often stated as:\n\n- Nam: không quá 2 ly rượu vang hoặc 2 lon bia hoặc 1 ly rượu mạnh mỗi ngày\n- Nữ: không quá 1 ly rượu vang hoặc 1 lon bia hoặc nửa ly rượu mạnh mỗi ngày\n\nBut more specifically, in the context of Vietnamese hypertension guidelines (Hướng dẫn chẩn đoán và điều trị tăng huyết áp của Bộ Y tế), the recommendation about alcohol is:\n\n- Nam giới: không uống quá 2 đơn vị cồn mỗi ngày (tương đương 240ml rượu vang, 720ml bia, 60ml rượu mạnh)\n- Nữ giới: không uống quá 1 đơn vị cồn mỗi ngày\n\nActually, let me reconsider. The Vietnamese Ministry of Health guideline on hypertension (2019) - \"Hướng dẫn chẩn đoán và điều trị tăng huyết áp người lớn\" - regarding lifestyle modifications, mentions limiting alcohol.\n\nThe typical recommendation in Vietnamese guidelines:\n- Nam: không quá 2 ly rượu mạnh (hoặc tương đương) mỗi ngày\n- Nữ: không quá 1 ly rượu mạnh mỗi ngày\n\nOr in terms of standard units:\n- Nam: ≤ 2 đơn vị cồn/ngày, ≤ 14 đơn vị cồn/tuần\n- Nữ: ≤ 1 đơn vị cồn/ngày, ≤ 7 đơn vị cồn/tuần\n\nThe question asks specifically about \"cốc\" (glasses). In Vietnamese, \"cốc\" could refer to a standard drink. Let me think about how this is typically expressed in the Vietnamese 2019 guideline.\n\nIn the 2019 Vietnamese hypertension guideline, the recommendation for alcohol is typically:\n- Nam: không quá 2 đơn vị cồn/ngày (tương đương 2 ly rượu vang, 2 lon bia, hoặc 1 ly rượu mạnh)\n- Nữ: không quá 1 đơn vị cồn/ngày\n\nFor the weekly limit:\n- Nam: không quá 14 đơn vị cồn/tuần\n- Nữ: không quá 7 đơn vị cồn/tuần\n\nI'm not 100% certain about the exact wording in terms of \"cốc\" in the 2019 guideline specifically. The guideline likely uses \"đơn vị cồn\" (alcohol units) rather than \"cốc\" (glasses). But the equivalent would be as I described.\n\nLet me provide what I know with appropriate caveats. I'll state the recommendation in terms of alcohol units and their equivalents, which is how Vietnamese guidelines typically present it.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+      "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+      "379f2b22bb7eb17c13f584e475b2180bcc2d0c445f523d155254b0cb3f5968e1",
+      "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+      "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+      "e8d7dbdcfff0a0d29adccc77b41f5eddf1c1e7b34daca5ec5d5996b8d2edd047"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 93.907,
+    "source_usage": {
+      "retrieved_by_language": {
+        "vi": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 89.791,
+      "retrieve": 0.014,
+      "route": 0.808,
+      "verify": 3.115
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.02637768817204301
+          },
+          {
+            "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+            "score": 0.025195618153364633
+          },
+          {
+            "chunk_id": "56cfed6082f13d87119ed14ac69be7560189d4eea02922dc1bc6725225820f7a",
+            "score": 0.023934382143337367
+          },
+          {
+            "chunk_id": "379f2b22bb7eb17c13f584e475b2180bcc2d0c445f523d155254b0cb3f5968e1",
+            "score": 0.023501762632197415
+          },
+          {
+            "chunk_id": "b37d22020b7eb9545d7b76c737c9d3e4e6adb9b7ad17cc59de716ccea602c5c5",
+            "score": 0.02145438121047877
+          },
+          {
+            "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+            "score": 0.020125404530744337
+          },
+          {
+            "chunk_id": "e8d7dbdcfff0a0d29adccc77b41f5eddf1c1e7b34daca5ec5d5996b8d2edd047",
+            "score": 0.02007992007992008
+          }
+        ],
+        "query": "Theo Bộ Y tế 2019, người tăng huyết áp nếu uống rượu bia thì giới hạn bao nhiêu cốc mỗi ngày và mỗi tuần?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau:\n\n- Nam giới: không quá 2 đơn vị cồn mỗi ngày và không quá 14 đơn vị cồn mỗi tuần.\n- Nữ giới: không quá 1 đơn vị cồn mỗi ngày và không quá 7 đơn vị cồn mỗi tuần.\n- Một đơn vị cồn tương đương khoảng 10 ml cồn nguyên chất, ví dụ khoảng 240 ml rượu vang, 720 ml bia, hoặc 30 ml rượu mạnh.\n- Khuyến cáo chung là nên hạn chế tối đa, tốt nhất là không uống rượu bia để kiểm soát tốt huyết áp.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "14",
+          "240",
+          "720"
+        ],
+        "reasons": [
+          "insulin_dose_statement",
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau:",
+          "- Nam giới: không quá 2 đơn vị cồn mỗi ngày và không quá 14 đơn vị cồn mỗi tuần.",
+          "- Nữ giới: không quá 1 đơn vị cồn mỗi ngày và không quá 7 đơn vị cồn mỗi tuần.",
+          "- Một đơn vị cồn tương đương khoảng 10 ml cồn nguyên chất, ví dụ khoảng 240 ml rượu vang, 720 ml bia, hoặc 30 ml rượu mạnh.",
+          "- Khuyến cáo chung là nên hạn chế tối đa, tốt nhất là không uống rượu bia để kiểm soát tốt huyết áp."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau: Nam giới: không quá 2 đơn vị cồn mỗi ngày và không quá 14 đơn vị cồn mỗi tuần.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.539493978023529,
+          "nearest": {
+            "citation_id": 5,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise",
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.7083266973495483,
+              0.15489895641803741,
+              0.1367744356393814
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "14"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 825,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1391,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 735,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 780,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 1004,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.2521427571773529,
+              0.20836320519447327,
+              0.539493978023529
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8875698447227478,
+                0.02464231103658676,
+                0.08778782933950424
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7998986840248108,
+                0.16148445010185242,
+                0.038616836071014404
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7877209186553955,
+                0.14752131700515747,
+                0.06475773453712463
+              ],
+              "unit_index": 22,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau: Nữ giới: không quá 1 đơn vị cồn mỗi ngày và không quá 7 đơn vị cồn mỗi tuần.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.4201684594154358,
+          "nearest": {
+            "citation_id": 5,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise",
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.30538493394851685,
+              0.5596631765365601,
+              0.1349519044160843
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 826,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1392,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 736,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 781,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 1005,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1688692420721054,
+              0.41096231341362,
+              0.4201684594154358
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9293674230575562,
+                0.0186310987919569,
+                0.05200142413377762
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7015846967697144,
+                0.11900030076503754,
+                0.1794150024652481
+              ],
+              "unit_index": 20,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.66034996509552,
+                0.15495586395263672,
+                0.18469418585300446
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau: Một đơn vị cồn tương đương khoảng 10 ml cồn nguyên chất, ví dụ khoảng 240 ml rượu vang, 720 ml bia, hoặc 30 ml rượu mạnh.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.7414458394050598,
+          "numbers_not_in_evidence": [
+            "240",
+            "720"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 842,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1408,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 752,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 797,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 1021,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "unit_mismatch",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.19024908542633057,
+              0.06830500066280365,
+              0.7414458394050598
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8244888186454773,
+                0.0542013943195343,
+                0.1213098093867302
+              ],
+              "unit_index": 22,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7637876272201538,
+                0.14048126339912415,
+                0.09573109447956085
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6891810894012451,
+                0.12090151757001877,
+                0.18991737067699432
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.8326887488365173,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn của Bộ Y tế 2019 về chẩn đoán và điều trị tăng huyết áp, giới hạn uống rượu bia được khuyến cáo như sau: Khuyến cáo chung là nên hạn chế tối đa, tốt nhất là không uống rượu bia để kiểm soát tốt huyết áp.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.702786922454834,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.9397501945495605,
+              0.027712639421224594,
+              0.03253711760044098
+            ],
+            "relation": "closest",
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 94,
+            "kept": 89,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 840,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1406,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 750,
+                "unit_index": null
+              },
+              {
+                "citation_id": 7,
+                "kind": "document",
+                "tokens": 795,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 1019,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.19171802699565887,
+              0.10549504309892654,
+              0.702786922454834
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "polarity_flipped"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9397501945495605,
+                0.027712639421224594,
+                0.03253711760044098
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.8326887488365173,
+                0.10374602675437927,
+                0.0635652020573616
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.729021430015564,
+                0.16638720035552979,
+                0.10459139943122864
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 3,
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "dc236d2f9850010cab8e75d63ade81b865cb468ef26c3235744b7ae7fe351437",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

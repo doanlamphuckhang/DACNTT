@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 322,
+        "output_tokens": 529,
+        "seconds": 56.700350326000034
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh cần được quản lý thông qua kế hoạch tự chăm sóc.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Kế hoạch hành động để quản lý bệnh tiểu đường, bao gồm chăm sóc bàn chân.",
+        "name": "diabetes self-care plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Các bước chăm sóc bàn chân cần được đưa vào kế hoạch tự chăm sóc.",
+        "name": "foot care",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bác sĩ bàn chân, có thể là một phần của đội ngũ chăm sóc sức khỏe.",
+        "name": "podiatrist",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Đội ngũ chăm sóc sức khỏe phối hợp để lập kế hoạch tự chăm sóc.",
+        "name": "health care team",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "quản lý, kế hoạch hành động",
+        "relation": "Kế hoạch tự chăm sóc là kế hoạch hành động để quản lý bệnh tiểu đường.",
+        "source": "diabetes self-care plan",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "bao gồm, chăm sóc bàn chân",
+        "relation": "Kế hoạch tự chăm sóc nên bao gồm chăm sóc bàn chân.",
+        "source": "diabetes self-care plan",
+        "target": "foot care"
+      },
+      {
+        "keywords": "đội ngũ chăm sóc, chuyên gia",
+        "relation": "Bác sĩ bàn chân có thể là một phần của đội ngũ chăm sóc sức khỏe.",
+        "source": "podiatrist",
+        "target": "health care team"
+      },
+      {
+        "keywords": "phối hợp, lập kế hoạch",
+        "relation": "Đội ngũ chăm sóc sức khỏe phối hợp để lập kế hoạch tự chăm sóc.",
+        "source": "health care team",
+        "target": "diabetes self-care plan"
+      }
+    ]
+  },
+  "result_sha256": "c9347f79c76edfe3fafb5a87f4b38ca86c39971d1656c3e0acb991fa853f3ac1",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

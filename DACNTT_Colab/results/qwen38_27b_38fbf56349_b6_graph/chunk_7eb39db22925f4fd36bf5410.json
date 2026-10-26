@@ -1,0 +1,61 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 390,
+        "output_tokens": 487,
+        "seconds": 52.507619908999914
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 1, có thể đi kèm với bệnh tự miễn khác.",
+        "name": "Đái tháo đường típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2, hiếm khi đi kèm với bệnh tự miễn khác.",
+        "name": "Đái tháo đường típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các bệnh tự miễn khác có thể hiện diện cùng với đái tháo đường.",
+        "name": "bệnh tự miễn khác",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc insulin, việc sử dụng phụ thuộc vào bệnh cảnh lâm sàng.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng lâm sàng của bệnh nhân dùng để quyết định điều trị.",
+        "name": "bệnh cảnh lâm sàng",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phân biệt, tự miễn, típ 1",
+        "relation": "Đái tháo đường típ 1 có thể cùng hiện diện với bệnh tự miễn khác",
+        "source": "Đái tháo đường típ 1",
+        "target": "bệnh tự miễn khác"
+      },
+      {
+        "keywords": "phân biệt, tự miễn, típ 2",
+        "relation": "Đái tháo đường típ 2 hiếm khi cùng hiện diện với bệnh tự miễn khác",
+        "source": "Đái tháo đường típ 2",
+        "target": "bệnh tự miễn khác"
+      },
+      {
+        "keywords": "điều trị, insulin, lâm sàng",
+        "relation": "Điều trị dựa trên bệnh cảnh lâm sàng để quyết định có cần dùng ngay insulin hay không",
+        "source": "bệnh cảnh lâm sàng",
+        "target": "insulin"
+      }
+    ]
+  },
+  "result_sha256": "3ce78f726a885fa60dba618eaa091e79cd7bd3e73280570e13061b317dd5cf38",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

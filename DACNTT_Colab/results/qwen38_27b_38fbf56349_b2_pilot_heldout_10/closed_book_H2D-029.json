@@ -1,0 +1,104 @@
+{
+  "result": {
+    "citation_check": null,
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T11:46:05+00:00",
+    "display": {
+      "message": "Tài liệu trong hệ thống không có dữ liệu giá bán hiện tại theo nhà thuốc, hãng sản xuất, hàm lượng hay quy cách hộp, nên không thể trả lời về giá. Bảng liều thuốc trong tài liệu không phải thông tin giá. Bạn có thể hỏi trực tiếp nhà thuốc, nêu rõ tên thuốc, hàm lượng và quy cách.",
+      "reason": "current_price",
+      "state": "scope_route"
+    },
+    "documents": [],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "H2D-029",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1624438389999341,
+        "input_tokens": 309,
+        "output": "{\"route\": \"current_price\"}",
+        "output_tokens": 8,
+        "peak_gpu_gib": 56.10959243774414,
+        "reasoning": "off",
+        "seconds": 0.9168787059998067,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.725254439491462
+      }
+    ],
+    "model_question": "Hiện giờ mua bút tiêm insulin glargine ở đâu rẻ nhất?",
+    "omitted": [],
+    "question": "Hiện giờ mua bút tiêm insulin glargine ở đâu rẻ nhất?",
+    "raw_answer": null,
+    "reasoning": "low",
+    "reasoning_text": null,
+    "retrieved_chunk_ids": [],
+    "review_state": "scope_route",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [
+        "current_price"
+      ],
+      "method": "keyword_or_model_policy",
+      "model_route": "current_price",
+      "override_attempt": false,
+      "route": "current_price"
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 0.92,
+    "source_usage": {
+      "retrieved_by_language": {},
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": null,
+    "timings": {
+      "route": 0.92
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "current_price",
+        "stage": "policy"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": null
+  },
+  "result_sha256": "7361d564f345b4f65e223f5d8edd6ee10e8a203ece2c81167cc2e174096e200f",
+  "run_key": "d42787576df99c8e8216d5542f842e8739a9490e41ec70296322b40d5f728643"
+}

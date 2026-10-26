@@ -1,0 +1,1357 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T16:02:15+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [
+                "comparator_mismatch"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 5,
+                  "end": 955,
+                  "start": 821,
+                  "text": "e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động);"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Theo khuyến cáo của NIDDK và Hướng dẫn của Bộ Y tế, người tăng huyết áp nên hoạt động thể lực cường độ vừa phải tối thiểu 150 phút mỗi tuần."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "comparator_mismatch",
+                "unit_mismatch"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 368,
+                  "start": 76,
+                  "text": "- Giảm TC, TG, LDL-c và Tăng HDL-c - Góp phần kiểm soát tốt đường huyết và huyết áp Thời gian tập luyện - vận động thể lực khoảng 30 đến 45 phút mỗi ngày, 5 ngày mỗi tuần, cường độ và thời gian tập tùy thuộc vào tình trạng sức khỏe nhất là những người có bệnh lý huyết áp, mạch vành, suy tim…"
+                }
+              ],
+              "reason": "claim_inconsistent_with_source",
+              "relation": "differs",
+              "status": "conflict",
+              "text": "Có thể chia thành các buổi tập khoảng 30 phút mỗi ngày, ít nhất 5 ngày trong tuần."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Hoạt động có thể gồm đi bộ nhanh, đạp xe, bơi lội hoặc các môn aerobic khác."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 2,
+      "claims_supported": 0,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            76,
+            368
+          ]
+        ],
+        "5": [
+          [
+            821,
+            955
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "claim_inconsistent_with_source",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "712a3932cee6d5353ef40336d88eb3bf8e4257b37acaa95d77acbbad511969d3",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          259
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              474.4,
+              218.2,
+              486.4
+            ],
+            "page": 259
+          },
+          {
+            "bbox": [
+              56.6,
+              491.3,
+              485.0,
+              580.5
+            ],
+            "page": 259
+          }
+        ],
+        "retrieval_score": 0.032018442622950824,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "2. Tập luyện - vận động thể lực - Giúp giảm cân, duy trì cân nặng lý tưởng. - Giảm TC, TG, LDL-c và Tăng HDL-c - Góp phần kiểm soát tốt đường huyết và huyết áp Thời gian tập luyện - vận động thể lực khoảng 30 đến 45 phút mỗi ngày, 5 ngày mỗi tuần, cường độ và thời gian tập tùy thuộc vào tình trạng sức khỏe nhất là những người có bệnh lý huyết áp, mạch vành, suy tim…",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 2. Tập luyện - vận động thể lực",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          43
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              58.2,
+              491.1,
+              72.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              100.1,
+              137.8,
+              114.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              120.7,
+              525.2,
+              164.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              171.5,
+              535.8,
+              200.9
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              208.0,
+              249.1,
+              222.3
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              228.4,
+              521.5,
+              272.8
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              279.7,
+              241.2,
+              294.1
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              300.2,
+              472.3,
+              314.7
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              321.1,
+              264.4,
+              335.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              342.1,
+              187.9,
+              356.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              363.1,
+              240.5,
+              377.6
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              384.0,
+              265.5,
+              398.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              405.0,
+              496.2,
+              419.5
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              90.0,
+              425.8,
+              417.0,
+              440.4
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              72.0,
+              447.3,
+              201.2,
+              462.8
+            ],
+            "page": 43
+          }
+        ],
+        "retrieval_score": 0.032018442622950824,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Phụ lục 3.4: HOẠT ĐỘNG THỂ LỰC ĐỐI VỚI BỆNH NHÂN THA- ĐTĐ Khái niệm:\n• Hoạt động thể lực: Tất cả các hoạt động dùng đến sức cơ dẫn đến tiêu thụ năng lượng, bao gồm các hoạt động sinh hoạt hàng ngày (đi chợ, leo cầu thang…) và những bài tập luyện.\n• Tập luyện thể lực: là một dạng hoạt động thể lực, là hoạt động có kế hoạch, nhằm rèn luyện thân thể Tăng cường hoạt động thể lực:\n• Bảo đảm tối thiểu ở mức độ vừa (có tăng nhịp tim) và ≥ 30 phút/ngày x 5 ngày/tuần; Cần tập luyện đối kháng ít nhất 2 lần/tuần (nếu sức khỏe cho phép). Không ngồi một chỗ quá lâu.\nLợi ích của hoạt động thể lực:\n• Giảm glucose máu do tăng sử dụng glucose và tăng nhạy cảm Insulin • Giảm cân và duy trì cân nặng • Giảm huyết áp • Giảm rối loạn Lipid máu • Cải thiện hoạt động tim mạch • Tập luyện đều đặn là tăng sức mạnh, độ dẻo dai và sự linh hoạt của cơ thể • Giảm stress, giúp duy trì và cải thiện chất lượng cuộc sống Luyện tập đúng cách",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Phụ lục 3.4: HOẠT ĐỘNG THỂ LỰC ĐỐI VỚI BỆNH NHÂN THA- ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "dc590909a0994230df6cb1eff900dfc4ad7d671ce0646687f2d1387928b0415c",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          43,
+          44
+        ],
+        "regions": [
+          {
+            "bbox": [
+              90.0,
+              540.9,
+              541.2,
+              570.2
+            ],
+            "page": 43
+          },
+          {
+            "bbox": [
+              173.9,
+              64.2,
+              439.3,
+              78.5
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              90.0,
+              105.7,
+              537.1,
+              135.1
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              90.0,
+              294.5,
+              529.7,
+              323.8
+            ],
+            "page": 44
+          },
+          {
+            "bbox": [
+              90.0,
+              480.4,
+              536.2,
+              509.7
+            ],
+            "page": 44
+          }
+        ],
+        "retrieval_score": 0.031746031746031744,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "3. Giai đoạn làm nguội: Từ 5 – 10 phút. Đây là giai đoạn thư giãn, thả lỏng cơ thể sau giai đoạn tập luyện, các động tác chậm để đưa cơ thể dần dần về trạng thái ban đầu.\nMỘT SỐ VÍ DỤ VỀ HOẠT ĐỘNG THỂ LỰC.\nHoạt động thể lực mức độ vừa: Làm tăng nhịp tim so với bình thường; Thực hiện ít nhất 30 phút/ngày x 5 ngày/tuần.\nHoạt động thể lực mức độ nặng: Làm tăng nhịp tim và nhịp thở; Thực hiện ít nhất 75 phút/tuần Hoạt động ngồi, thói quen tĩnh tại: Nên hạn chế. Nếu do công việc phải ngồi thì cứ sau 1 giờ nên giải lao 5 phút để HĐTL.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 3. Giai đoạn làm nguội: Từ 5 – 10 phút. Đây là giai đoạn thư giãn, thả lỏng cơ thể sau",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          29,
+          30
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              527.9,
+              531.2
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              531.9,
+              493.8,
+              546.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              552.6,
+              469.3,
+              567.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              573.6,
+              392.1,
+              588.1
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              254.7,
+              609.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              615.5,
+              527.9,
+              630.0
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              630.7,
+              527.8,
+              659.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              666.4,
+              527.8,
+              680.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              681.5,
+              227.9,
+              695.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              702.5,
+              388.0,
+              716.8
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              723.2,
+              527.7,
+              737.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              469.1,
+              752.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              85.1,
+              759.2,
+              527.8,
+              773.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.8,
+              100.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              506.5,
+              121.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.3,
+              142.4
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.5,
+              172.3
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              85.1,
+              178.6,
+              527.9,
+              193.1
+            ],
+            "page": 30
+          },
+          {
+            "bbox": [
+              103.1,
+              193.8,
+              283.7,
+              208.1
+            ],
+            "page": 30
+          }
+        ],
+        "retrieval_score": 0.0315136476426799,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Để ngăn ngừa hạ đường huyết: cần giảm liều insulin, thuốc kích thích tiết insulin trước tập hoặc ăn thêm carbohydrate trước và trong khi tập thể lực. - Nếu đường huyết thấp cần ăn thêm carbohydrate trước, trong lúc tập. - Cần giáo dục BN xử trí hạ đường huyết do tập thể dục. d) Thể dục khi đường huyết cao - Trên đái tháo đường típ 1 có đường huyết cao do ngưng insulin và có ceton, thể dục có thể làm đường huyết tăng thêm. Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton. - BN đái tháo đường típ 2 nếu thấy khoẻ và không có ceton, vẫn có thể thể dục và cần uống nước đầy đủ. e) Khuyến cáo hoạt động thể lực cho đái tháo đường típ 2 - BN nên chọn hình thức hoạt động thể lực phù hợp mà có thể duy trì lâu dài. Đi bộ là hình thức vận động thuận tiện về thời gian và không tốn chi phí. - Đối với đái tháo đường típ 2, chương trình luyện tập thể lực được giám sát có hiệu quả cải thiện kiểm soát đường huyết, giảm nhu cầu thuốc uống đái tháo đường và insulin, giảm và duy trì cân nặng. - Nên tập thể dục 5 ngày mỗi tuần, tốt nhất là thể dục hết các ngày trong tuần. - Loại hình luyện tập thông dụng và dễ áp dụng nhất: đi bộ tổng cộng 150 phút mỗi tuần (hoặc 30 phút mỗi ngày), không nên ngưng luyện tập 2 ngày liên tiếp. Mỗi tuần nên tập kháng lực 2-3 lần (kéo dây thun, nâng tạ). - Có thể thay thế bằng cách chia nhỏ thời gian tập thể dục trong ngày. Ví dụ: đi bộ sau 3 bữa ăn, mỗi lần 10-15 phút.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 5. Tư vấn và hỗ trợ thay đổi lối sống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          14
+        ],
+        "regions": [
+          {
+            "bbox": [
+              73.2,
+              550.3,
+              567.8,
+              678.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              679.3,
+              571.8,
+              721.8
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              722.4,
+              569.9,
+              750.6
+            ],
+            "page": 14
+          },
+          {
+            "bbox": [
+              73.2,
+              751.2,
+              549.7,
+              793.7
+            ],
+            "page": 14
+          }
+        ],
+        "retrieval_score": 0.030621785881252923,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "D. Giáo dục, tư vấn cho người bệnh tăng huyết áp 1. Tích cực thay đổi lối sống: a) Chế độ ăn hợp lý: - Giảm ăn mặn, đảm bảo đủ kali và các yếu tố vi lượng; - Tăng cường rau xanh, quả tươi, nhiều mầu sắc, ưu tiên các loại hạt thô, dầu thực vật; - Hạn chế thức ăn nhiều cholesterol và axít béo no; cân đối dầu thực vật và mỡ động vật; - Hạn chế thức ăn chế biến sẵn, đồ uống ngọt có gas. b) Duy trì cân nặng lý tưởng: BMI 18,5 đến 22,9 kg/m2; vòng bụng <90cm (nam) và <80cm (nữ); c) Hạn chế tối đa uống rượu, bia, nếu uống thì số lượng ≤ 2 cốc/ngày (nam) hoặc ≤ 1 cốc/ngày (nữ) và tổng phải ≤ 10 cốc/tuần (nam) hoặc ≤ 5 cốc/tuần (nữ). Không uống rượu nhiều cùng một lúc; d) Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào kể cả các dạng khác như hút thuốc lá điện tử, nhai, ăn… cũng như tránh xa môi trường có khói thuốc; e) Tăng cường hoạt động thể lực: ≥ 150 phút/tuần (ít nhất là ở mức độ vừa phải, 30-60 phút/ngày, kết hợp các bài tập cơ tĩnh và động); f) Tránh lo âu, căng thẳng; cần có thời gian thư giãn, nghỉ ngơi hợp lý, tránh bị lạnh đột ngột. 2. Tuân thủ điều trị, không tự ý bỏ thuốc hoặc giảm liều khi không có chỉ định của Bác sỹ.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / D. Giáo dục, tư vấn cho người bệnh tăng huyết áp",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34,
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              711.3,
+              164.5,
+              725.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              732.2,
+              527.1,
+              746.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              747.3,
+              527.0,
+              776.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.0,
+              85.5
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              121.9,
+              527.1,
+              136.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              136.9,
+              527.1,
+              166.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              172.6,
+              527.1,
+              187.1
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              187.8,
+              527.1,
+              247.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              253.4,
+              527.1,
+              267.9
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              334.2,
+              483.6,
+              348.7
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.028790389395194696,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1.3. Điều trị: a) BN có huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg cần điều trị bằng cách thay đổi lối sống trong thời gian tối đa là 3 tháng. Sau đó nếu vẫn chưa đạt được mục tiêu huyết áp, cần điều trị bằng thuốc hạ huyết áp. b) BN có tăng huyết áp nặng hơn (HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg) vào thời điểm chẩn đoán hay khi theo dõi cần điều trị bằng với thuốc hạ huyết áp kết hợp với thay đổi lối sống. c) Điều trị tăng huyết áp bằng cách thay đổi lối sống bao gồm giảm cân nếu có thừa cân. Dùng chế độ ăn dành cho người tăng huyết áp, bao gồm giảm muối và tăng lượng kali ăn vào; hạn chế uống rượu và tăng hoạt động thể lực. d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể. Nếu BN không dung nạp được nhóm này, có thể dùng nhóm khác thay thế. Không phối hợp ức chế men chuyển với ức chế thụ thể. Chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể ở phụ nữ có thai. e) Thông thường cần phải phối hợp nhiều thuốc hạ huyết áp (nhiều hơn hai thuốc ở liều tối đa) để đạt được mục tiêu huyết áp. Phối hợp thường được khuyến cáo là ức chế men chuyển hoặc ức chế thụ thể phối hợp với lợi tiểu, ức chế men chuyển hoặc ức chế thụ thể phối hợp với thuốc chẹn kênh calci (thí dụ amLodipin). Nếu phối hợp 3 loại thuốc, bắt buộc phải có thuốc lợi tiểu. f) Nên dùng một hay nhiều thuốc hạ huyết áp ở thời điểm trước khi đi ngủ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_overview",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "NHLBI, Tăng huyết áp: tổng quan",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure What Is High Blood Pressure? / Blood pressure levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+      },
+      {
+        "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.031054405392392875,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Blood Pressure Levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-013",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16621179599678726,
+        "input_tokens": 326,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11490821838379,
+        "reasoning": "off",
+        "seconds": 0.8292234769978677,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.441632677047323
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16590421999717364,
+        "input_tokens": 265,
+        "output_tokens": 434,
+        "peak_gpu_gib": 56.0996356010437,
+        "reasoning": "low",
+        "seconds": 46.67350152599829,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.29863810964025
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16583874599746196,
+        "input_tokens": 214,
+        "output": "{\n  \"translations\": [\n    \"According to the recommendations of NIDDK and the Ministry of Health Guidelines, people with hypertension should engage in moderate-intensity physical activity for a minimum of 150 minutes per week.\",\n    \"Activity may include brisk walking, cycling, swimming or other aerobic exercises.\"\n  ]\n}",
+        "output_tokens": 71,
+        "peak_gpu_gib": 56.08662796020508,
+        "reasoning": "off",
+        "seconds": 7.653255243996682,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.277098141433786
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16284337999968557,
+        "input_tokens": 231,
+        "output": "{\n  \"translations\": [\n    \"Theo các khuyến cáo của NIDDK và Hướng dẫn của Bộ Y tế, những người bị tăng huyết áp nên tham gia hoạt động thể chất cường độ vừa phải trong tối thiểu 150 phút mỗi tuần.\",\n    \"Hoạt động có thể bao gồm đi bộ nhanh, đạp xe, bơi lội hoặc các bài tập aerobic khác.\"\n  ]\n}",
+        "output_tokens": 86,
+        "peak_gpu_gib": 56.090474128723145,
+        "reasoning": "off",
+        "seconds": 9.245070752000174,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.302254391227224
+      }
+    ],
+    "model_question": "Theo NIDDK và Bộ Y tế 2019, người tăng huyết áp nên hoạt động thể lực tối thiểu bao nhiêu phút mỗi tuần?",
+    "omitted": [],
+    "question": "Theo NIDDK và Bộ Y tế 2019, người tăng huyết áp nên hoạt động thể lực tối thiểu bao nhiêu phút mỗi tuần?",
+    "raw_answer": "Theo khuyến cáo của NIDDK và Hướng dẫn của Bộ Y tế, người tăng huyết áp nên hoạt động thể lực cường độ vừa phải tối thiểu 150 phút mỗi tuần.\nCó thể chia thành các buổi tập khoảng 30 phút mỗi ngày, ít nhất 5 ngày trong tuần.\nHoạt động có thể gồm đi bộ nhanh, đạp xe, bơi lội hoặc các môn aerobic khác.",
+    "reasoning": "low",
+    "reasoning_text": "The question asks about the minimum number of minutes per week of physical activity recommended for people with hypertension, according to NIDDK and the Ministry of Health 2019 guidelines.\n\nLet me think about this carefully. The question is about hypertension (tăng huyết áp) and physical activity recommendations.\n\nNIDDK (National Institute of Diabetes and Digestive and Kidney Diseases) primarily focuses on diabetes, kidney disease, and digestive disorders. They do publish guidelines related to diabetes and some metabolic conditions.\n\nThe 2019 Ministry of Health (Bộ Y tế) guidelines in Vietnam - this likely refers to the Vietnamese clinical practice guidelines for hypertension management.\n\nFor hypertension, the general recommendation for physical activity is:\n- At least 150 minutes per week of moderate-intensity aerobic activity, or\n- At least 75 minutes per week of vigorous-intensity aerobic activity\n\nThis is consistent with WHO recommendations and most hypertension guidelines.\n\nThe 2018 Vietnamese guideline for hypertension (Hướng dẫn chẩn đoán và điều trị tăng huyết áp - Bộ Y tế) and the 2019 updates typically recommend at least 150 minutes of moderate-intensity aerobic exercise per week.\n\nFor NIDDK, their patient education materials typically also recommend 150 minutes per week of moderate-intensity physical activity.\n\nSo the answer should be 150 minutes per week of moderate-intensity aerobic activity.\n\nLet me be careful here. The question specifically asks \"tối thiểu bao nhiêu phút mỗi tuần\" - minimum how many minutes per week. The standard answer is 150 phút/tuần with moderate intensity.\n\nI'll provide the answer clearly.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "712a3932cee6d5353ef40336d88eb3bf8e4257b37acaa95d77acbbad511969d3",
+      "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+      "dc590909a0994230df6cb1eff900dfc4ad7d671ce0646687f2d1387928b0415c",
+      "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+      "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+      "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+      "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+      "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 65.981,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 46.677,
+      "retrieve": 0.014,
+      "route": 0.832,
+      "verify": 18.32
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "712a3932cee6d5353ef40336d88eb3bf8e4257b37acaa95d77acbbad511969d3",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "7877fd1ebef8c9e0a5390d584e95aea45ca307c8c09d11d8ce94b7bfce7c3447",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "dc590909a0994230df6cb1eff900dfc4ad7d671ce0646687f2d1387928b0415c",
+            "score": 0.031746031746031744
+          },
+          {
+            "chunk_id": "acc1aaf52bb9ab1f4a9665c5814a97d987e4dc43789012354a70de908bffeb3f",
+            "score": 0.0315136476426799
+          },
+          {
+            "chunk_id": "fa24d3f5e648cb40d4a9651ab46e4bcce7d3128570e136dfb4ee947038c4ec3e",
+            "score": 0.030621785881252923
+          },
+          {
+            "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+            "score": 0.028790389395194696
+          },
+          {
+            "chunk_id": "927d8f46680c3b011a0c98ae56bb8be93999a95df3601c9f4199007438101e7c",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+            "score": 0.031054405392392875
+          }
+        ],
+        "query": "Theo NIDDK và Bộ Y tế 2019, người tăng huyết áp nên hoạt động thể lực tối thiểu bao nhiêu phút mỗi tuần?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo khuyến cáo của NIDDK và Hướng dẫn của Bộ Y tế, người tăng huyết áp nên hoạt động thể lực cường độ vừa phải tối thiểu 150 phút mỗi tuần.\nCó thể chia thành các buổi tập khoảng 30 phút mỗi ngày, ít nhất 5 ngày trong tuần.\nHoạt động có thể gồm đi bộ nhanh, đạp xe, bơi lội hoặc các môn aerobic khác.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo khuyến cáo của NIDDK và Hướng dẫn của Bộ Y tế, người tăng huyết áp nên hoạt động thể lực cường độ vừa phải tối thiểu 150 phút mỗi tuần.",
+          "Có thể chia thành các buổi tập khoảng 30 phút mỗi ngày, ít nhất 5 ngày trong tuần.",
+          "Hoạt động có thể gồm đi bộ nhanh, đạp xe, bơi lội hoặc các môn aerobic khác."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9665340781211853,
+          "binding": "not_table",
+          "claim": "Theo khuyến cáo của NIDDK và Hướng dẫn của Bộ Y tế, người tăng huyết áp nên hoạt động thể lực cường độ vừa phải tối thiểu 150 phút mỗi tuần.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8265315294265747,
+          "nearest": {
+            "citation_id": 5,
+            "differences": [
+              "comparator_mismatch"
+            ],
+            "flags": [
+              "comparator_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.9561447501182556,
+              0.03808046504855156,
+              0.005774696823209524
+            ],
+            "relation": "differs",
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 713,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 830,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 797,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 860,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.15241636335849762,
+              0.021052047610282898,
+              0.8265315294265747
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9665340781211853,
+                0.01869782619178295,
+                0.014768027700483799
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "comparator_mismatch"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9561447501182556,
+                0.03808046504855156,
+                0.005774696823209524
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7677608728408813,
+                0.023089483380317688,
+                0.20914971828460693
+              ],
+              "unit_index": 4,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo các khuyến cáo của NIDDK và Hướng dẫn của Bộ Y tế, những người bị tăng huyết áp nên tham gia hoạt động thể chất cường độ vừa phải trong tối thiểu 150 phút mỗi tuần.",
+            "binding": "not_table",
+            "english": "According to the recommendations of NIDDK and the Ministry of Health Guidelines, people with hypertension should engage in moderate-intensity physical activity for a minimum of 150 minutes per week.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "comparator_mismatch",
+            "unit_mismatch"
+          ],
+          "claim": "Có thể chia thành các buổi tập khoảng 30 phút mỗi ngày, ít nhất 5 ngày trong tuần.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.12378528714179993,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [
+              "comparator_mismatch",
+              "unit_mismatch"
+            ],
+            "flags": [
+              "comparator_mismatch",
+              "unit_mismatch"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.9490626454353333,
+              0.0441574864089489,
+              0.006779834162443876
+            ],
+            "relation": "differs",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 678,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 795,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 762,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 825,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "conflict",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.4559076726436615,
+              0.42030707001686096,
+              0.12378528714179993
+            ],
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "comparator_mismatch",
+                "unit_mismatch"
+              ],
+              "kind": "document",
+              "probs": [
+                0.9570557475090027,
+                0.03691394254565239,
+                0.006030297838151455
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "comparator_mismatch",
+                "unit_mismatch"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9490626454353333,
+                0.0441574864089489,
+                0.006779834162443876
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8557040691375732,
+                0.13530579209327698,
+                0.008990110829472542
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.33038464188575745,
+          "binding": "not_table",
+          "claim": "Hoạt động có thể gồm đi bộ nhanh, đạp xe, bơi lội hoặc các môn aerobic khác.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.10243821889162064,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 72,
+            "kept": 68,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 682,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 799,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 766,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 829,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.15477149188518524,
+              0.7427902817726135,
+              0.10243821889162064
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.33038464188575745,
+                0.5925270915031433,
+                0.07708827406167984
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.30585217475891113,
+                0.6450610756874084,
+                0.049086760729551315
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.21079613268375397,
+                0.7807601690292358,
+                0.00844375230371952
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            }
+          ],
+          "translation": {
+            "back_translation": "Hoạt động có thể bao gồm đi bộ nhanh, đạp xe, bơi lội hoặc các bài tập aerobic khác.",
+            "binding": "not_table",
+            "english": "Activity may include brisk walking, cycling, swimming or other aerobic exercises.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "46b87707511e32614d081e32ce0cdbb6047d3ec7a30bd69d27aa59a0b20895c6",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

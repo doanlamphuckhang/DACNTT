@@ -1,0 +1,81 @@
+{
+  "agent_policy": "verify_revise_cover",
+  "baselines": {
+    "graph": "75b58c88167dfe37e50313128a49ac0789b8dc4c2fa64df8cad73513fcdb357a",
+    "prompts": "bd5164b29048cb5e48401ff8759a4074da76c11634c388cf89829b8768c28393",
+    "reranker": {
+      "repo": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "settings": {
+      "damping": 0.5,
+      "entity_hits": 20,
+      "facts": 5,
+      "filter_tokens": 1024,
+      "max_steps": 3,
+      "passage_weight": 0.05,
+      "rerank_candidates": 20,
+      "search_k": 4,
+      "sema_evidence": 16,
+      "sema_k": 8,
+      "sema_queries": 3,
+      "sema_rounds": 2,
+      "strips": 12,
+      "synonym_min": 0.8,
+      "top_k": 8
+    },
+    "version": "baselines"
+  },
+  "bundle": "5d7568f7e29857374cd12eafcbb4a5a2b8162ad0eb462f3acdb1bb8ebb708245",
+  "gate": {
+    "answer_repair": "incomplete_only",
+    "checker": {
+      "model": "lytang/MiniCheck-Flan-T5-Large",
+      "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+      "threshold": 0.5
+    },
+    "contradiction_block": 0.8,
+    "cross_lingual": true,
+    "display_policy": "annotate",
+    "entail_min": 0.85,
+    "meaning_judge": true,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+    "version": "3e58c86df88a"
+  },
+  "gold": "2d8d2b57590b88c9ad9c8d1fcad52fdb3c01c0f5336aae65fdbbe15a08117678",
+  "kind": "rag_variants",
+  "limit": null,
+  "method": {
+    "crag": "dense",
+    "hipporag2": "graph",
+    "hybrid_rerank": "rerank",
+    "lightrag": "graph",
+    "mass_rag": "dense",
+    "naive_rag": "dense",
+    "sema_rag": "dense"
+  },
+  "model": {
+    "causal_conv1d": false,
+    "fast_linear_attention": true,
+    "ignored_checkpoint_tensors": 0,
+    "precision": "bf16",
+    "profile": "bf16",
+    "repo": "Qwen/Qwen3.8-27B",
+    "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "transformers": "5.12.1"
+  },
+  "reasoning": "low",
+  "router": "keyword_or_model_policy",
+  "suite": "test",
+  "top_k": 8,
+  "variants": [
+    "naive_rag",
+    "hybrid_rerank",
+    "crag",
+    "lightrag",
+    "hipporag2",
+    "sema_rag",
+    "mass_rag"
+  ]
+}

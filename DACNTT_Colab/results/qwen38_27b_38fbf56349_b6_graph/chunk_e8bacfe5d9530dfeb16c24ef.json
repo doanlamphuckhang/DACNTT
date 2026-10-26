@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 335,
+        "output_tokens": 444,
+        "seconds": 47.95687710100174
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 1",
+        "name": "ĐTĐ típ 1",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTD típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng liên quan đến hệ thần kinh",
+        "name": "biến chứng thần kinh",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Hoạt động kiểm tra định kỳ để phát hiện biến chứng thần kinh",
+        "name": "tầm soát biến chứng thần kinh",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "ĐTĐ típ 1, tầm soát, tần suất, 5 năm",
+        "relation": "Người bệnh ĐTĐ típ 1 sau chẩn đoán 5 năm cần được tầm soát biến chứng thần kinh tối thiểu một năm một lần",
+        "source": "ĐTĐ típ 1",
+        "target": "tầm soát biến chứng thần kinh"
+      },
+      {
+        "keywords": "ĐTD típ 2, tầm soát, tần suất, chẩn đoán",
+        "relation": "Người bệnh ĐTD típ 2 ngay thời điểm chẩn đoán cần được tầm soát biến chứng thần kinh tối thiểu một năm một lần",
+        "source": "ĐTD típ 2",
+        "target": "tầm soát biến chứng thần kinh"
+      },
+      {
+        "keywords": "tầm soát, phát hiện, biến chứng",
+        "relation": "Tầm soát nhằm phát hiện biến chứng thần kinh",
+        "source": "tầm soát biến chứng thần kinh",
+        "target": "biến chứng thần kinh"
+      }
+    ]
+  },
+  "result_sha256": "eea393efe6e034dbb1780891b9b521656c14e46e30cd528c5faa7cca80b571c4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

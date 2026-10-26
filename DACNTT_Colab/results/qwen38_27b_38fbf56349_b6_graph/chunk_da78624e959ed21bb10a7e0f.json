@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 428,
+        "output_tokens": 1024,
+        "seconds": 110.9228126809976
+      }
+    ],
+    "entities": [
+      {
+        "description": "Trạng thái nguy cơ tim mạch cao khi có 1 trong các yếu tố được liệt kê",
+        "name": "Nguy cơ cao",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số huyết áp tăng rõ, là yếu tố nguy cơ tim mạch",
+        "name": "THA ≥ 180/110 mmHg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số rối loạn lipid máu tăng rõ, tương đương ≥ 310mg/dL",
+        "name": "Cholesterol toàn phần ≥ 8 mmol/L",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Trạng thái đái tháo đường chưa gây tổn thương cơ quan đích",
+        "name": "Đái tháo đường chưa có tổn thương cơ quan đích",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biến chứng của THA, là yếu tố xác định nguy cơ cao",
+        "name": "Dày thất trái",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Trạng thái suy thận ở mức độ vừa",
+        "name": "Suy thận vừa",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số thanh thải creatinine nội sinh xác định mức độ suy thận vừa",
+        "name": "MLCT từ 30-59 ml/phút",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đánh giá nguy cơ tim mạch tổng thể trong 10 năm",
+        "name": "Nguy cơ tim mạch tổng thể 10 năm theo thang điểm SCORE từ 5-10%",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ cao, huyết áp, yếu tố nguy cơ",
+        "relation": "Nguy cơ cao được xác định khi có THA ≥ 180/110 mmHg",
+        "source": "Nguy cơ cao",
+        "target": "THA ≥ 180/110 mmHg"
+      },
+      {
+        "keywords": "nguy cơ cao, lipid máu, cholesterol",
+        "relation": "Nguy cơ cao được xác định khi có cholesterol toàn phần ≥ 8 mmol/L",
+        "source": "Nguy cơ cao",
+        "target": "Cholesterol toàn phần ≥ 8 mmol/L"
+      },
+      {
+        "keywords": "nguy cơ cao, đái tháo đường, cơ quan đích",
+        "relation": "Nguy cơ cao được xác định khi có đái tháo đường chưa có tổn thương cơ quan đích",
+        "source": "Nguy cơ cao",
+        "target": "Đái tháo đường chưa có tổn thương cơ quan đích"
+      },
+      {
+        "keywords": "nguy cơ cao, THA, dày thất trái",
+        "relation": "Nguy cơ cao được xác định khi THA đã có dày thất trái",
+        "source": "Nguy cơ cao",
+        "target": "Dày thất trái"
+      },
+      {
+        "keywords": "nguy cơ cao, suy thận",
+        "relation": "Nguy cơ cao được xác định khi có suy thận vừa",
+        "source": "Nguy cơ cao",
+        "target": "Suy thận vừa"
+      },
+      {
+        "keywords": "suy thận, MLCT, chỉ số thận",
+        "relation": "Suy thận vừa được định nghĩa khi MLCT từ 30-59 ml/phút",
+        "source": "Suy thận vừa",
+        "target": "MLCT từ 30-59 ml/phút"
+      },
+      {
+        "keywords": "nguy cơ cao, SCORE, tim mạch",
+        "relation": "Nguy cơ cao được xác định khi nguy cơ tim mạch tổng thể 10 năm theo SCORE từ 5-10%",
+        "source": "Nguy cơ cao",
+        "target": "Nguy cơ tim mạch tổng thể 10 năm theo thang điểm SCORE từ 5-10%"
+      }
+    ]
+  },
+  "result_sha256": "ff2ae1a0a3f387a1af1d59befebdef38b0ec7fdcf75252b9daae7ebcaec566d6",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

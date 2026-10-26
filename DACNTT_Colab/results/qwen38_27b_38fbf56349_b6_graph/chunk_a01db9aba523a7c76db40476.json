@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 387,
+        "output_tokens": 1175,
+        "seconds": 126.12407170999995
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh nền chính làm tăng nguy cơ tổn thương thận",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Hậu quả của việc mắc bệnh tiểu đường lâu năm",
+        "name": "kidney damage",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh thận do đái tháo đường",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số đường huyết, nếu quá cao sẽ tăng nguy cơ bệnh thận",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp, nếu quá cao sẽ tăng nguy cơ bệnh thận",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm dân tộc có tỷ lệ mắc bệnh cao hơn",
+        "name": "African Americans",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm dân tộc có tỷ lệ mắc bệnh cao hơn",
+        "name": "American Indians",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm dân tộc có tỷ lệ mắc bệnh cao hơn",
+        "name": "Hispanics/Latinos",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Nhóm dân tộc có tỷ lệ mắc bệnh thấp hơn so với các nhóm khác",
+        "name": "Caucasians",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thói quen hút thuốc lá",
+        "name": "smoke",
+        "type": "lối sống"
+      },
+      {
+        "description": "Tình trạng thừa cân",
+        "name": "overweight",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bệnh tim mạch đi kèm làm tăng nguy cơ",
+        "name": "heart disease",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "thời gian mắc bệnh, nguy cơ",
+        "relation": "Mắc bệnh tiểu đường lâu năm làm tăng khả năng bị tổn thương thận",
+        "source": "diabetes",
+        "target": "kidney damage"
+      },
+      {
+        "keywords": "đường huyết cao, nguy cơ",
+        "relation": "Đường huyết quá cao làm tăng khả năng phát triển bệnh thận ở người tiểu đường",
+        "source": "blood glucose",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "huyết áp cao, nguy cơ",
+        "relation": "Huyết áp quá cao làm tăng khả năng phát triển bệnh thận ở người tiểu đường",
+        "source": "blood pressure",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "dân tộc, tỷ lệ mắc",
+        "relation": "Người Mỹ gốc Phi có tỷ lệ mắc bệnh thận cao hơn người da trắng",
+        "source": "African Americans",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "dân tộc, tỷ lệ mắc",
+        "relation": "Người Mỹ bản địa có tỷ lệ mắc bệnh thận cao hơn người da trắng",
+        "source": "American Indians",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "dân tộc, tỷ lệ mắc",
+        "relation": "Người Hispanic/Latino có tỷ lệ mắc bệnh thận cao hơn người da trắng",
+        "source": "Hispanics/Latinos",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "hút thuốc, lối sống",
+        "relation": "Hút thuốc lá làm tăng khả năng phát triển bệnh thận ở người tiểu đường",
+        "source": "smoke",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "thừa cân, lối sống",
+        "relation": "Thừa cân làm tăng khả năng phát triển bệnh thận ở người tiểu đường",
+        "source": "overweight",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "bệnh tim, đồng mắc",
+        "relation": "Mắc bệnh tim làm tăng khả năng phát triển bệnh thận ở người tiểu đường",
+        "source": "heart disease",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "bệnh nền, nguy cơ",
+        "relation": "Mắc bệnh tiểu đường là yếu tố nền tảng làm tăng nguy cơ bệnh thận",
+        "source": "diabetes",
+        "target": "kidney disease"
+      }
+    ]
+  },
+  "result_sha256": "f0854959aafb038e90f1bb7e7147cb2e97837e6a0cde0c9438938458d9e4a223",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

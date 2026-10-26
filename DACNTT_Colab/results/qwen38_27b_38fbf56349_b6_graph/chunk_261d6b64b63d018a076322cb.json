@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 316,
+        "output_tokens": 325,
+        "seconds": 35.215017637998244
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm được khuyến cáo thực hiện cho người bệnh đái tháo đường",
+        "name": "Lipid máu",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm đối tượng cần thực hiện các xét nghiệm theo hướng dẫn",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh nền trong hướng dẫn y khoa 2020",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "xét nghiệm, lần đầu, đái tháo đường",
+        "relation": "Lipid máu là xét nghiệm cần thực hiện lần đầu cho người bệnh đái tháo đường",
+        "source": "Lipid máu",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "tái khám, tần suất, 1 - 2 tháng/lần",
+        "relation": "Lipid máu được tái khám 1 - 2 tháng/lần tùy tình trạng người bệnh đái tháo đường",
+        "source": "Lipid máu",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "cd06427e3bb1ce176027d2ecf804ac42faaaeb8855d109d37e2c9386840643d3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

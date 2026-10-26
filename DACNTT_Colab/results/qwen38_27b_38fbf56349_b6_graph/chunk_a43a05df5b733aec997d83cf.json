@@ -1,0 +1,106 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 454,
+        "output_tokens": 983,
+        "seconds": 106.06629008299933
+      }
+    ],
+    "entities": [
+      {
+        "description": "Chỉ số huyết áp bao gồm hai con số: tâm thu và tâm trương, đo bằng mm Hg.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Con số trên (tâm thu) trong chỉ số huyết áp.",
+        "name": "systolic",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Con số dưới (tâm trương) trong chỉ số huyết áp.",
+        "name": "diastolic",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đơn vị milimét thủy ngân dùng để đo áp lực.",
+        "name": "mm Hg",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Huyết áp khỏe mạnh cho phần lớn người lớn là dưới 120/80 mm Hg.",
+        "name": "healthy blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng huyết áp cao khi chỉ số tâm thu từ 130 mm Hg trở lên hoặc tâm trương từ 80 mm Hg trở lên.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tổn thương cơ quan do huyết áp tâm thu cao hơn 120 mm Hg gây ra theo thời gian.",
+        "name": "organ damage",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Sự can thiệp y tế khẩn cấp cần thiết khi huyết áp trên 180/120 mm Hg.",
+        "name": "immediate medical attention",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "huyết áp, cấu trúc, tâm thu",
+        "relation": "blood pressure bao gồm chỉ số systolic",
+        "source": "blood pressure",
+        "target": "systolic"
+      },
+      {
+        "keywords": "huyết áp, cấu trúc, tâm trương",
+        "relation": "blood pressure bao gồm chỉ số diastolic",
+        "source": "blood pressure",
+        "target": "diastolic"
+      },
+      {
+        "keywords": "đo lường, đơn vị, áp lực",
+        "relation": "blood pressure được đo bằng đơn vị mm Hg",
+        "source": "blood pressure",
+        "target": "mm Hg"
+      },
+      {
+        "keywords": "ngưỡng khỏe mạnh, người lớn, 120/80",
+        "relation": "healthy blood pressure là khi blood pressure dưới 120/80 mm Hg",
+        "source": "healthy blood pressure",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "chẩn đoán, ngưỡng, 130 mm Hg",
+        "relation": "high blood pressure được xác định khi systolic từ 130 mm Hg trở lên",
+        "source": "high blood pressure",
+        "target": "systolic"
+      },
+      {
+        "keywords": "chẩn đoán, ngưỡng, 80 mm Hg",
+        "relation": "high blood pressure được xác định khi diastolic từ 80 mm Hg trở lên",
+        "source": "high blood pressure",
+        "target": "diastolic"
+      },
+      {
+        "keywords": "nguy cơ, tổn thương cơ quan, nghiên cứu NHLBI",
+        "relation": "systolic cao hơn 120 mm Hg có thể gây organ damage theo thời gian",
+        "source": "systolic",
+        "target": "organ damage"
+      },
+      {
+        "keywords": "khẩn cấp, nguy hiểm, 180/120",
+        "relation": "blood pressure trên 180/120 mm Hg yêu cầu immediate medical attention",
+        "source": "blood pressure",
+        "target": "immediate medical attention"
+      }
+    ]
+  },
+  "result_sha256": "0e93b3b8285cac1ce60e0bbd92662c0e65fcbf054cb6efc326ad7d1622703633",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

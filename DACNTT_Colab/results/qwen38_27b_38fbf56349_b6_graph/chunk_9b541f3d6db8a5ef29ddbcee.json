@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 487,
+        "output_tokens": 1216,
+        "seconds": 131.2641854959984
+      }
+    ],
+    "entities": [
+      {
+        "description": "Insulin được tổng hợp bằng phương pháp tái tổ hợp DNA, rất tinh khiết, ít gây dị ứng và đề kháng.",
+        "name": "Insulin người",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm insulin được tổng hợp bằng kỹ thuật tái tổ hợp DNA nhưng có thay đổi cấu trúc để thay đổi dược tính.",
+        "name": "Insulin analog",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng nhanh.",
+        "name": "Aspart",
+        "type": "thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng nhanh.",
+        "name": "Lispro",
+        "type": "thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng nhanh.",
+        "name": "Glulisine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng kéo dài.",
+        "name": "Detemir",
+        "type": "thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng kéo dài.",
+        "name": "Glargine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin tác dụng dài đã được cấp phép lưu hành ở Việt Nam.",
+        "name": "Degludec",
+        "type": "thuốc"
+      },
+      {
+        "description": "Loại insulin người hiện có tại Việt Nam (Neutral Protamine Hagedorn).",
+        "name": "NPH",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tác dụng không mong muốn ít gặp khi sử dụng insulin người do độ tinh khiết cao.",
+        "name": "Dị ứng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Hiện tượng ít xảy ra khi sử dụng insulin người.",
+        "name": "Đề kháng do tự miễn",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Biến chứng ít gặp khi sử dụng insulin người.",
+        "name": "Loạn dưỡng mô mỡ tại chỗ tiêm",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tái tổ hợp DNA, tinh khiết, ít gây",
+        "relation": "Insulin người ít gây dị ứng do được tổng hợp bằng phương pháp tái tổ hợp DNA và rất tinh khiết.",
+        "source": "Insulin người",
+        "target": "Dị ứng"
+      },
+      {
+        "keywords": "tái tổ hợp DNA, tinh khiết, ít gây",
+        "relation": "Insulin người ít gây đề kháng do tự miễn.",
+        "source": "Insulin người",
+        "target": "Đề kháng do tự miễn"
+      },
+      {
+        "keywords": "tái tổ hợp DNA, tinh khiết, ít gây",
+        "relation": "Insulin người ít gây loạn dưỡng mô mỡ tại chỗ tiêm.",
+        "source": "Insulin người",
+        "target": "Loạn dưỡng mô mỡ tại chỗ tiêm"
+      },
+      {
+        "keywords": "Việt Nam, thành phần, bao gồm",
+        "relation": "Human insulin hiện có tại Việt Nam bao gồm insulin thường và NPH.",
+        "source": "Insulin người",
+        "target": "NPH"
+      },
+      {
+        "keywords": "tác dụng nhanh, ví dụ, analog",
+        "relation": "Aspart là một ví dụ về insulin analog tác dụng nhanh.",
+        "source": "Insulin analog",
+        "target": "Aspart"
+      },
+      {
+        "keywords": "tác dụng nhanh, ví dụ, analog",
+        "relation": "Lispro là một ví dụ về insulin analog tác dụng nhanh.",
+        "source": "Insulin analog",
+        "target": "Lispro"
+      },
+      {
+        "keywords": "tác dụng nhanh, ví dụ, analog",
+        "relation": "Glulisine là một ví dụ về insulin analog tác dụng nhanh.",
+        "source": "Insulin analog",
+        "target": "Glulisine"
+      },
+      {
+        "keywords": "tác dụng kéo dài, ví dụ, analog",
+        "relation": "Detemir là một ví dụ về insulin analog tác dụng kéo dài.",
+        "source": "Insulin analog",
+        "target": "Detemir"
+      },
+      {
+        "keywords": "tác dụng kéo dài, ví dụ, analog",
+        "relation": "Glargine là một ví dụ về insulin analog tác dụng kéo dài.",
+        "source": "Insulin analog",
+        "target": "Glargine"
+      },
+      {
+        "keywords": "tác dụng dài, cấp phép, Việt Nam",
+        "relation": "Degludec là một loại insulin analog tác dụng dài đã được cấp phép lưu hành ở Việt Nam.",
+        "source": "Degludec",
+        "target": "Insulin analog"
+      }
+    ]
+  },
+  "result_sha256": "34d3a2223efe621953fe15f74a9c175771f7d71568349e72c11dc471c5e2301d",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

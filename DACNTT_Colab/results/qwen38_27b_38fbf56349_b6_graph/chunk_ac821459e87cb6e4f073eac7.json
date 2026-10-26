@@ -1,0 +1,71 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 456,
+        "output_tokens": 536,
+        "seconds": 57.935611950997554
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thành phần dinh dưỡng cần kiểm soát trong khẩu phần ăn",
+        "name": "muối",
+        "type": "lối sống"
+      },
+      {
+        "description": "Bệnh lý tim mạch cần phòng chống",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý chuyển hóa cần phòng chống",
+        "name": "đái tháo đường",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm bệnh lý liên quan đến hệ tim mạch",
+        "name": "bệnh tim-mạch",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chế độ ăn uống hạn chế lượng muối nạp vào cơ thể",
+        "name": "ăn giảm muối",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số sinh lý cần đưa về mức lý tưởng",
+        "name": "huyết áp",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm đối tượng đặc biệt cần tuân thủ chế độ ăn",
+        "name": "người mắc bệnh tim-mạch, đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "huyết áp, giảm muối, phòng chống",
+        "relation": "Giảm muối giúp đưa huyết áp về mức lý tưởng",
+        "source": "ăn giảm muối",
+        "target": "huyết áp"
+      },
+      {
+        "keywords": "tuân thủ, chế độ ăn, bệnh tim mạch, đái tháo đường",
+        "relation": "Cần tuân thủ nghiêm ngặt hơn chế độ ăn giảm muối",
+        "source": "người mắc bệnh tim-mạch, đái tháo đường",
+        "target": "ăn giảm muối"
+      },
+      {
+        "keywords": "hạn chế, ngưỡng an toàn, dinh dưỡng",
+        "relation": "Lượng muối nạp vào nên được kiểm soát dưới 5g/ngày",
+        "source": "muối",
+        "target": "ăn giảm muối"
+      }
+    ]
+  },
+  "result_sha256": "bc0d2cb7f3cea335032f214fe299ba869149d663186b0907b15b9ce4e657529f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

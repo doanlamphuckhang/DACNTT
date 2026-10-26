@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 303,
+        "output_tokens": 493,
+        "seconds": 53.2045097299997
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm nồng độ Natri",
+        "name": "Na+",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm nồng độ Kali",
+        "name": "K+",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm nồng độ Canxi",
+        "name": "Ca++",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm nồng độ Clorua",
+        "name": "Cl-",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Nhóm đối tượng được chỉ định xét nghiệm",
+        "name": "người bệnh đái tháo đường",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đái tháo đường, xét nghiệm, natri",
+        "relation": "Xét nghiệm Na+ được thực hiện tùy tình trạng người bệnh đái tháo đường",
+        "source": "Na+",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "đái tháo đường, xét nghiệm, kali",
+        "relation": "Xét nghiệm K+ được thực hiện tùy tình trạng người bệnh đái tháo đường",
+        "source": "K+",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "đái tháo đường, xét nghiệm, canxi",
+        "relation": "Xét nghiệm Ca++ được thực hiện tùy tình trạng người bệnh đái tháo đường",
+        "source": "Ca++",
+        "target": "người bệnh đái tháo đường"
+      },
+      {
+        "keywords": "đái tháo đường, xét nghiệm, clorua",
+        "relation": "Xét nghiệm Cl- được thực hiện tùy tình trạng người bệnh đái tháo đường",
+        "source": "Cl-",
+        "target": "người bệnh đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "4b7723dc8f5d84352bea456eb0b28f1dff29cc440bc95a22e344f1eae78833c0",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

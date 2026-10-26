@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 354,
+        "output_tokens": 881,
+        "seconds": 94.82419517900053
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường type 2 với các triệu chứng phát triển chậm trong nhiều năm.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng không có triệu chứng hoặc triệu chứng nhẹ đến mức không nhận thấy.",
+        "name": "no symptoms",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Cảm giác đau ở chân hoặc tay do biến chứng tiểu đường.",
+        "name": "pain",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tình trạng tê bì ở chân hoặc tay.",
+        "name": "numbness",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Cảm giác châm chích ở chân hoặc tay.",
+        "name": "tingling",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các vấn đề về tình dục liên quan đến bệnh tiểu đường.",
+        "name": "sexual problems",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đau ngực, một dấu hiệu của các vấn đề sức khỏe khác do tiểu đường.",
+        "name": "chest pain",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mất thị lực do biến chứng của bệnh tiểu đường.",
+        "name": "vision loss",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "type 2 diabetes, triệu chứng nhẹ, không triệu chứng",
+        "relation": "Nhiều người mắc type 2 diabetes có thể không có triệu chứng hoặc triệu chứng rất nhẹ.",
+        "source": "type 2 diabetes",
+        "target": "no symptoms"
+      },
+      {
+        "keywords": "type 2 diabetes, đau chân tay, phát hiện bệnh",
+        "relation": "Người bệnh có thể phát hiện type 2 diabetes khi xuất hiện pain ở chân hoặc tay.",
+        "source": "type 2 diabetes",
+        "target": "pain"
+      },
+      {
+        "keywords": "type 2 diabetes, tê bì, chân tay",
+        "relation": "Numbness ở chân hoặc tay là một trong các triệu chứng giúp phát hiện type 2 diabetes.",
+        "source": "type 2 diabetes",
+        "target": "numbness"
+      },
+      {
+        "keywords": "type 2 diabetes, châm chích, thần kinh",
+        "relation": "Tingling ở chân hoặc tay là dấu hiệu của các vấn đề sức khỏe do type 2 diabetes gây ra.",
+        "source": "type 2 diabetes",
+        "target": "tingling"
+      },
+      {
+        "keywords": "type 2 diabetes, vấn đề tình dục, biến chứng",
+        "relation": "Sexual problems là một trong những vấn đề sức khỏe khác do type 2 diabetes gây ra.",
+        "source": "type 2 diabetes",
+        "target": "sexual problems"
+      },
+      {
+        "keywords": "type 2 diabetes, đau ngực, tim mạch",
+        "relation": "Chest pain có thể xuất hiện như một triệu chứng của các vấn đề sức khỏe do type 2 diabetes.",
+        "source": "type 2 diabetes",
+        "target": "chest pain"
+      },
+      {
+        "keywords": "type 2 diabetes, mất thị lực, mắt",
+        "relation": "Vision loss là một trong các vấn đề sức khỏe khác do type 2 diabetes gây ra.",
+        "source": "type 2 diabetes",
+        "target": "vision loss"
+      }
+    ]
+  },
+  "result_sha256": "8999b460bd271e663878937c0f95e1ebc0eb5ef7cca7adeb9efa31c65f1d8055",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

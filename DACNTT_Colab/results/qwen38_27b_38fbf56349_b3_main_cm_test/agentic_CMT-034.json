@@ -1,0 +1,811 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": {
+      "accepted": false,
+      "additions": [],
+      "before": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 0
+      },
+      "dropped_parts": [],
+      "parts": [],
+      "policy": "missing_part_quotes",
+      "reason": "no_missing_parts",
+      "refused_additions": []
+    },
+    "created_utc": "2026-10-25T17:11:00+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 598,
+                  "start": 443,
+                  "text": "If you start taking a statin or another cholesterol medicine, your provider may order a lipid panel 1 to 3 months later to see whether the drug is working."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 708,
+                  "start": 599,
+                  "text": "Repeat tests may be done every 3 to 12 months after that to make sure your cholesterol levels remain healthy."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Sau đó, các lần xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo mức cholesterol vẫn ở ngưỡng khỏe mạnh."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 2,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "all_claims_supported",
+      "spans": {
+        "1": [
+          [
+            443,
+            598
+          ],
+          [
+            599,
+            708
+          ]
+        ]
+      },
+      "state": "verified_answer",
+      "strict_reason": "all_claims_supported",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "3b688f5df6a536539483abf954f85d885d7261e2672d7fc95ec6955ae50b4e87",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.013085926013056519,
+        "source_label": "NHLBI, Sống chung với cholesterol cao",
+        "text": "Follow up with your healthcare provider regularly to see how well your treatment is working, whether you need to add or change medicines, and whether your health condition has changed:\n\nTake all medicines regularly, as prescribed. Do not change the amount of your medicine or skip a dose unless your provider tells you to do so.\n\nSchedule a follow up. Talk with your provider about how often you should schedule office visits and blood tests. If you start taking a statin or another cholesterol medicine, your provider may order a lipid panel 1 to 3 months later to see whether the drug is working. Repeat tests may be done every 3 to 12 months after that to make sure your cholesterol levels remain healthy.\n\nCall your healthcare provider if you have any symptoms of complications or if you have problems with your blood pressure or blood sugar.",
+        "title": "Blood Cholesterol Living With High Cholesterol / Managing high cholesterol at home",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/living-with"
+      },
+      {
+        "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_living_with",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.009286412512218964,
+        "source_label": "NHLBI, Sống chung với cholesterol cao",
+        "text": "Statins are the most common medicine used to treat high blood cholesterol. Learn some tips to stay safe if your healthcare provider gives you statins:\n\nTake your statin medicine as prescribed. You should not stop taking this medicine on your own since that can lead to a serious problem or even cause death. Ask your provider if you have any concerns about your medicine or if you would like to stop or change to a different treatment.\n\nAsk your provider what medicines, nutritional supplements, or foods you should avoid. Some of these can interact with statins and cause serious side effects or make statins less effective. For example, grapefruit (fresh or as juice) affects how your liver breaks down some statins.\n\nTell your provider about any symptoms or side effects. Sometimes, people report muscle problems while taking statins. If you start having muscle pain, your provider may order a blood test to look for muscle damage. The pain may go away if you switch to a different statin. Muscle damage with statins is rare, and your muscles may heal when you switch to a different medicine.\n\nAdults living with HIV may benefit from daily statin use. If you have high cholesterol and live with HIV, ask your provider whether you would benefit from taking statins.",
+        "title": "Blood Cholesterol Living With High Cholesterol / Learn how to stay safe while taking statins",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/living-with"
+      },
+      {
+        "chunk_id": "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_checks_bp_cholesterol",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.007434157440110057,
+        "source_label": "NHLBI, Kiểm tra huyết áp và cholesterol",
+        "text": "High blood cholesterol is a condition in which your blood has unhealthy levels of cholesterol—a waxy, fat-like substance.\n\nA blood test can show whether your cholesterol levels are healthy. Talk with your provider about having your cholesterol tested and how often you need it tested. Your cholesterol numbers will include total cholesterol, “bad” LDL cholesterol and “good” HDL cholesterol , and triglycerides . Ask your provider what these numbers mean for you.\n\nIf you have unhealthy cholesterol levels, your provider may suggest the lifestyle changes discussed in this topic. If heart-healthy lifestyle changes alone are not enough, your provider may prescribe a statin or other medicine to help manage your cholesterol levels.",
+        "title": "Heart-Healthy Living Get Your Blood Pressure and Cholesterol Checked / High blood cholesterol",
+        "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/blood-pressure"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.00647628760836308,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.006234221734019387,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To help you lower your LDL cholesterol level, your healthcare provider may talk to you about adopting a healthy lifestyle:\n\nChoose heart-healthy foods. The Therapeutic Lifestyle Changes and DASH eating plans can help you lower your “bad” LDL cholesterol. These plans encourage:\n\nLimiting saturated fats found in fatty cuts of meats, dairy products, and desserts\n\nEating whole grains, fruits, and vegetables rather than refined carbohydrates such as sweets and other high-sugar foods\n\nEating a variety of nuts\n\nPreparing foods with little or no salt\n\nGet regular physical activity. Studies have shown that physical activity can lower LDL cholesterol and triglycerides and raise your “good” HDL cholesterol. For example, resistance training among postmenopausal women may decrease total cholesterol, LDL cholesterol, and triglycerides. Before starting any exercise program, ask your provider what level of physical activity is right for you.\n\nAim for a healthy weight. Research has shown that adults with overweight and obesity can lower “bad” LDL cholesterol and raise “good” HDL cholesterol by losing only 3% to 5% of their weight.\n\nManage stress. Research has shown that chronic stress can sometimes increase LDL cholesterol levels and decrease HDL cholesterol levels.\n\nQuit smoking. Visit Smoking and Your Heart and the NHLBI’s Your Guide to a Healthy Heart. Although these resources focus on heart health, they include basic information about how to quit smoking. For free help and support to quit smoking, you may call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nGet enough good quality sleep. Getting 7 to 9 hours of sleep a day lowers your risk for high “bad” cholesterol (LDL) and total cholesterol.\n\nLimit alcohol. Visit the National Institute on Alcohol Abuse and Alcoholism for resources on support and treatment to stop drinking.",
+        "title": "Blood Cholesterol Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.006054131054131055,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "To treat unhealthy blood cholesterol levels, your healthcare provider may recommend heart- healthy lifestyle changes and prescribe medicines. If a medical condition or medicine is causing your blood cholesterol problem, your provider may treat that condition or change your medicine or its dose.\n\nTalk with your provider about your cholesterol levels, your risk of developing heart disease, other medical conditions you have, and your lifestyle. You can learn about the benefits and side effects of medicines for lowering your blood cholesterol. Together, you can set up a treatment plan that will work for you.\n\nThe NHLBI leads and sponsors many studies on blood cholesterol and related conditions. Find clinical trials and observational studies for you or your loved one.",
+        "title": "Blood Cholesterol Treatment",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0054762955703352365,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "PCSK9 inhibitors are a type of medicine that you inject under your skin. The liver makes the protein, PCSK9. PCSK9 destroys parts of cells in the liver that allow LDL cholesterol to be absorbed. By stopping the PCSK9 protein, these inhibitors can reduce LDL cholesterol levels. Your provider may prescribe a PCSK9 inhibitor and a statin if you are at high risk of complications like heart attack or stroke, or if you have familial hypercholesterolemia. In 2021, the United States Food and Drug Administration approved the PCSK9 inhibitor, inclisiran, joining the already approved alirocumab, for patients with familial hypercholesterolemia. The most common side effects are itching, pain, or swelling at the place where you injected it.\n\nIf your provider prescribes medicines as part of your treatment plan, be sure to continue your healthy lifestyle changes. The combination of the medicines and heart-healthy lifestyle changes can help lower and control your blood cholesterol levels.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.00533424128929747,
+        "source_label": "NHLBI, Tăng huyết áp: điều trị",
+        "text": "If you have high blood pressure, your provider may recommend that you adopt a heart-healthy lifestyle to help lower and control high blood pressure.\n\nChoose heart-healthy foods such as those in the DASH eating plan. NHLBI-funded research has shown that DASH combined with a low-salt eating plan can be as effective as medicines in lowering high blood pressure. Living With the DASH Eating Plan and Tips to Reduce Salt and Sodium offer more information.\n\nAvoid or limit alcohol. Talk to your provider about how much alcohol you drink. You may need to limit it or stop drinking. Resources and support are available at the Alcohol Treatment Navigator from the National Institute on Alcohol Abuse and Alcoholism.\n\nGet regular physical activity. There are many health benefits to getting the recommended amount of physical activity each week. Studies have shown that physical activity can help lower and control high blood pressure levels. Even a small amount of physical activity may help, like walking for 10 minutes each day. Reducing the amount of time you sit each day can also help you achieve your blood pressure goal. Before starting any exercise program, ask your provider what level of activity is right for you.\n\nAim for a healthy weight. If you are an adult who is living with overweight or obesity, losing 5% to 10% of your weight over 6 months can improve your health. Even losing just 3% to 5% of your weight can improve blood pressure.\n\nQuit smoking. The Tips to Quit Smoking Fact Sheet has information about how to quit smoking. For free help and support to quit smoking, you can call the National Cancer Institute’s Smoking Quitline at 1-877-44U-QUIT (1-877-448-7848).\n\nManage stress. Learning how to manage stress and cope with problems can improve your mental and physical health. Relaxation techniques, talking to a counselor, and finding a support group can all help.",
+        "title": "High Blood Pressure Treatment / Healthy lifestyle changes",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-034",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1651384729993879,
+        "input_tokens": 326,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11490821838379,
+        "reasoning": "off",
+        "seconds": 0.8058732059980684,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.686229977494472
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6694413449986314,
+        "input_tokens": 3311,
+        "output_tokens": 216,
+        "peak_gpu_gib": 56.85791635513306,
+        "reasoning": "low",
+        "seconds": 23.847447123000165,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.057573285975517
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1629254729996319,
+        "input_tokens": 237,
+        "output": "{\n  \"translations\": [\n    \"According to NHLBI, if the patient starts taking statin or other cholesterol-lowering drugs, the doctor may order a lipid panel test after 1 to 3 months to see if the drug is effective.\",\n    \"After that, repeated tests may be performed every 3 to 12 months to ensure that cholesterol levels remain at a healthy threshold.\"\n  ]\n}",
+        "output_tokens": 88,
+        "peak_gpu_gib": 56.09183168411255,
+        "reasoning": "off",
+        "seconds": 9.338895925997349,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.422955421853256
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16153097699861974,
+        "input_tokens": 248,
+        "output": "{\n  \"translations\": [\n    \"Theo NHLBI, nếu bệnh nhân bắt đầu dùng statin hoặc các thuốc hạ cholesterol khác, bác sĩ có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không.\",\n    \"Sau đó, các xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo rằng mức cholesterol duy trì ở ngưỡng khỏe mạnh.\"\n  ]\n}",
+        "output_tokens": 99,
+        "peak_gpu_gib": 56.09432029724121,
+        "reasoning": "off",
+        "seconds": 10.594387888999336,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.344570072122476
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1645385490010085,
+        "input_tokens": 292,
+        "output": "{\"verdicts\": [\"same\"]}",
+        "output_tokens": 9,
+        "peak_gpu_gib": 56.10574531555176,
+        "reasoning": "off",
+        "seconds": 1.0279618849999679,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.755188428022583
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1991814390021318,
+        "input_tokens": 873,
+        "output": "{\"edits\": [{\"claim\": \"Y1\", \"action\": \"quote\", \"source\": \"S1\", \"text\": \"Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không.\"}]}",
+        "output_tokens": 81,
+        "peak_gpu_gib": 56.250433921813965,
+        "reasoning": "off",
+        "seconds": 8.750626750002994,
+        "stage": "revise",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.256479828713102
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16278425400014385,
+        "input_tokens": 204,
+        "output": "{\n  \"translations\": [\n    \"If you start taking a statin or another cholesterol medication, your health care provider may order a lipid panel test after 1 to 3 months to see if the medication is working.\"\n  ]\n}",
+        "output_tokens": 53,
+        "peak_gpu_gib": 56.08436346054077,
+        "reasoning": "off",
+        "seconds": 5.705740481000248,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.288890754230168
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16248926499974914,
+        "input_tokens": 215,
+        "output": "{\n  \"translations\": [\n    \"Nếu bạn bắt đầu dùng một statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định một xét nghiệm bảng lipid sau 1 đến 3 tháng để xem liệu thuốc có đang hoạt động hay không.\"\n  ]\n}",
+        "output_tokens": 69,
+        "peak_gpu_gib": 56.08685302734375,
+        "reasoning": "off",
+        "seconds": 7.427653049999208,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.289609993294903
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16884950699750334,
+        "input_tokens": 328,
+        "output": "{\"verdicts\": [\"same\"]}",
+        "output_tokens": 9,
+        "peak_gpu_gib": 56.11535835266113,
+        "reasoning": "off",
+        "seconds": 1.0229814599988458,
+        "stage": "translate_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.797813403197116
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1650132600007055,
+        "input_tokens": 338,
+        "output": "{\"missing\": []}",
+        "output_tokens": 6,
+        "peak_gpu_gib": 56.11762285232544,
+        "reasoning": "off",
+        "seconds": 0.6979788440003176,
+        "stage": "cover_check",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.596249086307937
+      }
+    ],
+    "model_question": "Theo NHLBI, sau khi bắt đầu dùng statin bao lâu thì xét nghiệm lại bộ mỡ máu, và sau đó lặp lại bao lâu một lần?",
+    "omitted": [],
+    "question": "Theo NHLBI, sau khi bắt đầu dùng statin bao lâu thì xét nghiệm lại bộ mỡ máu, và sau đó lặp lại bao lâu một lần?",
+    "raw_answer": "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không [1].\nSau đó, các lần xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo mức cholesterol vẫn ở ngưỡng khỏe mạnh [1].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about NHLBI guidelines regarding when to repeat lipid panel after starting a statin, and how often to repeat tests afterward.\n\nLooking at the documents, [1] contains this information:\n\n\"If you start taking a statin or another cholesterol medicine, your provider may order a lipid panel 1 to 3 months later to see whether the drug is working. Repeat tests may be done every 3 to 12 months after that to make sure your cholesterol levels remain healthy.\"\n\nThis directly answers the question. I need to translate this faithfully into Vietnamese, keeping all details, numbers, and conditions.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "3b688f5df6a536539483abf954f85d885d7261e2672d7fc95ec6955ae50b4e87",
+      "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+      "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+      "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+      "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+      "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+      "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075"
+    ],
+    "review_state": "verified_answer",
+    "revision": {
+      "accepted": true,
+      "added_documents": [],
+      "after": {
+        "conflict": 0,
+        "supported": 2,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 1,
+        "unconfirmed": 1
+      },
+      "edits": [
+        {
+          "action": "quote",
+          "citations": [
+            1
+          ],
+          "claim": 0,
+          "label": "Y1",
+          "quoted": "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không.",
+          "sources": [
+            "S1"
+          ],
+          "text": "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không."
+        }
+      ],
+      "initial_answer": "Theo NHLBI, nếu người bệnh bắt đầu dùng statin hoặc thuốc hạ cholesterol khác, bác sĩ có thể chỉ định xét nghiệm bộ mỡ máu (lipid panel) sau 1 đến 3 tháng để xem thuốc có hiệu quả không [1].\nSau đó, các lần xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo mức cholesterol vẫn ở ngưỡng khỏe mạnh [1].",
+      "policy": "claim_quote_revision",
+      "reason": "improved",
+      "refused_edits": [],
+      "revised_answer": "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không [1].\nSau đó, các lần xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo mức cholesterol vẫn ở ngưỡng khỏe mạnh [1].",
+      "targets": [
+        0
+      ],
+      "trigger": "failed_claims"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 71.921,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 8
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {
+        "en": 1
+      }
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "cover": 0.701,
+      "generate": 23.864,
+      "retrieve": 0.016,
+      "revise": 8.892,
+      "route": 0.809,
+      "verify": 21.704,
+      "verify_revision": 15.672
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "3b688f5df6a536539483abf954f85d885d7261e2672d7fc95ec6955ae50b4e87",
+            "score": 0.013085926013056519
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.009286412512218964
+          },
+          {
+            "chunk_id": "e0317acd6b276104f1457242e331efeed545c8dcc366c8340e1422987e02025a",
+            "score": 0.007434157440110057
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.00647628760836308
+          },
+          {
+            "chunk_id": "4b8e608f68df0c1a512caa6edf5cc69172a654560db9d6759b727f6992cb870b",
+            "score": 0.006234221734019387
+          },
+          {
+            "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+            "score": 0.006054131054131055
+          },
+          {
+            "chunk_id": "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+            "score": 0.0054762955703352365
+          },
+          {
+            "chunk_id": "435e31789da16f761ea06f9cf35eff90701ee3b72a0f432fdc3873530a78b075",
+            "score": 0.00533424128929747
+          }
+        ],
+        "query": "Theo NHLBI, sau khi bắt đầu dùng statin bao lâu thì xét nghiệm lại bộ mỡ máu, và sau đó lặp lại bao lâu một lần?",
+        "stage": "retrieve"
+      },
+      {
+        "claim": 0,
+        "hits": [
+          {
+            "chunk_id": "3b688f5df6a536539483abf954f85d885d7261e2672d7fc95ec6955ae50b4e87",
+            "score": 0.01841351137125785
+          },
+          {
+            "chunk_id": "863cc1ed2e2fafc7fd5b1431be61a6feae9cad822e56656ed882adea7542a0ef",
+            "score": 0.01717111340542303
+          },
+          {
+            "chunk_id": "f8afb77fcc2af94224bdfa51b9d9da32007392a6d7af2db463af6dab6dd4d435",
+            "score": 0.0150021616947687
+          },
+          {
+            "chunk_id": "a0f340018091a7c93a6f744cb7100406e0c66227c7569f0ec567a6f034a070ea",
+            "score": 0.012031454783748362
+          }
+        ],
+        "query": "Theo NHLBI, nếu người bệnh bắt đầu dùng statin hoặc thuốc hạ cholesterol khác, bác sĩ có thể chỉ định xét nghiệm bộ mỡ máu (lipid panel) sau 1 đến 3 tháng để xem thuốc có hiệu quả không.",
+        "stage": "claim_search"
+      },
+      {
+        "accepted": true,
+        "edits": 1,
+        "reason": "improved",
+        "refused": 0,
+        "stage": "revise"
+      },
+      {
+        "accepted": false,
+        "reason": "no_missing_parts",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không.\nSau đó, các lần xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo mức cholesterol vẫn ở ngưỡng khỏe mạnh.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không.",
+          "Sau đó, các lần xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo mức cholesterol vẫn ở ngưỡng khỏe mạnh."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.9747141003608704,
+          "binding": "not_table",
+          "claim": "Nếu bạn bắt đầu dùng statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định xét nghiệm lipid panel sau 1 đến 3 tháng để xem liệu thuốc có hiệu quả hay không.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "no_same_language_evidence",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 309,
+            "kept": 309,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              5
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9747141003608704,
+                0.02528589963912964,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9735291004180908,
+                0.02647089958190918,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                5,
+                6
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9723062515258789,
+                0.027693748474121094,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Nếu bạn bắt đầu dùng một statin hoặc một loại thuốc cholesterol khác, nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn có thể chỉ định một xét nghiệm bảng lipid sau 1 đến 3 tháng để xem liệu thuốc có đang hoạt động hay không.",
+            "binding": "not_table",
+            "english": "If you start taking a statin or another cholesterol medication, your health care provider may order a lipid panel test after 1 to 3 months to see if the medication is working.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9497207403182983,
+          "binding": "not_table",
+          "claim": "Sau đó, các lần xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo mức cholesterol vẫn ở ngưỡng khỏe mạnh.",
+          "direct": {
+            "label": "not_supported",
+            "reason": "no_same_language_evidence",
+            "rule": "prose_same_language_entailment"
+          },
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.0,
+          "path": "translated",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 309,
+            "kept": 309,
+            "limit": null,
+            "omitted": []
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence",
+            "unscored": "not_checked"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              6
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9497207403182983,
+                0.05027925968170166,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.944342315196991,
+                0.05565768480300903,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                5,
+                6
+              ]
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9435787200927734,
+                0.05642127990722656,
+                0.0
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                6,
+                7
+              ]
+            }
+          ],
+          "translation": {
+            "back_translation": "Sau đó, các xét nghiệm lặp lại có thể được thực hiện mỗi 3 đến 12 tháng để đảm bảo rằng mức cholesterol duy trì ở ngưỡng khỏe mạnh.",
+            "binding": "not_table",
+            "english": "After that, repeated tests may be performed every 3 to 12 months to ensure that cholesterol levels remain at a healthy threshold.",
+            "failures": [],
+            "label": "supported",
+            "meaning": "same",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "all_claims_supported",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            443,
+            598
+          ],
+          [
+            599,
+            708
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "c9d3b5ef9b3601378f1f5890c468f792be5b227901d7fac55d4fa9b57f1c1243",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

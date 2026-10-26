@@ -1,0 +1,111 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 484,
+        "output_tokens": 989,
+        "seconds": 106.46775735499978
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc hạ glucose máu đường uống cạnh tranh và ức chế enzyme thủy phân đường phức.",
+        "name": "Ức chế enzyme α-glucosidase",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Chỉ số được giảm từ 0,5 – 0,8% khi sử dụng nhóm thuốc này.",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số chủ yếu bị giảm bởi nhóm thuốc này.",
+        "name": "glucose huyết sau ăn",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng không xảy ra khi dùng đơn độc nhóm thuốc này.",
+        "name": "hạ glucose máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tác dụng phụ chủ yếu ở đường tiêu hóa.",
+        "name": "sình bụng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tác dụng phụ chủ yếu ở đường tiêu hóa.",
+        "name": "đầy hơi",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tác dụng phụ chủ yếu ở đường tiêu hóa.",
+        "name": "đi ngoài phân lỏng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Thuốc thuộc nhóm ức chế enzyme α-glucosidase hiện có tại Việt Nam, hàm lượng 50 mg.",
+        "name": "Acarbose",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thành phần dinh dưỡng cần có trong bữa ăn khi dùng thuốc.",
+        "name": "carbohydrat",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cơ chế, hiệu quả, chỉ số",
+        "relation": "Giảm HbA1c từ 0,5 – 0,8%",
+        "source": "Ức chế enzyme α-glucosidase",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "cơ chế, tác dụng, đường huyết",
+        "relation": "Chủ yếu giảm glucose huyết sau ăn",
+        "source": "Ức chế enzyme α-glucosidase",
+        "target": "glucose huyết sau ăn"
+      },
+      {
+        "keywords": "an toàn, biến chứng, liều đơn",
+        "relation": "Dùng đơn độc không gây hạ glucose máu",
+        "source": "Ức chế enzyme α-glucosidase",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "tác dụng phụ, tiêu hóa",
+        "relation": "Gây sình bụng do tăng lượng carbohydrat không hấp thu",
+        "source": "Ức chế enzyme α-glucosidase",
+        "target": "sình bụng"
+      },
+      {
+        "keywords": "tác dụng phụ, tiêu hóa",
+        "relation": "Gây đầy hơi do tăng lượng carbohydrat không hấp thu",
+        "source": "Ức chế enzyme α-glucosidase",
+        "target": "đầy hơi"
+      },
+      {
+        "keywords": "tác dụng phụ, tiêu hóa",
+        "relation": "Gây đi ngoài phân lỏng do tăng lượng carbohydrat không hấp thu",
+        "source": "Ức chế enzyme α-glucosidase",
+        "target": "đi ngoài phân lỏng"
+      },
+      {
+        "keywords": "phân loại, dược phẩm",
+        "relation": "Thuốc hiện có tại Việt Nam thuộc nhóm này",
+        "source": "Acarbose",
+        "target": "Ức chế enzyme α-glucosidase"
+      },
+      {
+        "keywords": "liệu pháp, dinh dưỡng, điều kiện sử dụng",
+        "relation": "Bữa ăn phải có carbohydrat khi dùng thuốc",
+        "source": "Acarbose",
+        "target": "carbohydrat"
+      }
+    ]
+  },
+  "result_sha256": "e0f4cccb6fd8d8943cab80f0136c8dc78ff33ed591fe480bfe70bf3ca4ab4605",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

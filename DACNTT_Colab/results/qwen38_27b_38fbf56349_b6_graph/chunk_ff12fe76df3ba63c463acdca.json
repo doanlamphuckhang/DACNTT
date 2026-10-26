@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 440,
+        "output_tokens": 618,
+        "seconds": 66.76859428400348
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thủ thuật đo huyết áp có thể thực hiện ở tư thế ngồi hoặc nằm.",
+        "name": "Đo HA",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Tình trạng tụt huyết áp khi thay đổi tư thế, cần phát hiện qua đo HA tư thế đứng.",
+        "name": "Hạ HA tư thế",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nhóm đối tượng có nguy cơ cao bị hạ HA tư thế.",
+        "name": "Người cao tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Đái tháo đường, một trong các bệnh lý dễ gây hạ HA tư thế.",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tư thế đo HA đặc biệt dùng để phát hiện hạ HA tư thế sau 1 hoặc 3 phút.",
+        "name": "Tư thế đứng thẳng",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Yêu cầu về trạng thái cơ thể của người được đo để đảm bảo kết quả chính xác.",
+        "name": "Thả lỏng",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đo huyết áp, tư thế đứng, phát hiện",
+        "relation": "Đo HA ở tư thế đứng thẳng (sau 1 hoặc 3 phút) dùng để phát hiện hạ HA tư thế.",
+        "source": "Đo HA",
+        "target": "Tư thế đứng thẳng"
+      },
+      {
+        "keywords": "nguy cơ, đối tượng, tụt huyết áp",
+        "relation": "Hạ HA tư thế cần được chú ý phát hiện nhất là ở người cao tuổi.",
+        "source": "Hạ HA tư thế",
+        "target": "Người cao tuổi"
+      },
+      {
+        "keywords": "bệnh lý nền, nguyên nhân, tụt huyết áp",
+        "relation": "ĐTĐ là một trong các bệnh lý dễ gây hạ HA tư thế.",
+        "source": "Hạ HA tư thế",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "yêu cầu kỹ thuật, chuẩn bị, chính xác",
+        "relation": "Khi đo HA cần đảm bảo người được đo thả lỏng, tránh co cứng cơ.",
+        "source": "Đo HA",
+        "target": "Thả lỏng"
+      }
+    ]
+  },
+  "result_sha256": "0d556e20026f00b0c11a30cdd35a0214c8fc91da8ac15457c7d6e0befc8a4322",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

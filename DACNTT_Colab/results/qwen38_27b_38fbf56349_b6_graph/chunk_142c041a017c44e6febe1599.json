@@ -1,0 +1,138 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 657,
+        "output_tokens": 1361,
+        "seconds": 146.90226732999872
+      }
+    ],
+    "entities": [
+      {
+        "description": "Phương pháp lựa chọn để kiểm soát glucose máu ở bệnh nhân nguy kịch.",
+        "name": "Truyền insulin tĩnh mạch",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nhóm bệnh nhân cần phác đồ điều trị tăng glucose máu đặc biệt.",
+        "name": "Bệnh nhân mắc bệnh nguy kịch",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Loại insulin được sử dụng trong truyền tĩnh mạch, pha nồng độ 1 IU/mL.",
+        "name": "Insulin nhanh",
+        "type": "thuốc"
+      },
+      {
+        "description": "Dung dịch pha insulin để đạt nồng độ 1 IU/mL.",
+        "name": "Dung dịch natri clorua đẳng trương",
+        "type": "thuốc"
+      },
+      {
+        "description": "Xét nghiệm theo dõi glucose máu, thực hiện mỗi giờ lúc bắt đầu.",
+        "name": "Đo glucose máu mao mạch",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Phương pháp đo glucose có thể cho kết quả sai do thiếu oxy hoặc acetaminophen.",
+        "name": "Phương pháp glucose oxidase",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Phương pháp đo glucose chính xác hơn khi thiếu oxy nhưng sai khi dùng dopamin hoặc có maltose.",
+        "name": "Phương pháp glucose dehydrogenase",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Thuốc gây kết quả glucose máu tăng giả ở cả hai phương pháp đo.",
+        "name": "Acetaminophen",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc truyền tĩnh mạch gây kết quả glucose máu giảm giả ở phương pháp glucose dehydrogenase.",
+        "name": "Dopamin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chất trong dịch lọc màng bụng, chuyển hóa thành maltose gây sai số đo glucose.",
+        "name": "Icodextrin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Sản phẩm chuyển hóa của icodextrin, gây kết quả glucose máu tăng giả ở phương pháp glucose dehydrogenase.",
+        "name": "Maltose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân có nguy cơ sai số đo glucose do maltose từ icodextrin.",
+        "name": "Suy thận mạn được lọc màng bụng liên tục ngoại trú",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tăng glucose máu, nguy kịch, phác đồ",
+        "relation": "Là phương pháp lựa chọn để kiểm soát glucose máu",
+        "source": "Truyền insulin tĩnh mạch",
+        "target": "Bệnh nhân mắc bệnh nguy kịch"
+      },
+      {
+        "keywords": "pha chế, nồng độ, truyền tĩnh mạch",
+        "relation": "Được pha với dung dịch này để đạt nồng độ 1 IU/mL",
+        "source": "Insulin nhanh",
+        "target": "Dung dịch natri clorua đẳng trương"
+      },
+      {
+        "keywords": "theo dõi, tần suất, mục tiêu",
+        "relation": "Được thực hiện mỗi giờ lúc bắt đầu điều trị",
+        "source": "Đo glucose máu mao mạch",
+        "target": "Bệnh nhân mắc bệnh nguy kịch"
+      },
+      {
+        "keywords": "sai số, tăng giả, acetaminophen",
+        "relation": "Cho kết quả Glucose máu tăng giả nếu nồng độ acetaminophen tăng cao",
+        "source": "Phương pháp glucose oxidase",
+        "target": "Acetaminophen"
+      },
+      {
+        "keywords": "sai số, tăng giả, thiếu oxy",
+        "relation": "Cho kết quả Glucose máu tăng giả nếu bệnh nhân bị thiếu oxy",
+        "source": "Phương pháp glucose oxidase",
+        "target": "Thiếu oxy"
+      },
+      {
+        "keywords": "sai số, giảm giả, dopamin",
+        "relation": "Cho kết quả G máu giảm giả nếu bệnh nhân đang sử dụng dopamin truyền tĩnh mạch",
+        "source": "Phương pháp glucose dehydrogenase",
+        "target": "Dopamin"
+      },
+      {
+        "keywords": "sai số, tăng giả, acetaminophen",
+        "relation": "Cho kết quả G máu tăng giả nếu nồng độ acetaminophen tăng cao",
+        "source": "Phương pháp glucose dehydrogenase",
+        "target": "Acetaminophen"
+      },
+      {
+        "keywords": "chuyển hóa, lọc màng bụng, maltose",
+        "relation": "Được chuyển hóa dần thành maltose dẫn đến nồng độ maltose tăng cao trong máu",
+        "source": "Icodextrin",
+        "target": "Maltose"
+      },
+      {
+        "keywords": "sai số, tăng giả, maltose",
+        "relation": "Xác định nhầm maltose thành glucose dẫn đến kết quả G máu tăng giả",
+        "source": "Phương pháp glucose dehydrogenase",
+        "target": "Maltose"
+      },
+      {
+        "keywords": "lọc màng bụng, dịch lọc, icodextrin",
+        "relation": "Sử dụng dịch lọc có chứa icodextrin",
+        "source": "Suy thận mạn được lọc màng bụng liên tục ngoại trú",
+        "target": "Icodextrin"
+      }
+    ]
+  },
+  "result_sha256": "73ff3a219f5de1fb599ad1fec752a73926e93b1b73a53f7257673729453cafa7",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

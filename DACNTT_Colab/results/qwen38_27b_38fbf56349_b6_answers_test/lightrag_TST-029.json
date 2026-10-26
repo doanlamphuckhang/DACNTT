@@ -1,0 +1,1264 @@
+{
+  "result": {
+    "baseline": {
+      "label": "LightRAG",
+      "name": "lightrag",
+      "paper": "Guo et al., arXiv:2410.05779",
+      "retrieval": "graph",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T06:00:28+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo hướng dẫn, người đang dùng metformin chuẩn bị chụp hình với thuốc cản quang cần:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 0,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1050,
+                  "start": 975,
+                  "text": "Ngưng Metformin 24 giờ trước khi chụp hình với thuốc cản quang, phẫu thuật."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Ngưng metformin 24 giờ trước khi chụp hình với thuốc cản quang (hoặc phẫu thuật)."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 1129,
+                  "start": 1051,
+                  "text": "Cho BN uống đủ nước hay truyền dịch để phòng ngừa suy thận do thuốc cản quang."
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Cho bệnh nhân uống đủ nước hoặc truyền dịch để phòng ngừa suy thận do thuốc cản quang."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 4,
+                  "end": 1353,
+                  "start": 1282,
+                  "text": "Nếu có nhu cầu chụp hình với thuốc cản quang, không nên dùng metformin."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Ngoài ra, tài liệu cũng nêu rõ nếu có nhu cầu chụp hình với thuốc cản quang thì không nên dùng metformin."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 1,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            975,
+            1050
+          ],
+          [
+            1051,
+            1129
+          ]
+        ],
+        "4": [
+          [
+            1282,
+            1353
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              158.3,
+              162.0,
+              172.6
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              178.8,
+              527.1,
+              208.1
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              214.7,
+              527.1,
+              273.9
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              280.6,
+              527.1,
+              369.7
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              376.2,
+              527.0,
+              435.5
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              442.0,
+              527.1,
+              501.2
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              507.9,
+              526.6,
+              537.1
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 1.650534188034188,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2. Metformin Là thuốc duy nhất trong nhóm biguanide còn được sử dụng hiện nay. Thuốc khác trong nhóm là phenformin đã bị cấm dùng vì tăng nguy cơ nhiễm acid lactic. Cơ chế tác dụng: giảm sản xuất glucose ở gan. Có tác dụng yếu trên tăng hiệu ứng incretin. Thuốc làm giảm HbA1c khoảng 1 – 1,5%. Liều thường dùng 500-2000 mg/ngày. Ít khi cần dùng đến liều 2500mg/ngày, ở liều này tác dụng giảm glucose huyết không tăng nhiều nhưng tác dụng phụ sẽ nhiều hơn. Chống chỉ định: BN suy thận (độ lọc cầu thận ước tính eGFR < 30 mL/phút, giảm liều khi độ lọc cầu thận ước tính trong khoảng 30-45 mL/phút), suy tim nặng, các tình huống giảm lượng máu đến tổ chức (mô) và/hoặc giảm oxy đến các tổ chức (mô) như choáng, bệnh phổi tắc nghẽn mạn tính. Nếu BN đái tháo đường mới chẩn đoán đã có độ lọc cầu thận ước tính <45mL/phút, nên cân nhắc cẩn thận việc dùng metformin. Thận trọng khi dùng Metformin ở BN > 80 tuổi, những BN có nguy cơ nhiễm acid lactic như suy thận, nghiện rượu mạn. Ngưng Metformin 24 giờ trước khi chụp hình với thuốc cản quang, phẫu thuật. Cho BN uống đủ nước hay truyền dịch để phòng ngừa suy thận do thuốc cản quang. Thuốc dùng đơn độc không gây hạ glucose máu, không làm thay đổi cân nặng hoặc có thể giảm cân nhẹ, làm giảm hấp thu vitamin B12 nhưng ít khi gây thiếu máu. Tác dụng phụ thường gặp là buồn nôn, đau bụng, tiêu chảy, có thể hạn chế bằng cách dùng liều thấp tăng dần, uống sau bữa ăn hoặc dùng dạng phóng thích chậm. Thuốc có thể làm giảm nguy cơ tim mạch và nguy cơ ung thư, tuy nhiên bằng chứng chưa rõ ràng.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "a822b8e8d0908aaf5ce4daf881e29ea396d358ba67707534b6267e2d07cb22a8",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              472.4,
+              343.5,
+              486.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              492.8,
+              527.1,
+              507.3
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              508.0,
+              292.8,
+              522.3
+            ],
+            "page": 34
+          }
+        ],
+        "retrieval_score": 1.2111111111111112,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6. Quản lý các bệnh đồng mắc và biến chứng: - Điều trị các bệnh phối hợp và các biến chứng nếu có theo hướng dẫn chuyên môn của các bệnh và biến chứng đó",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6. Quản lý các bệnh đồng mắc và biến chứng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_heart_stroke",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.5714285714285714,
+        "source_label": "NIDDK, Đái tháo đường, bệnh tim và đột quỵ",
+        "text": "The NIDDK conducts and supports clinical trials in many diseases and conditions, including diabetes. The trials look to find new ways to prevent, detect, or treat disease and improve quality of life.",
+        "title": "Diabetes, Heart Disease, & Stroke / Clinical Trials for Diabetes, Heart Disease, & Stroke",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "chunk_id": "daf103df5be376066eeac87ed39a9f21b973a5fee7fd37c4d6ae039ffe87ee34",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          217,
+          218
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.0,
+              562.5,
+              376.3,
+              574.5
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              606.9,
+              247.9,
+              619.0
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              85.0,
+              625.5,
+              284.2,
+              637.6
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              58.3,
+              644.2,
+              484.8,
+              670.0
+            ],
+            "page": 217
+          },
+          {
+            "bbox": [
+              86.6,
+              59.1,
+              452.6,
+              71.2
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              58.3,
+              77.8,
+              484.9,
+              117.4
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              86.6,
+              124.0,
+              484.1,
+              136.2
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              86.6,
+              142.7,
+              419.9,
+              154.9
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              161.3,
+              484.9,
+              232.6
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              56.6,
+              239.2,
+              484.9,
+              292.6
+            ],
+            "page": 218
+          },
+          {
+            "bbox": [
+              85.0,
+              298.5,
+              454.0,
+              310.5
+            ],
+            "page": 218
+          }
+        ],
+        "retrieval_score": 0.5666666666666667,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "Điện tim: tìm dấu hiệu của bệnh cơ tim thiếu máu, rung nhĩ.\n- Thuộc chuyên khoa thần kinh.\n- Các nguyên tắc của điều trị bao gồm:\n+ Cần biết chính xác thời gian bắt đầu của triệu chứng đột quị để quyết định sử dụng tPA (tissue plasminogen activator) làm giảm tác hại của đột quị thiếu máu.\n+ Can thiệp loại bỏ cục máu đông trong trường hợp thuyên tắc mạch máu.\n+ Dùng thuốc kháng đông trong thời gian nằm viện: khi người bệnh có cục máu đông ở đỉnh tim, đặt van tim nhân tạo. Đa số các trường hợp đột quị thiếu máu không cần kháng đông trong lúc nằm viện.\n+ Có thể bắt đầu aspirin 24-48 giờ sau khi đột quị, aspirin giúp giảm đột quị tái phát.\n+ Nếu người bệnh không dung nạp aspirin, có thể dùng clopidogrel.\n- Điều trị huyết áp: Trong giai đoạn đột quị thiếu máu cấp, chỉ can thiệp giảm huyết áp nếu huyết áp tâm thu >220 mmHg, hoặc huyết áp tâm trương >120 mmHg, với mục tiêu giảm huyết áp 15-25% trong ngày đầu tiên. Cũng cần lưu ý chống chỉ định dùng tPA khi huyết áp tâm thu> 185mmHg và huyết áp tâm trương >110mmHg.\n- Glucose huyết cần được giữ trong giới hạn bình thường trong cơn đột quị cấp. Tăng glucose huyết sẽ làm tăng nhu cầu chuyển hóa ở não và do đó có thể làm xấu đi tình trạng phù não. Kiểm soát glucose huyết đặc biệt quan trọng trong giai đoạn cấp sau đột quị.\nNếu có nhu cầu chụp hình với thuốc cản quang, không nên dùng metformin.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 5. Sử dụng thuốc hạ glucose",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34,
+          35
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              711.3,
+              164.5,
+              725.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              732.2,
+              527.1,
+              746.7
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              103.1,
+              747.3,
+              527.0,
+              776.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.0,
+              85.5
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              121.9,
+              527.1,
+              136.4
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              136.9,
+              527.1,
+              166.3
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              172.6,
+              527.1,
+              187.1
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              187.8,
+              527.1,
+              247.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              253.4,
+              527.1,
+              267.9
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              334.2,
+              483.6,
+              348.7
+            ],
+            "page": 35
+          }
+        ],
+        "retrieval_score": 0.5333333333333333,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1.3. Điều trị: a) BN có huyết áp tâm thu từ 130–139 mmHg và/hoặc tâm trương 80–89 mmHg cần điều trị bằng cách thay đổi lối sống trong thời gian tối đa là 3 tháng. Sau đó nếu vẫn chưa đạt được mục tiêu huyết áp, cần điều trị bằng thuốc hạ huyết áp. b) BN có tăng huyết áp nặng hơn (HA tâm thu ≥140 và/hoặc HA tâm trương ≥90 mmHg) vào thời điểm chẩn đoán hay khi theo dõi cần điều trị bằng với thuốc hạ huyết áp kết hợp với thay đổi lối sống. c) Điều trị tăng huyết áp bằng cách thay đổi lối sống bao gồm giảm cân nếu có thừa cân. Dùng chế độ ăn dành cho người tăng huyết áp, bao gồm giảm muối và tăng lượng kali ăn vào; hạn chế uống rượu và tăng hoạt động thể lực. d) Thuốc điều trị hạ áp ở BN tăng huyết áp có đái tháo đường phải bao gồm thuốc ức chế men chuyển hay ức chế thụ thể. Nếu BN không dung nạp được nhóm này, có thể dùng nhóm khác thay thế. Không phối hợp ức chế men chuyển với ức chế thụ thể. Chống chỉ định dùng ức chế men chuyển hoặc ức chế thụ thể ở phụ nữ có thai. e) Thông thường cần phải phối hợp nhiều thuốc hạ huyết áp (nhiều hơn hai thuốc ở liều tối đa) để đạt được mục tiêu huyết áp. Phối hợp thường được khuyến cáo là ức chế men chuyển hoặc ức chế thụ thể phối hợp với lợi tiểu, ức chế men chuyển hoặc ức chế thụ thể phối hợp với thuốc chẹn kênh calci (thí dụ amLodipin). Nếu phối hợp 3 loại thuốc, bắt buộc phải có thuốc lợi tiểu. f) Nên dùng một hay nhiều thuốc hạ huyết áp ở thời điểm trước khi đi ngủ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1.3. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_medicines",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.3254901960784314,
+        "source_label": "NIDDK, Insulin và thuốc điều trị",
+        "text": "You may need to take medicines to manage your type 2 diabetes, in addition to consuming healthy foods and beverages and being physically active. You can take many diabetes medicines by mouth. These medicines are called oral medicines. Most people with type 2 diabetes start with metformin pills. Metformin also comes as a liquid. Metformin helps your liver make less glucose and helps your body use insulin better. This drug may help you lose a small amount of weight. Other oral medicines act in different ways to lower blood glucose levels. Combining two or three kinds of diabetes medicines can lower blood glucose levels better than taking just one medicine. Read about different kinds of diabetes medicines (PDF, 2.8 MB) from the FDA.",
+        "title": "Insulin, Medicines, & Other Diabetes Treatments / What oral medicines treat type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments"
+      },
+      {
+        "chunk_id": "bd0a7316abd7708587fefe784e89a818d4afd00d9c2801d0daaf252b4e3b3505",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          31
+        ],
+        "regions": [
+          {
+            "bbox": [
+              146.7,
+              58.2,
+              466.5,
+              87.5
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              75.3,
+              119.5,
+              547.2,
+              160.5
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              305.0,
+              199.8,
+              308.5,
+              295.9
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              75.9,
+              215.2,
+              427.8,
+              229.5
+            ],
+            "page": 31
+          }
+        ],
+        "retrieval_score": 0.31666666666666665,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "E. SƠ ĐỒ QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG BN ĐTĐ có chỉ định quản lý tại TYT (BN đã được điều trị ổn định ở tuyến trên thì điều trị theo phác đồ của tuyến đó) g ằn ê Bước 1. Dùng Metformin 500mg/ngày, uống 1 lần ngay sau ăn tối.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / E. SƠ ĐỒ QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "325543974995b030c9cbb680e979b81f46051538bed8f97022a17a2bbb773d3c",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          62
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              122.4,
+              316.3,
+              136.7
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              142.4,
+              526.8,
+              233.0
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              239.7,
+              527.0,
+              283.9
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              290.4,
+              527.0,
+              334.8
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              341.3,
+              527.1,
+              415.4
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              422.1,
+              526.5,
+              451.4
+            ],
+            "page": 62
+          },
+          {
+            "bbox": [
+              85.1,
+              458.0,
+              526.9,
+              502.2
+            ],
+            "page": 62
+          }
+        ],
+        "retrieval_score": 0.25,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "4. Thiazolidinedione (TZD hay glitazone) Cơ chế tác dụng: Hoạt hóa thụ thể PPARγ, tăng biểu lộ chất chuyên chở glucose loại 1-4 (GLUT1 và GLUT4) giảm nồng độ acid béo trong máu, giảm sản suất glucose tại gan, tăng adiponectin và giảm sự phóng thích resistin từ tế bào mỡ, tăng chuyển hóa tế bào mỡ kém biệt hóa (preadipocytes) thành tế bào mỡ trưởng thành. Tóm lại thuốc làm tăng nhạy cảm với insulin ở tế bào cơ, mỡ và gan. Giảm HbA1c từ 0.5 – 1,4% Hiện nay tại Việt Nam chỉ có pioglitazone còn được sử dụng. Ngoài tác dụng giảm glucose huyết, pioglitazone làm giảm triglycerides 9% và tăng HDL 15%. Khi dùng chung với insulin, liều insulin có thể giảm được khoảng 30-50%. Nhóm TZD không gây hạ glucose máu nếu dùng đơn độc. Thuốc làm phù/tăng cân 3-4%, khi dùng cùng với insulin, có thể tăng cân 10-15% so với mức nền và tăng nguy cơ suy tim. Thuốc cũng làm tăng nguy cơ gãy xương (ở phụ nữ), thiếu máu. Gần đây có mối lo ngại rằng pioglitazone có thể làm tăng nguy cơ ung thư bàng quang. Hiện nay Bộ Tế Việt Nam vẫn cho phép sử dụng pioglitazone, tuy nhiên khi sử dụng pioglitazone cần phải hỏi kỹ BN về tiền sử ung thư, đặc biệt là ung thư bàng quang, kiểm tra nước tiểu tìm hồng cầu trong nước tiểu, nên dùng liều thấp và không nên dùng kéo dài. Thuốc được dùng 1 lần mỗi ngày, không phụ thuộc bữa ăn. Liều khuyến cáo pioglitazone 15-45 mg/ngày. Cần theo dõi chức năng gan trước khi điều trị và định kỳ sau đó. Chống chỉ định: suy tim độ III-IV theo Hiệp Hội Tim New York (NYHA), bệnh gan đang hoạt động, enzyme gan ALT tăng gấp 2,5 giới hạn trên của trị số bình thường.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 4. Thiazolidinedione (TZD hay glitazone)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-029",
+    "method": "graph",
+    "mode": "lightrag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16499779900186695,
+        "input_tokens": 150,
+        "output": "{\"high_level\": [\"Hướng dẫn lâm sàng\", \"Chống chỉ định\", \"Quản lý thuốc\", \"Chẩn đoán hình ảnh\"], \"low_level\": [\"Metformin\", \"Thuốc cản quang\", \"Chụp hình có thuốc cản quang\", \"Ngừng thuốc\", \"Suy thận\"]}",
+        "output_tokens": 64,
+        "peak_gpu_gib": 57.13626289367676,
+        "reasoning": "off",
+        "seconds": 6.983415750000859,
+        "stage": "lightrag_keywords",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.164569644875021
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6709771270107012,
+        "input_tokens": 3216,
+        "output_tokens": 289,
+        "peak_gpu_gib": 57.90053415298462,
+        "reasoning": "low",
+        "seconds": 32.0844972210034,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.007465443803575
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16260635000071488,
+        "input_tokens": 200,
+        "output": "{\n  \"translations\": [\n    \"According to the guidelines, people using metformin who are preparing for imaging with contrast agents need: In addition, the document also clearly states that if there is a need for imaging with contrast agents, metformin should not be used.\"\n  ]\n}",
+        "output_tokens": 64,
+        "peak_gpu_gib": 57.14904260635376,
+        "reasoning": "off",
+        "seconds": 6.93821784100146,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.22427076616007
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16416228299203794,
+        "input_tokens": 226,
+        "output": "{\n  \"translations\": [\n    \"Theo các hướng dẫn, những người đang dùng metformin chuẩn bị cho việc chụp ảnh với các tác nhân tương phản cần: Ngoài ra, tài liệu cũng nêu rõ rằng nếu có nhu cầu chụp ảnh với các tác nhân tương phản, metformin không nên được sử dụng.\"\n  ]\n}",
+        "output_tokens": 73,
+        "peak_gpu_gib": 57.15492820739746,
+        "reasoning": "off",
+        "seconds": 7.980272992004757,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.147556740619894
+      }
+    ],
+    "model_question": "Người đang dùng metformin chuẩn bị chụp hình có thuốc cản quang thì hướng dẫn nói cần làm gì?",
+    "omitted": [],
+    "question": "Người đang dùng metformin chuẩn bị chụp hình có thuốc cản quang thì hướng dẫn nói cần làm gì?",
+    "raw_answer": "Theo hướng dẫn, người đang dùng metformin chuẩn bị chụp hình với thuốc cản quang cần:\n\n- **Ngưng metformin 24 giờ trước** khi chụp hình với thuốc cản quang (hoặc phẫu thuật) [1].\n- **Cho bệnh nhân uống đủ nước hoặc truyền dịch** để phòng ngừa suy thận do thuốc cản quang [1].\n- Ngoài ra, tài liệu cũng nêu rõ nếu có nhu cầu chụp hình với thuốc cản quang thì **không nên dùng metformin** [4].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about what to do if a person taking metformin is about to have an imaging study with contrast dye.\n\nLooking at the documents:\n\nFrom [1]: \"Ngưng Metformin 24 giờ trước khi chụp hình với thuốc cản quang, phẫu thuật. Cho BN uống đủ nước hay truyền dịch để phòng ngừa suy thận do thuốc cản quang.\"\n\nFrom [4]: \"Nếu có nhu cầu chụp hình với thuốc cản quang, không nên dùng metformin.\"\n\nSo the guidance is:\n1. Stop metformin 24 hours before the imaging with contrast dye\n2. Give the patient enough water or IV fluids to prevent contrast-induced kidney injury\n3. From [4], it's also mentioned that metformin should not be used if there's a need for contrast imaging\n\nLet me formulate the answer based on these documents.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+      "a822b8e8d0908aaf5ce4daf881e29ea396d358ba67707534b6267e2d07cb22a8",
+      "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+      "daf103df5be376066eeac87ed39a9f21b973a5fee7fd37c4d6ae039ffe87ee34",
+      "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+      "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+      "bd0a7316abd7708587fefe784e89a818d4afd00d9c2801d0daaf252b4e3b3505",
+      "325543974995b030c9cbb680e979b81f46051538bed8f97022a17a2bbb773d3c"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 55.676,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 32.105,
+      "lightrag_keywords": 6.986,
+      "verify": 16.348
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "8bb2cfeb4339fb499db6ba90a9fc5dc950299027d821d5539975f0629a3a5cbe",
+            "score": 1.650534188034188
+          },
+          {
+            "chunk_id": "a822b8e8d0908aaf5ce4daf881e29ea396d358ba67707534b6267e2d07cb22a8",
+            "score": 1.2111111111111112
+          },
+          {
+            "chunk_id": "1b7f5280509123fc162f2ba4bbeca0f7998c107411a2a3682c8aa7d2b6682729",
+            "score": 0.5714285714285714
+          },
+          {
+            "chunk_id": "daf103df5be376066eeac87ed39a9f21b973a5fee7fd37c4d6ae039ffe87ee34",
+            "score": 0.5666666666666667
+          },
+          {
+            "chunk_id": "3dbb9f48113b70c0f4fa0d60dff0a632c10910ca074828e7b0cc9517dd6efbd9",
+            "score": 0.5333333333333333
+          },
+          {
+            "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+            "score": 0.3254901960784314
+          },
+          {
+            "chunk_id": "bd0a7316abd7708587fefe784e89a818d4afd00d9c2801d0daaf252b4e3b3505",
+            "score": 0.31666666666666665
+          },
+          {
+            "chunk_id": "325543974995b030c9cbb680e979b81f46051538bed8f97022a17a2bbb773d3c",
+            "score": 0.25
+          }
+        ],
+        "query": "Người đang dùng metformin chuẩn bị chụp hình có thuốc cản quang thì hướng dẫn nói cần làm gì?",
+        "stage": "retrieve"
+      },
+      {
+        "entities": 20,
+        "high_level": [
+          "Hướng dẫn lâm sàng",
+          "Chống chỉ định",
+          "Quản lý thuốc",
+          "Chẩn đoán hình ảnh"
+        ],
+        "low_level": [
+          "Metformin",
+          "Thuốc cản quang",
+          "Chụp hình có thuốc cản quang",
+          "Ngừng thuốc",
+          "Suy thận"
+        ],
+        "relations": 20,
+        "stage": "lightrag"
+      }
+    ],
+    "variant": "lightrag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo hướng dẫn, người đang dùng metformin chuẩn bị chụp hình với thuốc cản quang cần:\n\n- **Ngưng metformin 24 giờ trước** khi chụp hình với thuốc cản quang (hoặc phẫu thuật).\n- **Cho bệnh nhân uống đủ nước hoặc truyền dịch** để phòng ngừa suy thận do thuốc cản quang.\n- Ngoài ra, tài liệu cũng nêu rõ nếu có nhu cầu chụp hình với thuốc cản quang thì **không nên dùng metformin**.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo hướng dẫn, người đang dùng metformin chuẩn bị chụp hình với thuốc cản quang cần:",
+          "- **Ngưng metformin 24 giờ trước** khi chụp hình với thuốc cản quang (hoặc phẫu thuật).",
+          "- **Cho bệnh nhân uống đủ nước hoặc truyền dịch** để phòng ngừa suy thận do thuốc cản quang.",
+          "- Ngoài ra, tài liệu cũng nêu rõ nếu có nhu cầu chụp hình với thuốc cản quang thì **không nên dùng metformin**."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.984904408454895,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn, người đang dùng metformin chuẩn bị chụp hình với thuốc cản quang cần: Ngưng metformin 24 giờ trước khi chụp hình với thuốc cản quang (hoặc phẫu thuật).",
+          "contradicted_elsewhere": [
+            4
+          ],
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.8005410432815552,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 71,
+            "kept": 67,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 911,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 798,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 856,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 900,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "comparator_mismatch",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.10413795709609985,
+              0.09532091021537781,
+              0.8005410432815552
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              11
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.984904408454895,
+                0.010457200929522514,
+                0.0046383594162762165
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.9625071883201599,
+                0.016610676422715187,
+                0.020882194861769676
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                10,
+                11
+              ]
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "name_not_in_premise",
+                "names_other_drug",
+                "comparator_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.10413795709609985,
+                0.09532091021537781,
+                0.8005410432815552
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9593701362609863,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn, người đang dùng metformin chuẩn bị chụp hình với thuốc cản quang cần: Cho bệnh nhân uống đủ nước hoặc truyền dịch để phòng ngừa suy thận do thuốc cản quang.",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.672633171081543,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 70,
+            "kept": 66,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 916,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 803,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 861,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 905,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 4,
+            "flags": [
+              "polarity_flipped",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.15948577225208282,
+              0.16788113117218018,
+              0.672633171081543
+            ],
+            "unit_index": 14,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              12
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9593701362609863,
+                0.029469894245266914,
+                0.011159960180521011
+              ],
+              "unit_index": 11,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9315367937088013,
+                0.03636559844017029,
+                0.03209758549928665
+              ],
+              "unit_index": 12,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9289346933364868,
+                0.04499131068587303,
+                0.026074042543768883
+              ],
+              "unit_index": 14,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.20404531061649323,
+          "binding": "not_table",
+          "claim": "Theo hướng dẫn, người đang dùng metformin chuẩn bị chụp hình với thuốc cản quang cần: Ngoài ra, tài liệu cũng nêu rõ nếu có nhu cầu chụp hình với thuốc cản quang thì không nên dùng metformin.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8471546769142151,
+          "nearest": {
+            "citation_id": 4,
+            "differences": [],
+            "flags": [
+              "polarity_flipped"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.2672700583934784,
+              0.6367700695991516,
+              0.0959598645567894
+            ],
+            "relation": "closest",
+            "unit_index": 14,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 70,
+            "kept": 66,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 926,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 813,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 871,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 915,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 8,
+            "flags": [
+              "name_not_in_premise",
+              "names_other_drug",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.01641465723514557,
+              0.13643060624599457,
+              0.8471546769142151
+            ],
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "polarity_flipped"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2672700583934784,
+                0.6367700695991516,
+                0.0959598645567894
+              ],
+              "unit_index": 14,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.24839450418949127,
+                0.4995468258857727,
+                0.252058744430542
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.20404531061649323,
+                0.4607534408569336,
+                0.33520129323005676
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Theo các hướng dẫn, những người đang dùng metformin chuẩn bị cho việc chụp ảnh với các tác nhân tương phản cần: Ngoài ra, tài liệu cũng nêu rõ rằng nếu có nhu cầu chụp ảnh với các tác nhân tương phản, metformin không nên được sử dụng.",
+            "binding": "not_table",
+            "english": "According to the guidelines, people using metformin who are preparing for imaging with contrast agents need: In addition, the document also clearly states that if there is a need for imaging with contrast agents, metformin should not be used.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 1,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        0,
+        1
+      ],
+      "spans": {
+        "1": [
+          [
+            975,
+            1050
+          ],
+          [
+            1051,
+            1129
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "9ff7e36e0f15c87976b46094168dad4a03fc6b0f686f7c2d57217bd83ce3fec6",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

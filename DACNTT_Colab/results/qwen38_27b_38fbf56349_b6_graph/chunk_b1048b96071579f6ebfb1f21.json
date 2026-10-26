@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 339,
+        "output_tokens": 766,
+        "seconds": 82.42014288599967
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường type 2, nguy cơ mắc phụ thuộc vào các yếu tố nguy cơ.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tiền sử gia đình, là yếu tố nguy cơ không thể thay đổi.",
+        "name": "family history",
+        "type": "yếu tố nguy cơ"
+      },
+      {
+        "description": "Tuổi tác, là yếu tố nguy cơ không thể thay đổi.",
+        "name": "age",
+        "type": "yếu tố nguy cơ"
+      },
+      {
+        "description": "Giống người, là yếu tố nguy cơ không thể thay đổi.",
+        "name": "race",
+        "type": "yếu tố nguy cơ"
+      },
+      {
+        "description": "Dân tộc, là yếu tố nguy cơ không thể thay đổi.",
+        "name": "ethnicity",
+        "type": "yếu tố nguy cơ"
+      },
+      {
+        "description": "Trọng lượng khỏe mạnh, có thể duy trì để tránh một số yếu tố nguy cơ.",
+        "name": "healthy weight",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động thể chất, có thể duy trì để tránh một số yếu tố nguy cơ.",
+        "name": "physically active",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "risk factors, unchangeable",
+        "relation": "Nguy cơ mắc type 2 diabetes phụ thuộc vào family history, đây là yếu tố không thể thay đổi.",
+        "source": "type 2 diabetes",
+        "target": "family history"
+      },
+      {
+        "keywords": "risk factors, unchangeable",
+        "relation": "Nguy cơ mắc type 2 diabetes phụ thuộc vào age, đây là yếu tố không thể thay đổi.",
+        "source": "type 2 diabetes",
+        "target": "age"
+      },
+      {
+        "keywords": "risk factors, unchangeable",
+        "relation": "Nguy cơ mắc type 2 diabetes phụ thuộc vào race, đây là yếu tố không thể thay đổi.",
+        "source": "type 2 diabetes",
+        "target": "race"
+      },
+      {
+        "keywords": "risk factors, unchangeable",
+        "relation": "Nguy cơ mắc type 2 diabetes phụ thuộc vào ethnicity, đây là yếu tố không thể thay đổi.",
+        "source": "type 2 diabetes",
+        "target": "ethnicity"
+      },
+      {
+        "keywords": "modifiable, prevention",
+        "relation": "Duy trì healthy weight có thể giúp tránh một số yếu tố nguy cơ và hỗ trợ ngăn ngừa type 2 diabetes.",
+        "source": "healthy weight",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "modifiable, prevention",
+        "relation": "Giữ lối sống physically active có thể giúp tránh một số yếu tố nguy cơ và hỗ trợ ngăn ngừa type 2 diabetes.",
+        "source": "physically active",
+        "target": "type 2 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "e93ff7f0f84fb6b6ca975462a401cb947c4106c223d8033c92a3ec9d7cb4ce24",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

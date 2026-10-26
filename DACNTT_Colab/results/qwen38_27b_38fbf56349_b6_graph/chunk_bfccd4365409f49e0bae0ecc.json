@@ -1,0 +1,144 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 418,
+        "output_tokens": 1351,
+        "seconds": 146.69761384800222
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao, thường không có triệu chứng ở phần lớn người bệnh.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đau đầu, có thể xảy ra trong các trường hợp hiếm do huyết áp cao hoặc bệnh thận giai đoạn muộn.",
+        "name": "headaches",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Bệnh thận mạn tính, giai đoạn sớm thường không có triệu chứng.",
+        "name": "CKD",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng sưng do thận không loại bỏ được dịch và muối dư thừa.",
+        "name": "edema",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các vị trí thường gặp của tình trạng edema.",
+        "name": "legs, feet, ankles",
+        "type": "vị trí"
+      },
+      {
+        "description": "Các vị trí ít gặp hơn của tình trạng edema.",
+        "name": "hands or face",
+        "type": "vị trí"
+      },
+      {
+        "description": "Các triệu chứng tiêu hóa của bệnh thận giai đoạn muộn.",
+        "name": "loss of appetite, nausea, or vomiting",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các triệu chứng về thần kinh và giấc ngủ của bệnh thận giai đoạn muộn.",
+        "name": "drowsiness, feeling tired, or sleep problems",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Khó tập trung, một triệu chứng của bệnh thận giai đoạn muộn.",
+        "name": "trouble concentrating",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Thay đổi về tần suất đi tiểu trong bệnh thận giai đoạn muộn.",
+        "name": "increased or decreased urination",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các triệu chứng da và thần kinh ngoại biên của bệnh thận giai đoạn muộn.",
+        "name": "generalized itching or numbness, dry skin, or darkened skin",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Giảm cân, một triệu chứng của bệnh thận giai đoạn muộn.",
+        "name": "weight loss",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "huyết áp cao, đau đầu, hiếm gặp",
+        "relation": "Trong các trường hợp hiếm, high blood pressure có thể gây ra headaches.",
+        "source": "high blood pressure",
+        "target": "headaches"
+      },
+      {
+        "keywords": "bệnh thận mạn, sưng, tiến triển",
+        "relation": "Khi bệnh thận tiến triển nặng hơn, một số người có thể bị edema.",
+        "source": "CKD",
+        "target": "edema"
+      },
+      {
+        "keywords": "sưng, chân, bàn chân, mắt cá",
+        "relation": "Edema có thể xảy ra ở legs, feet, ankles.",
+        "source": "edema",
+        "target": "legs, feet, ankles"
+      },
+      {
+        "keywords": "sưng, tay, mặt, ít gặp",
+        "relation": "Edema ít khi xảy ra ở hands or face.",
+        "source": "edema",
+        "target": "hands or face"
+      },
+      {
+        "keywords": "bệnh thận muộn, chán ăn, buồn nôn, nôn",
+        "relation": "Các triệu chứng của bệnh thận giai đoạn muộn bao gồm loss of appetite, nausea, or vomiting.",
+        "source": "CKD",
+        "target": "loss of appetite, nausea, or vomiting"
+      },
+      {
+        "keywords": "bệnh thận muộn, buồn ngủ, mệt mỏi, rối loạn giấc ngủ",
+        "relation": "Các triệu chứng của bệnh thận giai đoạn muộn bao gồm drowsiness, feeling tired, or sleep problems.",
+        "source": "CKD",
+        "target": "drowsiness, feeling tired, or sleep problems"
+      },
+      {
+        "keywords": "bệnh thận muộn, đau đầu",
+        "relation": "Các triệu chứng của bệnh thận giai đoạn muộn bao gồm headaches.",
+        "source": "CKD",
+        "target": "headaches"
+      },
+      {
+        "keywords": "bệnh thận muộn, khó tập trung",
+        "relation": "Các triệu chứng của bệnh thận giai đoạn muộn bao gồm trouble concentrating.",
+        "source": "CKD",
+        "target": "trouble concentrating"
+      },
+      {
+        "keywords": "bệnh thận muộn, đi tiểu nhiều, đi tiểu ít",
+        "relation": "Các triệu chứng của bệnh thận giai đoạn muộn bao gồm increased or decreased urination.",
+        "source": "CKD",
+        "target": "increased or decreased urination"
+      },
+      {
+        "keywords": "bệnh thận muộn, ngứa, tê, da khô, sạm da",
+        "relation": "Các triệu chứng của bệnh thận giai đoạn muộn bao gồm generalized itching or numbness, dry skin, or darkened skin.",
+        "source": "CKD",
+        "target": "generalized itching or numbness, dry skin, or darkened skin"
+      },
+      {
+        "keywords": "bệnh thận muộn, giảm cân",
+        "relation": "Các triệu chứng của bệnh thận giai đoạn muộn bao gồm weight loss.",
+        "source": "CKD",
+        "target": "weight loss"
+      }
+    ]
+  },
+  "result_sha256": "8d6f0b4db0ba850d137f977dea360fd6d66bf6313efa49a6d88b8b954f312a59",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

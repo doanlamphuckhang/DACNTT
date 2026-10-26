@@ -1,0 +1,93 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 427,
+        "output_tokens": 812,
+        "seconds": 87.81905506800103
+      }
+    ],
+    "entities": [
+      {
+        "description": "Biến chứng cấp tính của đái tháo đường cần điều trị",
+        "name": "nhiễm toan lactic",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Thuốc dùng để làm giảm đường huyết",
+        "name": "insulin regular",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thuốc truyền tĩnh mạch để điều trị nhiễm toan",
+        "name": "bicarbonate",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số đo độ acid của máu",
+        "name": "pH",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nồng độ bicarbonate trong máu",
+        "name": "bicarbonate máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng suy thận cấp tính đi kèm",
+        "name": "tổn thương thận cấp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Nồng độ lactate trong máu cần theo dõi",
+        "name": "lactate máu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biện pháp can thiệp cần tránh trong một số trường hợp",
+        "name": "lọc máu",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Kết quả lâm sàng bất lợi khi lactate tăng kéo dài",
+        "name": "tiên lượng xấu",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đường huyết, truyền tĩnh mạch, điều trị",
+        "relation": "Truyền tĩnh mạch insulin regular giúp làm giảm đường huyết trong điều trị nhiễm toan lactic",
+        "source": "insulin regular",
+        "target": "nhiễm toan lactic"
+      },
+      {
+        "keywords": "pH < 7,1, bicarbonate ≤ 6 mEq/L, truyền tĩnh mạch",
+        "relation": "Truyền tĩnh mạch bicarbonate được chỉ định cho BN nhiễm toan lactic nặng với pH < 7,1 và bicarbonate ≤ 6 mEq/L",
+        "source": "bicarbonate",
+        "target": "nhiễm toan lactic"
+      },
+      {
+        "keywords": "pH 7,1-7,2, tránh lọc máu, ngăn tử vong",
+        "relation": "Truyền bicarbonate được chỉ định cho nhiễm toan nhẹ (pH 7,1-7,2) nếu có tổn thương thận cấp để tránh lọc máu",
+        "source": "bicarbonate",
+        "target": "tổn thương thận cấp"
+      },
+      {
+        "keywords": "theo dõi, 2-6 giờ, nồng độ",
+        "relation": "Cần theo dõi nồng độ lactate máu mỗi 2-6 giờ trong quá trình điều trị",
+        "source": "lactate máu",
+        "target": "nhiễm toan lactic"
+      },
+      {
+        "keywords": "tăng kéo dài, tiên lượng",
+        "relation": "Nếu lactate tăng kéo dài thì tiên lượng xấu",
+        "source": "lactate máu",
+        "target": "tiên lượng xấu"
+      }
+    ]
+  },
+  "result_sha256": "c9b3062970b9a5e1ad6fa61cb12991bfadc0dbed81757419789d03df5441a84f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

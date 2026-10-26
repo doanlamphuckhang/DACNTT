@@ -1,0 +1,144 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 403,
+        "output_tokens": 1222,
+        "seconds": 131.97462549300326
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc viên hạ glucose máu đường uống",
+        "name": "Ức chế enzym DPP-4",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Chất được làm tăng do cơ chế ức chế DPP-4",
+        "name": "GLP-1",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp, không xảy ra khi dùng đơn độc",
+        "name": "hạ glucose máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số hemoglobin glycosylated, giảm 0,5 – 1%",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Phản ứng bất lợi có thể xảy ra",
+        "name": "dị ứng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng da có thể xảy ra",
+        "name": "ngứa",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng da có thể xảy ra",
+        "name": "nổi mề đay",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Triệu chứng có thể xảy ra",
+        "name": "phù",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tình trạng viêm có thể xảy ra",
+        "name": "viêm hầu họng",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng nhiễm trùng có thể xảy ra",
+        "name": "nhiễm trùng hô hấp trên",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Triệu chứng đau có thể xảy ra",
+        "name": "đau khớp",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Yếu tố chưa được xác định rõ",
+        "name": "tính an toàn lâu dài",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cơ chế tác dụng, DPP-4, GLP-1",
+        "relation": "Ức chế DPP-4 làm tăng GLP-1",
+        "source": "Ức chế enzym DPP-4",
+        "target": "GLP-1"
+      },
+      {
+        "keywords": "ưu điểm, dùng đơn độc, an toàn",
+        "relation": "Dùng đơn độc không gây hạ glucose máu",
+        "source": "Ức chế enzym DPP-4",
+        "target": "hạ glucose máu"
+      },
+      {
+        "keywords": "nhược điểm, hiệu quả, HbA1c",
+        "relation": "Giảm HbA1c 0,5 – 1%",
+        "source": "Ức chế enzym DPP-4",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Có thể gây dị ứng",
+        "source": "Ức chế enzym DPP-4",
+        "target": "dị ứng"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Có thể gây ngứa",
+        "source": "Ức chế enzym DPP-4",
+        "target": "ngứa"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Có thể gây nổi mề đay",
+        "source": "Ức chế enzym DPP-4",
+        "target": "nổi mề đay"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Có thể gây phù",
+        "source": "Ức chế enzym DPP-4",
+        "target": "phù"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Có thể gây viêm hầu họng",
+        "source": "Ức chế enzym DPP-4",
+        "target": "viêm hầu họng"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Có thể gây nhiễm trùng hô hấp trên",
+        "source": "Ức chế enzym DPP-4",
+        "target": "nhiễm trùng hô hấp trên"
+      },
+      {
+        "keywords": "nhược điểm, tác dụng phụ",
+        "relation": "Có thể gây đau khớp",
+        "source": "Ức chế enzym DPP-4",
+        "target": "đau khớp"
+      },
+      {
+        "keywords": "nhược điểm, hạn chế, an toàn",
+        "relation": "Chưa biết tính an toàn lâu dài",
+        "source": "Ức chế enzym DPP-4",
+        "target": "tính an toàn lâu dài"
+      }
+    ]
+  },
+  "result_sha256": "d280b81fa4102f70e2f8d409da52fc5c3e7905eab7e717c3a414857a613e61f8",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

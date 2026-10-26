@@ -1,0 +1,115 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 369,
+        "output_tokens": 1006,
+        "seconds": 108.03216275399996
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tổn thương thần kinh do đái tháo đường",
+        "name": "nerve damage from diabetes",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bỏng chân",
+        "name": "burn your feet",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mang giày ở bãi biển và trên đường nhựa nóng",
+        "name": "Wear shoes at the beach and on hot pavement",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bôi kem chống nắng lên mu chân",
+        "name": "Put sunscreen on the tops of your feet",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nắng cháy da",
+        "name": "sunburn",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Giữ chân xa máy sưởi và lửa trần",
+        "name": "Keep your feet away from heaters and open fires",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Không đặt chai nước nóng hoặc miếng dán sưởi lên chân",
+        "name": "Do not put a hot water bottle or heating pad on your feet",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Mang tất khi ngủ",
+        "name": "Wear socks in bed",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chân bị lạnh",
+        "name": "feet get cold",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Mang giày bốt lót, chống nước",
+        "name": "wear lined, waterproof boots",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Giữ chân ấm và khô",
+        "name": "keep your feet warm and dry",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đái tháo đường, thần kinh, bỏng, cảm giác",
+        "relation": "Nếu có tổn thương thần kinh do đái tháo đường, bạn có thể bị bỏng chân mà không biết",
+        "source": "nerve damage from diabetes",
+        "target": "burn your feet"
+      },
+      {
+        "keywords": "giày, bãi biển, đường nhựa, bảo vệ",
+        "relation": "Mang giày ở bãi biển và đường nhựa nóng giúp bảo vệ chân khỏi nhiệt",
+        "source": "Wear shoes at the beach and on hot pavement",
+        "target": "burn your feet"
+      },
+      {
+        "keywords": "kem chống nắng, mu chân, nắng cháy",
+        "relation": "Bôi kem chống nắng lên mu chân để ngăn ngừa nắng cháy",
+        "source": "Put sunscreen on the tops of your feet",
+        "target": "sunburn"
+      },
+      {
+        "keywords": "máy sưởi, lửa trần, bảo vệ",
+        "relation": "Giữ chân xa máy sưởi và lửa trần để bảo vệ chân khỏi nhiệt",
+        "source": "Keep your feet away from heaters and open fires",
+        "target": "burn your feet"
+      },
+      {
+        "keywords": "chai nước nóng, miếng dán sưởi, cấm",
+        "relation": "Không đặt chai nước nóng hoặc miếng dán sưởi lên chân để tránh bỏng",
+        "source": "Do not put a hot water bottle or heating pad on your feet",
+        "target": "burn your feet"
+      },
+      {
+        "keywords": "tất, ngủ, lạnh",
+        "relation": "Mang tất khi ngủ nếu chân bị lạnh",
+        "source": "Wear socks in bed",
+        "target": "feet get cold"
+      },
+      {
+        "keywords": "giày bốt, mùa đông, ấm, khô",
+        "relation": "Mang giày bốt lót, chống nước vào mùa đông để giữ chân ấm và khô",
+        "source": "wear lined, waterproof boots",
+        "target": "keep your feet warm and dry"
+      }
+    ]
+  },
+  "result_sha256": "157a50fd8a5d2ccc4b3590319dc05958ae0f6d267b0a455a375227accaef5287",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

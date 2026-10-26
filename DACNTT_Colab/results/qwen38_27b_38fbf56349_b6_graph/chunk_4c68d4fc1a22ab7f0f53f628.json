@@ -1,0 +1,90 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 380,
+        "output_tokens": 732,
+        "seconds": 79.13411636199999
+      }
+    ],
+    "entities": [
+      {
+        "description": "Loại bệnh tiểu đường phổ biến nhất, xảy ra khi đường huyết quá cao.",
+        "name": "Type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nguồn năng lượng chính, chủ yếu đến từ thức ăn.",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Hormone do tuyến tụy sản xuất, giúp glucose đi vào tế bào.",
+        "name": "Insulin",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cơ quan sản xuất hormone insulin.",
+        "name": "pancreas",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nơi glucose được sử dụng để tạo năng lượng.",
+        "name": "cells",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các bước có thể thực hiện để ngăn ngừa hoặc trì hoãn bệnh.",
+        "name": "prevent or delay the development of type 2 diabetes",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "đường huyết cao, định nghĩa bệnh",
+        "relation": "Type 2 diabetes xảy ra khi blood glucose quá cao.",
+        "source": "Type 2 diabetes",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "năng lượng, tế bào",
+        "relation": "blood glucose là nguồn năng lượng chính cho cells.",
+        "source": "blood glucose",
+        "target": "cells"
+      },
+      {
+        "keywords": "tuyến tụy, hormone",
+        "relation": "Insulin là hormone do pancreas sản xuất.",
+        "source": "Insulin",
+        "target": "pancreas"
+      },
+      {
+        "keywords": "chuyển hóa, vận chuyển glucose",
+        "relation": "Insulin giúp blood glucose đi vào cells để sử dụng làm năng lượng.",
+        "source": "Insulin",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "kháng insulin, thiếu insulin",
+        "relation": "Trong Type 2 diabetes, cơ thể không sản xuất đủ Insulin hoặc không sử dụng Insulin hiệu quả.",
+        "source": "Type 2 diabetes",
+        "target": "Insulin"
+      },
+      {
+        "keywords": "tăng đường huyết, thiếu năng lượng tế bào",
+        "relation": "Trong Type 2 diabetes, quá nhiều blood glucose ở lại trong máu và không đủ đến cells.",
+        "source": "Type 2 diabetes",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "phòng ngừa, lối sống",
+        "relation": "Có thể thực hiện các bước để ngăn ngừa hoặc trì hoãn sự phát triển của Type 2 diabetes.",
+        "source": "prevent or delay the development of type 2 diabetes",
+        "target": "Type 2 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "bee8c4abbee0a7627d2c637e27959fded62185c5a0a056586c33276c17445ace",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

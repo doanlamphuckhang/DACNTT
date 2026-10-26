@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 304,
+        "output_tokens": 388,
+        "seconds": 41.56429094199939
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm máu có thể thực hiện bất kỳ lúc nào",
+        "name": "random plasma glucose test",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Bệnh được chẩn đoán qua xét nghiệm",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các dấu hiệu lâm sàng của bệnh tiểu đường",
+        "name": "symptoms of diabetes",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Yêu cầu nhịn ăn 8 giờ trước khi xét nghiệm",
+        "name": "fasted for 8 hours",
+        "type": "điều kiện"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, xét nghiệm, tiểu đường",
+        "relation": "Được sử dụng để chẩn đoán bệnh tiểu đường",
+        "source": "random plasma glucose test",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "triệu chứng, chỉ định, lâm sàng",
+        "relation": "Được áp dụng khi người bệnh có triệu chứng của bệnh tiểu đường",
+        "source": "random plasma glucose test",
+        "target": "symptoms of diabetes"
+      },
+      {
+        "keywords": "nhịn ăn, thời điểm, bất kỳ lúc nào",
+        "relation": "Không yêu cầu người bệnh phải nhịn ăn 8 giờ",
+        "source": "random plasma glucose test",
+        "target": "fasted for 8 hours"
+      }
+    ]
+  },
+  "result_sha256": "998d637f4487f430d39433e971c36a2520b22b2383aff81f313d114464c221e4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

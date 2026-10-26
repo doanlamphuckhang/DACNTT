@@ -1,0 +1,1616 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T15:14:56+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "12.5",
+                "2.5",
+                "7.5"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 830,
+                  "start": 733,
+                  "text": "- Liều sử dụng liraglutide: 0,6 mg tiêm dưới da mỗi ngày, sau 1 tuần có thể tăng đến 1,2 mg/ngày."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Tirzepatide tiêm dưới da mỗi tuần có các liều: 2,5 mg, 5 mg, 7,5 mg, 10 mg, 12,5 mg và 15 mg."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "2.5"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 5,
+                  "end": 716,
+                  "start": 488,
+                  "text": "- Dùng phối hợp với thuốc viên: liều khởi đầu của insulin nền (dùng insulin tác dụng trung bình hay tác dụng dài) là 0,1 – 0,2 đơn vị/kg cân nặng, tiêm dưới da vào buổi tối trước khi đi ngủ hoặc vào một giờ nhất định trong ngày."
+                }
+              ],
+              "reason": "translation_not_equivalent",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Liều khởi đầu là 2,5 mg một lần mỗi tuần trong 4 tuần."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "2.5"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 3,
+                  "end": 830,
+                  "start": 733,
+                  "text": "- Liều sử dụng liraglutide: 0,6 mg tiêm dưới da mỗi ngày, sau 1 tuần có thể tăng đến 1,2 mg/ngày."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Sau đó liều được tăng dần 2,5 mg mỗi 4 tuần cho đến khi đạt liều duy trì."
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_inconsistent_with_source",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Liều tối đa khuyến cáo là 15 mg một lần mỗi tuần."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 4,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "3": [
+          [
+            733,
+            830
+          ]
+        ],
+        "5": [
+          [
+            488,
+            716
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": true
+    },
+    "documents": [
+      {
+        "chunk_id": "22e9f618f2d23499a655c738bf2ff7983a816ccf3fbaffddb2a8b2b33fd9f5fd",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          39
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              271.8,
+              527.0,
+              286.3
+            ],
+            "page": 39
+          },
+          {
+            "bbox": [
+              103.1,
+              286.8,
+              137.8,
+              301.2
+            ],
+            "page": 39
+          },
+          {
+            "bbox": [
+              85.1,
+              307.8,
+              527.1,
+              322.3
+            ],
+            "page": 39
+          },
+          {
+            "bbox": [
+              103.1,
+              322.8,
+              526.9,
+              352.0
+            ],
+            "page": 39
+          }
+        ],
+        "retrieval_score": 0.032018442622950824,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Cần tiêm insulin dưới da ít nhất 2 - 4 giờ trước khi ngừng truyền insulin tĩnh mạch. - Tổng liều insulin dưới da/ngày = 60 – 80% nhu cầu insulin trong 24h tính từ tổng liều insulin dùng trong 6 – 8h ngay trước đó, phân bố insulin nền và insulin nhanh như trong phác đồ điều trị bệnh nhân nặng dưới đây.",
+        "title": "PHẦN 5: QUẢN LÝ TĂNG GLUCOSE MÁU Ở BỆNH NHÂN NỘI TRÖ / 2. Phác đồ điều trị tăng glucose máu cho bệnh nhân mắc bệnh nguy kịch",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          48,
+          49
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              651.9,
+              268.8,
+              666.3
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              672.4,
+              527.1,
+              686.9
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              687.5,
+              527.1,
+              731.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              85.1,
+              738.2,
+              527.1,
+              752.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              753.3,
+              527.1,
+              767.7
+            ],
+            "page": 48
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              524.1,
+              100.4
+            ],
+            "page": 49
+          },
+          {
+            "bbox": [
+              85.1,
+              106.9,
+              527.1,
+              121.4
+            ],
+            "page": 49
+          },
+          {
+            "bbox": [
+              103.1,
+              122.0,
+              527.1,
+              211.0
+            ],
+            "page": 49
+          }
+        ],
+        "retrieval_score": 0.031544957774465976,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "5.3. Chuyển tiêm insulin dưới da: a) Chỉ định: BN đái tháo đường nhiễm toan ketone khi hết nhiễm toan và ăn được. Còn với BN đái tháo đường có tăng áp lực thẩm thấu thì có thể giảm liều insulin tĩnh mạch và chuyển tiêm insulin dưới da khi đường huyết xuống dưới 250/dL (14 mmol/L) b) Cách tính liều insulin tiêm dưới da = 70% của tổng liều insulin truyền tĩnh mạch trong 24 giờ (lấy tổng liều insulin trong 6 giờ gần nhất nhân với 4). Nên tiêm theo phác đồ nhiều mũi (basal – bolus), trong đó insulin nền chiếm khoảng 40- 50% tổng liều. c) Thời gian thuận tiện nhất cho chuyển tiêm insulin nhanh dưới da là trước bữa ăn. Còn mũi tiêm insulin nền (NPH, glargine, detemir hoặc degludec) có thể (1) cùng với mũi tiêm insulin nhanh đầu tiên, hoặc (2) sớm hơn (ví dụ từ tối hôm trước) khi giảm liều insulin tĩnh mạch. Vẫn nên duy trì insulin truyền tĩnh mạch thêm 1 giờ sau khi tiêm mũi insulin nhanh đầu vì ngừng insulin ngay có thể khiến BN bị thiếu insulin cấp tính và đưa đến tăng đường huyết và/hoặc nhiễm toan ketone trở lại.",
+        "title": "PHẦN 7 : CHẨN ĐOÁN VÀ ĐIỀU TRỊ BIẾN CHỨNG CẤP TÍNH CỦA ĐÁI / 5.3. Chuyển tiêm insulin dưới da:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          64
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              439.4,
+              495.7,
+              453.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              454.5,
+              379.9,
+              468.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              475.3,
+              495.7,
+              489.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              490.4,
+              496.2,
+              564.6
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              571.0,
+              527.1,
+              585.5
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              586.2,
+              527.1,
+              630.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              636.9,
+              527.1,
+              651.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              651.9,
+              331.0,
+              666.3
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              672.7,
+              527.1,
+              687.3
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              687.8,
+              527.1,
+              732.0
+            ],
+            "page": 64
+          }
+        ],
+        "retrieval_score": 0.0315136476426799,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ Giảm huyết áp tâm thu trung bình 2,3 đến 6,7 mmHg so với ban đầu, giảm 1,9 đến 4,5 mmHg so với thuốc đối chứng. + Giảm đáng kể 13% có ý nghĩa thống kê nguy cơ mắc biến cố tim mạch chính (tử vong liên quan đến tim mạch, nhồi máu cơ tim không, tử vong và đột quị không tử vong); giảm 12% biến cổ tim mạch mở rộng (biến cô tim mạch chính, đau thắt ngực không ổn định, thủ thuật thông mạch vành, hoặc nhập viện do suy tim) và giảm 15% tử vong do mọi nguyên nhân. - Tác dụng phụ chính của liraglutide là buồn nôn, nôn gặp khoảng 10% trường hợp, tiêu chảy. Có thể gặp viêm tụy cấp nhưng hiếm. Liraglutide nên được sử dụng thận trọng ở người có tiền sử cá nhân hoặc gia đình bị ung thư giáp dạng tủy hoặc bệnh đa u tuyến nội tiết loại 2. - Liều sử dụng liraglutide: 0,6 mg tiêm dưới da mỗi ngày, sau 1 tuần có thể tăng đến 1,2 mg/ngày. Liều tối đa 1,8 mg/ngày. - Không cần chỉnh liều liraglutide trên các đối tượng BN đặc biệt bao gồm BN > 65 tuổi hoặc suy thận nhẹ, trung bình, nặng hoặc suy gan nhẹ, trung bình. Liraglutide có thể sử dụng khi mức lọc cầu thận ước tính eGFR≥15 mL/phút/1.73m2",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 6. Thuốc có tác dụng Incretin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "aede4f4c9ec300b9b2399433c23dd5b3d1904b859caf83c337f18aa8ba3ee6a5",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          25,
+          26,
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              696.4,
+              527.1,
+              710.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              711.6,
+              504.9,
+              725.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              732.4,
+              527.1,
+              746.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              747.5,
+              527.1,
+              776.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              71.0,
+              527.1,
+              85.5
+            ],
+            "page": 26
+          },
+          {
+            "bbox": [
+              103.1,
+              86.0,
+              527.1,
+              115.4
+            ],
+            "page": 26
+          },
+          {
+            "bbox": [
+              213.3,
+              122.4,
+              398.9,
+              136.7
+            ],
+            "page": 26
+          },
+          {
+            "bbox": [
+              85.1,
+              71.5,
+              399.1,
+              85.9
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              230.3,
+              106.4
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              113.0,
+              527.0,
+              127.5
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              128.0,
+              526.9,
+              157.4
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              163.7,
+              527.8,
+              178.3
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              178.9,
+              527.9,
+              238.0
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              244.6,
+              527.0,
+              259.2
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              259.7,
+              527.1,
+              289.0
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              85.1,
+              295.4,
+              527.8,
+              309.9
+            ],
+            "page": 27
+          },
+          {
+            "bbox": [
+              103.1,
+              310.6,
+              527.9,
+              339.8
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.030621785881252923,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "i) Cần đánh giá lại chiến lược điều trị mỗi 3 tháng và điều chỉnh nếu cần, phụ thuộc vào các yếu tố đặc biệt có ảnh hưởng đến lựa chọn thuốc trong điều trị j) Cần thận trọng tránh nguy cơ hạ glucose máu khi khởi đầu điều trị bằng sulfonylurea, insulin, đặc biệt khi glucose huyết ban đầu không cao và BN lớn tuổi. k) Hướng dẫn kỹ thuật tiêm và triệu chứng hạ đường huyết cho BN. Kiểm tra mỗi khi tái khám, khám vùng da nơi tiêm insulin xem có vết bầm, nhiễm trùng, loạn dưỡng mỡ. Hình 3: Sơ đồ điều trị với insulin Các chiến lược điều trị insulin ở BN đái tháo đường típ 2. * Điều trị với insulin nền: - Khởi đầu điều trị với insulin nền khi không đạt được mục tiêu glucose huyết với thuốc uống. Liều khởi đầu khuyên dùng là 0,1 – 0,2 đơn vị/kg cân nặng, phụ thuộc vào mức độ tăng glucose huyết, dùng phối hợp với thuốc uống. - Khi đã điều chỉnh liều insulin nền đạt được mục tiêu glucose huyết đói nhưng HbA1c vẫn chưa đạt mục tiêu, xem xét thêm insulin nhanh trước bữa ăn. Một cách khác có thể xem xét là chuyển sang insulin hỗn hợp tiêm dưới da 2 lần mỗi ngày. Nếu vẫn không đạt được mục tiêu, có thể xem xét chuyển sang insulin nền – insulin nhanh trước mỗi bữa ăn (basal-bolus). - Liều khởi trị với insulin nền: insulin người như NPH (tiêm 1-2 lần/ ngày) hay insulin analog như glargine, detemir (tiêm 1 lần/ngày), Degludec (tiêm 1 lần/ngày liều khởi đầu là 10 đơn vị tiêm dưới da) - Nếu tiêm Insulin NPH, 2 mũi tiêm nên cách nhau 11-12 giờ để tránh hiện tượng chồng liều.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          73
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              400.9,
+              223.6,
+              415.4
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              421.5,
+              527.1,
+              436.1
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              436.6,
+              201.3,
+              450.9
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              457.4,
+              267.8,
+              471.9
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              478.3,
+              527.1,
+              492.8
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              493.5,
+              527.1,
+              522.8
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              529.2,
+              527.1,
+              543.7
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              544.4,
+              527.1,
+              573.6
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              580.1,
+              527.0,
+              594.6
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              595.2,
+              527.1,
+              624.5
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              631.0,
+              527.1,
+              645.5
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              646.0,
+              527.1,
+              705.3
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              711.6,
+              527.1,
+              726.2
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              103.1,
+              726.8,
+              487.1,
+              741.2
+            ],
+            "page": 73
+          },
+          {
+            "bbox": [
+              85.1,
+              747.6,
+              301.0,
+              762.2
+            ],
+            "page": 73
+          }
+        ],
+        "retrieval_score": 0.029957522915269395,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6. Cách sử dụng insulin - Insulin là thuốc có tác dụng hạ glucose máu mạnh nhất. Không có giới hạn trong việc giảm HbA1c. - Không có giới hạn liều insulin. - Insulin chỉ được tiêm dưới da (ngoại trừ trường hợp cấp cứu), vị trí tiêm là ở bụng, phần trên cánh tay, đùi. Insulin được hấp thu thay đổi tùy tình trạng BN vị trí tiêm. - Trường hợp cấp cứu hôn mê do nhiễm ceton acid, tăng áp lực thẩm thấu máu, lúc phẫu thuật, Regular insulin (Insulin thường) được sử dụng để truyền tĩnh mạch. - Dùng phối hợp với thuốc viên: liều khởi đầu của insulin nền (dùng insulin tác dụng trung bình hay tác dụng dài) là 0,1 – 0,2 đơn vị/kg cân nặng, tiêm dưới da vào buổi tối trước khi đi ngủ hoặc vào một giờ nhất định trong ngày. - Điều trị chỉ bằng insulin (ĐTĐ típ 1- ĐTĐ típ 2) có biểu hiện thiếu hụt insulin nặng: liều khởi đầu insulin là: 0,25 – 0,5 đơn vị/kg cân nặng/ngày. Tổng liều Insulin chia thành 1/2 -1/3 dùng cho insulin nền (Degludec, Glargine, Detemir hoặc NPH), phần còn lại chia tiêm trước 3 bữa ăn sáng, trưa, chiều (Aspart, Lispro, Glulisine, hoặc Regular insulin). - Có thể dùng insulin trộn sẵn, thường insulin trộn sẵn tiêm 2 lần/ngày vào bữa ăn sáng và chiều. Một số Insulin trộn sẵn loại analog có thể tiêm 3 lần/ngày. - Điều chỉnh liều insulin mỗi 3-4 ngày.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 6. Cách sử dụng insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          71
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              527.1,
+              145.3
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              152.1,
+              281.2,
+              166.6
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              172.8,
+              527.1,
+              261.9
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              334.3,
+              527.0,
+              528.1
+            ],
+            "page": 71
+          }
+        ],
+        "retrieval_score": 0.02946912242686891,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Sau khi tiêm dưới da, thuốc bắt dầu tác dụng sau 2-4 giờ, đỉnh tác dụng sau 6-7 giờ và thời gian kéo dài khoảng 10-20 giờ. Thường cần tiêm 2 lần một ngày để đạt hiệu quả kéo dài. c) Insulin tác dụng chậm, kéo dài: Insulin glargine: Asparagine ở vị trí A21 được thay thế bằng glycine và 2 phân tử asparagine được gắn thêm vào đầu tận carboxyl của chuỗi B. Insulin glargine là dung dịch trong, pH acid. Khi tiêm dưới da, thuốc sẽ lắng đọng thành các phân tử nhỏ được phóng thích từ từ vào máu. Thuốc kéo dài tác dụng 24 giờ, không có đỉnh cao rõ rệt trong máu, khi tiêm 1 lần trong ngày sẽ tạo một nồng độ insulin nền. Thuốc không được trộn lẫn với human insulin. Insulin analog detemir: threonine ở vị trí B30 được lấy đi và chuỗi acid béo C14 (tetradecanoic acid) được gắn với lysine ở vị trí B29 bằng phản ứng acyl hóa. Thuốc kéo dài tác dụng 24 giờ và có thể tiêm dưới da 1-2 lần/ngày để tạo nồng độ insulin nền. Thuốc sử dụng được cho phụ nữ có thai. Insulin Degludec: là insulin analog, threonine ở vị trí B30 bị cắt bỏ và lysine ở vị trí B29 được gắn kết với hexdecanoic acid thông qua gamma-L-glutamyl. Trong dịch chứa có phenol và kẽm, insulin Degludec ở dạng dihexamer, nhưng khi tiêm dưới da, chúng kết hợp thành những chuỗi multihexamer rất lớn, gồm hàng ngàn dihexamer. Các chuỗi này phân tán rất chậm ở mô dưới ra và các phân tử insulin monomer được phóng thích từ từ vào máu với nồng độ ổn định. Thời gian bán hủy của thuốc là 25 giờ. Thuốc bắt đầu tác dụng 30-90 phút sau khi tiêm dưới da và kéo dài tác dụng hơn 42 giờ.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03131881575727918,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "PCSK9 inhibitors are a type of medicine that you inject under your skin. The liver makes the protein, PCSK9. PCSK9 destroys parts of cells in the liver that allow LDL cholesterol to be absorbed. By stopping the PCSK9 protein, these inhibitors can reduce LDL cholesterol levels. Your provider may prescribe a PCSK9 inhibitor and a statin if you are at high risk of complications like heart attack or stroke, or if you have familial hypercholesterolemia. In 2021, the United States Food and Drug Administration approved the PCSK9 inhibitor, inclisiran, joining the already approved alirocumab, for patients with familial hypercholesterolemia. The most common side effects are itching, pain, or swelling at the place where you injected it.\n\nIf your provider prescribes medicines as part of your treatment plan, be sure to continue your healthy lifestyle changes. The combination of the medicines and heart-healthy lifestyle changes can help lower and control your blood cholesterol levels.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03128054740957967,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-071",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16501765399880242,
+        "input_tokens": 313,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.110498905181885,
+        "reasoning": "off",
+        "seconds": 0.807223886000429,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.671695822435412
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.163323037999362,
+        "input_tokens": 252,
+        "output_tokens": 381,
+        "peak_gpu_gib": 56.095226764678955,
+        "reasoning": "low",
+        "seconds": 40.806134456997825,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.336831461002612
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1652349050018529,
+        "input_tokens": 245,
+        "output": "{\n  \"translations\": [\n    \"Subcutaneous injection of Tirzepatide once weekly has doses of: 2.5 mg, 5 mg, 7.5 mg, 10 mg, 12.5 mg and 15 mg.\",\n    \"The starting dose is 2.5 mg once weekly for 4 weeks.\",\n    \"Thereafter, the dose is increased by 2.5 mg every 4 weeks until the maintenance dose is reached.\"\n  ]\n}",
+        "output_tokens": 110,
+        "peak_gpu_gib": 56.09364175796509,
+        "reasoning": "off",
+        "seconds": 11.69887256900256,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.4026154530016
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1637378980012727,
+        "input_tokens": 268,
+        "output": "{\n  \"translations\": [\n    \"Tiêm dưới da Tirzepatide một lần mỗi tuần có các liều: 2,5 mg, 5 mg, 7,5 mg, 10 mg, 12,5 mg và 15 mg.\",\n    \"Liều khởi đầu là 2,5 mg một lần mỗi tuần trong 4 tuần.\",\n    \"Sau đó, liều được tăng lên 2,5 mg mỗi 4 tuần cho đến khi đạt liều duy trì.\"\n  ]\n}",
+        "output_tokens": 114,
+        "peak_gpu_gib": 56.100314140319824,
+        "reasoning": "off",
+        "seconds": 12.170626377999724,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.366814530275327
+      }
+    ],
+    "model_question": "Theo tài liệu, tirzepatide tiêm dưới da mỗi tuần dùng liều bao nhiêu?",
+    "omitted": [],
+    "question": "Theo tài liệu, tirzepatide tiêm dưới da mỗi tuần dùng liều bao nhiêu?",
+    "raw_answer": "Tirzepatide tiêm dưới da mỗi tuần có các liều: 2,5 mg, 5 mg, 7,5 mg, 10 mg, 12,5 mg và 15 mg.\nLiều khởi đầu là 2,5 mg một lần mỗi tuần trong 4 tuần.\nSau đó liều được tăng dần 2,5 mg mỗi 4 tuần cho đến khi đạt liều duy trì.\nLiều tối đa khuyến cáo là 15 mg một lần mỗi tuần.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the subcutaneous injection dose of tirzepatide weekly.\n\nTirzepatide (brand name Mounjaro) is a GIP and GLP-1 receptor agonist. It is approved for type 2 diabetes and chronic weight management.\n\nFor type 2 diabetes:\n- Starting dose: 2.5 mg once weekly subcutaneously\n- Dose escalation: increase by 2.5 mg every 4 weeks\n- Maintenance doses: 5 mg, 10 mg, 15 mg, or 20 mg once weekly\n- Maximum dose: 15 mg once weekly (for T2D)\n\nFor chronic weight management (Zepbound):\n- Starting dose: 2.5 mg once weekly\n- Dose escalation: 5 mg, 7.5 mg, 10 mg, 12.5 mg, 15 mg\n- Maximum dose: 15 mg once weekly\n\nSo the doses are: 2.5, 5, 7.5, 10, 12.5, 15 mg once weekly.\n\nThe user asks \"dùng liều bao nhiêu\" - what dose is used. I should provide the dose range and titration schedule.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "22e9f618f2d23499a655c738bf2ff7983a816ccf3fbaffddb2a8b2b33fd9f5fd",
+      "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+      "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+      "aede4f4c9ec300b9b2399433c23dd5b3d1904b859caf83c337f18aa8ba3ee6a5",
+      "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+      "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+      "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 67.481,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 40.81,
+      "retrieve": 0.013,
+      "route": 0.81,
+      "verify": 25.695
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "22e9f618f2d23499a655c738bf2ff7983a816ccf3fbaffddb2a8b2b33fd9f5fd",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "cd1afdb7d67c200dbefd3a02fb62038edc573ac2ea21b862fdce88c3a83bdae1",
+            "score": 0.031544957774465976
+          },
+          {
+            "chunk_id": "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+            "score": 0.0315136476426799
+          },
+          {
+            "chunk_id": "aede4f4c9ec300b9b2399433c23dd5b3d1904b859caf83c337f18aa8ba3ee6a5",
+            "score": 0.030621785881252923
+          },
+          {
+            "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+            "score": 0.029957522915269395
+          },
+          {
+            "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+            "score": 0.02946912242686891
+          },
+          {
+            "chunk_id": "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+            "score": 0.03131881575727918
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.03128054740957967
+          }
+        ],
+        "query": "Theo tài liệu, tirzepatide tiêm dưới da mỗi tuần dùng liều bao nhiêu?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Tirzepatide tiêm dưới da mỗi tuần có các liều: 2,5 mg, 5 mg, 7,5 mg, 10 mg, 12,5 mg và 15 mg.\nLiều khởi đầu là 2,5 mg một lần mỗi tuần trong 4 tuần.\nSau đó liều được tăng dần 2,5 mg mỗi 4 tuần cho đến khi đạt liều duy trì.\nLiều tối đa khuyến cáo là 15 mg một lần mỗi tuần.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "12.5",
+          "2.5",
+          "7.5"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "Tirzepatide tiêm dưới da mỗi tuần có các liều: 2,5 mg, 5 mg, 7,5 mg, 10 mg, 12,5 mg và 15 mg.",
+          "Liều khởi đầu là 2,5 mg một lần mỗi tuần trong 4 tuần.",
+          "Sau đó liều được tăng dần 2,5 mg mỗi 4 tuần cho đến khi đạt liều duy trì.",
+          "Liều tối đa khuyến cáo là 15 mg một lần mỗi tuần."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Tirzepatide tiêm dưới da mỗi tuần có các liều: 2,5 mg, 5 mg, 7,5 mg, 10 mg, 12,5 mg và 15 mg.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.8820757269859314,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.18146096169948578,
+              0.5417163372039795,
+              0.27682268619537354
+            ],
+            "relation": "closest",
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "12.5",
+            "2.5",
+            "7.5"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 58,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 594,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 683,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 788,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 705,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 811,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.050257325172424316,
+              0.06766696274280548,
+              0.8820757269859314
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "comparator_mismatch",
+                "unit_mismatch",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6176409721374512,
+                0.2577107846736908,
+                0.12464824318885803
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5371607542037964,
+                0.2351548671722412,
+                0.2276843935251236
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5222873687744141,
+                0.37268784642219543,
+                0.10502483695745468
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Tiêm dưới da Tirzepatide một lần mỗi tuần có các liều: 2,5 mg, 5 mg, 7,5 mg, 10 mg, 12,5 mg và 15 mg.",
+            "binding": "not_table",
+            "english": "Subcutaneous injection of Tirzepatide once weekly has doses of: 2.5 mg, 5 mg, 7.5 mg, 10 mg, 12.5 mg and 15 mg.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Liều khởi đầu là 2,5 mg một lần mỗi tuần trong 4 tuần.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9901482462882996,
+          "nearest": {
+            "citation_id": 5,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1628676950931549,
+              0.250135213136673,
+              0.5869970917701721
+            ],
+            "relation": "closest",
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "2.5"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 58,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 579,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 668,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 773,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 690,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 796,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.004358881618827581,
+              0.005492888856679201,
+              0.9901482462882996
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.18960464000701904,
+                0.6055607795715332,
+                0.20483459532260895
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.18744347989559174,
+                0.7494528293609619,
+                0.06310369074344635
+              ],
+              "unit_index": 7,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.18530391156673431,
+                0.07370664924383163,
+                0.7409894466400146
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Liều khởi đầu là 2,5 mg một lần mỗi tuần trong 4 tuần.",
+            "binding": "not_table",
+            "english": "The starting dose is 2.5 mg once weekly for 4 weeks.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Sau đó liều được tăng dần 2,5 mg mỗi 4 tuần cho đến khi đạt liều duy trì.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.1803644448518753,
+          "nearest": {
+            "citation_id": 3,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.00399269163608551,
+              0.9617739915847778,
+              0.034233275800943375
+            ],
+            "relation": "closest",
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "2.5"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 58,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 588,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 677,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 782,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 699,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 805,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.008757834322750568,
+              0.8108777403831482,
+              0.1803644448518753
+            ],
+            "unit_index": 6,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05784918740391731,
+                0.8781811594963074,
+                0.06396965682506561
+              ],
+              "unit_index": 9,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05104180797934532,
+                0.9069353938102722,
+                0.042022768408060074
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.048831574618816376,
+                0.8812387585639954,
+                0.06992965191602707
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Sau đó, liều được tăng lên 2,5 mg mỗi 4 tuần cho đến khi đạt liều duy trì.",
+            "binding": "not_table",
+            "english": "Thereafter, the dose is increased by 2.5 mg every 4 weeks until the maintenance dose is reached.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "comparator_mismatch",
+            "unit_mismatch"
+          ],
+          "claim": "Liều tối đa khuyến cáo là 15 mg một lần mỗi tuần.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9872209429740906,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 63,
+            "kept": 58,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 579,
+                "unit_index": null
+              },
+              {
+                "citation_id": 3,
+                "kind": "document",
+                "tokens": 668,
+                "unit_index": null
+              },
+              {
+                "citation_id": 4,
+                "kind": "document",
+                "tokens": 773,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 690,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 796,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.0105724623426795,
+              0.002206608885899186,
+              0.9872209429740906
+            ],
+            "unit_index": 5,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.12680597603321075,
+                0.07493025064468384,
+                0.7982637882232666
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.08846422284841537,
+                0.7214107513427734,
+                0.19012506306171417
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.07485298812389374,
+                0.272437185049057,
+                0.6527099013328552
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 2,
+        "translation_not_equivalent": 1
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "0211f67113595095b3d5fde78bd23c8a6ec8d53292d549cfc70d61c8825edff0",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

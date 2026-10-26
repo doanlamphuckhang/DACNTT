@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 356,
+        "output_tokens": 412,
+        "seconds": 44.41817374200036
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý được đề cập trong phần nguyên nhân.",
+        "name": "tăng huyết áp",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đối tượng mắc bệnh được nêu trong tài liệu.",
+        "name": "người trưởng thành",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Loại tăng huyết áp không rõ nguyên nhân, chiếm phần lớn các trường hợp.",
+        "name": "THA nguyên phát",
+        "type": "bệnh"
+      },
+      {
+        "description": "Loại tăng huyết áp có nguyên nhân, chiếm khoảng 10% các trường hợp.",
+        "name": "THA thứ phát",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tăng huyết áp, người trưởng thành, nguyên nhân",
+        "relation": "Phần lớn tăng huyết áp ở người trưởng thành là không rõ nguyên nhân.",
+        "source": "tăng huyết áp",
+        "target": "người trưởng thành"
+      },
+      {
+        "keywords": "tăng huyết áp, THA nguyên phát, tỷ lệ",
+        "relation": "Phần lớn các trường hợp tăng huyết áp là THA nguyên phát.",
+        "source": "tăng huyết áp",
+        "target": "THA nguyên phát"
+      },
+      {
+        "keywords": "tăng huyết áp, THA thứ phát, 10%",
+        "relation": "Khoảng 10% các trường hợp tăng huyết áp là THA thứ phát.",
+        "source": "tăng huyết áp",
+        "target": "THA thứ phát"
+      }
+    ]
+  },
+  "result_sha256": "f7677c93afe7dddfdc07e8744bf40afd85f2c27b150a930e691735687a0bafeb",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

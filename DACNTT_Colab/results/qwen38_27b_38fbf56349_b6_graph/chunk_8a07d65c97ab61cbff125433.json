@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 317,
+        "output_tokens": 535,
+        "seconds": 57.64080927000032
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng tổn thương thường gặp ở một dây thần kinh đơn lẻ.",
+        "name": "Focal neuropathies",
+        "type": "bệnh"
+      },
+      {
+        "description": "Vị trí tổn thương đặc trưng của bệnh thần kinh khu trú.",
+        "name": "single nerves",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Các vùng cơ thể thường bị ảnh hưởng bởi tổn thương thần kinh.",
+        "name": "hand, head, torso, or leg",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Loại hội chứng bít tắc là dạng bệnh thần kinh khu trú phổ biến nhất.",
+        "name": "entrapment syndromes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Ví dụ cụ thể của hội chứng bít tắc trong bệnh thần kinh khu trú.",
+        "name": "carpal tunnel syndrome",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tổn thương, thần kinh đơn lẻ",
+        "relation": "Focal neuropathies thường gây tổn thương ở single nerves.",
+        "source": "Focal neuropathies",
+        "target": "single nerves"
+      },
+      {
+        "keywords": "vị trí, cơ thể",
+        "relation": "Tổn thương thần kinh trong Focal neuropathies thường xảy ra ở hand, head, torso, or leg.",
+        "source": "Focal neuropathies",
+        "target": "hand, head, torso, or leg"
+      },
+      {
+        "keywords": "phổ biến, phân loại",
+        "relation": "Entrapment syndromes là loại Focal neuropathies phổ biến nhất.",
+        "source": "entrapment syndromes",
+        "target": "Focal neuropathies"
+      },
+      {
+        "keywords": "ví dụ, hội chứng",
+        "relation": "Carpal tunnel syndrome là một dạng của entrapment syndromes.",
+        "source": "carpal tunnel syndrome",
+        "target": "entrapment syndromes"
+      }
+    ]
+  },
+  "result_sha256": "aa29fa2c7a6d1c5c5782f4c7c1b4df11c0b0dce37eb7840ad5d264f59aef629b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

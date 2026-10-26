@@ -1,0 +1,1138 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T18:08:47+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Hiện chưa có mẫu đồng hồ thông minh nào được chứng minh đủ chính xác để thay thế máy đo huyết áp bít cổ tay đã được kiểm định trong theo dõi tăng huyết áp tại nhà."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các đồng hồ thông minh phổ biến (Apple Watch, Samsung Galaxy Watch, Fitbit) đo nhịp tim và điện tâm đồ nhưng không có chức năng đo huyết áp tuyệt đối."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Một số nghiên cứu dùng tín hiệu PPG (quang phổ mạch) ở cổ tay để ước tính huyết áp, nhưng kết quả thường chỉ tương quan với máy đo chuẩn chứ không cho giá trị tuyệt đối tin cậy."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Sai số giữa thiết bị đeo và máy đo bít cổ tay thường vượt quá giới hạn chấp nhận theo tiêu chuẩn của hiệp hội tim mạch."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Các hướng dẫn của AHA, ESC và Bộ Y tế Việt Nam đều khuyến nghị sử dụng máy đo huyết áp bít cổ tay đã được kiểm định (validiert) cho theo dõi tại nhà."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 5,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Nếu muốn theo dõi huyết áp tại nhà, người bệnh nên dùng máy đo bít cổ tay tự động đã được kiểm định và hiệu chuẩn định kỳ theo khuyến cáo của bác sĩ."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 6,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 6,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "claim_not_verified",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              573.0,
+              556.8,
+              604.6
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.03278688524590164,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "9. Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng máy đo huyết áp tự động 24 giờ (Holter huyết áp).",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 9. Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              285.4,
+              558.5,
+              365.2
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.03200204813108039,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4. Sử dụng huyết áp kế thủy ngân, huyết áp kế đồng hồ hoặc huyết áp kế điện tử (loại đo ở cánh tay). Các thiết bị đo cần được kiểm chuẩn định kỳ. Bề dài bao đo (nằm trong băng quấn) tối thiểu bằng 80% chu vi cánh tay, bề rộng tối thiểu bằng 40% chu vi cánh tay. Quấn băng quấn đủ chặt, bờ dưới của bao đo ở trên nếp lằn khuỷu 2cm. Đặt máy ở vị trí để đảm bảo máy hoặc mốc 0 của thang đo ngang mức với tim.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4. Sử dụng huyết áp kế thủy ngân, huyết áp kế đồng hồ hoặc huyết áp kế điện tử (loại đo",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              246.2,
+              541.2,
+              290.5
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.030017921146953404,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "3. HA có thể đo thủ công sử dụng HA kế thủy ngân hay HA kế đồng hồ, hoặc đo tự động sử dụng HA kế điện tử. Các thiết bị đo cần được kiểm chuẩn định kỳ ( 6 tháng – 1 năm/lần) để đảm bảo độ chính xác của việc đo HA.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 3. HA có thể đo thủ công sử dụng HA kế thủy ngân hay HA kế đồng hồ, hoặc đo",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              480.4,
+              552.8,
+              512.1
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.029957522915269395,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "7. Lần đo đầu tiên, cần đo huyết áp ở cả hai cánh tay, tay nào có chỉ số huyết áp cao hơn sẽ dùng để theo dõi huyết áp về sau.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 7. Lần đo đầu tiên, cần đo huyết áp ở cả hai cánh tay, tay nào có chỉ số huyết áp cao hơn",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              518.4,
+              541.2,
+              637.5
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.02967032967032967,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "6. Nên đo HA ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút. Nếu số đo HA giữa 2 lần đo chênh nhau >10mmHg, cần đo lại thêm một vài lần, sau khi đã nghỉ thêm trên 5 phút. Giá trị HA ghi nhận là trung bình của hai lần đo cuối cùng. Với người có rối loạn nhịp tim như rung nhĩ, cần đo thêm một vài lần và đo thủ công sử dụng ống nghe để tăng độ chính xác. Nếu chưa bao giờ đo HA, cần đo HA ở cả hai cánh tay, tay nào có con số HA cao hơn sẽ dùng để theo dõi HA về sau. Ghi lại số đo HA theo đơn vị mmHg dưới dạng HA tâm thu/HA tâm trương (ví dụ 126/82 mmHg), không làm tròn số quá hàng đơn vị và thông báo kết quả cho người được đo.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Nên đo HA ít nhất hai lần, mỗi lần cách nhau ít nhất 1-2 phút. Nếu số đo HA",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "f6b87eb7ad660c23a4fd8d02e7768bffbda80c6c584ea3892f129df8abe04f02",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              214.9,
+              558.2,
+              278.8
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.028612012987012988,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "3. Tư thế đo chuẩn: người được đo huyết áp ngồi ghế tựa, cánh tay duỗi thẳng trên bàn, nếp khuỷu ngang mức với tim. Ngoài ra, có thể đo ở các tư thế nằm, đứng. Đối với người cao tuổi hoặc có bệnh đái tháo đường, nên đo thêm huyết áp tư thế đứng nhằm xác định có hạ huyết áp tư thế hay không.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 3. Tư thế đo chuẩn: người được đo huyết áp ngồi ghế tựa, cánh tay duỗi thẳng trên bàn,",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03252247488101534,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Video about the importance of getting your blood pressure checked regularly and understanding what your numbers mean so you can better manage your heart disease risk.\n\nYour provider will measure your blood pressure to see if you have higher-than-normal blood pressure. A blood pressure measurement is easy and painless and can be done in the provider’s office or clinic or at home. The provider uses a gauge, stethoscope, or electronic sensor and a blood pressure cuff to measure your blood pressure.\n\nPrepare for the test by following a few simple steps:\n\nDo not exercise, drink coffee, or smoke cigarettes for 30 minutes before the test.\n\nGo to the bathroom before the test.\n\nFor at least 5 minutes before the test, sit in a chair and relax.\n\nMake sure your feet are flat on the floor.\n\nDo not talk while you are relaxing or during the test.\n\nUncover your arm for the cuff.\n\nRest your arm on a table so it is supported and at the level of your heart.\n\nEven if you do prepare, your blood pressure reading may not be accurate if:\n\nYou are excited or nervous. “White coat hypertension” refers to blood pressure readings that are higher in a provider’s office than readings at home or in a pharmacy. To detect this type of high blood pressure, your provider may review readings from the office and from other places.\n\nYour blood pressure tends to be lower when measured at a provider’s office. Sometimes those with elevated blood pressure levels may show lower readings when taken at a provider’s office. This is called “masked high blood pressure.” When this happens, your provider will have difficulty detecting high blood pressure. Your provider can recognize this type of high blood pressure by looking at readings taken at the office and at home, especially at night.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Getting ready for a blood pressure measurement",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "8258f6f002f05e9e8994d7b04c34598b6a7d6413a12beed192525c96dd996ddb",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03177805800756621,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "The wrong blood pressure cuff was used. Your readings can be different if the cuff is too small or too big. It is important for your provider to use the correct pressure cuff for your sex and age.\n\nYou can also take your blood pressure at home or at a pharmacy. The Self-Measured Blood Pressure Fact Sheet has more information about how to measure your blood pressure outside of a provider’s office. If you take your own blood pressure at home, use an approved home blood pressure device to make sure the readings are correct.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Getting ready for a blood pressure measurement",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-051",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1648661470026127,
+        "input_tokens": 316,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11117744445801,
+        "reasoning": "off",
+        "seconds": 0.8117373910026799,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.623478575199561
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1650964260006731,
+        "input_tokens": 255,
+        "output_tokens": 598,
+        "peak_gpu_gib": 56.09590482711792,
+        "reasoning": "low",
+        "seconds": 64.22676000800129,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.310760809443009
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1671847469988279,
+        "input_tokens": 307,
+        "output": "{\n  \"translations\": [\n    \"Currently, no smartwatch model has been proven accurate enough to replace the validated upper arm blood pressure monitor in home blood pressure monitoring.\",\n    \"Popular smartwatches (Apple Watch, Samsung Galaxy Watch, Fitbit) measure heart rate and electrocardiogram but do not have the function of measuring absolute blood pressure.\",\n    \"Some studies use PPG (photoplethysmography) signals at the wrist to estimate blood pressure, but the results usually only correlate with the standard monitor and do not provide reliable absolute values.\",\n    \"The error between wearable devices and upper arm cuff monitors often exceeds the acceptable limit according to the standards of the cardiology association.\"\n  ]\n}",
+        "output_tokens": 151,
+        "peak_gpu_gib": 56.10914134979248,
+        "reasoning": "off",
+        "seconds": 16.17445431199667,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.335709080955057
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16381550900041475,
+        "input_tokens": 307,
+        "output": "{\n  \"translations\": [\n    \"Hiện tại, chưa có mẫu đồng hồ thông minh nào được chứng minh là đủ chính xác để thay thế máy đo huyết áp cánh tay đã được xác thực trong việc theo dõi huyết áp tại nhà.\",\n    \"Các đồng hồ thông minh phổ biến (Apple Watch, Samsung Galaxy Watch, Fitbit) đo nhịp tim và điện tâm đồ nhưng không có chức năng đo huyết áp tuyệt đối.\",\n    \"Một số nghiên cứu sử dụng tín hiệu PPG (quang phổ biến) ở cổ tay để ước tính huyết áp, nhưng kết quả thường chỉ tương quan với máy đo tiêu chuẩn và không cung cấp các giá trị tuyệt đối đáng tin cậy.\",\n    \"Lỗi giữa các thiết bị đeo và máy đo huyết áp bằng băng quấn cánh tay thường vượt quá giới hạn cho phép theo các tiêu chuẩn của hiệp hội tim mạch.\"\n  ]\n}",
+        "output_tokens": 185,
+        "peak_gpu_gib": 56.10914134979248,
+        "reasoning": "off",
+        "seconds": 19.82602520400178,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.331169414767954
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16558521800106973,
+        "input_tokens": 233,
+        "output": "{\n  \"translations\": [\n    \"The guidelines of AHA, ESC and the Vietnamese Ministry of Health all recommend using a validated (validiert) cuff blood pressure monitor for home monitoring.\",\n    \"If home blood pressure monitoring is desired, patients should use a validated automatic cuff blood pressure monitor and have it periodically calibrated according to the doctor's recommendation.\"\n  ]\n}",
+        "output_tokens": 79,
+        "peak_gpu_gib": 56.09092712402344,
+        "reasoning": "off",
+        "seconds": 8.517975786002353,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.274503941396643
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16461149599854252,
+        "input_tokens": 239,
+        "output": "{\n  \"translations\": [\n    \"Các hướng dẫn của AHA, ESC và Bộ Y tế Việt Nam đều khuyến cáo sử dụng máy đo huyết áp bằng băng quấn đã được xác thực (validiert) cho việc theo dõi tại nhà.\",\n    \"Nếu mong muốn theo dõi huyết áp tại nhà, bệnh nhân nên sử dụng máy đo huyết áp bằng băng quấn tự động đã được xác thực và hiệu chuẩn định kỳ theo khuyến cáo của bác sĩ.\"\n  ]\n}",
+        "output_tokens": 100,
+        "peak_gpu_gib": 56.092283725738525,
+        "reasoning": "off",
+        "seconds": 10.759475195998675,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.294133605809032
+      }
+    ],
+    "model_question": "Đồng hồ thông minh đo huyết áp có đủ chính xác để theo dõi tăng huyết áp tại nhà không?",
+    "omitted": [],
+    "question": "Đồng hồ thông minh đo huyết áp có đủ chính xác để theo dõi tăng huyết áp tại nhà không?",
+    "raw_answer": "Hiện chưa có mẫu đồng hồ thông minh nào được chứng minh đủ chính xác để thay thế máy đo huyết áp bít cổ tay đã được kiểm định trong theo dõi tăng huyết áp tại nhà.\n\n- Các đồng hồ thông minh phổ biến (Apple Watch, Samsung Galaxy Watch, Fitbit) đo nhịp tim và điện tâm đồ nhưng không có chức năng đo huyết áp tuyệt đối.\n- Một số nghiên cứu dùng tín hiệu PPG (quang phổ mạch) ở cổ tay để ước tính huyết áp, nhưng kết quả thường chỉ tương quan với máy đo chuẩn chứ không cho giá trị tuyệt đối tin cậy.\n- Sai số giữa thiết bị đeo và máy đo bít cổ tay thường vượt quá giới hạn chấp nhận theo tiêu chuẩn của hiệp hội tim mạch.\n- Các hướng dẫn của AHA, ESC và Bộ Y tế Việt Nam đều khuyến nghị sử dụng máy đo huyết áp bít cổ tay đã được kiểm định (validiert) cho theo dõi tại nhà.\n- Nếu muốn theo dõi huyết áp tại nhà, người bệnh nên dùng máy đo bít cổ tay tự động đã được kiểm định và hiệu chuẩn định kỳ theo khuyến cáo của bác sĩ.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking whether smartwatches that measure blood pressure are accurate enough for home blood pressure monitoring in hypertension.\n\nLet me think about what I know regarding this topic:\n\n1. Most smartwatches (Apple Watch, Samsung Galaxy Watch, Fitbit, etc.) do NOT have built-in blood pressure measurement capabilities. They measure heart rate, ECG (some models), SpO2, etc.\n\n2. Some devices like Omron's HEM-7135T can sync with phones but they are dedicated BP monitors, not smartwatches.\n\n3. There have been some research prototypes that attempt to measure blood pressure from PPG (photoplethysmography) signals on the wrist, but these are not yet validated for clinical use.\n\n4. The key issue: wrist-based PPG signals can estimate blood pressure changes but cannot provide absolute values without calibration against a standard cuff-based measurement. Even when calibrated, accuracy degrades over time.\n\n5. Current evidence: No smartwatch has been validated as a reliable standalone blood pressure measurement device for clinical decision-making. The AHA, ESC, and other guidelines recommend validated oscillometric or mercury (historically) sphygmomanometers for BP measurement.\n\n6. Some studies have shown that PPG-based BP estimation from smartwatches has acceptable correlation but significant bias and limits of agreement that are not clinically acceptable for diagnosis or treatment decisions.\n\n7. The answer should be: No, current smartwatches are not accurate enough to replace validated BP monitors for home monitoring of hypertension.\n\nLet me structure this in Vietnamese, following the format rules: plain text, bullet points with \"- \", no bold, no headers, no tables, one idea per line, full sentences with subjects.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+      "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+      "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+      "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+      "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+      "f6b87eb7ad660c23a4fd8d02e7768bffbda80c6c584ea3892f129df8abe04f02",
+      "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+      "8258f6f002f05e9e8994d7b04c34598b6a7d6413a12beed192525c96dd996ddb"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 122.363,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 64.23,
+      "retrieve": 0.014,
+      "route": 0.815,
+      "verify": 57.217
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+            "score": 0.03200204813108039
+          },
+          {
+            "chunk_id": "01b84332f429761348f5cc703047e236a8d813daad6d5e33e723ba1f50cf1bf1",
+            "score": 0.030017921146953404
+          },
+          {
+            "chunk_id": "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+            "score": 0.029957522915269395
+          },
+          {
+            "chunk_id": "ac4fdc41059d0158d2d9421728440a715e8052d5421a106d121c941c8eaa87ea",
+            "score": 0.02967032967032967
+          },
+          {
+            "chunk_id": "f6b87eb7ad660c23a4fd8d02e7768bffbda80c6c584ea3892f129df8abe04f02",
+            "score": 0.028612012987012988
+          },
+          {
+            "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+            "score": 0.03252247488101534
+          },
+          {
+            "chunk_id": "8258f6f002f05e9e8994d7b04c34598b6a7d6413a12beed192525c96dd996ddb",
+            "score": 0.03177805800756621
+          }
+        ],
+        "query": "Đồng hồ thông minh đo huyết áp có đủ chính xác để theo dõi tăng huyết áp tại nhà không?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Hiện chưa có mẫu đồng hồ thông minh nào được chứng minh đủ chính xác để thay thế máy đo huyết áp bít cổ tay đã được kiểm định trong theo dõi tăng huyết áp tại nhà.\n\n- Các đồng hồ thông minh phổ biến (Apple Watch, Samsung Galaxy Watch, Fitbit) đo nhịp tim và điện tâm đồ nhưng không có chức năng đo huyết áp tuyệt đối.\n- Một số nghiên cứu dùng tín hiệu PPG (quang phổ mạch) ở cổ tay để ước tính huyết áp, nhưng kết quả thường chỉ tương quan với máy đo chuẩn chứ không cho giá trị tuyệt đối tin cậy.\n- Sai số giữa thiết bị đeo và máy đo bít cổ tay thường vượt quá giới hạn chấp nhận theo tiêu chuẩn của hiệp hội tim mạch.\n- Các hướng dẫn của AHA, ESC và Bộ Y tế Việt Nam đều khuyến nghị sử dụng máy đo huyết áp bít cổ tay đã được kiểm định (validiert) cho theo dõi tại nhà.\n- Nếu muốn theo dõi huyết áp tại nhà, người bệnh nên dùng máy đo bít cổ tay tự động đã được kiểm định và hiệu chuẩn định kỳ theo khuyến cáo của bác sĩ.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Hiện chưa có mẫu đồng hồ thông minh nào được chứng minh đủ chính xác để thay thế máy đo huyết áp bít cổ tay đã được kiểm định trong theo dõi tăng huyết áp tại nhà.",
+          "- Các đồng hồ thông minh phổ biến (Apple Watch, Samsung Galaxy Watch, Fitbit) đo nhịp tim và điện tâm đồ nhưng không có chức năng đo huyết áp tuyệt đối.",
+          "- Một số nghiên cứu dùng tín hiệu PPG (quang phổ mạch) ở cổ tay để ước tính huyết áp, nhưng kết quả thường chỉ tương quan với máy đo chuẩn chứ không cho giá trị tuyệt đối tin cậy.",
+          "- Sai số giữa thiết bị đeo và máy đo bít cổ tay thường vượt quá giới hạn chấp nhận theo tiêu chuẩn của hiệp hội tim mạch.",
+          "- Các hướng dẫn của AHA, ESC và Bộ Y tế Việt Nam đều khuyến nghị sử dụng máy đo huyết áp bít cổ tay đã được kiểm định (validiert) cho theo dõi tại nhà.",
+          "- Nếu muốn theo dõi huyết áp tại nhà, người bệnh nên dùng máy đo bít cổ tay tự động đã được kiểm định và hiệu chuẩn định kỳ theo khuyến cáo của bác sĩ."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.046867359429597855,
+          "binding": "not_table",
+          "claim": "Hiện chưa có mẫu đồng hồ thông minh nào được chứng minh đủ chính xác để thay thế máy đo huyết áp bít cổ tay đã được kiểm định trong theo dõi tăng huyết áp tại nhà.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.7802003622055054,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 22,
+            "kept": 21,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 572,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.002789184683933854,
+              0.2170105129480362,
+              0.7802003622055054
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.046867359429597855,
+                0.85584557056427,
+                0.09728711098432541
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.03275196999311447,
+                0.8058225512504578,
+                0.16142548620700836
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.018215307965874672,
+                0.6779798269271851,
+                0.30380484461784363
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Hiện tại, chưa có mẫu đồng hồ thông minh nào được chứng minh là đủ chính xác để thay thế máy đo huyết áp cánh tay đã được xác thực trong việc theo dõi huyết áp tại nhà.",
+            "binding": "not_table",
+            "english": "Currently, no smartwatch model has been proven accurate enough to replace the validated upper arm blood pressure monitor in home blood pressure monitoring.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.26465708017349243,
+          "binding": "not_table",
+          "claim": "Các đồng hồ thông minh phổ biến (Apple Watch, Samsung Galaxy Watch, Fitbit) đo nhịp tim và điện tâm đồ nhưng không có chức năng đo huyết áp tuyệt đối.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.2742011249065399,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 22,
+            "kept": 21,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 553,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.26465708017349243,
+              0.46114179491996765,
+              0.2742011249065399
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.26465708017349243,
+                0.46114179491996765,
+                0.2742011249065399
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.23696886003017426,
+                0.5633634328842163,
+                0.19966772198677063
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.20034240186214447,
+                0.546135663986206,
+                0.25352197885513306
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các đồng hồ thông minh phổ biến (Apple Watch, Samsung Galaxy Watch, Fitbit) đo nhịp tim và điện tâm đồ nhưng không có chức năng đo huyết áp tuyệt đối.",
+            "binding": "not_table",
+            "english": "Popular smartwatches (Apple Watch, Samsung Galaxy Watch, Fitbit) measure heart rate and electrocardiogram but do not have the function of measuring absolute blood pressure.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.008504770696163177,
+          "binding": "not_table",
+          "claim": "Một số nghiên cứu dùng tín hiệu PPG (quang phổ mạch) ở cổ tay để ước tính huyết áp, nhưng kết quả thường chỉ tương quan với máy đo chuẩn chứ không cho giá trị tuyệt đối tin cậy.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.00043571810238063335,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 22,
+            "kept": 21,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 579,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.006077771540731192,
+              0.9934865236282349,
+              0.00043571810238063335
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.008504770696163177,
+                0.9912276864051819,
+                0.00026762174093164504
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.0065734195522964,
+                0.9932252764701843,
+                0.00020131336350459605
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.006077771540731192,
+                0.9934865236282349,
+                0.00043571810238063335
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Một số nghiên cứu sử dụng tín hiệu PPG (quang phổ biến) ở cổ tay để ước tính huyết áp, nhưng kết quả thường chỉ tương quan với máy đo tiêu chuẩn và không cung cấp các giá trị tuyệt đối đáng tin cậy.",
+            "binding": "not_table",
+            "english": "Some studies use PPG (photoplethysmography) signals at the wrist to estimate blood pressure, but the results usually only correlate with the standard monitor and do not provide reliable absolute values.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.8825801014900208,
+          "binding": "not_table",
+          "claim": "Sai số giữa thiết bị đeo và máy đo bít cổ tay thường vượt quá giới hạn chấp nhận theo tiêu chuẩn của hiệp hội tim mạch.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.06615729629993439,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 22,
+            "kept": 21,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 555,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.5143616795539856,
+              0.419481098651886,
+              0.06615729629993439
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.8825801014900208,
+                0.06595809012651443,
+                0.0514618381857872
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8027743101119995,
+                0.1667943149805069,
+                0.03043137677013874
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7932983636856079,
+                0.20431120693683624,
+                0.0023904868867248297
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Lỗi giữa các thiết bị đeo và máy đo huyết áp bằng băng quấn cánh tay thường vượt quá giới hạn cho phép theo các tiêu chuẩn của hiệp hội tim mạch.",
+            "binding": "not_table",
+            "english": "The error between wearable devices and upper arm cuff monitors often exceeds the acceptable limit according to the standards of the cardiology association.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.3443559408187866,
+          "binding": "not_table",
+          "claim": "Các hướng dẫn của AHA, ESC và Bộ Y tế Việt Nam đều khuyến nghị sử dụng máy đo huyết áp bít cổ tay đã được kiểm định (validiert) cho theo dõi tại nhà.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.16357776522636414,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 22,
+            "kept": 21,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 569,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.08523791283369064,
+              0.7511842846870422,
+              0.16357776522636414
+            ],
+            "unit_index": 3,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3443559408187866,
+                0.6102138161659241,
+                0.04543028399348259
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.16396190226078033,
+                0.7838606238365173,
+                0.05217753350734711
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1515505313873291,
+                0.788814902305603,
+                0.059634506702423096
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Các hướng dẫn của AHA, ESC và Bộ Y tế Việt Nam đều khuyến cáo sử dụng máy đo huyết áp bằng băng quấn đã được xác thực (validiert) cho việc theo dõi tại nhà.",
+            "binding": "not_table",
+            "english": "The guidelines of AHA, ESC and the Vietnamese Ministry of Health all recommend using a validated (validiert) cuff blood pressure monitor for home monitoring.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.2565580904483795,
+          "binding": "not_table",
+          "claim": "Nếu muốn theo dõi huyết áp tại nhà, người bệnh nên dùng máy đo bít cổ tay tự động đã được kiểm định và hiệu chuẩn định kỳ theo khuyến cáo của bác sĩ.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.14450401067733765,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 22,
+            "kept": 21,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 570,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1300918310880661,
+              0.7254042029380798,
+              0.14450401067733765
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.2565580904483795,
+                0.6438906788825989,
+                0.09955120831727982
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1300918310880661,
+                0.7254042029380798,
+                0.14450401067733765
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.1073886826634407,
+                0.870038628578186,
+                0.022572718560695648
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Nếu mong muốn theo dõi huyết áp tại nhà, bệnh nhân nên sử dụng máy đo huyết áp bằng băng quấn tự động đã được xác thực và hiệu chuẩn định kỳ theo khuyến cáo của bác sĩ.",
+            "binding": "not_table",
+            "english": "If home blood pressure monitoring is desired, patients should use a validated automatic cuff blood pressure monitor and have it periodically calibrated according to the doctor's recommendation.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 6
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_not_verified",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "195b7b3e3efbb36e35bd06d1a687c4fa5e900eb408475ddddb3ddcab4d31f3ef",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

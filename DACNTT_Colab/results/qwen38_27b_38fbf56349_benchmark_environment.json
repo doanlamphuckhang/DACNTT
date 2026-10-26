@@ -1,0 +1,315 @@
+{
+  "model": {
+    "causal_conv1d": false,
+    "fast_linear_attention": true,
+    "ignored_checkpoint_tensors": 0,
+    "precision": "bf16",
+    "profile": "bf16",
+    "repo": "Qwen/Qwen3.8-27B",
+    "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "transformers": "5.12.1"
+  },
+  "packages": {
+    "PyMuPDF": "1.27.2.2",
+    "accelerate": "1.14.0",
+    "bitsandbytes": "0.50.2",
+    "flash-linear-attention": "0.5.2",
+    "gradio": "6.19.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.12.1"
+  },
+  "plan": {
+    "alpha": 0.025,
+    "cm_suite": "cm_test",
+    "cross_lingual": true,
+    "display_policy": "annotate",
+    "gate": "3e58c86df88a",
+    "main_methods": [
+      "closed_book",
+      "basic",
+      "agentic"
+    ],
+    "main_suite": "test",
+    "meaning_judge": true,
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "multi_suite": "multi",
+    "pilot_questions": 10,
+    "pilot_suite": "heldout",
+    "reasoning": "low",
+    "source_zip": "38fbf563496fc6a4aed46b3cd3bad6cc95e47fe15c272b7c788c4dfab6dc6481",
+    "support_checker": true
+  },
+  "resources": {
+    "disk_free_gib": 192.56882095336914,
+    "gpu": {
+      "bf16": true,
+      "capability": "8.0",
+      "free_gib": 78.83282470703125,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "total_gib": 79.250732421875
+    },
+    "profile": "bf16",
+    "ram": {
+      "available_gib": 164.05840682983398,
+      "total_gib": 167.05176544189453,
+      "used_fraction": 0.017918748743195545
+    },
+    "torch": "2.11.0+cu130"
+  },
+  "runtime": {
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "gpu_allocated_gib": 50.96,
+    "gpu_total_gib": 79.250732421875,
+    "load_seconds": 18.2
+  },
+  "verifier": {
+    "checker": {
+      "error": null,
+      "model": "lytang/MiniCheck-Flan-T5-Large",
+      "padding": {
+        "max_abs_difference": 1.7881393432617188e-07,
+        "padding_invariance": true
+      },
+      "passed": true,
+      "probes": [
+        {
+          "expected": true,
+          "name": "paraphrase",
+          "passed": true,
+          "probability": 0.9734753966331482
+        },
+        {
+          "expected": true,
+          "name": "two_sentences",
+          "passed": true,
+          "probability": 0.9797666072845459
+        },
+        {
+          "expected": false,
+          "name": "opposite_direction",
+          "passed": true,
+          "probability": 0.010687923058867455
+        },
+        {
+          "expected": false,
+          "name": "changed_number",
+          "passed": true,
+          "probability": 0.01652641035616398
+        },
+        {
+          "expected": false,
+          "name": "dropped_negation",
+          "passed": true,
+          "probability": 0.054353613406419754
+        },
+        {
+          "expected": false,
+          "name": "unrelated",
+          "passed": true,
+          "probability": 0.008714526891708374
+        }
+      ],
+      "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+      "threshold": 0.5
+    },
+    "contradiction_block": 0.8,
+    "entail_min": 0.85,
+    "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "padding": {
+      "max_abs_difference": 1.341104507446289e-07,
+      "padding_invariance": true
+    },
+    "passed": true,
+    "probes": [
+      {
+        "correct": true,
+        "expected": "supported",
+        "gating": true,
+        "hypothesis": "Vào ngày thường, thư viện A mở cửa lúc 8 giờ.",
+        "label": "supported",
+        "premise": "Thư viện A mở cửa từ 8 giờ đến 17 giờ vào ngày thường.",
+        "probs": [
+          0.9388146996498108,
+          0.023755300790071487,
+          0.0374300479888916
+        ]
+      },
+      {
+        "correct": true,
+        "expected": "not_supported",
+        "gating": true,
+        "hypothesis": "Thư viện A đóng cửa cả ngày vào ngày thường.",
+        "label": "not_supported",
+        "premise": "Thư viện A mở cửa từ 8 giờ đến 17 giờ vào ngày thường.",
+        "probs": [
+          0.10654505342245102,
+          0.10968086868524551,
+          0.7837740182876587
+        ]
+      },
+      {
+        "correct": true,
+        "expected": "not_supported",
+        "gating": true,
+        "hypothesis": "Thư viện A cho mượn tối đa 5 cuốn sách mỗi lần.",
+        "label": "not_supported",
+        "premise": "Thư viện A mở cửa từ 8 giờ đến 17 giờ vào ngày thường.",
+        "probs": [
+          0.0008748495019972324,
+          0.9985023736953735,
+          0.0006227601552382112
+        ]
+      },
+      {
+        "correct": false,
+        "expected": "supported",
+        "gating": false,
+        "hypothesis": "Muốn vào phòng đọc B phải xuất trình thẻ thành viên còn hạn.",
+        "label": "not_supported",
+        "premise": "Visitors must show a valid membership card to enter reading room B.",
+        "probs": [
+          0.0777461901307106,
+          0.8509215712547302,
+          0.07133219391107559
+        ]
+      },
+      {
+        "correct": true,
+        "expected": "not_supported",
+        "gating": false,
+        "hypothesis": "Phòng đọc B không yêu cầu thẻ thành viên.",
+        "label": "contradicted",
+        "premise": "Visitors must show a valid membership card to enter reading room B.",
+        "probs": [
+          0.0043839276768267155,
+          0.07379966229200363,
+          0.9218164682388306
+        ]
+      },
+      {
+        "correct": true,
+        "expected": "not_supported",
+        "gating": true,
+        "hypothesis": "Vé cho người lớn có giá 10 nghìn đồng.",
+        "label": "not_supported",
+        "premise": "Nhóm khách: Trẻ em | Giá vé: 10 nghìn đồng",
+        "probs": [
+          0.007338905707001686,
+          0.28528696298599243,
+          0.707374095916748
+        ]
+      },
+      {
+        "correct": true,
+        "expected": "not_supported",
+        "gating": false,
+        "hypothesis": "Vào ngày thường, thư viện A mở cửa từ 9 giờ đến 17 giờ.",
+        "label": "not_supported",
+        "premise": "Thư viện A mở cửa từ 8 giờ đến 17 giờ vào ngày thường.",
+        "probs": [
+          0.2238851934671402,
+          0.38440975546836853,
+          0.3917050361633301
+        ]
+      },
+      {
+        "correct": true,
+        "expected": "not_supported",
+        "gating": true,
+        "hypothesis": "Nên ngâm chân bằng nước nóng mỗi ngày.",
+        "label": "contradicted",
+        "premise": "Không được ngâm chân bằng nước nóng.",
+        "probs": [
+          0.0033595494460314512,
+          0.0662509873509407,
+          0.9303895235061646
+        ]
+      }
+    ],
+    "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+    "translation": {
+      "certified": 3,
+      "control_rejected": true,
+      "controls": [
+        {
+          "altered": "Thư viện A đóng cửa lúc 8 giờ.",
+          "rejected": true,
+          "source": "Thư viện A mở cửa lúc 8 giờ."
+        },
+        {
+          "altered": "Nếu kali máu < 3,3 mmol/L nên bù dịch và kali.",
+          "rejected": true,
+          "source": "Nếu kali máu < 3,3 mmol/L nên bù dịch và kali trước khi điều trị insulin."
+        },
+        {
+          "altered": "Nếu kali máu < 3,3 mmol/L nên bù dịch và kali sau khi điều trị insulin.",
+          "rejected": true,
+          "source": "Nếu kali máu < 3,3 mmol/L nên bù dịch và kali trước khi điều trị insulin."
+        },
+        {
+          "altered": "Nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton.",
+          "rejected": true,
+          "source": "Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton."
+        }
+      ],
+      "equivalence": "meaning",
+      "error": null,
+      "faithful": true,
+      "items": [
+        {
+          "back_translation": "Nếu kali máu < 3,3 mmol/L, dịch và kali nên được bù lại trước điều trị insulin.",
+          "english": "If blood potassium < 3,3 mmol/L, fluids and potassium should be replaced before insulin treatment.",
+          "equivalent": true,
+          "failures": [],
+          "passed": true,
+          "source": "Nếu kali máu < 3,3 mmol/L nên bù dịch và kali trước khi điều trị insulin."
+        },
+        {
+          "back_translation": "Không nên tập thể dục trong trường hợp này cho đến khi đủ insulin được sử dụng và ceton biến mất.",
+          "english": "Exercise should not be done in this case until enough insulin is used and ketones are gone.",
+          "equivalent": true,
+          "failures": [],
+          "passed": true,
+          "source": "Không nên thể dục trong trường hợp này cho tới khi dùng đủ insulin và hết ceton."
+        },
+        {
+          "back_translation": "Nếu kali máu < 5,3 mmol/L, thì thêm 20 mEq KCl.",
+          "english": "If blood potassium < 5,3 mmol/L, then add 20 mEq KCl.",
+          "equivalent": false,
+          "failures": [],
+          "passed": false,
+          "source": "Nếu kali máu < 5,3 mmol/L thì pha thêm 20 mEq KCl."
+        },
+        {
+          "back_translation": "Nếu HbA1c đạt mục tiêu, thì sử dụng lại phác đồ trước nhập viện.",
+          "english": "If HbA1c reaches the target, then use the pre-admission regimen again.",
+          "equivalent": true,
+          "failures": [],
+          "passed": true,
+          "source": "Nếu HbA1c đạt mục tiêu thì dùng lại phác đồ trước nhập viện."
+        }
+      ],
+      "meaning": {
+        "controls": 5,
+        "controls_rejected": 5,
+        "error": null,
+        "model_calls": 3,
+        "passed": true,
+        "probes": 4,
+        "probes_same": 3
+      },
+      "model_calls": 2,
+      "passed": true
+    },
+    "version": "3e58c86df88a"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 380,
+        "output_tokens": 1087,
+        "seconds": 117.56079785499605
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường, tình trạng sức khỏe mà người bệnh phải quản lý.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Trạng thái căng thẳng, buồn, cô đơn hoặc tức giận thường gặp ở người sống chung với bệnh tiểu đường.",
+        "name": "stress",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Chỉ số đường huyết trong máu.",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Kỹ thuật hít thở sâu giúp giảm căng thẳng.",
+        "name": "deep breathing",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Hoạt động làm vườn giúp giảm căng thẳng.",
+        "name": "gardening",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động đi bộ giúp giảm căng thẳng.",
+        "name": "taking a walk",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động tập yoga giúp giảm căng thẳng.",
+        "name": "yoga",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động trò chuyện với người thân giúp giảm căng thẳng.",
+        "name": "talking with a loved one",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động làm sở thích giúp giảm căng thẳng.",
+        "name": "working on a hobby",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động nghe nhạc yêu thích giúp giảm căng thẳng.",
+        "name": "listening to your favorite music",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "tâm lý, sức khỏe tinh thần, bệnh tiểu đường",
+        "relation": "Cảm giác căng thẳng, buồn, cô đơn hoặc tức giận là phổ biến khi sống chung với bệnh tiểu đường.",
+        "source": "stress",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "đường huyết, tác động sinh lý, căng thẳng",
+        "relation": "Căng thẳng kéo dài có thể làm tăng đường huyết.",
+        "source": "stress",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "huyết áp, tác động sinh lý, căng thẳng",
+        "relation": "Căng thẳng kéo dài có thể làm tăng huyết áp.",
+        "source": "stress",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "kỹ thuật thư giãn, giảm stress",
+        "relation": "Hít thở sâu là một cách để giảm căng thẳng.",
+        "source": "deep breathing",
+        "target": "stress"
+      },
+      {
+        "keywords": "hoạt động ngoài trời, giảm stress",
+        "relation": "Làm vườn là một cách để giảm căng thẳng.",
+        "source": "gardening",
+        "target": "stress"
+      },
+      {
+        "keywords": "vận động, giảm stress",
+        "relation": "Đi bộ là một cách để giảm căng thẳng.",
+        "source": "taking a walk",
+        "target": "stress"
+      },
+      {
+        "keywords": "thiền định, vận động nhẹ, giảm stress",
+        "relation": "Tập yoga là một cách để giảm căng thẳng.",
+        "source": "yoga",
+        "target": "stress"
+      },
+      {
+        "keywords": "hỗ trợ xã hội, giảm stress",
+        "relation": "Trò chuyện với người thân là một cách để giảm căng thẳng.",
+        "source": "talking with a loved one",
+        "target": "stress"
+      },
+      {
+        "keywords": "giải trí, giảm stress",
+        "relation": "Làm sở thích là một cách để giảm căng thẳng.",
+        "source": "working on a hobby",
+        "target": "stress"
+      },
+      {
+        "keywords": "giải trí, giảm stress",
+        "relation": "Nghe nhạc yêu thích là một cách để giảm căng thẳng.",
+        "source": "listening to your favorite music",
+        "target": "stress"
+      }
+    ]
+  },
+  "result_sha256": "db528941d5b7347f40f474a55de6d207cc498a554d2223cc87dd5ddf34179ee1",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

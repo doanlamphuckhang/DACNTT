@@ -1,0 +1,78 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 300,
+        "output_tokens": 715,
+        "seconds": 77.11214650699912
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc được sử dụng trong nguyên tắc điều trị đái tháo đường",
+        "name": "Thuốc tiêm hạ đường huyết",
+        "type": "thuốc"
+      },
+      {
+        "description": "Biện pháp kiểm soát bệnh đồng mắc trong điều trị đái tháo đường",
+        "name": "Kiểm soát tăng huyết áp",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biện pháp kiểm soát rối loạn chuyển hóa trong điều trị đái tháo đường",
+        "name": "Kiểm soát rối loạn lipid máu",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Biện pháp phòng ngừa biến chứng huyết khối trong điều trị đái tháo đường",
+        "name": "Chống đông",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Nguyên tắc xử lý các vấn đề sức khỏe đi kèm",
+        "name": "Điều trị và kiểm soát biến chứng, bệnh đồng mắc",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh nền cần áp dụng các nguyên tắc điều trị nêu trên",
+        "name": "Đái tháo đường",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, đái tháo đường, hạ đường huyết",
+        "relation": "Thuốc tiêm hạ đường huyết là một nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "source": "Thuốc tiêm hạ đường huyết",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "điều trị, đái tháo đường, tăng huyết áp",
+        "relation": "Kiểm soát tăng huyết áp là một nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "source": "Kiểm soát tăng huyết áp",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "điều trị, đái tháo đường, rối loạn lipid máu",
+        "relation": "Kiểm soát rối loạn lipid máu là một nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "source": "Kiểm soát rối loạn lipid máu",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "điều trị, đái tháo đường, chống đông",
+        "relation": "Chống đông là một nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "source": "Chống đông",
+        "target": "Đái tháo đường"
+      },
+      {
+        "keywords": "điều trị, đái tháo đường, biến chứng, bệnh đồng mắc",
+        "relation": "Điều trị và kiểm soát biến chứng, bệnh đồng mắc là một nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "source": "Điều trị và kiểm soát biến chứng, bệnh đồng mắc",
+        "target": "Đái tháo đường"
+      }
+    ]
+  },
+  "result_sha256": "8751fa9dbe2ecf5d694afcd294c9aeaf9e2a14d9e68cc47ed100d3cbb52e60c4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

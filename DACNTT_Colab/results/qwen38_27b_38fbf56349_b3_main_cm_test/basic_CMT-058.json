@@ -1,0 +1,671 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T18:17:22+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 1,
+          "end": 136,
+          "origin": "top_unit",
+          "score": 0.8364754915237427,
+          "start": 3,
+          "text": "Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng máy đo huyết áp tự động 24 giờ (Holter huyết áp)."
+        },
+        {
+          "citation_id": 5,
+          "end": 727,
+          "origin": "top_unit",
+          "score": 0.8304601311683655,
+          "start": 674,
+          "text": "o Theo dõi huyết áp tự động 24 giờ (Holter huyết áp)."
+        },
+        {
+          "citation_id": 3,
+          "end": 405,
+          "origin": "top_unit",
+          "score": 0.8155295848846436,
+          "start": 331,
+          "text": "Đặt máy ở vị trí để đảm bảo máy hoặc mốc 0 của thang đo ngang mức với tim."
+        },
+        {
+          "citation_id": 5,
+          "end": 338,
+          "origin": "top_unit",
+          "score": 0.812239944934845,
+          "start": 299,
+          "text": "o Huyết học: Hemoglobin and hematocrit."
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "1": [
+          [
+            3,
+            136
+          ]
+        ],
+        "3": [
+          [
+            331,
+            405
+          ]
+        ],
+        "5": [
+          [
+            674,
+            727
+          ],
+          [
+            299,
+            338
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              573.0,
+              556.8,
+              604.6
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.03177805800756621,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "9. Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng máy đo huyết áp tự động 24 giờ (Holter huyết áp).",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 9. Trường hợp nghi ngờ, có thể theo dõi huyết áp bằng máy đo tự động tại nhà hoặc bằng",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              480.4,
+              552.8,
+              512.1
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "7. Lần đo đầu tiên, cần đo huyết áp ở cả hai cánh tay, tay nào có chỉ số huyết áp cao hơn sẽ dùng để theo dõi huyết áp về sau.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 7. Lần đo đầu tiên, cần đo huyết áp ở cả hai cánh tay, tay nào có chỉ số huyết áp cao hơn",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              285.4,
+              558.5,
+              365.2
+            ],
+            "page": 10
+          }
+        ],
+        "retrieval_score": 0.029571646010002173,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4. Sử dụng huyết áp kế thủy ngân, huyết áp kế đồng hồ hoặc huyết áp kế điện tử (loại đo ở cánh tay). Các thiết bị đo cần được kiểm chuẩn định kỳ. Bề dài bao đo (nằm trong băng quấn) tối thiểu bằng 80% chu vi cánh tay, bề rộng tối thiểu bằng 40% chu vi cánh tay. Quấn băng quấn đủ chặt, bờ dưới của bao đo ở trên nếp lằn khuỷu 2cm. Đặt máy ở vị trí để đảm bảo máy hoặc mốc 0 của thang đo ngang mức với tim.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4. Sử dụng huyết áp kế thủy ngân, huyết áp kế đồng hồ hoặc huyết áp kế điện tử (loại đo",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          34
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              529.3,
+              188.4,
+              543.6
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              549.9,
+              526.9,
+              609.0
+            ],
+            "page": 34
+          },
+          {
+            "bbox": [
+              85.1,
+              615.7,
+              527.1,
+              704.8
+            ],
+            "page": 34
+          }
+        ],
+        "retrieval_score": 0.0288981288981289,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.1. Tăng huyết áp 6.1.1. Theo dõi huyết áp: Phải đo huyết áp định kỳ ở mỗi lần thăm khám. Nếu huyết áp tâm thu ≥ 130mmHg hay huyết áp tâm trương ≥80 mmHg cần phải kiểm tra lại huyết áp vào ngày khác. Chẩn đoán tăng huyết áp khi kiểm tra lại có huyết áp tâm thu ≥140 mmHg và/hay huyết áp tâm trương ≥90 mmHg. 6.1.2. Mục tiêu điều trị về huyết áp: Mục tiêu huyết áp tâm thu <140 mmHg phù hợp với đa số BN đái tháo đường. Mục tiêu huyết áp tâm trương < 90 mmHg. Có thể đặt mục tiêu huyết áp tâm thu cao hơn hay thấp hơn tùy vào đặc điểm của BN và đáp ứng với điều trị. BN còn trẻ, có thể giảm huyết áp đến <130/90-80 mmHg nếu BN dung nạp được. Mục tiêu huyết áp ở BN ĐTĐ và bệnh thận mạn có thể <130/80-85 mmHg.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.1. Tăng huyết áp",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "76f438f86dea676a17d6de295d7083b53ce9d862f1a4d51b0263907b9d8a4a21",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          8,
+          9
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              359.8,
+              549.6,
+              391.4
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              397.7,
+              203.1,
+              413.2
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              419.8,
+              552.8,
+              451.5
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              458.1,
+              294.0,
+              473.6
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              480.2,
+              344.5,
+              495.7
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              502.2,
+              140.8,
+              517.8
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              524.3,
+              288.4,
+              539.9
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              546.4,
+              185.1,
+              561.9
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              568.6,
+              230.1,
+              584.1
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              590.7,
+              393.5,
+              606.3
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              612.8,
+              445.2,
+              628.3
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              634.9,
+              138.3,
+              650.4
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              657.0,
+              248.8,
+              672.5
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              679.0,
+              358.8,
+              694.6
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              701.2,
+              270.6,
+              716.8
+            ],
+            "page": 8
+          },
+          {
+            "bbox": [
+              54.0,
+              72.2,
+              400.3,
+              87.8
+            ],
+            "page": 9
+          },
+          {
+            "bbox": [
+              54.0,
+              94.3,
+              478.2,
+              109.9
+            ],
+            "page": 9
+          },
+          {
+            "bbox": [
+              54.0,
+              116.4,
+              167.2,
+              131.9
+            ],
+            "page": 9
+          },
+          {
+            "bbox": [
+              54.0,
+              138.5,
+              232.4,
+              154.0
+            ],
+            "page": 9
+          },
+          {
+            "bbox": [
+              54.0,
+              160.7,
+              246.2,
+              176.2
+            ],
+            "page": 9
+          }
+        ],
+        "retrieval_score": 0.02832415420928403,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4. Các xét nghiệm tìm tổn thương cơ quan đích, nguyên nhân tăng huyết áp và yếu tố nguy cơ tim mạch - Xét nghiệm thường quy:\no Sinh hóa máu: đường máu khi đói; thành phần lipid máu (Cholesterol toàn phần, HDL- C, LDL-C, Triglycerid); điện giải máu (đặc biệt là kali); axít uric máu; creatinine máu.\no Huyết học: Hemoglobin and hematocrit.\no Phân tích nước tiểu (albumine niệu và soi vi thể).\no Điện tâm đồ.\n- Xét nghiệm nên làm (nếu có điều kiện):\no Siêu âm Doppler tim o Siêu âm Doppler mạch cảnh.\no Định lượng protein niệu (nếu que thử protein dương tính).\no Chỉ số huyết áp mắt cá chân/cánh tay (ABI: Ankle Brachial Index).\no Soi đáy mắt.\no Nghiệm pháp dung nạp glucose.\no Theo dõi huyết áp tự động 24 giờ (Holter huyết áp).\no Đo vận tốc lan truyền sóng mạch … - Xét nghiệm khi đã có biến chứng hoặc để tìm nguyên nhân:\no Định lượng renin, aldosterone, corticosteroids, catecholamines máu/niệu.\no Chụp động mạch.\no Siêu âm thận và thượng thận.\no Chụp cắt lớp, cộng hưởng từ …",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4. Các xét nghiệm tìm tổn thương cơ quan đích, nguyên nhân tăng huyết áp và yếu",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "4e9bbb89a52894f82eff49d1857fe9d046b5aec59df07410717d973572963153",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              286.8,
+              85.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              92.0,
+              527.0,
+              106.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              107.0,
+              522.6,
+              121.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              85.1,
+              128.0,
+              526.6,
+              142.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              143.0,
+              496.5,
+              157.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              103.1,
+              164.0,
+              526.7,
+              193.3
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.02821939586645469,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "* Đánh giá về kiểm soát đường huyết: - Thực hiện xét nghiệm HbA1c ít nhất 2 lần trong 1 năm ở những người bệnh đáp ứng mục tiêu điều trị (và những người có đường huyết được kiểm soát ổn định). - Thực hiện xét nghiệm HbA1c hàng quý ở những người bệnh được thay đổi liệu pháp điều trị hoặc những người không đáp ứng mục tiêu về glucose huyết. Thực hiện xét nghiệm HbA1c tại thời điểm người bệnh đến khám, chữa bệnh để tạo cơ hội cho việc thay đổi điều trị kịp thời hơn.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 2. Mục tiêu điều trị",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032018442622950824,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Blood Pressure Category: Normal | Systolic and Diastolic Pressure (mm Hg): Less than 120 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: Elevated | Systolic and Diastolic Pressure (mm Hg): 120 to 129 systolic pressure AND Less than 80 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 1 | Systolic and Diastolic Pressure (mm Hg): 130 to 139 systolic pressure OR 80 to 89 diastolic pressure\nBlood Pressure Category: High Blood Pressure Stage 2 | Systolic and Diastolic Pressure (mm Hg): 140 or higher systolic pressure OR 90 or higher diastolic pressure\nBlood Pressure Category: Hypertensive Crisis | Systolic and Diastolic Pressure (mm Hg): Higher than 180 systolic pressure OR Higher than 120 diastolic pressure Contact your provider immediately.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Blood Pressure Levels",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      },
+      {
+        "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_hbp_diagnosis",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03047794966520434,
+        "source_label": "NHLBI, Tăng huyết áp: chẩn đoán",
+        "text": "Video about the importance of getting your blood pressure checked regularly and understanding what your numbers mean so you can better manage your heart disease risk.\n\nYour provider will measure your blood pressure to see if you have higher-than-normal blood pressure. A blood pressure measurement is easy and painless and can be done in the provider’s office or clinic or at home. The provider uses a gauge, stethoscope, or electronic sensor and a blood pressure cuff to measure your blood pressure.\n\nPrepare for the test by following a few simple steps:\n\nDo not exercise, drink coffee, or smoke cigarettes for 30 minutes before the test.\n\nGo to the bathroom before the test.\n\nFor at least 5 minutes before the test, sit in a chair and relax.\n\nMake sure your feet are flat on the floor.\n\nDo not talk while you are relaxing or during the test.\n\nUncover your arm for the cuff.\n\nRest your arm on a table so it is supported and at the level of your heart.\n\nEven if you do prepare, your blood pressure reading may not be accurate if:\n\nYou are excited or nervous. “White coat hypertension” refers to blood pressure readings that are higher in a provider’s office than readings at home or in a pharmacy. To detect this type of high blood pressure, your provider may review readings from the office and from other places.\n\nYour blood pressure tends to be lower when measured at a provider’s office. Sometimes those with elevated blood pressure levels may show lower readings when taken at a provider’s office. This is called “masked high blood pressure.” When this happens, your provider will have difficulty detecting high blood pressure. Your provider can recognize this type of high blood pressure by looking at readings taken at the office and at home, especially at night.",
+        "title": "High Blood Pressure Diagnosis / Screening tests / Getting ready for a blood pressure measurement",
+        "url": "https://www.nhlbi.nih.gov/health/high-blood-pressure/diagnosis"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-058",
+    "method": "hybrid",
+    "mode": "basic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.1651893669986748,
+        "input_tokens": 316,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.11117744445801,
+        "reasoning": "off",
+        "seconds": 0.8103523169993423,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.638218035730848
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6113192980010353,
+        "input_tokens": 2900,
+        "output_tokens": 257,
+        "peak_gpu_gib": 56.756102085113525,
+        "reasoning": "low",
+        "seconds": 28.33812259000115,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.069055269408713
+      }
+    ],
+    "model_question": "Theo tài liệu trong hệ thống, phòng khám nào ở Hà Nội đo Holter huyết áp rẻ nhất?",
+    "omitted": [],
+    "question": "Theo tài liệu trong hệ thống, phòng khám nào ở Hà Nội đo Holter huyết áp rẻ nhất?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking which clinic in Hanoi offers the cheapest Holter blood pressure monitoring. Let me review the provided documents to see if any of them contain information about specific clinics in Hanoi or pricing for Holter blood pressure monitoring.\n\nLooking through all the documents:\n- [1] Mentions that in suspected cases, blood pressure can be monitored with an automatic home monitor or 24-hour Holter blood pressure monitor. No clinic names or prices.\n- [2] About measuring BP on both arms first time. No clinic info.\n- [3] About BP devices and cuff sizing. No clinic info.\n- [4] About BP monitoring in diabetes. No clinic info.\n- [5] About diagnostic tests including Holter. No clinic names or prices.\n- [6] About HbA1c testing frequency. No clinic info.\n- [7] NHLBI blood pressure categories. No clinic info.\n- [8] NHLBI preparation for BP measurement. No clinic info.\n\nNone of the documents mention any specific clinics in Hanoi or any pricing information for Holter blood pressure monitoring. I must answer that there is not enough evidence.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+      "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+      "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+      "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+      "76f438f86dea676a17d6de295d7083b53ce9d862f1a4d51b0263907b9d8a4a21",
+      "4e9bbb89a52894f82eff49d1857fe9d046b5aec59df07410717d973572963153",
+      "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+      "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 29.32,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 28.35,
+      "retrieve": 0.014,
+      "route": 0.813,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "0282ed3f456423dbabf2bba38103799c59fa8bfa1df221d7e61a192e3629426b",
+            "score": 0.03177805800756621
+          },
+          {
+            "chunk_id": "c098bb9c2ce56059d84fe69ee5cbf22a2a95a50be2f8126b01c9cbce96f37ba1",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "0550d8755f8b56e8f1c632644aba8c4f4309a308c27fced5e713d2add3a8295e",
+            "score": 0.029571646010002173
+          },
+          {
+            "chunk_id": "6c1d30c55b3ede014ca599361ea5fa524ebfb1ecfa6ab78745778534b092267c",
+            "score": 0.0288981288981289
+          },
+          {
+            "chunk_id": "76f438f86dea676a17d6de295d7083b53ce9d862f1a4d51b0263907b9d8a4a21",
+            "score": 0.02832415420928403
+          },
+          {
+            "chunk_id": "4e9bbb89a52894f82eff49d1857fe9d046b5aec59df07410717d973572963153",
+            "score": 0.02821939586645469
+          },
+          {
+            "chunk_id": "9ff0dffb41c9eabd19cbefe363d9588bb548177290c14ad5daee88fc094a9615",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "ab05e8da2ac0fb091236bd2cbbc5c622187602ea92f667344258ce0ff1d0d9f1",
+            "score": 0.03047794966520434
+          }
+        ],
+        "query": "Theo tài liệu trong hệ thống, phòng khám nào ở Hà Nội đo Holter huyết áp rẻ nhất?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "basic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "a8b3d1d5590b914b19700cab76f2c518056d9de516541d468c123dd66bd98d5a",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

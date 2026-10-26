@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 309,
+        "output_tokens": 295,
+        "seconds": 32.035870763000275
+      }
+    ],
+    "entities": [
+      {
+        "description": "Hoạt động thể chất được khuyến cáo trong hướng dẫn điều trị.",
+        "name": "Luyện tập",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thời lượng tối thiểu của hoạt động luyện tập.",
+        "name": "30 phút mỗi ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Tần suất thực hiện hoạt động luyện tập.",
+        "name": "hầu hết các ngày trong tuần",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "thời lượng, tần suất, khuyến cáo",
+        "relation": "Luyện tập cần được thực hiện đều đặn ít nhất 30 phút mỗi ngày.",
+        "source": "Luyện tập",
+        "target": "30 phút mỗi ngày"
+      },
+      {
+        "keywords": "tần suất, lịch trình, khuyến cáo",
+        "relation": "Luyện tập cần được thực hiện vào hầu hết các ngày trong tuần.",
+        "source": "Luyện tập",
+        "target": "hầu hết các ngày trong tuần"
+      }
+    ]
+  },
+  "result_sha256": "447e759f226a622f1b6895643d8f9f475ea240e9da38c2d7cff13a44a866a2fd",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

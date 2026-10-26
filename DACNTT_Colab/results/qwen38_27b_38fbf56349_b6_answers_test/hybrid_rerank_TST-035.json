@@ -1,0 +1,1121 @@
+{
+  "result": {
+    "baseline": {
+      "label": "Hybrid RAG + reranker",
+      "name": "hybrid_rerank",
+      "paper": "Gao et al., arXiv:2312.10997 (Advanced RAG); Chen et al., arXiv:2402.03216 (BGE M3)",
+      "retrieval": "rerank",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T06:46:22+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo Bảng 15 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, Bộ Y tế 2020):"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Khởi đầu tác dụng: 5–15 phút"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 1,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 189,
+                  "start": 45,
+                  "text": "Loại insulin: Insulin aspart, lispro, glulisine | Khởi đầu tác dụng: 5-15 phút | Đỉnh tác dụng: 30-90 phút | Thời gian kéo dài tác dụng: 3-4 giờ"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Đỉnh tác dụng: 30–90 phút"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Thời gian kéo dài tác dụng: 3–4 giờ"
+            }
+          ]
+        },
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 3,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 282,
+                  "start": 191,
+                  "text": "Chú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích."
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Lưu ý: Thời gian tác dụng có thể thay đổi tùy cơ địa bệnh nhân và vị trí tiêm chích."
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 1,
+      "claims_total": 4,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            45,
+            189
+          ],
+          [
+            191,
+            282
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "table_binding_failed",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 8.2421875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin aspart, lispro, glulisine | Khởi đầu tác dụng: 5-15 phút | Đỉnh tác dụng: 30-90 phút | Thời gian kéo dài tác dụng: 3-4 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          70,
+          71
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              352.5,
+              244.0,
+              367.0
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              373.5,
+              273.6,
+              388.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              394.1,
+              527.1,
+              408.6
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              527.1,
+              453.5
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              459.8,
+              527.1,
+              474.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              475.0,
+              331.0,
+              489.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              495.8,
+              433.5,
+              510.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              452.7,
+              531.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              537.7,
+              527.1,
+              552.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              552.8,
+              322.5,
+              567.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              573.8,
+              527.1,
+              647.9
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              654.6,
+              527.0,
+              683.8
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              690.6,
+              331.8,
+              705.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              733.3,
+              519.2,
+              773.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              527.1,
+              145.3
+            ],
+            "page": 71
+          }
+        ],
+        "retrieval_score": 4.67578125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Theo cơ chế tác dụng: a) Insulin tác dụng nhanh, ngắn: - Insulin người (regular insulin) là loại tinh thể insulin zinc hòa tan, tác dụng 30 phút sau khi tiêm dưới da, và kéo dài 5- 7 giờ với liều thường dùng, liều càng cao thời gian tác dụng càng kéo dài. Thuốc có thể truyền tĩnh mạch khi điều trị cấp cứu hôn mê do nhiễm ceton acid, tăng áp lực thẩm thấu máu, khi phẫu thuật. - Insulin analog tác dụng nhanh, ngắn. Hiện tại có 3 loại insulin analog tác dụng nhanh, ngắn là: Aspart, Lispro và Glulisine - Insulin Aspart: Thay thế proline ở vị trí B28 bằng aspartic acid - Insulin Lispro: proline ở vị trí B28 đổi chỗ với lysine ở vị trí B29 - Insulin Glulisine: Asparagine ở vị trí B3 được thay thế bằng lysine và lysine ở vị trí B29 được thay thế bằng glutamic acid. 03 loại insulin này ít có khuynh hướng tạo thành hexamer so với human insulin. Sau khi tiêm dưới da, thuốc phân ly nhanh thành monomer và được hấp thu, đạt đỉnh tác dụng sau 1 giờ. Sự thay đổi cấu trúc này không ảnh hưởng đến việc gắn vào thụ thể insulin, ngoài ra thời gian kéo dài tác dụng khoảng 4 giờ, không thay đổi theo liều dùng. Do tác dụng nhanh của insulin analog, BN cần lưu ý có đủ lượng carbohydrat trong phần đầu của bữa ăn. b) Insulin tác dụng trung bình, trung gian: 4 Insulin người hay còn có các thuật ngữ khác tương đương trong điều trị là human insulin, insulin thường, regular insulin NPH (Neutral Protamine Hagedorn hoặc Isophane Insulin): thuốc có tác dụng kéo dài nhờ phối hợp 2 phần insulin zinc hòa tan với 1 phần protamine zinc insulin.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b0c76ca81a6f36c403c17e8e2c398662d5aabb44a54fd9663f5c7fc664e4aa09",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 4.6328125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Human regular | Khởi đầu tác dụng: 30-60 phút | Đỉnh tác dụng: 2 giờ | Thời gian kéo dài tác dụng: 6-8 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "dbee271d83eaf40ac3b145b234f21138b1d4ff899fc9356a2214de4d6d5f8339",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 4.39453125,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Human NPH | Khởi đầu tác dụng: 2-4 giờ | Đỉnh tác dụng: 6 -7 giờ | Thời gian kéo dài tác dụng: 10-20 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 4.18359375,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin glargine | Khởi đầu tác dụng: 30-60 phút | Đỉnh tác dụng: Không đỉnh | Thời gian kéo dài tác dụng: 24 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "359f0de25808ae5279577b6cc355264fdd22e1e9a9ffe1d3f28a3677a3a9cdc5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 3.875,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin degludec | Khởi đầu tác dụng: 30-90 phút | Đỉnh tác dụng: Không đỉnh | Thời gian kéo dài tác dụng: 42 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5c018a5aa57e9cf47670d4efaabaa7be8edfd10a400de5324324b7837f22546a",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 3.6640625,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin detemir | Khởi đầu tác dụng: 30-60 phút | Đỉnh tác dụng: Không đỉnh | Thời gian kéo dài tác dụng: 24 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          71
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              527.1,
+              145.3
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              152.1,
+              281.2,
+              166.6
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              172.8,
+              527.1,
+              261.9
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              268.6,
+              527.1,
+              327.7
+            ],
+            "page": 71
+          },
+          {
+            "bbox": [
+              85.1,
+              334.3,
+              527.0,
+              528.1
+            ],
+            "page": 71
+          }
+        ],
+        "retrieval_score": 2.916015625,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Sau khi tiêm dưới da, thuốc bắt dầu tác dụng sau 2-4 giờ, đỉnh tác dụng sau 6-7 giờ và thời gian kéo dài khoảng 10-20 giờ. Thường cần tiêm 2 lần một ngày để đạt hiệu quả kéo dài. c) Insulin tác dụng chậm, kéo dài: Insulin glargine: Asparagine ở vị trí A21 được thay thế bằng glycine và 2 phân tử asparagine được gắn thêm vào đầu tận carboxyl của chuỗi B. Insulin glargine là dung dịch trong, pH acid. Khi tiêm dưới da, thuốc sẽ lắng đọng thành các phân tử nhỏ được phóng thích từ từ vào máu. Thuốc kéo dài tác dụng 24 giờ, không có đỉnh cao rõ rệt trong máu, khi tiêm 1 lần trong ngày sẽ tạo một nồng độ insulin nền. Thuốc không được trộn lẫn với human insulin. Insulin analog detemir: threonine ở vị trí B30 được lấy đi và chuỗi acid béo C14 (tetradecanoic acid) được gắn với lysine ở vị trí B29 bằng phản ứng acyl hóa. Thuốc kéo dài tác dụng 24 giờ và có thể tiêm dưới da 1-2 lần/ngày để tạo nồng độ insulin nền. Thuốc sử dụng được cho phụ nữ có thai. Insulin Degludec: là insulin analog, threonine ở vị trí B30 bị cắt bỏ và lysine ở vị trí B29 được gắn kết với hexdecanoic acid thông qua gamma-L-glutamyl. Trong dịch chứa có phenol và kẽm, insulin Degludec ở dạng dihexamer, nhưng khi tiêm dưới da, chúng kết hợp thành những chuỗi multihexamer rất lớn, gồm hàng ngàn dihexamer. Các chuỗi này phân tán rất chậm ở mô dưới ra và các phân tử insulin monomer được phóng thích từ từ vào máu với nồng độ ổn định. Thời gian bán hủy của thuốc là 25 giờ. Thuốc bắt đầu tác dụng 30-90 phút sau khi tiêm dưới da và kéo dài tác dụng hơn 42 giờ.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-035",
+    "method": "rerank",
+    "mode": "hybrid_rerank",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.4828777689981507,
+        "input_tokens": 2208,
+        "output_tokens": 216,
+        "peak_gpu_gib": 57.64894437789917,
+        "reasoning": "low",
+        "seconds": 24.1737941189931,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.935295756088658
+      }
+    ],
+    "model_question": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+    "omitted": [],
+    "question": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+    "raw_answer": "Theo Bảng 15 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, Bộ Y tế 2020):\n\n- **Khởi đầu tác dụng:** 5–15 phút\n- **Đỉnh tác dụng:** 30–90 phút\n- **Thời gian kéo dài tác dụng:** 3–4 giờ\n\nLưu ý: Thời gian tác dụng có thể thay đổi tùy cơ địa bệnh nhân và vị trí tiêm chích. [1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the pharmacokinetics of insulin aspart, lispro, and glulisine according to Table 15. Let me look at the provided documents.\n\nFrom document [1], Table 15 states:\n- Loại insulin: Insulin aspart, lispro, glulisine\n- Khởi đầu tác dụng: 5-15 phút\n- Đỉnh tác dụng: 30-90 phút\n- Thời gian kéo dài tác dụng: 3-4 giờ\n\nThis directly answers the question.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+      "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+      "b0c76ca81a6f36c403c17e8e2c398662d5aabb44a54fd9663f5c7fc664e4aa09",
+      "dbee271d83eaf40ac3b145b234f21138b1d4ff899fc9356a2214de4d6d5f8339",
+      "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8",
+      "359f0de25808ae5279577b6cc355264fdd22e1e9a9ffe1d3f28a3677a3a9cdc5",
+      "5c018a5aa57e9cf47670d4efaabaa7be8edfd10a400de5324324b7837f22546a",
+      "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 24.957,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 24.183,
+      "rerank": 0.089,
+      "retrieve": 0.016,
+      "verify": 0.558
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+            "score": 0.03278688524590164
+          },
+          {
+            "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+            "score": 0.03225806451612903
+          },
+          {
+            "chunk_id": "4e909b8e81059d0134934d34b5089e17366b7180dece528ce2f7dd838beec44f",
+            "score": 0.03125763125763126
+          },
+          {
+            "chunk_id": "4141d1c72ff258c1c8c6cf612981ff6247ab4a23c3677fe48f017c2cac434573",
+            "score": 0.030798389007344232
+          },
+          {
+            "chunk_id": "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8",
+            "score": 0.030776515151515152
+          },
+          {
+            "chunk_id": "359f0de25808ae5279577b6cc355264fdd22e1e9a9ffe1d3f28a3677a3a9cdc5",
+            "score": 0.030117753623188408
+          },
+          {
+            "chunk_id": "5c018a5aa57e9cf47670d4efaabaa7be8edfd10a400de5324324b7837f22546a",
+            "score": 0.02967032967032967
+          },
+          {
+            "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+            "score": 0.029211087420042643
+          },
+          {
+            "chunk_id": "d46d27000683110ee6e7d2ba7de0dc8379b3777ac98cc8cc7697df7fb1000b2a",
+            "score": 0.028665028665028666
+          },
+          {
+            "chunk_id": "b0c76ca81a6f36c403c17e8e2c398662d5aabb44a54fd9663f5c7fc664e4aa09",
+            "score": 0.028594771241830064
+          },
+          {
+            "chunk_id": "dbee271d83eaf40ac3b145b234f21138b1d4ff899fc9356a2214de4d6d5f8339",
+            "score": 0.028577260665441927
+          },
+          {
+            "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+            "score": 0.028404512489927477
+          },
+          {
+            "chunk_id": "bc4045c291488665855d77dfd8bdabf610256f3a0fc31e2a3ccd31d90c5a2f62",
+            "score": 0.027402402402402402
+          },
+          {
+            "chunk_id": "f21a47e93118a3579b8dede451c02a078736992369f0561286bc26ca97e83246",
+            "score": 0.027031963470319637
+          },
+          {
+            "chunk_id": "2ed937a0d327ec87970680f8bb10f68f1b9e717adeaf9306da7bac69744f059f",
+            "score": 0.026279628993473032
+          },
+          {
+            "chunk_id": "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+            "score": 0.025974025974025976
+          },
+          {
+            "chunk_id": "a6d43b9f6f03ca498417d27522e7f430ae8e641f84aed970199c75585f3ab8ee",
+            "score": 0.025833333333333333
+          },
+          {
+            "chunk_id": "7b19890c22a19cbae2d88e32230ffa5557e64271fe5d48c3dd6b4db5b224c3de",
+            "score": 0.02581612258494337
+          },
+          {
+            "chunk_id": "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "d1d08bc280cd68b6842a5ab9d032558fca0edefa9a25393ccb5d96e0000c0ce2",
+            "score": 0.031544957774465976
+          }
+        ],
+        "query": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+        "stage": "retrieve"
+      },
+      {
+        "candidates": 20,
+        "kept": [
+          {
+            "chunk_id": "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+            "score": 8.2422
+          },
+          {
+            "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+            "score": 4.6758
+          },
+          {
+            "chunk_id": "b0c76ca81a6f36c403c17e8e2c398662d5aabb44a54fd9663f5c7fc664e4aa09",
+            "score": 4.6328
+          },
+          {
+            "chunk_id": "dbee271d83eaf40ac3b145b234f21138b1d4ff899fc9356a2214de4d6d5f8339",
+            "score": 4.3945
+          },
+          {
+            "chunk_id": "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8",
+            "score": 4.1836
+          },
+          {
+            "chunk_id": "359f0de25808ae5279577b6cc355264fdd22e1e9a9ffe1d3f28a3677a3a9cdc5",
+            "score": 3.875
+          },
+          {
+            "chunk_id": "5c018a5aa57e9cf47670d4efaabaa7be8edfd10a400de5324324b7837f22546a",
+            "score": 3.6641
+          },
+          {
+            "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+            "score": 2.916
+          }
+        ],
+        "stage": "rerank"
+      }
+    ],
+    "variant": "hybrid_rerank",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Bảng 15 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, Bộ Y tế 2020):\n\n- **Khởi đầu tác dụng:** 5–15 phút\n- **Đỉnh tác dụng:** 30–90 phút\n- **Thời gian kéo dài tác dụng:** 3–4 giờ\n\nLưu ý: Thời gian tác dụng có thể thay đổi tùy cơ địa bệnh nhân và vị trí tiêm chích.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Bảng 15 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, Bộ Y tế 2020):",
+          "- **Khởi đầu tác dụng:** 5–15 phút",
+          "- **Đỉnh tác dụng:** 30–90 phút",
+          "- **Thời gian kéo dài tác dụng:** 3–4 giờ",
+          "Lưu ý: Thời gian tác dụng có thể thay đổi tùy cơ địa bệnh nhân và vị trí tiêm chích."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Theo Bảng 15 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, Bộ Y tế 2020): Khởi đầu tác dụng: 5–15 phút",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "table_binding_failed",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.9834564328193665,
+          "binding": "not_table",
+          "claim": "Theo Bảng 15 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, Bộ Y tế 2020): Đỉnh tác dụng: 30–90 phút",
+          "contradicted_elsewhere": [
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.9962132573127747,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 57,
+            "kept": 55,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 756,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 824,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 3,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "document",
+            "probs": [
+              0.002291616052389145,
+              0.0014949912438169122,
+              0.9962132573127747
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              1
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9834564328193665,
+                0.00763977225869894,
+                0.008903848007321358
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.9142002463340759,
+                0.015912475064396858,
+                0.06988737732172012
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7731398940086365,
+                0.15571807324886322,
+                0.07114209234714508
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Theo Bảng 15 (Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2, Bộ Y tế 2020): Thời gian kéo dài tác dụng: 3–4 giờ",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "table_binding_failed",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.9050394296646118,
+          "binding": "not_table",
+          "claim": "Lưu ý: Thời gian tác dụng có thể thay đổi tùy cơ địa bệnh nhân và vị trí tiêm chích.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.2780086100101471,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.5365828275680542,
+              0.24635863304138184,
+              0.21705855429172516
+            ],
+            "relation": "closest",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 57,
+            "kept": 55,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 747,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 815,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [],
+            "kind": "document",
+            "probs": [
+              0.2059977501630783,
+              0.5159936547279358,
+              0.2780086100101471
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9050394296646118,
+                0.08981933444738388,
+                0.005141239147633314
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8958202004432678,
+                0.10180985927581787,
+                0.002370033646002412
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8584994673728943,
+                0.13788647949695587,
+                0.0036139916628599167
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1,
+        "table_binding_failed": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "table_binding_failed",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "2bf2a6c5e83882eefc97994c502850e7d9b1485625c395ecd7c2900d8e3ada86",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

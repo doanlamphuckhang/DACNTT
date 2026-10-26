@@ -1,0 +1,128 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 642,
+        "output_tokens": 1282,
+        "seconds": 138.03644811599952
+      }
+    ],
+    "entities": [
+      {
+        "description": "Lựa chọn đầu tiên để điều trị ĐTĐ típ 2",
+        "name": "Metformin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Bệnh đái tháo đường típ 2",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bao gồm kiểm soát cân nặng, chế độ ăn và tập luyện thể lực",
+        "name": "Thay đổi lối sống",
+        "type": "lối sống"
+      },
+      {
+        "description": "Nhóm thuốc có lợi ích rõ ràng trên tim mạch",
+        "name": "Thuốc đồng vận thụ thể GLP-1",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc ức chế kênh đồng vận chuyển natri-glucose",
+        "name": "Ức chế SGLT2",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng bệnh lý cần hành động ưu tiên",
+        "name": "Suy tim",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng bệnh lý cần hành động ưu tiên",
+        "name": "Bệnh thận mạn",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh động mạch vành",
+        "name": "Bệnh ĐMDVX",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mức lọc cầu thận ước tính",
+        "name": "eGFR",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Người bệnh đái tháo đường típ 2",
+        "name": "BN ĐTĐ típ 2",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, lựa chọn đầu tiên, ĐTĐ típ 2",
+        "relation": "Metformin là lựa chọn đầu tiên để điều trị BN ĐTĐ típ 2",
+        "source": "Metformin",
+        "target": "ĐTĐ típ 2"
+      },
+      {
+        "keywords": "kết hợp, lối sống, điều trị",
+        "relation": "Metformin được dùng cùng với thay đổi lối sống",
+        "source": "Metformin",
+        "target": "Thay đổi lối sống"
+      },
+      {
+        "keywords": "mới chẩn đoán, không biến chứng, đường huyết bình thường",
+        "relation": "Thay đổi lối sống đơn thuần chỉ thực hiện ở BN mới chẩn đoán, chưa có biến chứng mạn và đường huyết gần bình thường",
+        "source": "Thay đổi lối sống",
+        "target": "BN ĐTĐ típ 2"
+      },
+      {
+        "keywords": "ưu tiên, ĐMDVX, lợi ích tim mạch",
+        "relation": "Ưu tiên lựa chọn thuốc đồng vận thụ thể GLP-1 nếu BN có bệnh ĐMDVX hoặc nguy cơ cao",
+        "source": "Thuốc đồng vận thụ thể GLP-1",
+        "target": "Bệnh ĐMDVX"
+      },
+      {
+        "keywords": "ưu tiên, ĐMDVX, eGFR phù hợp",
+        "relation": "Có thể lựa chọn Ức chế SGLT2 nếu BN có bệnh ĐMDVX hoặc nguy cơ cao với mức lọc cầu thận phù hợp",
+        "source": "Ức chế SGLT2",
+        "target": "Bệnh ĐMDVX"
+      },
+      {
+        "keywords": "giảm nguy cơ, nhập viện, suy tim",
+        "relation": "Cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ nhập viện do suy tim",
+        "source": "Ức chế SGLT2",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "giảm nguy cơ, tiến triển, bệnh thận mạn",
+        "relation": "Cân nhắc dùng Ức chế SGLT2 để giảm nguy cơ tiến triển bệnh thận mạn",
+        "source": "Ức chế SGLT2",
+        "target": "Bệnh thận mạn"
+      },
+      {
+        "keywords": "bổ sung, không dung nạp, chống chỉ định",
+        "relation": "Bổ sung GLP-1 RA nếu SGLT-2i không dung nạp, chống chỉ định hoặc eGFR không phù hợp",
+        "source": "Thuốc đồng vận thụ thể GLP-1",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "bổ sung, không dung nạp, chống chỉ định",
+        "relation": "Bổ sung GLP-1 RA nếu SGLT-2i không dung nạp, chống chỉ định hoặc eGFR không phù hợp",
+        "source": "Thuốc đồng vận thụ thể GLP-1",
+        "target": "Bệnh thận mạn"
+      },
+      {
+        "keywords": "phụ thuộc, eGFR, kê toa",
+        "relation": "Việc khởi trị hay tiếp tục điều trị với Ức chế SGLT2 phụ thuộc vào mức lọc cầu thận eGFR",
+        "source": "Ức chế SGLT2",
+        "target": "eGFR"
+      }
+    ]
+  },
+  "result_sha256": "63601a82c9870ab10ca195324f18b7c75ae62b267aa3213058f222d18e1618b6",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

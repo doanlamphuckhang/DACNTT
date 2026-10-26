@@ -1,0 +1,116 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 395,
+        "output_tokens": 987,
+        "seconds": 106.24766439799896
+      }
+    ],
+    "entities": [
+      {
+        "description": "Quy trình khám và đánh giá người bệnh",
+        "name": "Đánh giá toàn diện",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bệnh đái tháo đường",
+        "name": "ĐTĐ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các biến chứng liên quan đến bệnh ĐTĐ",
+        "name": "biến chứng đái tháo đường",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các bệnh khác đi kèm",
+        "name": "bệnh đồng mắc",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các yếu tố làm tăng nguy cơ bệnh",
+        "name": "yếu tố nguy cơ",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đối tượng được chăm sóc",
+        "name": "người bệnh",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Người thân của bệnh nhân",
+        "name": "thân nhân",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Kế hoạch quản lý bệnh",
+        "name": "kế hoạch quản lý",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Việc tự chăm sóc của bệnh nhân",
+        "name": "tự quản lý",
+        "type": "lối sống"
+      },
+      {
+        "description": "Mô hình chăm sóc y tế",
+        "name": "chăm sóc liên tục",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, phân loại, khám đầu tiên",
+        "relation": "Đánh giá toàn diện nhằm xác định chẩn đoán và phân loại ĐTĐ",
+        "source": "Đánh giá toàn diện",
+        "target": "ĐTĐ"
+      },
+      {
+        "keywords": "phát hiện, biến chứng",
+        "relation": "Đánh giá toàn diện nhằm phát hiện các biến chứng đái tháo đường",
+        "source": "Đánh giá toàn diện",
+        "target": "biến chứng đái tháo đường"
+      },
+      {
+        "keywords": "phát hiện, đồng mắc",
+        "relation": "Đánh giá toàn diện nhằm phát hiện các bệnh đồng mắc",
+        "source": "Đánh giá toàn diện",
+        "target": "bệnh đồng mắc"
+      },
+      {
+        "keywords": "kiểm soát, yếu tố nguy cơ, đã chẩn đoán",
+        "relation": "Đánh giá toàn diện xem xét việc kiểm soát yếu tố nguy cơ ở BN ĐTĐ đã được chẩn đoán",
+        "source": "Đánh giá toàn diện",
+        "target": "yếu tố nguy cơ"
+      },
+      {
+        "keywords": "thảo luận, kế hoạch quản lý",
+        "relation": "Đánh giá toàn diện thảo luận cùng người bệnh trong xây dựng kế hoạch quản lý",
+        "source": "Đánh giá toàn diện",
+        "target": "người bệnh"
+      },
+      {
+        "keywords": "thảo luận, kế hoạch quản lý",
+        "relation": "Đánh giá toàn diện thảo luận cùng thân nhân trong xây dựng kế hoạch quản lý",
+        "source": "Đánh giá toàn diện",
+        "target": "thân nhân"
+      },
+      {
+        "keywords": "tự quản lý, kế hoạch",
+        "relation": "Đánh giá toàn diện thảo luận cùng người bệnh và thân nhân trong xây dựng kế hoạch tự quản lý",
+        "source": "Đánh giá toàn diện",
+        "target": "tự quản lý"
+      },
+      {
+        "keywords": "chăm sóc liên tục, toàn diện",
+        "relation": "Đánh giá toàn diện xây dựng kế hoạch hoặc điều chỉnh để chăm sóc liên tục, toàn diện người bệnh",
+        "source": "Đánh giá toàn diện",
+        "target": "chăm sóc liên tục"
+      }
+    ]
+  },
+  "result_sha256": "6ca1e46ec00252667d55832ca8cd0cf12fee0bbf6e97b4cc5f526baf9bfda7d3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

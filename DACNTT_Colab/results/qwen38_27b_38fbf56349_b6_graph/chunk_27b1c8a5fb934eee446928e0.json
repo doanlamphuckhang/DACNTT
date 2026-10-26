@@ -1,0 +1,140 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 519,
+        "output_tokens": 1282,
+        "seconds": 139.04962080100086
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng huyết áp cao cần được kiểm soát hoặc hạ xuống.",
+        "name": "high blood pressure",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các thay đổi lối sống lành mạnh giúp kiểm soát huyết áp.",
+        "name": "healthy lifestyle changes",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các loại thuốc được kê đơn để hạ huyết áp.",
+        "name": "blood pressure medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Bệnh tim, một tình trạng có thể bị ảnh hưởng bởi việc dùng thuốc và lối sống.",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh thận, một tình trạng khác được bác sĩ xem xét khi kê đơn.",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm thuốc ức chế men chuyển angiotensin.",
+        "name": "Angiotensin-converting enzyme inhibitors",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc chẹn thụ thể angiotensin II.",
+        "name": "Angiotensin II receptor blockers",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc chẹn kênh canxi.",
+        "name": "Calcium channel blockers",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm thuốc lợi tiểu.",
+        "name": "Diuretics",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Thuốc lợi tiểu chính dùng trong điều trị tăng huyết áp.",
+        "name": "thiazide",
+        "type": "thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, thất bại, kê đơn",
+        "relation": "Nếu thay đổi lối sống lành mạnh đơn thuần không kiểm soát hoặc hạ được huyết áp cao, bác sĩ có thể kê đơn thuốc.",
+        "source": "healthy lifestyle changes",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "cơ chế, hạ huyết áp",
+        "relation": "Thuốc huyết áp hoạt động theo các cách khác nhau để hạ huyết áp.",
+        "source": "blood pressure medicines",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "tương tác, xem xét lâm sàng",
+        "relation": "Bác sĩ xem xét tác dụng của thuốc lên các bệnh khác như bệnh tim khi kê đơn.",
+        "source": "blood pressure medicines",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "tương tác, xem xét lâm sàng",
+        "relation": "Bác sĩ xem xét tác dụng của thuốc lên các bệnh khác như bệnh thận khi kê đơn.",
+        "source": "blood pressure medicines",
+        "target": "kidney disease"
+      },
+      {
+        "keywords": "kết hợp, hiệu quả điều trị",
+        "relation": "Việc kết hợp thuốc và thay đổi lối sống lành mạnh giúp kiểm soát và hạ huyết áp cao.",
+        "source": "blood pressure medicines",
+        "target": "healthy lifestyle changes"
+      },
+      {
+        "keywords": "phòng ngừa, biến chứng",
+        "relation": "Việc kết hợp thuốc và thay đổi lối sống lành mạnh giúp ngăn ngừa bệnh tim.",
+        "source": "blood pressure medicines",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "liệu pháp phối hợp, số lượng thuốc",
+        "relation": "Nhiều người cần dùng hai hoặc nhiều loại thuốc để kiểm soát huyết áp cao.",
+        "source": "high blood pressure",
+        "target": "blood pressure medicines"
+      },
+      {
+        "keywords": "cơ chế, giãn mạch",
+        "relation": "Thuốc ức chế men chuyển angiotensin ngăn các mạch máu co hẹp lại nhiều hơn.",
+        "source": "Angiotensin-converting enzyme inhibitors",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "cơ chế, giãn mạch",
+        "relation": "Thuốc chẹn thụ thể angiotensin II cũng ngăn các mạch máu co hẹp lại.",
+        "source": "Angiotensin II receptor blockers",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "cơ chế, thư giãn mạch",
+        "relation": "Thuốc chẹn kênh canxi ngăn canxi đi vào tế bào cơ tim và mạch máu, cho phép mạch máu thư giãn.",
+        "source": "Calcium channel blockers",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "cơ chế, giảm thể tích dịch",
+        "relation": "Thuốc lợi tiểu loại bỏ nước và natri dư thừa, làm giảm lượng dịch trong máu.",
+        "source": "Diuretics",
+        "target": "high blood pressure"
+      },
+      {
+        "keywords": "phân loại, lựa chọn chính",
+        "relation": "Thiazide là thuốc lợi tiểu chính trong điều trị tăng huyết áp.",
+        "source": "thiazide",
+        "target": "Diuretics"
+      }
+    ]
+  },
+  "result_sha256": "bd1bf47ab4550c4ce4650168d863c51bb9ae3a7f6ad03f7ccff10b25b1228167",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

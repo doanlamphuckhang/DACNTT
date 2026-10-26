@@ -1,0 +1,106 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 422,
+        "output_tokens": 946,
+        "seconds": 102.1544036520063
+      }
+    ],
+    "entities": [
+      {
+        "description": "Mức độ cholesterol LDL cao trong máu",
+        "name": "High levels of low-density lipoprotein (LDL) cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Xét nghiệm máu để phát hiện cholesterol cao",
+        "name": "blood test",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Các u mỡ trên da",
+        "name": "Fatty bumps (xanthomas)",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Vòng xám trắng quanh giác mạc",
+        "name": "Grayish-white rings (corneal arcus)",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Bệnh tăng cholesterol máu gia đình",
+        "name": "familial hypercholesterolemia",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhồi máu cơ tim",
+        "name": "heart attack",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đột quỵ",
+        "name": "stroke",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tình trạng cholesterol máu cao",
+        "name": "high blood cholesterol",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "LDL, cholesterol, asymptomatic",
+        "relation": "High levels of low-density lipoprotein (LDL) cholesterol usually do not cause symptoms",
+        "source": "High levels of low-density lipoprotein (LDL) cholesterol",
+        "target": "symptoms"
+      },
+      {
+        "keywords": "diagnosis, routine visit, detection",
+        "relation": "Most people do not know they have high blood cholesterol until they have a blood test",
+        "source": "high blood cholesterol",
+        "target": "blood test"
+      },
+      {
+        "keywords": "signs, skin, elbows, joints",
+        "relation": "If your levels are very high, you may notice Fatty bumps (xanthomas)",
+        "source": "very high levels",
+        "target": "Fatty bumps (xanthomas)"
+      },
+      {
+        "keywords": "signs, eye, cornea",
+        "relation": "If your levels are very high, you may notice Grayish-white rings (corneal arcus)",
+        "source": "very high levels",
+        "target": "Grayish-white rings (corneal arcus)"
+      },
+      {
+        "keywords": "genetic, family history, xanthomas",
+        "relation": "These signs develop mostly in people who have very high cholesterol that runs in families (familial hypercholesterolemia)",
+        "source": "familial hypercholesterolemia",
+        "target": "Fatty bumps (xanthomas)"
+      },
+      {
+        "keywords": "genetic, family history, corneal arcus",
+        "relation": "These signs develop mostly in people who have very high cholesterol that runs in families (familial hypercholesterolemia)",
+        "source": "familial hypercholesterolemia",
+        "target": "Grayish-white rings (corneal arcus)"
+      },
+      {
+        "keywords": "complication, risk, cardiovascular",
+        "relation": "Undiagnosed or untreated high blood cholesterol can lead to serious problems, such as heart attack",
+        "source": "Undiagnosed or untreated high blood cholesterol",
+        "target": "heart attack"
+      },
+      {
+        "keywords": "complication, risk, cerebrovascular",
+        "relation": "Undiagnosed or untreated high blood cholesterol can lead to serious problems, such as stroke",
+        "source": "Undiagnosed or untreated high blood cholesterol",
+        "target": "stroke"
+      }
+    ]
+  },
+  "result_sha256": "68cd40d49c75e91005b4a35a4b30082e6ff498debcbf0057809dc561545371c7",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

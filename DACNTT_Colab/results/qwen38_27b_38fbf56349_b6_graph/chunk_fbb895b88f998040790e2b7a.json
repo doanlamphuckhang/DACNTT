@@ -1,0 +1,56 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 312,
+        "output_tokens": 445,
+        "seconds": 48.16082424399974
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng di truyền gây tích tụ sắt ở mức độ gây hại trong cơ thể và các cơ quan.",
+        "name": "Hemochromatosis",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chất bị tích tụ ở mức độ gây hại trong cơ thể và các cơ quan.",
+        "name": "sắt",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cơ quan có thể bị tổn thương do mức độ sắt cao.",
+        "name": "tụy",
+        "type": "cơ quan"
+      },
+      {
+        "description": "Hậu quả xảy ra khi bệnh không được điều trị và mức sắt cao.",
+        "name": "tổn thương tụy",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "di truyền, tích tụ sắt, mức độ gây hại",
+        "relation": "Hemochromatosis là tình trạng di truyền gây tích tụ mức độ sắt gây hại trong cơ thể và các cơ quan.",
+        "source": "Hemochromatosis",
+        "target": "sắt"
+      },
+      {
+        "keywords": "không điều trị, mức sắt cao, tổn thương",
+        "relation": "Nếu bệnh không được điều trị, mức độ sắt cao có thể gây tổn thương cho tụy.",
+        "source": "sắt",
+        "target": "tụy"
+      },
+      {
+        "keywords": "hậu quả, không điều trị, tổn thương cơ quan",
+        "relation": "Tụy bị tổn thương do mức độ sắt cao khi Hemochromatosis không được điều trị.",
+        "source": "tụy",
+        "target": "tổn thương tụy"
+      }
+    ]
+  },
+  "result_sha256": "9386cb5177ecbc380cd6ea7ec2334d0da723cc77ed58c97d32002cfa9e17ffbb",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

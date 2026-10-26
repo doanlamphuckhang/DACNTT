@@ -1,0 +1,123 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 424,
+        "output_tokens": 1091,
+        "seconds": 118.19964923100633
+      }
+    ],
+    "entities": [
+      {
+        "description": "Loại chất béo do gan sản xuất và có trong máu, bao gồm LDL và HDL.",
+        "name": "Cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol xấu, có thể tích tụ và làm tắc nghẽn mạch máu.",
+        "name": "LDL",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cholesterol tốt, mức độ cao liên quan đến nguy cơ thấp hơn.",
+        "name": "HDL",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh lý tim mạch, nguy cơ tăng khi LDL cao hoặc giảm khi HDL cao.",
+        "name": "Bệnh tim",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý mạch máu não, nguy cơ giảm khi mức HDL cao.",
+        "name": "Đột quỵ",
+        "type": "bệnh"
+      },
+      {
+        "description": "Loại chất béo máu khác, làm tăng nguy cơ bệnh tim khi vượt mức khuyến nghị.",
+        "name": "Triglycerides",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Biện pháp giúp cải thiện mức LDL và HDL.",
+        "name": "Hạn chế chất béo trong chế độ ăn",
+        "type": "lối sống"
+      },
+      {
+        "description": "Biện pháp giúp cải thiện mức LDL và HDL.",
+        "name": "Ăn nhiều thực vật",
+        "type": "lối sống"
+      },
+      {
+        "description": "Biện pháp giúp cải thiện mức LDL và HDL.",
+        "name": "Hoạt động thể chất thường xuyên",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ, cholesterol xấu, mạch máu",
+        "relation": "Mức LDL cao làm tăng nguy cơ phát triển bệnh tim.",
+        "source": "LDL",
+        "target": "Bệnh tim"
+      },
+      {
+        "keywords": "nguy cơ, cholesterol tốt, bảo vệ",
+        "relation": "Mức HDL cao liên quan đến nguy cơ bệnh tim thấp hơn.",
+        "source": "HDL",
+        "target": "Bệnh tim"
+      },
+      {
+        "keywords": "nguy cơ, cholesterol tốt, bảo vệ",
+        "relation": "Mức HDL cao liên quan đến nguy cơ đột quỵ thấp hơn.",
+        "source": "HDL",
+        "target": "Đột quỵ"
+      },
+      {
+        "keywords": "nguy cơ, chất béo máu, mức khuyến nghị",
+        "relation": "Mức Triglycerides cao hơn khuyến nghị làm tăng nguy cơ bệnh tim.",
+        "source": "Triglycerides",
+        "target": "Bệnh tim"
+      },
+      {
+        "keywords": "chế độ ăn, cải thiện, cholesterol",
+        "relation": "Hạn chế chất béo giúp cải thiện mức LDL.",
+        "source": "Hạn chế chất béo trong chế độ ăn",
+        "target": "LDL"
+      },
+      {
+        "keywords": "chế độ ăn, cải thiện, cholesterol",
+        "relation": "Hạn chế chất béo giúp cải thiện mức HDL.",
+        "source": "Hạn chế chất béo trong chế độ ăn",
+        "target": "HDL"
+      },
+      {
+        "keywords": "chế độ ăn, cải thiện, cholesterol",
+        "relation": "Ăn nhiều thực vật giúp cải thiện mức LDL.",
+        "source": "Ăn nhiều thực vật",
+        "target": "LDL"
+      },
+      {
+        "keywords": "chế độ ăn, cải thiện, cholesterol",
+        "relation": "Ăn nhiều thực vật giúp cải thiện mức HDL.",
+        "source": "Ăn nhiều thực vật",
+        "target": "HDL"
+      },
+      {
+        "keywords": "lối sống, cải thiện, cholesterol",
+        "relation": "Hoạt động thể chất thường xuyên giúp cải thiện mức LDL.",
+        "source": "Hoạt động thể chất thường xuyên",
+        "target": "LDL"
+      },
+      {
+        "keywords": "lối sống, cải thiện, cholesterol",
+        "relation": "Hoạt động thể chất thường xuyên giúp cải thiện mức HDL.",
+        "source": "Hoạt động thể chất thường xuyên",
+        "target": "HDL"
+      }
+    ]
+  },
+  "result_sha256": "2eabbdc76678369b48ff208e492a4826525ac9a1cf0ad48094acf6e189b36927",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,67 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 276,
+        "output_tokens": 477,
+        "seconds": 51.59226113399927
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng cholesterol trong máu cao được chẩn đoán bởi nhà cung cấp dịch vụ chăm sóc sức khỏe.",
+        "name": "high blood cholesterol",
+        "type": "bệnh"
+      },
+      {
+        "description": "Lịch sử y khoa và gia đình dùng làm cơ sở chẩn đoán.",
+        "name": "medical and family history",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Khám lâm sàng là một phần trong quy trình chẩn đoán.",
+        "name": "physical exam",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Xét nghiệm máu để đo mức cholesterol.",
+        "name": "blood test of your cholesterol levels",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số nồng độ cholesterol trong máu.",
+        "name": "cholesterol levels",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, tiền sử",
+        "relation": "Chẩn đoán dựa trên lịch sử y khoa và gia đình",
+        "source": "high blood cholesterol",
+        "target": "medical and family history"
+      },
+      {
+        "keywords": "chẩn đoán, khám sức khỏe",
+        "relation": "Chẩn đoán dựa trên khám lâm sàng",
+        "source": "high blood cholesterol",
+        "target": "physical exam"
+      },
+      {
+        "keywords": "chẩn đoán, xét nghiệm máu",
+        "relation": "Chẩn đoán dựa trên xét nghiệm máu",
+        "source": "high blood cholesterol",
+        "target": "blood test of your cholesterol levels"
+      },
+      {
+        "keywords": "xét nghiệm, chỉ số",
+        "relation": "Đo lường mức cholesterol",
+        "source": "blood test of your cholesterol levels",
+        "target": "cholesterol levels"
+      }
+    ]
+  },
+  "result_sha256": "104fcdfb99ffd1b0770a1a749d68e8d617eef2476d372d8daba7e79f0dea13cb",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

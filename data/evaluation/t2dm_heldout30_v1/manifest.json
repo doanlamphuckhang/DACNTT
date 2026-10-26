@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "t2dm_heldout30_v1",
+  "purpose": "heldout_test_suite_for_v4",
+  "corpus_manifest_sha256": "f3c6318b1311a9eece2bc5e68958296685724105b10afcd8ff4b4ea425fc7cc4",
+  "corpus_run_id": "review356_v4",
+  "question_count": 30,
+  "language": "vi",
+  "authoring": "Claude, same author as the v4 pipeline, written before any v4 run on these questions; source checked; not human or clinician validated",
+  "authoring_script_sha256": "87b04439783e06ebaf362a6e519d38f10099282947a5363f2ebc8c5164f4a866",
+  "usage_rules": [
+    "Send only questions.jsonl text to the system.",
+    "Do not change routes, thresholds, prompts or selection after viewing results on this suite.",
+    "Any post-hoc change makes this suite development data; author a new version for testing."
+  ],
+  "files": {
+    "questions.jsonl": {
+      "sha256": "b6faf0a27757e903cfeeb7b2b2ea62e0d92de42d9ee4ff268fa081e52d755710",
+      "bytes": 4697
+    },
+    "gold.jsonl": {
+      "sha256": "5ff40b2469d405ef960e5424a46b59868e4f4c15a940510793142df44ba74f06",
+      "bytes": 66198
+    },
+    "validation.json": {
+      "sha256": "9c6485fedc6e8dcf0553f26f7df4fe21f9bcc428d888f9cd784d5a37ca81d972",
+      "bytes": 1359
+    }
+  }
+}

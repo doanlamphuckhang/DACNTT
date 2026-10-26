@@ -1,0 +1,653 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T15:18:57+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "quotes": [],
+      "reason": "model_abstained",
+      "spans": {},
+      "state": "abstain",
+      "withheld_citations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.031754032258064516,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Gliclazide | Hàm lượng: 80 mg | Liều mỗi ngày: 40mg-320 mg viên thường, chia uống 2-3 lần | Thời gian tác dụng: 12 giờ\n\nThuốc: Gliclazide | Hàm lượng: 30-60 mg dạng phóng thích chậm | Liều mỗi ngày: 30-120 mg dạng phóng thích chậm, uống 1 lần/ngày | Thời gian tác dụng: 24 giờ, dạng phóng thích chậm",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68,
+          69
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              47.9,
+              71.1,
+              574.6,
+              544.7
+            ],
+            "page": 69
+          }
+        ],
+        "retrieval_score": 0.030886196246139225,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Empagliflozin | Hàm lượng: 10-25 mg | Liều mỗi ngày: Liều khởi đầu 10 mg/ngày, có thể tăng lên 25mg/ngày, uống 1 lần Suy gan nặng: Không khuyến cáo | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.030834914611005692,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Glimepiride | Hàm lượng: 1-2 và 4 mg | Liều mỗi ngày: 1-4 mg/ngày liều thông thường. Liều tối đa 8mg/ngày | Thời gian tác dụng: 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          64
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              439.4,
+              495.7,
+              453.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              454.5,
+              379.9,
+              468.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              475.3,
+              495.7,
+              489.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              490.4,
+              496.2,
+              564.6
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              571.0,
+              527.1,
+              585.5
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              586.2,
+              527.1,
+              630.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              636.9,
+              527.1,
+              651.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              651.9,
+              331.0,
+              666.3
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              672.7,
+              527.1,
+              687.3
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              687.8,
+              527.1,
+              732.0
+            ],
+            "page": 64
+          }
+        ],
+        "retrieval_score": 0.030303030303030304,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "+ Giảm huyết áp tâm thu trung bình 2,3 đến 6,7 mmHg so với ban đầu, giảm 1,9 đến 4,5 mmHg so với thuốc đối chứng. + Giảm đáng kể 13% có ý nghĩa thống kê nguy cơ mắc biến cố tim mạch chính (tử vong liên quan đến tim mạch, nhồi máu cơ tim không, tử vong và đột quị không tử vong); giảm 12% biến cổ tim mạch mở rộng (biến cô tim mạch chính, đau thắt ngực không ổn định, thủ thuật thông mạch vành, hoặc nhập viện do suy tim) và giảm 15% tử vong do mọi nguyên nhân. - Tác dụng phụ chính của liraglutide là buồn nôn, nôn gặp khoảng 10% trường hợp, tiêu chảy. Có thể gặp viêm tụy cấp nhưng hiếm. Liraglutide nên được sử dụng thận trọng ở người có tiền sử cá nhân hoặc gia đình bị ung thư giáp dạng tủy hoặc bệnh đa u tuyến nội tiết loại 2. - Liều sử dụng liraglutide: 0,6 mg tiêm dưới da mỗi ngày, sau 1 tuần có thể tăng đến 1,2 mg/ngày. Liều tối đa 1,8 mg/ngày. - Không cần chỉnh liều liraglutide trên các đối tượng BN đặc biệt bao gồm BN > 65 tuổi hoặc suy thận nhẹ, trung bình, nặng hoặc suy gan nhẹ, trung bình. Liraglutide có thể sử dụng khi mức lọc cầu thận ước tính eGFR≥15 mL/phút/1.73m2",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 6. Thuốc có tác dụng Incretin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.03028233151183971,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Glipizide | Hàm lượng: 5-10 mg | Liều mỗi ngày: Viên thường 2,5-40 mg uống 30 phút trước khi ăn 1 hoặc 2 lần/ngày | Thời gian tác dụng: 6-12 giờ\n\nThuốc: Glipizide | Hàm lượng: 2,5-5-10 mg dạng phóng thích chậm | Liều mỗi ngày: Dạng phóng thích chậm 2,5 -10 mg/ngày uống 1 lần. Liều tối đa 20 mg/ngày uống 1 lần | Thời gian tác dụng: Dạng phóng thích chậm 24 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          68
+        ],
+        "regions": [
+          {
+            "bbox": [
+              127.8,
+              243.5,
+              484.3,
+              257.8
+            ],
+            "page": 68
+          },
+          {
+            "bbox": [
+              48.2,
+              279.0,
+              574.6,
+              775.6
+            ],
+            "page": 68
+          }
+        ],
+        "retrieval_score": 0.030158730158730156,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống\n\nThuốc: Repaglinide | Hàm lượng: 0,5-1-2 mg | Liều mỗi ngày: 0,5-4 mg/ngày chia uống trước các bữa ăn | Thời gian tác dụng: 3 giờ",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 14: Tóm tắt liều dùng các thuốc viên hạ glucose máu uống",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "niddk_low_blood_glucose",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.030017921146953404,
+        "source_label": "NIDDK, Hạ đường huyết",
+        "text": "If you begin to feel one or more symptoms of low blood glucose, check your blood glucose level. If your blood glucose level is below your target or less than 70 mg/dL, follow these steps Eat or drink 15 to 20 grams of glucose or carbohydrates right away. Examples include four glucose tablets or one tube of glucose gel. 1/2 cup (4 ounces) of fruit juice—not low-calorie or reduced-sugar juice. If you have kidney disease, don’t drink orange juice because it has a lot of potassium. Apple, grape, or cranberry juice are good options. 1/2 can (4 to 6 ounces) of soda—not low-calorie or reduced-sugar soda. 1 tablespoon of sugar, honey, or corn syrup. Wait 15 minutes and check your blood glucose level again. If your glucose level is still low, eat or drink another 15 to 20 grams of glucose or carbohydrates. Check your blood glucose level again after another 15 minutes. Repeat these steps until your glucose level is back to your target range. If your next meal is more than 1 hour away, have a snack to keep your blood glucose level within a range that is healthy for you. Try crackers or a piece of fruit.",
+        "title": "Low Blood Glucose (Hypoglycemia) / How do I treat low blood glucose?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-072",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16469788399990648,
+        "input_tokens": 310,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.10982084274292,
+        "reasoning": "off",
+        "seconds": 0.815347916999599,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.585292062509119
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6126868600003945,
+        "input_tokens": 2931,
+        "output_tokens": 232,
+        "peak_gpu_gib": 56.76311922073364,
+        "reasoning": "low",
+        "seconds": 25.680930752998393,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.033940484143578
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16513689299972611,
+        "input_tokens": 117,
+        "output": "{\"vi\": \"liều dùng hàng ngày semaglutide dạng uống\", \"en\": \"semaglutide oral daily dose\"}",
+        "output_tokens": 29,
+        "peak_gpu_gib": 56.06174039840698,
+        "reasoning": "off",
+        "seconds": 3.202754358997481,
+        "stage": "rewrite",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.054706277592114
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.5853341379988706,
+        "input_tokens": 2782,
+        "output_tokens": 203,
+        "peak_gpu_gib": 56.72646474838257,
+        "reasoning": "low",
+        "seconds": 22.82254538199777,
+        "stage": "answer_revision",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.894713389862494
+      }
+    ],
+    "model_question": "Semaglutide dạng uống được dùng với liều bao nhiêu mỗi ngày?",
+    "omitted": [],
+    "question": "Semaglutide dạng uống được dùng với liều bao nhiêu mỗi ngày?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the daily dose of oral semaglutide. Let me check the provided documents for any mention of semaglutide.\n\nLooking through all the documents:\n[1] - Gliclazide\n[2] - Empagliflozin\n[3] - Glimepiride\n[4] - Liraglutide (not semaglutide)\n[5] - Glipizide\n[6] - Repaglinide\n[7] - About cholesterol treatment (statins, ezetimibe, etc.)\n[8] - About hypoglycemia treatment\n\nNone of the documents mention semaglutide at all. Document [4] mentions liraglutide, which is a different drug (though also a GLP-1 receptor agonist), but it is not semaglutide.\n\nSince there is no evidence in the provided documents about semaglutide (oral or any form), I should respond with \"KHÔNG ĐỦ BẰNG CHỨNG\".",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+      "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+      "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+      "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+      "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+      "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+      "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52"
+    ],
+    "review_state": "abstain",
+    "revision": {
+      "accepted": false,
+      "added_documents": [
+        "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+        "3deaedab64f9518a7b36764d818da3ceb56287bfb9de3bbff52152f70f29130a"
+      ],
+      "after": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "before": {
+        "conflict": 0,
+        "supported": 0,
+        "unconfirmed": 0
+      },
+      "initial_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "policy": "claim_quote_revision",
+      "reason": "no_supported_claim",
+      "revised_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "trigger": "abstained"
+    },
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 52.867,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 25.695,
+      "retrieve": 0.014,
+      "revise": 26.112,
+      "route": 0.818,
+      "verify": 0.001,
+      "verify_revision": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+            "score": 0.031754032258064516
+          },
+          {
+            "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+            "score": 0.030886196246139225
+          },
+          {
+            "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+            "score": 0.030834914611005692
+          },
+          {
+            "chunk_id": "e5e495690a75773b01875590dd5fb680dc8a58f95fc0c5db662997a1821db409",
+            "score": 0.030303030303030304
+          },
+          {
+            "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+            "score": 0.03028233151183971
+          },
+          {
+            "chunk_id": "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+            "score": 0.030158730158730156
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "8d1e41f1ca011b56e1db535a8e2f7fa4aba26559e6fa5495de7dba3475b1aa52",
+            "score": 0.030017921146953404
+          }
+        ],
+        "query": "Semaglutide dạng uống được dùng với liều bao nhiêu mỗi ngày?",
+        "stage": "retrieve"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "beaebd42e0981bc9d58d8ceb921f205d50eeb1e6f7c12a89d3ba82e2ff2f5f52",
+            "score": 0.03177805800756621
+          },
+          {
+            "chunk_id": "46f5d6b117aa49d1c676e215cde5e15b430fa273278970912bccd3400976d477",
+            "score": 0.0315136476426799
+          },
+          {
+            "chunk_id": "3287b0d30cd4bbb662295b055caa6908b330498699a9647227f4193e08f8dd97",
+            "score": 0.031099324975891997
+          },
+          {
+            "chunk_id": "ec1feaed8466192780316e7d567a1f349fd813e61c85b2f61ce1ebda52f1c45f",
+            "score": 0.031024531024531024
+          },
+          {
+            "chunk_id": "febb5e6f43ede96f2895ce78f2fbc5c2a6117c4f49624ea3dda43ea10198ce63",
+            "score": 0.030621785881252923
+          },
+          {
+            "chunk_id": "4373b59d0af060c30c60a2040bcf57e17329bd4d9c8a2fc1dd83d78c457955fa",
+            "score": 0.029857397504456328
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.030621785881252923
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.027799227799227798
+          }
+        ],
+        "language": "vi",
+        "query": "liều dùng hàng ngày semaglutide dạng uống",
+        "stage": "rewrite"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "3deaedab64f9518a7b36764d818da3ceb56287bfb9de3bbff52152f70f29130a",
+            "score": 0.027236652236652236
+          },
+          {
+            "chunk_id": "52e37902b154f5dd51986a2fb30c98b57c6283224d679649980b2cc72d7c0540",
+            "score": 0.026881720430107527
+          },
+          {
+            "chunk_id": "52674c77158f9dcd5ff45e8d062dd15fe60b075164ccdd4c61790325ea387c3c",
+            "score": 0.025827404887101765
+          },
+          {
+            "chunk_id": "20b6c61d56ef843aef1e13998fddbe776de792556f67203c51c0c747a0b57aaa",
+            "score": 0.025728708679368183
+          },
+          {
+            "chunk_id": "3b688f5df6a536539483abf954f85d885d7261e2672d7fc95ec6955ae50b4e87",
+            "score": 0.02535559678416821
+          },
+          {
+            "chunk_id": "14dc504b4c3c63473a03ba36e60542875675b0744f4b47ac47595fc97396e079",
+            "score": 0.025274725274725275
+          },
+          {
+            "chunk_id": "d3e45967e2e7162f5f65bf75af9a116dd783a1d8f82c6df609dd6bdd67918618",
+            "score": 0.024806892453951276
+          },
+          {
+            "chunk_id": "3cf9fb1e09d15ec34926cb6a066f2cb93b142cc7aaf79da2bf9dd0e26352051c",
+            "score": 0.0240053050397878
+          }
+        ],
+        "language": "en",
+        "query": "semaglutide oral daily dose",
+        "stage": "rewrite"
+      },
+      {
+        "accepted": false,
+        "reason": "no_supported_claim",
+        "stage": "revise"
+      },
+      {
+        "skipped": "no_answer",
+        "stage": "cover"
+      }
+    ],
+    "variant": "agentic",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "ffb8d2eb0bc4bfe85ce5daad6feb585fdc5a0a7fe934f168f08b75c6bf12068c",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

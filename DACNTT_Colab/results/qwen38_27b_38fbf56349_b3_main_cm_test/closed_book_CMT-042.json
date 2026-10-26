@@ -1,0 +1,1424 @@
+{
+  "result": {
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T17:44:08+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "140"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "translation_not_equivalent",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Evolocumab được tiêm dưới da với liều 140 mg mỗi 2 tuần một lần."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [
+                "420"
+              ],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [
+                "number_not_in_premise"
+              ],
+              "evidence": [
+                {
+                  "citation_id": 5,
+                  "end": 243,
+                  "start": 0,
+                  "text": "Ngoài ra, thụ thể GLP-1 cũng có mặt tại một số vị trí cụ thể ở tim, hệ thống mạch máu, hệ thống miễn dịch và thận, ngăn ngừa tiến triển và giảm viêm mảng xơ vữa động mạch chủ - Dạng tiêm dưới da: Liraglutide một lần/một ngày (OD – once daily)."
+                }
+              ],
+              "reason": "translation_not_equivalent",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Hoặc có thể tiêm liều 420 mg mỗi tháng một lần."
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 0,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "claim_not_verified",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Cả hai phác đồ đều được chấp thuận cho mục đích hạ LDL-cholesterol."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "number_not_in_evidence"
+      ],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "5": [
+          [
+            0,
+            243
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "deterministic_checks",
+      "strict_state": "fallback",
+      "unverified_dose": true
+    },
+    "documents": [
+      {
+        "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35,
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              579.7,
+              167.8,
+              594.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              600.5,
+              527.1,
+              615.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              615.6,
+              527.1,
+              659.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              666.3,
+              214.0,
+              680.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              687.3,
+              527.0,
+              701.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              702.5,
+              373.6,
+              716.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              723.3,
+              527.1,
+              737.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              219.4,
+              752.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              71.1,
+              527.1,
+              85.6
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              86.2,
+              527.1,
+              130.4
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              137.0,
+              527.1,
+              151.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              152.0,
+              527.1,
+              196.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              202.7,
+              527.1,
+              217.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              217.8,
+              350.0,
+              232.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              238.8,
+              527.1,
+              253.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.032266458495966696,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.2.2. Điều trị: a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa. b) Điều trị bằng thuốc: - BN đái tháo đường 40-75 tuổi bất kể nguy cơ tim mạch xơ vữa 10 năm là bao nhiêu, cần được điều trị statin cường độ trung bình. - BN đái tháo đường 20-39 tuổi có yếu tố nguy cơ bệnh tim mạch xơ vữa, có thể bắt đầu điều trị statin. - BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL). - BN đái tháo đường nguy cơ rất cao (có bệnh tim mạch xơ vữa, có tổn thương cơ quan đích, có ≥3 yếu tố nguy cơ chính) cần hạ LDL-C ≥50% hoặc dưới 1.4 mmol/L (55 mg/dL). Nếu chưa đạt mục tiêu khi đã dùng statin liều tối đa có thể dung nạp, cân nhắc phối hợp ezetimibe hoặc PCSK9i. - LDL-C được khuyến cáo là chỉ số chính trong sàng lọc, chẩn đoán và quản lý BN trong tiên lượng nguy cơ biến cố tim mạch - Các mục tiêu lipid máu khác bao gồm nồng độ triglycerides <150 mg/dL (1,7 mmol/L) và HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ. Cần chú ý ưu tiên mục tiêu điều trị LDL cholesterol với statin trước.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "9a5dc35ff7d41b230176acfc82a0828ebd3ae45dfe921c2e49dbaf19411812b4",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          21
+        ],
+        "regions": [
+          {
+            "bbox": [
+              94.3,
+              71.5,
+              517.8,
+              85.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              547.3,
+              424.3
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              430.7,
+              353.5,
+              445.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              451.5,
+              527.0,
+              466.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              466.7,
+              382.3,
+              481.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              487.5,
+              527.1,
+              502.1
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              502.6,
+              527.1,
+              531.9
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              85.1,
+              538.5,
+              527.0,
+              553.0
+            ],
+            "page": 21
+          },
+          {
+            "bbox": [
+              103.1,
+              553.5,
+              504.1,
+              567.9
+            ],
+            "page": 21
+          }
+        ],
+        "retrieval_score": 0.0293236301369863,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai\n\nMục tiêu: Lipid máu | Chỉ số: LDL cholesterol <100 mg/dL (2,6 mmol/L), nếu chưa có biến chứng tim mạch LDL cholesterol <70 mg/dL (1,8 mmol/L) nếu đã có bệnh tim mạch vữa xơ, hoặc có thể thấp hơn <50 mg/dL nếu có yếu tố nguy cơ xơ vữa cao Triglycerides <150 mg/dL (1,7 mmol/L) HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ\n\n* Mục tiêu điều trị ở các cá nhân có thể khác nhau.\n\n- Mục tiêu có thể thấp hơn (HbA1c <6,5%) ở BN trẻ, mới chẩn đoán, không có\n\ncác bệnh lý tim mạch, nguy cơ hạ glucose máu thấp.\n\n- Ngược lại, mục tiêu có thể cao hơn (HbA1c từ 7,5 – 8%) ở những BN lớn tuổi,\n\nmắc bệnh đái tháo đường đã lâu, có nhiều bệnh lý đi kèm, có tiền sử hạ glucose máu nặng trước đó.\n\n- Cần chú ý mục tiêu glucose huyết sau ăn (sau khi bắt đầu ăn 1-2 giờ) nếu đã đạt\n\nđược mục tiêu glucose huyết lúc đói nhưng chưa đạt được mục tiêu HbA1c.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 4: Mục tiêu điều trị cho BN ĐTĐ ở người trưởng thành, không có thai",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1bca326a6a55754c45c0b8b2ae053afbe33bf4ed50cd8fd597e0a8d52cf770a6",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          257,
+          258
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              563.4,
+              141.6,
+              575.4
+            ],
+            "page": 257
+          },
+          {
+            "bbox": [
+              56.6,
+              583.7,
+              485.0,
+              637.2
+            ],
+            "page": 257
+          },
+          {
+            "bbox": [
+              56.6,
+              645.8,
+              484.9,
+              671.6
+            ],
+            "page": 257
+          },
+          {
+            "bbox": [
+              56.6,
+              58.3,
+              484.9,
+              84.1
+            ],
+            "page": 258
+          },
+          {
+            "bbox": [
+              86.6,
+              92.7,
+              313.1,
+              104.8
+            ],
+            "page": 258
+          },
+          {
+            "bbox": [
+              86.6,
+              113.4,
+              288.0,
+              125.6
+            ],
+            "page": 258
+          },
+          {
+            "bbox": [
+              86.6,
+              134.1,
+              317.2,
+              146.2
+            ],
+            "page": 258
+          },
+          {
+            "bbox": [
+              86.6,
+              154.7,
+              322.1,
+              166.9
+            ],
+            "page": 258
+          }
+        ],
+        "retrieval_score": 0.028949545078577336,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "2. Cận lâm sàng - Định lượng bilan lipid: Các thông số lipid tăng lên sau ăn, nên để chẩn đoán chính xác RLLPM, cần phải lấy máu vào buổi sáng khi chưa ăn (khi đói). Các thông số thường được khảo sát: Cholesterol (TC) máu, Triglycerid (TG), LDL-Cholesterol (LDL-c), HDL-Cholesterol (HDL-c).\n- Chẩn đoán RLLPM được gợi ý khi có một số dấu chứng của RLLPM trên lâm sàng như thể trạng béo phì, ban vàng, các biến chứng ở một số cơ quan như TBMMN, bệnh mạch vành… Chẩn đoán xác định bằng xét nghiệm các thông số lipid khi có một hoặc nhiều rối loạn như sau:\n+ Cholesterol máu > 5,2 mmol/L (200mg/dL) + Triglycerid > 1,7 mmol/L (150mg/dL) + LDL-cholesterol > 2,58mmol/L (100mg/dL) + HDL-cholesterol < 1,03mmol/L (40 mmol/L)",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / 2. Cận lâm sàng",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              319.5,
+              527.1,
+              334.0
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              334.6,
+              527.1,
+              393.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              400.4,
+              527.1,
+              414.9
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              415.5,
+              527.1,
+              444.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              451.3,
+              527.1,
+              465.8
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              466.4,
+              352.4,
+              480.7
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              487.2,
+              290.9,
+              501.7
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.028782894736842105,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ưu tiên sử dụng statin cường độ cao đến liều tối đa dung nạp được để đạt được mục tiêu điều trị. - Liệu pháp Statin được khuyến cáo là lựa chọn đầu tay cho BN có triglyceride > 2.3mmol/L (>200mg/dL) (nguy cơ cao) để giảm nguy cơ biến cố tim mạch. Nếu vẫn không đạt được mục tiêu với statin ở liều tối đa có thể dung nạp được, có thể phối hợp statin và thuốc hạ lipid máu khác, tuy nhiên các phối hợp này chưa được đánh giá trong các nghiên cứu về hiệu quả lên tim mạch hay tính an toàn. - BN đái tháo đường có nguy cơ tim mạch xơ vữa 10 năm ≥20%, đang điều trị statin với liều tối đa có thể dung nạp được có thể thêm ezetimibe để hạ LDL-C ≥50%. - BN đái tháo đường >75 tuổi đang sử dụng statin thì nên tiếp tục điều trị, nếu chưa dùng statin vẫn nên bắt đầu điều trị statin. - Chống chỉ định statin trong thai kỳ.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          63,
+          64
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              692.1,
+              527.1,
+              781.2
+            ],
+            "page": 63
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              523.2,
+              85.5
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              91.9,
+              527.1,
+              106.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              107.0,
+              310.2,
+              121.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              85.1,
+              127.9,
+              527.1,
+              142.4
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              142.9,
+              527.1,
+              202.1
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              208.6,
+              495.9,
+              223.1
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              223.7,
+              495.7,
+              253.0
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              259.6,
+              444.8,
+              274.2
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              280.6,
+              496.1,
+              295.2
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              295.7,
+              495.5,
+              324.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              331.5,
+              496.2,
+              346.0
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              346.6,
+              343.3,
+              360.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              367.4,
+              495.7,
+              381.9
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              121.1,
+              382.6,
+              495.8,
+              411.8
+            ],
+            "page": 64
+          },
+          {
+            "bbox": [
+              103.1,
+              418.4,
+              443.1,
+              432.9
+            ],
+            "page": 64
+          }
+        ],
+        "retrieval_score": 0.02877846790890269,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Ngoài ra, thụ thể GLP-1 cũng có mặt tại một số vị trí cụ thể ở tim, hệ thống mạch máu, hệ thống miễn dịch và thận, ngăn ngừa tiến triển và giảm viêm mảng xơ vữa động mạch chủ - Dạng tiêm dưới da: Liraglutide một lần/một ngày (OD – once daily). Hiện tại Việt Nam có liraglutide đang lưu hành - Qua các thử nghiệm lâm sàng pha 3 và thử nghiệm LEADER dự hậu kết cục tim mạch (CVOT), điều trị liraglutide cho BN đái tháo đường típ 2 được chứng minh đạt được hiệu quả có ‎ý nghĩa về lâm sàng và thống kê khi đơn trị liệu, hoặc trị liệu phối hợp với các thuốc điều trị đái tháo đường dạng uống hoặc insulin trong việc: + Giảm có ý nghĩa thống kê HbA1c, đường huyết lúc đói và đường huyết sau ăn. Trong đó, sự giảm đường huyết lúc đói được quan sát thấy trong vòng 2 tuần đầu điều trị. + Cải thiện tỉ lệ BN đạt được mục tiêu HbA1c < 7% và < 6,5%. + Giảm cân nặng có ý nghĩa thống kê trong phạm vi từ 1,0 đến 2,8 kg, duy trì hiệu quả kiểm soát cân nặng lâu dài và ghi nhận chỉ số khối cơ thể (BMI) ban đầu càng cao thì mức độ giảm cân càng nhiều. + Gỉảm 48% nhu cầu điều trị tăng cường insulin so với giả dược trên BN chưa sử dụng insulin tại thời điểm bắt đầu + Giảm tần suất các cơn hạ đường huyết có ý nghĩa thống kê khi bổ sung liraglutide vào BN đái tháo đường típ 2 đang được điều trị với insulin Degludec hơn so với bổ sung insulin aspart + Cải thiện chức năng tế bào beta qua các thử nghiệm lâm sàng",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 6. Thuốc có tác dụng Incretin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          29
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              58.4,
+              240.7,
+              85.3
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              86.0,
+              240.8,
+              140.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              141.0,
+              240.8,
+              264.7
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              265.2,
+              568.7,
+              319.9
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              320.4,
+              569.2,
+              347.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              348.0,
+              569.2,
+              375.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              77.4,
+              375.6,
+              569.0,
+              416.5
+            ],
+            "page": 29
+          },
+          {
+            "bbox": [
+              95.4,
+              417.0,
+              306.8,
+              430.3
+            ],
+            "page": 29
+          }
+        ],
+        "retrieval_score": 0.02797339593114241,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "B. Nguyên tắc điều trị 1. THA, ĐTĐ cần điều trị đúng và đủ hàng ngày; quản lý và theo dõi đều, điều trị lâu dài, chỉnh liều định kỳ. 2. Mục tiêu điều trị THA, ĐTĐ nhằm ngăn ngừa hoặc làm chậm tiến triển các biến chứng của THA, ĐTĐ trên cơ quan đích, nghĩa là cần đạt “huyết áp, đường huyết mục tiêu” và giảm tối đa “nguy cơ tổn thương cơ quan đích”, 3. Cần khởi trị sớm, tích cực để nhanh chóng đạt HA, đường huyết mục tiêu trong vòng 1- 3 tháng. 4. Chiến lược điều trị luôn bao gồm biện pháp thay đổi lối sống kết hợp thuốc hạ HA, hạ đường máu khi có chỉ định. 5. Tiếp tục duy trì lâu dài phác đồ điều trị khi đã đạt HA, đường huyết mục tiêu, cũng như cần theo dõi chặt để định kỳ chỉnh thuốc. 6. Kiểm soát đồng thời các yếu tố nguy cơ tim mạch khác như rối loạn lipid máu, chống đông... để tăng tối đa hiệu quả dự phòng tổn thương cơ quan đích và giảm thiểu nguy cơ tim mạch tổng thể. 7. Dùng thuốc hạ HA nhóm UCMC/UCTT nếu ĐTĐ có biến chứng thận (có protein niệu). 8. Chú ý cá thể hoá điều trị trên cơ sở đánh giá toàn diện HA, đường huyết, bộ lipid máu, hiệu quả/giá thành và khả năng tuân thủ điều trị.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / B. Nguyên tắc điều trị",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.032018442622950824,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "PCSK9 inhibitors are a type of medicine that you inject under your skin. The liver makes the protein, PCSK9. PCSK9 destroys parts of cells in the liver that allow LDL cholesterol to be absorbed. By stopping the PCSK9 protein, these inhibitors can reduce LDL cholesterol levels. Your provider may prescribe a PCSK9 inhibitor and a statin if you are at high risk of complications like heart attack or stroke, or if you have familial hypercholesterolemia. In 2021, the United States Food and Drug Administration approved the PCSK9 inhibitor, inclisiran, joining the already approved alirocumab, for patients with familial hypercholesterolemia. The most common side effects are itching, pain, or swelling at the place where you injected it.\n\nIf your provider prescribes medicines as part of your treatment plan, be sure to continue your healthy lifestyle changes. The combination of the medicines and heart-healthy lifestyle changes can help lower and control your blood cholesterol levels.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      },
+      {
+        "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "nhlbi_cholesterol_treatment",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.03200204813108039,
+        "source_label": "NHLBI, Cholesterol máu: điều trị",
+        "text": "Your healthcare provider may prescribe one of these medicines to help lower high blood cholesterol:\n\nStatins are the most common medicine used to treat high blood cholesterol. They reduce the amount of cholesterol made in the liver. Studies have shown that statins lower the risk of heart attack and stroke in people with high LDL cholesterol. Statins usually don't cause side effects, but they may raise the risk of diabetes. However, this mainly happens in people already at high risk of diabetes, such as those who have prediabetes, overweight or obesity, or metabolic syndrome. Statins may also cause abnormal results on liver enzymes tests, but actual liver damage is extremely rare. Other rare side effects include muscle damage and cognitive impairment. Learn more about how you can stay safe while taking statins.\n\nMedicine to treat familial hypercholesterolemia, which includes mipomersen, ezetimibe, bempedoic acid, and lomitapide. Ezetimibe or bempedoic acid may be used if statins cause side effects, or if statin treatment and lifestyle changes do not lower your “bad” LDL level enough. Ezetimibe works by blocking how cholesterol is absorbed into the body. In rare cases, these medicines can cause liver injury. Your provider will check your liver enzymes regularly and may recommend that you take vitamin E.\n\nBile acid sequestrants may be prescribed if you cannot take statins or if statins alone are not lowering your cholesterol enough. Bile acid sequestrants help lower LDL cholesterol. They keep bile acids, which digest fats and oils, from being absorbed into the body. These medicines may cause diarrhea, make some other medicines less effective, or raise your blood triglyceride level.",
+        "title": "Blood Cholesterol Treatment / Medicines",
+        "url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "CMT-042",
+    "method": "hybrid",
+    "mode": "closed_book",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16467996700157528,
+        "input_tokens": 313,
+        "output": "{\"route\": \"none\"}",
+        "output_tokens": 7,
+        "peak_gpu_gib": 56.110498905181885,
+        "reasoning": "off",
+        "seconds": 0.814935193000565,
+        "stage": "policy",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.589640084417297
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16759740300039994,
+        "input_tokens": 252,
+        "output_tokens": 166,
+        "peak_gpu_gib": 56.095226764678955,
+        "reasoning": "low",
+        "seconds": 17.841137790001085,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.304339328236862
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.16813219400137314,
+        "input_tokens": 215,
+        "output": "{\n  \"translations\": [\n    \"Evolocumab is injected subcutaneously at a dose of 140 mg once every 2 weeks.\",\n    \"Or a dose of 420 mg may be injected once a month.\",\n    \"Both regimens are approved for the purpose of lowering LDL-cholesterol.\"\n  ]\n}",
+        "output_tokens": 79,
+        "peak_gpu_gib": 56.08685302734375,
+        "reasoning": "off",
+        "seconds": 8.546118586000375,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.243962531647057
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17240683899944997,
+        "input_tokens": 237,
+        "output": "{\n  \"translations\": [\n    \"Evolocumab được tiêm dưới da với liều 140 mg một lần mỗi 2 tuần.\",\n    \"Hoặc một liều 420 mg có thể được tiêm một lần mỗi tháng.\",\n    \"Cả hai phác đồ đều được phê duyệt cho mục đích làm giảm LDL-cholesterol.\"\n  ]\n}",
+        "output_tokens": 84,
+        "peak_gpu_gib": 56.09183168411255,
+        "reasoning": "off",
+        "seconds": 9.064338742999098,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.267085264755574
+      }
+    ],
+    "model_question": "Evolocumab được tiêm bao lâu một lần để hạ LDL-cholesterol?",
+    "omitted": [],
+    "question": "Evolocumab được tiêm bao lâu một lần để hạ LDL-cholesterol?",
+    "raw_answer": "- Evolocumab được tiêm dưới da với liều 140 mg mỗi 2 tuần một lần.\n- Hoặc có thể tiêm liều 420 mg mỗi tháng một lần.\n- Cả hai phác đồ đều được chấp thuận cho mục đích hạ LDL-cholesterol.",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the dosing interval of Evolocumab for lowering LDL-cholesterol.\n\nEvolocumab (brand name Repatha) is a PCSK9 inhibitor. The standard dosing regimens are:\n- 140 mg subcutaneously every 2 weeks\n- 420 mg subcutaneously once monthly\n\nSo the answer is: every 2 weeks (140 mg) or once a month (420 mg).",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+      "9a5dc35ff7d41b230176acfc82a0828ebd3ae45dfe921c2e49dbaf19411812b4",
+      "1bca326a6a55754c45c0b8b2ae053afbe33bf4ed50cd8fd597e0a8d52cf770a6",
+      "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+      "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+      "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+      "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+      "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": {
+      "keyword_route": null,
+      "matched": [],
+      "method": "keyword_or_model_policy",
+      "model_route": "none",
+      "override_attempt": false,
+      "route": null
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 37.549,
+    "source_usage": {
+      "retrieved_by_language": {
+        "en": 2,
+        "vi": 6
+      },
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 17.845,
+      "retrieve": 0.013,
+      "route": 0.818,
+      "verify": 18.746
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "label": "none",
+        "stage": "policy"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.032266458495966696
+          },
+          {
+            "chunk_id": "9a5dc35ff7d41b230176acfc82a0828ebd3ae45dfe921c2e49dbaf19411812b4",
+            "score": 0.0293236301369863
+          },
+          {
+            "chunk_id": "1bca326a6a55754c45c0b8b2ae053afbe33bf4ed50cd8fd597e0a8d52cf770a6",
+            "score": 0.028949545078577336
+          },
+          {
+            "chunk_id": "07956b66c028b07a361737b3dd677752f1fc63c0acc75d74e51d5a18464e091a",
+            "score": 0.028782894736842105
+          },
+          {
+            "chunk_id": "986b9e2abf86903754673776987a016a8680222f1ef2617c65d7b2f2d88ba3be",
+            "score": 0.02877846790890269
+          },
+          {
+            "chunk_id": "e3086c458ef4d7b81951d67db8a3de28a40849d47a355f930cfbf5c441149be5",
+            "score": 0.02797339593114241
+          },
+          {
+            "chunk_id": "701a09c638cb96ad71f44b5bd73c2bf6f0ce0af44c3817da105c4377a355e031",
+            "score": 0.032018442622950824
+          },
+          {
+            "chunk_id": "0378b04cb3a9b5305976053852ef0325ae5c5db339b447e9fe56af3f47d44513",
+            "score": 0.03200204813108039
+          }
+        ],
+        "query": "Evolocumab được tiêm bao lâu một lần để hạ LDL-cholesterol?",
+        "stage": "retrieve"
+      }
+    ],
+    "variant": "closed_book",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "- Evolocumab được tiêm dưới da với liều 140 mg mỗi 2 tuần một lần.\n- Hoặc có thể tiêm liều 420 mg mỗi tháng một lần.\n- Cả hai phác đồ đều được chấp thuận cho mục đích hạ LDL-cholesterol.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [
+          "140",
+          "420"
+        ],
+        "reasons": [
+          "number_not_in_evidence"
+        ],
+        "sentences": [
+          "- Evolocumab được tiêm dưới da với liều 140 mg mỗi 2 tuần một lần.",
+          "- Hoặc có thể tiêm liều 420 mg mỗi tháng một lần.",
+          "- Cả hai phác đồ đều được chấp thuận cho mục đích hạ LDL-cholesterol."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Evolocumab được tiêm dưới da với liều 140 mg mỗi 2 tuần một lần.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.5085548162460327,
+          "numbers_not_in_evidence": [
+            "140"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 49,
+            "kept": 45,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 611,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 814,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 712,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 6,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.07958361506462097,
+              0.4118615984916687,
+              0.5085548162460327
+            ],
+            "unit_index": 7,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6018760204315186,
+                0.313337504863739,
+                0.08478643745183945
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5728062391281128,
+                0.29552552103996277,
+                0.13166825473308563
+              ],
+              "unit_index": 2,
+              "unit_kind": "note"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.41745540499687195,
+                0.31548577547073364,
+                0.2670588195323944
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            }
+          ],
+          "translation": {
+            "back_translation": "Evolocumab được tiêm dưới da với liều 140 mg một lần mỗi 2 tuần.",
+            "binding": "not_table",
+            "english": "Evolocumab is injected subcutaneously at a dose of 140 mg once every 2 weeks.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Hoặc có thể tiêm liều 420 mg mỗi tháng một lần.",
+          "failure": "translation_not_equivalent",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.31327059864997864,
+          "nearest": {
+            "citation_id": 5,
+            "differences": [
+              "number_not_in_premise"
+            ],
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.29521557688713074,
+              0.391513854265213,
+              0.31327059864997864
+            ],
+            "relation": "closest",
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "numbers_not_in_evidence": [
+            "420"
+          ],
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 49,
+            "kept": 45,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 810,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 604,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 807,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 705,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "translation_not_equivalent",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "number_not_in_premise"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.29521557688713074,
+              0.391513854265213,
+              0.31327059864997864
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.350879430770874,
+                0.5790857076644897,
+                0.07003485411405563
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.3221415579319,
+                0.6691405177116394,
+                0.008717913180589676
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.30992990732192993,
+                0.6618677377700806,
+                0.02820242941379547
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Hoặc một liều 420 mg có thể được tiêm một lần mỗi tháng.",
+            "binding": "not_table",
+            "english": "Or a dose of 420 mg may be injected once a month.",
+            "failures": [
+              "units_changed"
+            ],
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9719298481941223,
+          "binding": "not_table",
+          "claim": "Cả hai phác đồ đều được chấp thuận cho mục đích hạ LDL-cholesterol.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.09354180842638016,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 49,
+            "kept": 45,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 813,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 607,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 810,
+                "unit_index": null
+              },
+              {
+                "citation_id": 6,
+                "kind": "document",
+                "tokens": 708,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.7789527177810669,
+              0.12750548124313354,
+              0.09354180842638016
+            ],
+            "unit_index": 4,
+            "unit_kind": "note"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.9719298481941223,
+                0.017538972198963165,
+                0.010531122796237469
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9417396187782288,
+                0.05207423120737076,
+                0.0061860643327236176
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.9328131675720215,
+                0.06311820447444916,
+                0.004068627022206783
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Cả hai phác đồ đều được phê duyệt cho mục đích làm giảm LDL-cholesterol.",
+            "binding": "not_table",
+            "english": "Both regimens are approved for the purpose of lowering LDL-cholesterol.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 1,
+        "translation_not_equivalent": 2
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "deterministic_checks",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "f5c09365fe0db7e53165248ebf8595fffd4a057a86b53ac9640ee1742f104036",
+  "run_key": "a8b52a1d960d1ae2fda0874d0e1d766178e0fffb876d618937aa0aada0ffd629"
+}

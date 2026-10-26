@@ -1,0 +1,83 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 342,
+        "output_tokens": 683,
+        "seconds": 73.25594961599973
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các loại thuốc được kê đơn hoặc không kê đơn",
+        "name": "Medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Kế hoạch điều trị cho bệnh nhân",
+        "name": "treatment plan",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chuyên gia y tế (lưu ý: đây là nhân viên y tế, nhưng trong ngữ cảnh thực thể cho phép nhóm liên quan, tuy nhiên theo yêu cầu 'nhóm người bệnh' có thể không khớp, nhưng đây là chủ thể kê đơn. Sẽ dùng 'bệnh nhân' nếu có, nhưng đoạn văn nói về việc bệnh nhân dùng thuốc. Thực thể 'Medicines' là chính. '",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Chỉ số đường huyết",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số huyết áp",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc không kê đơn",
+        "name": "over-the-counter medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Dược sĩ (nhân viên y tế)",
+        "name": "pharmacist",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "điều trị, kế hoạch",
+        "relation": "Medicines có thể là một phần quan trọng của treatment plan",
+        "source": "Medicines",
+        "target": "treatment plan"
+      },
+      {
+        "keywords": "đường huyết, kiểm soát",
+        "relation": "Medicines giúp đạt được mục tiêu blood glucose",
+        "source": "Medicines",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "huyết áp, kiểm soát",
+        "relation": "Medicines giúp đạt được mục tiêu blood pressure",
+        "source": "Medicines",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "đa thuốc, huyết áp",
+        "relation": "Có thể cần dùng nhiều hơn một loại thuốc để kiểm soát blood pressure",
+        "source": "Medicines",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "thuốc không kê đơn, tư vấn",
+        "relation": "over-the-counter medicines là một loại thuốc cần thảo luận với chuyên gia y tế",
+        "source": "over-the-counter medicines",
+        "target": "Medicines"
+      }
+    ]
+  },
+  "result_sha256": "f478cb4c1ecf075c010ec0738a4ca524250956dfd29adc540d68050c1f9a9b4f",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,106 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 352,
+        "output_tokens": 882,
+        "seconds": 94.54531300200051
+      }
+    ],
+    "entities": [
+      {
+        "description": "Các vấn đề xảy ra do việc sử dụng thuốc",
+        "name": "Side effects",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Các loại thuốc điều trị đái tháo đường",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp",
+        "name": "hypoglycemia",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Đường huyết thấp, tên gọi khác của hạ đường huyết",
+        "name": "low blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Đầy bụng, khó chịu dạ dày",
+        "name": "upset stomach",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tăng cân",
+        "name": "weight gain",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Bác sĩ tư vấn và chỉ định điều trị",
+        "name": "doctor",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Các vấn đề liên quan đến bệnh đái tháo đường",
+        "name": "diabetes problems",
+        "type": "biến chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "side effects, medicine, definition",
+        "relation": "Side effects là các vấn đề phát sinh từ việc sử dụng thuốc",
+        "source": "Side effects",
+        "target": "medicine"
+      },
+      {
+        "keywords": "diabetes medicines, hypoglycemia, food, activity",
+        "relation": "Một số thuốc đái tháo đường có thể gây hạ đường huyết nếu không cân bằng với chế độ ăn và hoạt động",
+        "source": "diabetes medicines",
+        "target": "hypoglycemia"
+      },
+      {
+        "keywords": "hypoglycemia, low blood glucose, synonym",
+        "relation": "Hạ đường huyết còn được gọi là đường huyết thấp",
+        "source": "hypoglycemia",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "doctor, diabetes medicines, consultation",
+        "relation": "Bác sĩ tư vấn xem thuốc đái tháo đường có gây hạ đường huyết hoặc các tác dụng phụ khác hay không",
+        "source": "doctor",
+        "target": "diabetes medicines"
+      },
+      {
+        "keywords": "diabetes medicines, upset stomach, side effect",
+        "relation": "Thuốc đái tháo đường có thể gây đầy bụng như một tác dụng phụ",
+        "source": "diabetes medicines",
+        "target": "upset stomach"
+      },
+      {
+        "keywords": "diabetes medicines, weight gain, side effect",
+        "relation": "Thuốc đái tháo đường có thể gây tăng cân như một tác dụng phụ",
+        "source": "diabetes medicines",
+        "target": "weight gain"
+      },
+      {
+        "keywords": "diabetes medicines, Side effects, prevention",
+        "relation": "Việc dùng thuốc theo chỉ định của bác sĩ giúp ngăn ngừa các tác dụng phụ",
+        "source": "diabetes medicines",
+        "target": "Side effects"
+      },
+      {
+        "keywords": "diabetes medicines, diabetes problems, prevention",
+        "relation": "Việc dùng thuốc theo chỉ định của bác sĩ giúp ngăn ngừa các vấn đề về đái tháo đường",
+        "source": "diabetes medicines",
+        "target": "diabetes problems"
+      }
+    ]
+  },
+  "result_sha256": "f1d94f7b3a442e9ed1e52847b33a2918d4c817a0f4180982f4816ec8c4252fd2",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

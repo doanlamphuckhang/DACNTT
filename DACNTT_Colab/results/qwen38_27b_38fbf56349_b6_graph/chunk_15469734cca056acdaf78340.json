@@ -1,0 +1,100 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 316,
+        "output_tokens": 770,
+        "seconds": 82.81302003400106
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng đường huyết thấp",
+        "name": "low blood glucose",
+        "type": "bệnh"
+      },
+      {
+        "description": "Đái tháo đường type 1",
+        "name": "type 1 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thuốc insulin",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Các loại thuốc điều trị đái tháo đường khác",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Người từ 65 tuổi trở lên",
+        "name": "age 65 or older",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Bệnh thận",
+        "name": "kidney disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tim",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Suy giảm nhận thức",
+        "name": "cognitive impairment",
+        "type": "triệu chứng"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "nguy cơ, đái tháo đường type 1",
+        "relation": "Người mắc type 1 diabetes có nguy cơ cao phát triển low blood glucose",
+        "source": "type 1 diabetes",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "thuốc, nguy cơ",
+        "relation": "Việc sử dụng insulin làm tăng khả năng phát triển low blood glucose",
+        "source": "insulin",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "thuốc, nguy cơ",
+        "relation": "Việc sử dụng một số diabetes medicines làm tăng khả năng phát triển low blood glucose",
+        "source": "diabetes medicines",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "tuổi tác, nguy cơ",
+        "relation": "Người từ 65 tuổi trở lên có nguy cơ cao phát triển low blood glucose",
+        "source": "age 65 or older",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "bệnh nền, nguy cơ",
+        "relation": "Mắc kidney disease là yếu tố làm tăng khả năng phát triển low blood glucose",
+        "source": "kidney disease",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "bệnh nền, nguy cơ",
+        "relation": "Mắc heart disease là yếu tố làm tăng khả năng phát triển low blood glucose",
+        "source": "heart disease",
+        "target": "low blood glucose"
+      },
+      {
+        "keywords": "suy giảm nhận thức, nguy cơ",
+        "relation": "Mắc cognitive impairment là yếu tố làm tăng khả năng phát triển low blood glucose",
+        "source": "cognitive impairment",
+        "target": "low blood glucose"
+      }
+    ]
+  },
+  "result_sha256": "d25fd95607c4957261db085102d3b1c3c2d3e8020255b56d1bf36bf874eb5992",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

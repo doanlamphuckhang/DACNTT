@@ -1,0 +1,72 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 381,
+        "output_tokens": 630,
+        "seconds": 67.92059874000188
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc viên hạ glucose máu uống",
+        "name": "Saxagliptin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Liều dùng mỗi ngày của Saxagliptin",
+        "name": "2,5-5mg/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Điều kiện về chức năng thận để giảm liều",
+        "name": "độ lọc cầu thận ≤ 50mL/1phút",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Liều giảm của Saxagliptin",
+        "name": "2,5 mg/ngày",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc ức chế CYP3A4/5 mạnh",
+        "name": "ketoconazole",
+        "type": "thuốc"
+      },
+      {
+        "description": "Thời gian tác dụng của Saxagliptin",
+        "name": "24 giờ",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "liều dùng, saxagliptin, hạ glucose máu",
+        "relation": "Liều dùng mỗi ngày của Saxagliptin là 2,5-5mg/ngày, uống 1 lần",
+        "source": "Saxagliptin",
+        "target": "2,5-5mg/ngày"
+      },
+      {
+        "keywords": "giảm liều, suy thận, saxagliptin",
+        "relation": "Giảm liều Saxagliptin đến 2,5 mg/ngày khi độ lọc cầu thận ≤ 50mL/1phút",
+        "source": "Saxagliptin",
+        "target": "2,5 mg/ngày"
+      },
+      {
+        "keywords": "tương tác thuốc, ức chế CYP3A4/5, saxagliptin",
+        "relation": "Giảm liều Saxagliptin đến 2,5 mg/ngày khi dùng cùng thuốc ức chế CYP3A4/5 mạnh thí dụ ketoconazole",
+        "source": "Saxagliptin",
+        "target": "ketoconazole"
+      },
+      {
+        "keywords": "thời gian tác dụng, dược động học, saxagliptin",
+        "relation": "Thời gian tác dụng của Saxagliptin là 24 giờ",
+        "source": "Saxagliptin",
+        "target": "24 giờ"
+      }
+    ]
+  },
+  "result_sha256": "9911673a7859a6cdb901cf4d49c07bc3fa06b2054791b9fc7f7c2a710f0af82b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

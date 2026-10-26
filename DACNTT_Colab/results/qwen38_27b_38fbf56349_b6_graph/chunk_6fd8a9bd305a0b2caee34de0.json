@@ -1,0 +1,87 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 486,
+        "output_tokens": 870,
+        "seconds": 93.93285545400067
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh đái tháo đường típ 2 ở người trưởng thành, không có thai",
+        "name": "ĐTĐ típ 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số hemoglobin A1c dùng để đánh giá kiểm soát đường huyết",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mục tiêu HbA1c chung cho BN ĐTĐ",
+        "name": "< 7% (53mmol/mol)",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân trẻ tuổi, mới được chẩn đoán, không có bệnh tim mạch, nguy cơ hạ đường huyết thấp",
+        "name": "BN trẻ, mới chẩn đoán",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mục tiêu HbA1c thấp hơn cho nhóm BN trẻ, mới chẩn đoán",
+        "name": "HbA1c <6,5%",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm bệnh nhân lớn tuổi, mắc ĐTĐ lâu, nhiều bệnh kèm, tiền sử hạ đường huyết nặng",
+        "name": "BN lớn tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Mục tiêu HbA1c cao hơn cho nhóm BN lớn tuổi, nhiều bệnh kèm",
+        "name": "HbA1c từ 7,5 – 8%",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đường huyết đo sau khi bắt đầu ăn 1-2 giờ",
+        "name": "glucose huyết sau ăn",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số đường huyết đo lúc đói",
+        "name": "glucose huyết lúc đói",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "mục tiêu điều trị, HbA1c, ĐTĐ típ 2",
+        "relation": "Mục tiêu điều trị HbA1c chung là < 7% (53mmol/mol)",
+        "source": "ĐTĐ típ 2",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "mục tiêu thấp, BN trẻ, mới chẩn đoán",
+        "relation": "Mục tiêu HbA1c có thể thấp hơn (<6,5%) ở BN trẻ, mới chẩn đoán, không có bệnh tim mạch, nguy cơ hạ glucose máu thấp",
+        "source": "BN trẻ, mới chẩn đoán",
+        "target": "HbA1c <6,5%"
+      },
+      {
+        "keywords": "mục tiêu cao, BN lớn tuổi, bệnh kèm",
+        "relation": "Mục tiêu HbA1c có thể cao hơn (7,5 – 8%) ở BN lớn tuổi, mắc ĐTĐ lâu, nhiều bệnh kèm, tiền sử hạ glucose máu nặng",
+        "source": "BN lớn tuổi",
+        "target": "HbA1c từ 7,5 – 8%"
+      },
+      {
+        "keywords": "glucose sau ăn, HbA1c, glucose lúc đói",
+        "relation": "Cần chú ý mục tiêu glucose huyết sau ăn nếu đã đạt glucose huyết lúc đói nhưng chưa đạt HbA1c",
+        "source": "glucose huyết sau ăn",
+        "target": "HbA1c"
+      }
+    ]
+  },
+  "result_sha256": "36551b08c17a4ff14275424f0e1ba641879b26f26afab151aca8ccb90a206de9",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

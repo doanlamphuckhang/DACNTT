@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 479,
+        "output_tokens": 978,
+        "seconds": 104.86889602000065
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh mãn tính gây ra các vấn đề về sức khỏe tâm thần và đường huyết.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Cảm giác căng thẳng thường gặp ở người bệnh.",
+        "name": "stress",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tình trạng lo âu có thể phát triển ở người mắc bệnh mãn tính.",
+        "name": "anxiety",
+        "type": "bệnh"
+      },
+      {
+        "description": "Trạng thái trầm cảm cần được hỗ trợ chuyên môn.",
+        "name": "depression",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chỉ số đường huyết bị ảnh hưởng bởi giấc ngủ.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Rối loạn giấc ngủ có thể xảy ra ở người thừa cân hoặc béo phì.",
+        "name": "sleep apnea",
+        "type": "bệnh"
+      },
+      {
+        "description": "Huyết áp có thể tăng do ngưng thở khi ngủ.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh tim mạch có nguy cơ tăng cao.",
+        "name": "heart disease",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chuyên gia sức khỏe tâm thần hỗ trợ người bệnh.",
+        "name": "mental health professional",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng cân nặng ảnh hưởng đến giấc ngủ và sức khỏe.",
+        "name": "overweight or obesity",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "sức khỏe tâm thần, căng thẳng",
+        "relation": "Người mắc diabetes thường cảm thấy stress.",
+        "source": "diabetes",
+        "target": "stress"
+      },
+      {
+        "keywords": "bệnh mãn tính, lo âu",
+        "relation": "Người mắc diabetes có thể phát triển anxiety.",
+        "source": "diabetes",
+        "target": "anxiety"
+      },
+      {
+        "keywords": "giấc ngủ, đường huyết",
+        "relation": "Ngủ quá nhiều hoặc quá ít có thể làm tăng blood glucose levels.",
+        "source": "sleeping too much or too little",
+        "target": "blood glucose levels"
+      },
+      {
+        "keywords": "rối loạn giấc ngủ, huyết áp",
+        "relation": "Sleep apnea có thể làm tăng blood pressure.",
+        "source": "sleep apnea",
+        "target": "blood pressure"
+      },
+      {
+        "keywords": "nguy cơ tim mạch",
+        "relation": "Sleep apnea làm tăng nguy cơ mắc heart disease.",
+        "source": "sleep apnea",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "thừa cân, ngưng thở khi ngủ",
+        "relation": "Người có overweight or obesity có thể mắc sleep apnea.",
+        "source": "overweight or obesity",
+        "target": "sleep apnea"
+      },
+      {
+        "keywords": "hỗ trợ tâm lý, giảm căng thẳng",
+        "relation": "Trao đổi với mental health professional giúp giảm stress.",
+        "source": "mental health professional",
+        "target": "stress"
+      },
+      {
+        "keywords": "hỗ trợ tâm lý, trầm cảm",
+        "relation": "Trao đổi với mental health professional giúp quản lý depression.",
+        "source": "mental health professional",
+        "target": "depression"
+      },
+      {
+        "keywords": "hỗ trợ tâm lý, lo âu",
+        "relation": "Trao đổi với mental health professional giúp quản lý anxiety.",
+        "source": "mental health professional",
+        "target": "anxiety"
+      }
+    ]
+  },
+  "result_sha256": "7bab72600310d898ddd94f4a790843e8ed84bbf4be8d683433ef9b65f1da8314",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

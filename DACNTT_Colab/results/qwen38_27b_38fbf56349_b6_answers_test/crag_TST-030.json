@@ -1,0 +1,987 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T06:07:35+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm:"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 828,
+                  "start": 697,
+                  "text": "Tác dụng phụ chính: nhiễm khuẩn hoặc nhiễm nấm sinh dục, nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2), nguy cơ giảm thể tích tuần hoàn …"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Nhiễm khuẩn hoặc nhiễm nấm sinh dục (nhiễm nấm đường niệu dục)"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 826,
+                  "start": 117,
+                  "text": "Nhóm thuốc: Nhóm ức chế kênh đồng vận chuyển Natri- glucose SGLT2 | Cơ chế tác dụng: Ức chế tác dụng của kênh đồng vận chuyển SGLT2 tại ống lượn gần ở thận, giúp tăng thải glucose qua đường tiểu | Ưu điểm: Dùng đơn độc ít gây hạ glucose máu Giảm cân, giảm huyết áp Giảm biến cố tim mạch chính ở BN ĐTĐ típ 2 có nguy cơ tim mạch cao, rất cao và tiền sử bệnh lý tim mạch do xơ vữa. Giảm tỷ lệ nhập viện do suy tim và tử vong tim mạch đồng thời dự phòng xuất hiện suy tim bảo vệ thận (thoái triển giảm albumin niệu và giảm tiến triển bệnh thận mạn và bệnh thận giai đoạn cuối) | Nhược điểm: Giảm HbA1c 0,5-1% Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Nhiễm trùng tiết niệu"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 2,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 828,
+                  "start": 697,
+                  "text": "Tác dụng phụ chính: nhiễm khuẩn hoặc nhiễm nấm sinh dục, nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2), nguy cơ giảm thể tích tuần hoàn …"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2)"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "citations": [
+                1
+              ],
+              "claim": 3,
+              "evidence": [
+                {
+                  "citation_id": 1,
+                  "end": 828,
+                  "start": 697,
+                  "text": "Tác dụng phụ chính: nhiễm khuẩn hoặc nhiễm nấm sinh dục, nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2), nguy cơ giảm thể tích tuần hoàn …"
+                }
+              ],
+              "reason": null,
+              "relation": "supports",
+              "status": "supported",
+              "text": "Nguy cơ giảm thể tích tuần hoàn"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 4,
+              "differences": [],
+              "evidence": [
+                {
+                  "citation_id": 2,
+                  "end": 826,
+                  "start": 117,
+                  "text": "Nhóm thuốc: Nhóm ức chế kênh đồng vận chuyển Natri- glucose SGLT2 | Cơ chế tác dụng: Ức chế tác dụng của kênh đồng vận chuyển SGLT2 tại ống lượn gần ở thận, giúp tăng thải glucose qua đường tiểu | Ưu điểm: Dùng đơn độc ít gây hạ glucose máu Giảm cân, giảm huyết áp Giảm biến cố tim mạch chính ở BN ĐTĐ típ 2 có nguy cơ tim mạch cao, rất cao và tiền sử bệnh lý tim mạch do xơ vữa. Giảm tỷ lệ nhập viện do suy tim và tử vong tim mạch đồng thời dự phòng xuất hiện suy tim bảo vệ thận (thoái triển giảm albumin niệu và giảm tiến triển bệnh thận mạn và bệnh thận giai đoạn cuối) | Nhược điểm: Giảm HbA1c 0,5-1% Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)"
+                }
+              ],
+              "reason": "claim_not_verified",
+              "relation": "closest",
+              "status": "unconfirmed",
+              "text": "Mất xương (canagliflozin)"
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 2,
+      "claims_total": 5,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": false,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {
+        "1": [
+          [
+            697,
+            828
+          ]
+        ],
+        "2": [
+          [
+            117,
+            826
+          ]
+        ]
+      },
+      "state": "flagged_answer",
+      "strict_reason": "unconfirmed_claims_omitted",
+      "strict_state": "verified_answer",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "53c0d1e6b6262906be3a682df33098fc1a1ebf3f3e1d55cee153e8c3fcbf2a9e",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          65,
+          66
+        ],
+        "regions": [
+          {
+            "bbox": [
+              103.1,
+              696.5,
+              527.1,
+              770.6
+            ],
+            "page": 65
+          },
+          {
+            "bbox": [
+              103.1,
+              71.2,
+              527.1,
+              190.1
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              85.1,
+              196.7,
+              527.1,
+              226.0
+            ],
+            "page": 66
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Đặc biệt, nghiên cứu DAPA - CKD cho thấy trên nền điều trị chuẩn tối ưu với thuốc ức chế men chuyển và thuốc ức chế thụ thể, dapagliflozin làm giảm tỷ lệ biến cố gộp trên thận (bao gồm giảm duy trì ≥ 50% độ lọc cầu thận ước tính eGFR hoặc bệnh thận giai đoạn cuối hoặc tử vong do bệnh thận hay do bệnh tim mạch) và giảm tỷ lệ tử vong do mọi nguyên nhân so với với giả dược ở các BN bệnh thận mạn, có hoặc không có mắc kèm ĐTĐ típ 2. (Lưu ý: Thông tin kê toa của thuốc Ức chế SGLT2 liên quan đến mức lọc cầu thận eGFR thay đổi tùy theo từng hoạt chất và từng quốc gia, vui lòng tham khảo thông tin kê toa của các thuốc Ức chế SGLT2 tại Việt Nam để khởi trị hay tiếp tục điều trị với Ức chế SGLT2). Tác dụng phụ chính: nhiễm khuẩn hoặc nhiễm nấm sinh dục, nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2), nguy cơ giảm thể tích tuần hoàn …",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 7. Thuốc ức chế kênh đồng vận chuyển Natri-glucose SGLT2 (Sodium Glucose Transporter 2)",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          66,
+          67
+        ],
+        "regions": [
+          {
+            "bbox": [
+              95.9,
+              502.2,
+              516.2,
+              516.6
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              177.5,
+              517.1,
+              434.7,
+              531.5
+            ],
+            "page": 66
+          },
+          {
+            "bbox": [
+              49.6,
+              71.1,
+              574.6,
+              780.0
+            ],
+            "page": 67
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường\n\nuống và thuốc tiêm không thuộc nhóm insulin\n\nNhóm thuốc: Nhóm ức chế kênh đồng vận chuyển Natri- glucose SGLT2 | Cơ chế tác dụng: Ức chế tác dụng của kênh đồng vận chuyển SGLT2 tại ống lượn gần ở thận, giúp tăng thải glucose qua đường tiểu | Ưu điểm: Dùng đơn độc ít gây hạ glucose máu Giảm cân, giảm huyết áp Giảm biến cố tim mạch chính ở BN ĐTĐ típ 2 có nguy cơ tim mạch cao, rất cao và tiền sử bệnh lý tim mạch do xơ vữa. Giảm tỷ lệ nhập viện do suy tim và tử vong tim mạch đồng thời dự phòng xuất hiện suy tim bảo vệ thận (thoái triển giảm albumin niệu và giảm tiến triển bệnh thận mạn và bệnh thận giai đoạn cuối) | Nhược điểm: Giảm HbA1c 0,5-1% Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 13: Tóm tắt ưu nhược điểm của các thuốc viên hạ glucose máu đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-030",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.6428775539970957,
+        "input_tokens": 3197,
+        "output": "{\n\"grades\": {\n\"1\": \"dung\",\n\"2\": \"dung\",\n\"3\": \"sai\",\n\"4\": \"sai\",\n\"5\": \"sai\",\n\"6\": \"sai\",\n\"7\": \"sai\",\n\"8\": \"sai\"\n}\n}",
+        "output_tokens": 73,
+        "peak_gpu_gib": 57.8947696685791,
+        "reasoning": "off",
+        "seconds": 8.687882881989935,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.402507376259607
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.20401965400378685,
+        "input_tokens": 854,
+        "output_tokens": 236,
+        "peak_gpu_gib": 57.31172037124634,
+        "reasoning": "low",
+        "seconds": 25.817053049002425,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.141244725029493
+      }
+    ],
+    "model_question": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 là gì?",
+    "omitted": [],
+    "question": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 là gì?",
+    "raw_answer": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm:\n\n- Nhiễm khuẩn hoặc nhiễm nấm sinh dục (nhiễm nấm đường niệu dục) [1, 2]\n- Nhiễm trùng tiết niệu [2]\n- Nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2) [1, 2]\n- Nguy cơ giảm thể tích tuần hoàn [1]\n- Mất xương (canagliflozin) [2]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the main side effects of SGLT2 inhibitor drugs. Let me look at the provided documents.\n\nFrom document [1]: \"Tác dụng phụ chính: nhiễm khuẩn hoặc nhiễm nấm sinh dục, nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2), nguy cơ giảm thể tích tuần hoàn\"\n\nFrom document [2]: \"Nhược điểm: ... Nhiễm nấm đường niệu dục, nhiễm trùng tiết niệu, nhiễm ceton acid (hiếm gặp), mất xương (canagliflozin)\"\n\nI'll combine the information from both documents to answer the question.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "53c0d1e6b6262906be3a682df33098fc1a1ebf3f3e1d55cee153e8c3fcbf2a9e",
+      "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 34.962,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 8.702,
+      "generate": 25.823,
+      "retrieve": 0.011,
+      "verify": 0.353
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "53c0d1e6b6262906be3a682df33098fc1a1ebf3f3e1d55cee153e8c3fcbf2a9e",
+            "score": 0.8770133256912231
+          },
+          {
+            "chunk_id": "cf89c487a87cdeec759cc9eb96b7375d91833ebca18107e05f7536b77b9c5f46",
+            "score": 0.8611971139907837
+          },
+          {
+            "chunk_id": "91c84a8071ec0b3434b6cfed003139e350117824fabe8a61bd82796745b0b435",
+            "score": 0.8554710745811462
+          },
+          {
+            "chunk_id": "8745130ff72fe3281dc9e561415e4e1432a25e62857117e9d332b7d56e25c8bb",
+            "score": 0.8554614782333374
+          },
+          {
+            "chunk_id": "78d87b3775f8e278530f34462f42b137a716477cb694c856216d0bae1eaba2e9",
+            "score": 0.8541528582572937
+          },
+          {
+            "chunk_id": "4ea7871972498bc5fdd80ef5b63c2e1e0abf7305c405b791f74f822ff61eec22",
+            "score": 0.8487632274627686
+          },
+          {
+            "chunk_id": "ab541af1ad6ff9ae288451f6315efd1e4049e8e9827307971e2c234d5eba501e",
+            "score": 0.8457664251327515
+          },
+          {
+            "chunk_id": "d24fa736e268aa9d0ab0c1ee5b37ae4cedaf28a7bdf848a61ba82bb3fb829e24",
+            "score": 0.8431096076965332
+          }
+        ],
+        "query": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 là gì?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "dung",
+          "dung",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm:\n\n- Nhiễm khuẩn hoặc nhiễm nấm sinh dục (nhiễm nấm đường niệu dục)\n- Nhiễm trùng tiết niệu\n- Nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2)\n- Nguy cơ giảm thể tích tuần hoàn\n- Mất xương (canagliflozin)",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm:",
+          "- Nhiễm khuẩn hoặc nhiễm nấm sinh dục (nhiễm nấm đường niệu dục)",
+          "- Nhiễm trùng tiết niệu",
+          "- Nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2)",
+          "- Nguy cơ giảm thể tích tuần hoàn",
+          "- Mất xương (canagliflozin)"
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.5213424563407898,
+          "binding": "not_table",
+          "claim": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm: Nhiễm khuẩn hoặc nhiễm nấm sinh dục (nhiễm nấm đường niệu dục)",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.37143266201019287,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.5213424563407898,
+              0.10722485184669495,
+              0.37143266201019287
+            ],
+            "relation": "closest",
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 7,
+            "kept": 4,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 630,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "unit",
+                "tokens": 517,
+                "unit_index": 1
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 568,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.5213424563407898,
+              0.10722485184669495,
+              0.37143266201019287
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.5213424563407898,
+                0.10722485184669495,
+                0.37143266201019287
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.39610913395881653,
+                0.5316067337989807,
+                0.07228411734104156
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.09082812070846558,
+                0.8148670196533203,
+                0.0943048819899559
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.6270395517349243,
+          "binding": "not_table",
+          "claim": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm: Nhiễm trùng tiết niệu",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.6532343029975891,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.6270395517349243,
+              0.2392672449350357,
+              0.13369321823120117
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 7,
+            "kept": 5,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 604,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 542,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.32763344049453735,
+              0.019132239744067192,
+              0.6532343029975891
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.6270395517349243,
+                0.2392672449350357,
+                0.13369321823120117
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.44283032417297363,
+                0.49171000719070435,
+                0.06545975059270859
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.32763344049453735,
+                0.019132239744067192,
+                0.6532343029975891
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9813392758369446,
+          "binding": "not_table",
+          "claim": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm: Nhiễm toan ceton (hiếm gặp ở ĐTĐ típ 2)",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.09780064970254898,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 7,
+            "kept": 5,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 620,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 558,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.3432477116584778,
+              0.5589516162872314,
+              0.09780064970254898
+            ],
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9813392758369446,
+                0.0066380188800394535,
+                0.012022679671645164
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.3432477116584778,
+                0.5589516162872314,
+                0.09780064970254898
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.027781318873167038,
+                0.94637131690979,
+                0.025847302749753
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.9822951555252075,
+          "binding": "not_table",
+          "claim": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm: Nguy cơ giảm thể tích tuần hoàn",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.2368449568748474,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 7,
+            "kept": 5,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 606,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 544,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.5386385917663574,
+              0.22451643645763397,
+              0.2368449568748474
+            ],
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "supporting_citations": [
+            1
+          ],
+          "supporting_units": [
+            [
+              1,
+              2
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9822951555252075,
+                0.007600265555083752,
+                0.01010457705706358
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.574823796749115,
+                0.31497931480407715,
+                0.11019683629274368
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5386385917663574,
+                0.22451643645763397,
+                0.2368449568748474
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.677446186542511,
+          "binding": "not_table",
+          "claim": "Tác dụng phụ chính của nhóm thuốc ức chế SGLT2 bao gồm: Mất xương (canagliflozin)",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "name_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.9381676316261292,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.677446186542511,
+              0.07616851478815079,
+              0.2463853806257248
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 7,
+            "kept": 5,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 604,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 542,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.024612396955490112,
+              0.03721998631954193,
+              0.9381676316261292
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 2,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.677446186542511,
+                0.07616851478815079,
+                0.2463853806257248
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 1,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.14948660135269165,
+                0.7131859660148621,
+                0.1373274326324463
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06702211499214172,
+                0.8939782977104187,
+                0.0389995202422142
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            }
+          ]
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_not_verified": 3
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 3,
+      "reason": "unconfirmed_claims_omitted",
+      "shown_claims": [
+        2,
+        3
+      ],
+      "spans": {
+        "1": [
+          [
+            697,
+            828
+          ]
+        ]
+      },
+      "state": "verified_answer"
+    }
+  },
+  "result_sha256": "5a3a408931a9bf199c3f8cd181f6ac4d1bced6dfaed1d2935a047af00370bfe7",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

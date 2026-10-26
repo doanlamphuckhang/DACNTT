@@ -1,0 +1,89 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 420,
+        "output_tokens": 811,
+        "seconds": 86.91486147200067
+      }
+    ],
+    "entities": [
+      {
+        "description": "Phẫu thuật giúp giảm cân bằng thay đổi hệ tiêu hóa, còn gọi là phẫu thuật béo phì hoặc chuyển hóa.",
+        "name": "Weight-loss surgery",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Tình trạng béo phì, là chỉ định cho một số người bệnh tiểu đường type 2.",
+        "name": "obesity",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tiểu đường type 2, có thể được cải thiện sau phẫu thuật giảm cân.",
+        "name": "type 2 diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mức đường huyết, có thể trở về phạm vi khỏe mạnh sau phẫu thuật.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc insulin, việc sử dụng trước đó là một yếu tố ảnh hưởng đến kết quả phẫu thuật.",
+        "name": "insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Các loại thuốc điều trị tiểu đường, một số người có thể không cần dùng sau phẫu thuật.",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Bệnh tiểu đường type 1, đang được nghiên cứu xem phẫu thuật có kiểm soát đường huyết không.",
+        "name": "type 1 diabetes",
+        "type": "bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phẫu thuật, béo phì, giảm cân",
+        "relation": "Weight-loss surgery có thể giúp một số người có obesity giảm cân đáng kể.",
+        "source": "Weight-loss surgery",
+        "target": "obesity"
+      },
+      {
+        "keywords": "phẫu thuật, tiểu đường type 2, đường huyết",
+        "relation": "Weight-loss surgery có thể giúp một số người có type 2 diabetes đưa blood glucose levels về phạm vi khỏe mạnh.",
+        "source": "Weight-loss surgery",
+        "target": "type 2 diabetes"
+      },
+      {
+        "keywords": "phẫu thuật, đường huyết, thời gian",
+        "relation": "Thời gian cải thiện blood glucose levels phụ thuộc vào loại phẫu thuật và lượng cân nặng giảm.",
+        "source": "Weight-loss surgery",
+        "target": "blood glucose levels"
+      },
+      {
+        "keywords": "insulin, phẫu thuật, yếu tố ảnh hưởng",
+        "relation": "Việc sử dụng insulin trước đó là một yếu tố ảnh hưởng đến kết quả của Weight-loss surgery.",
+        "source": "insulin",
+        "target": "Weight-loss surgery"
+      },
+      {
+        "keywords": "phẫu thuật, thuốc tiểu đường, ngừng thuốc",
+        "relation": "Một số người có type 2 diabetes có thể không cần dùng diabetes medicines sau Weight-loss surgery.",
+        "source": "Weight-loss surgery",
+        "target": "diabetes medicines"
+      },
+      {
+        "keywords": "phẫu thuật, tiểu đường type 1, nghiên cứu",
+        "relation": "Nghiên cứu đang xem xét liệu Weight-loss surgery có giúp kiểm soát blood glucose levels ở người có type 1 diabetes và obesity không.",
+        "source": "Weight-loss surgery",
+        "target": "type 1 diabetes"
+      }
+    ]
+  },
+  "result_sha256": "32c19aedf1601bb9282b3fff3b2dc1f2232148d27730ff64af2347d09e7cef60",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

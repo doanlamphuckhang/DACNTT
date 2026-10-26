@@ -1,0 +1,126 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 423,
+        "output_tokens": 1098,
+        "seconds": 118.73833593799645
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tim mạch được chẩn đoán ở người tiểu đường dựa trên nhiều yếu tố.",
+        "name": "heart disease",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh tiểu đường, nhóm người bệnh có nguy cơ mắc bệnh tim.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Các dấu hiệu lâm sàng giúp chẩn đoán bệnh tim.",
+        "name": "symptoms",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tiền sử bệnh lý và gia đình dùng để đánh giá nguy cơ.",
+        "name": "medical and family history",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Khám lâm sàng là một phần trong quy trình chẩn đoán.",
+        "name": "physical exam",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Chỉ số theo dõi bệnh tiểu đường, hỗ trợ quyết định xét nghiệm tim mạch.",
+        "name": "A1C",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Huyết áp, chỉ số theo dõi tiểu đường và sức khỏe tim mạch.",
+        "name": "blood pressure",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mỡ máu, chỉ số theo dõi tiểu đường và sức khỏe tim mạch.",
+        "name": "cholesterol",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chuyên gia tim mạch mà bác sĩ có thể giới thiệu.",
+        "name": "cardiologist",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Thuốc được hỏi về khả năng bảo vệ tim.",
+        "name": "aspirin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm thuốc được hỏi về khả năng bảo vệ tim.",
+        "name": "statin",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Các thuốc điều trị tiểu đường có thể giúp bảo vệ tim.",
+        "name": "diabetes medicines",
+        "type": "nhóm thuốc"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "chẩn đoán, tiểu đường, bệnh tim",
+        "relation": "Bác sĩ chẩn đoán bệnh tim ở người mắc bệnh tiểu đường dựa trên triệu chứng, tiền sử, khám và xét nghiệm.",
+        "source": "heart disease",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "A1C, xét nghiệm tim, quyết định",
+        "relation": "Kết quả A1C giúp bác sĩ quyết định có cần thêm xét nghiệm kiểm tra sức khỏe tim hay không.",
+        "source": "A1C",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "huyết áp, sức khỏe tim, theo dõi",
+        "relation": "Huyết áp là chỉ số theo dõi tiểu đường giúp đánh giá nhu cầu kiểm tra sức khỏe tim.",
+        "source": "blood pressure",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "cholesterol, sức khỏe tim, theo dõi",
+        "relation": "Cholesterol là chỉ số theo dõi tiểu đường giúp đánh giá nhu cầu kiểm tra sức khỏe tim.",
+        "source": "cholesterol",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "giới thiệu, chuyên gia tim mạch",
+        "relation": "Bác sĩ có thể giới thiệu người bệnh đến chuyên gia tim mạch nếu cần.",
+        "source": "heart disease",
+        "target": "cardiologist"
+      },
+      {
+        "keywords": "aspirin, bảo vệ tim, thuốc",
+        "relation": "Aspirin là một loại thuốc được hỏi về khả năng giúp bảo vệ tim.",
+        "source": "aspirin",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "statin, bảo vệ tim, nhóm thuốc",
+        "relation": "Statin là một nhóm thuốc được hỏi về khả năng giúp bảo vệ tim.",
+        "source": "statin",
+        "target": "heart disease"
+      },
+      {
+        "keywords": "thuốc tiểu đường, bảo vệ tim",
+        "relation": "Một số thuốc điều trị tiểu đường có thể giúp bảo vệ tim.",
+        "source": "diabetes medicines",
+        "target": "heart disease"
+      }
+    ]
+  },
+  "result_sha256": "227056ea29aa81da84b00d1bc528cef51c4fac16de8a93ffb57e62e300a223c3",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

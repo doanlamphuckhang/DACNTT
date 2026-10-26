@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 481,
+        "output_tokens": 1402,
+        "seconds": 151.5519952040013
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm insulin analog có tác dụng nhanh và ngắn",
+        "name": "Insulin analog tác dụng nhanh, ngắn",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng nhanh, ngắn",
+        "name": "Aspart",
+        "type": "thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng nhanh, ngắn",
+        "name": "Lispro",
+        "type": "thuốc"
+      },
+      {
+        "description": "Một loại insulin analog tác dụng nhanh, ngắn",
+        "name": "Glulisine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin người tác dụng nhanh, ngắn (Insulin thường)",
+        "name": "Regular Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin người tác dụng trung bình, trung gian",
+        "name": "NPH Insulin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin analog tác dụng chậm, kéo dài",
+        "name": "Insulin Glargine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin analog tác dụng chậm, kéo dài",
+        "name": "Insulin Detemir",
+        "type": "thuốc"
+      },
+      {
+        "description": "Insulin analog tác dụng chậm, kéo dài",
+        "name": "Insulin Degludec",
+        "type": "thuốc"
+      },
+      {
+        "description": "Nhóm insulin người trộn, hỗn hợp",
+        "name": "Insulin người trộn, hỗn hợp",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Nhóm insulin analog trộn, hỗn hợp",
+        "name": "Insulin analog trộn, hỗn hợp",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Địa điểm nơi các loại insulin này hiện có",
+        "name": "Việt Nam",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "insulin, analog, tác dụng nhanh",
+        "relation": "Aspart là một loại insulin analog tác dụng nhanh, ngắn",
+        "source": "Aspart",
+        "target": "Insulin analog tác dụng nhanh, ngắn"
+      },
+      {
+        "keywords": "insulin, analog, tác dụng nhanh",
+        "relation": "Lispro là một loại insulin analog tác dụng nhanh, ngắn",
+        "source": "Lispro",
+        "target": "Insulin analog tác dụng nhanh, ngắn"
+      },
+      {
+        "keywords": "insulin, analog, tác dụng nhanh",
+        "relation": "Glulisine là một loại insulin analog tác dụng nhanh, ngắn",
+        "source": "Glulisine",
+        "target": "Insulin analog tác dụng nhanh, ngắn"
+      },
+      {
+        "keywords": "insulin người, tác dụng nhanh",
+        "relation": "Regular Insulin là insulin người tác dụng nhanh, ngắn",
+        "source": "Regular Insulin",
+        "target": "Insulin người tác dụng nhanh, ngắn"
+      },
+      {
+        "keywords": "insulin người, tác dụng trung gian",
+        "relation": "NPH Insulin là insulin người tác dụng trung bình, trung gian",
+        "source": "NPH Insulin",
+        "target": "Insulin người tác dụng trung bình, trung gian"
+      },
+      {
+        "keywords": "insulin, analog, tác dụng chậm",
+        "relation": "Insulin Glargine là insulin analog tác dụng chậm, kéo dài",
+        "source": "Insulin Glargine",
+        "target": "Insulin analog tác dụng chậm, kéo dài"
+      },
+      {
+        "keywords": "insulin, analog, tác dụng chậm",
+        "relation": "Insulin Detemir là insulin analog tác dụng chậm, kéo dài",
+        "source": "Insulin Detemir",
+        "target": "Insulin analog tác dụng chậm, kéo dài"
+      },
+      {
+        "keywords": "insulin, analog, tác dụng chậm",
+        "relation": "Insulin Degludec là insulin analog tác dụng chậm, kéo dài",
+        "source": "Insulin Degludec",
+        "target": "Insulin analog tác dụng chậm, kéo dài"
+      },
+      {
+        "keywords": "insulin trộn, hỗn hợp, tỷ lệ",
+        "relation": "70% insulin isophane/30% Insulin hòa tan là một dạng insulin người trộn, hỗn hợp",
+        "source": "70% insulin isophane/30% Insulin hòa tan",
+        "target": "Insulin người trộn, hỗn hợp"
+      },
+      {
+        "keywords": "insulin analog, trộn, hỗn hợp",
+        "relation": "75% NPL/25% Lispro là một dạng insulin analog trộn, hỗn hợp",
+        "source": "75% NPL/25% Lispro",
+        "target": "Insulin analog trộn, hỗn hợp"
+      },
+      {
+        "keywords": "insulin analog, trộn, hỗn hợp",
+        "relation": "70% Insulin Aspart Protamine/30% Insulin Aspart hòa tan là một dạng insulin analog trộn, hỗn hợp",
+        "source": "70% Insulin Aspart Protamine/30% Insulin Aspart hòa tan",
+        "target": "Insulin analog trộn, hỗn hợp"
+      },
+      {
+        "keywords": "insulin, Việt Nam, hiện có",
+        "relation": "Các loại insulin được liệt kê hiện có tại Việt Nam",
+        "source": "Các loại insulin",
+        "target": "Việt Nam"
+      }
+    ]
+  },
+  "result_sha256": "8240210e9572a8b5082b780f8bb579a4f84d07f7443d1b4fb0dff34b615ca25b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

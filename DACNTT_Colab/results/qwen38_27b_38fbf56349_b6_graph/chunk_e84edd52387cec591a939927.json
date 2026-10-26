@@ -1,0 +1,45 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 288,
+        "output_tokens": 278,
+        "seconds": 30.179807280001114
+      }
+    ],
+    "entities": [
+      {
+        "description": "Tình trạng bệnh lý được phân loại dựa trên nồng độ glucose huyết",
+        "name": "Hạ đường huyết",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nồng độ glucose trong máu dùng để xác định mức độ hạ đường huyết",
+        "name": "glucose huyết",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Số lượng mức độ phân loại của hạ đường huyết",
+        "name": "3 mức độ",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "phân loại, mức độ",
+        "relation": "Hạ đường huyết được chia làm 3 mức độ",
+        "source": "Hạ đường huyết",
+        "target": "3 mức độ"
+      },
+      {
+        "keywords": "tiêu chí, nồng độ",
+        "relation": "Mức độ hạ đường huyết dựa vào nồng độ glucose huyết",
+        "source": "Hạ đường huyết",
+        "target": "glucose huyết"
+      }
+    ]
+  },
+  "result_sha256": "e077924217fcf22a8a347f0c33839694345b3badd9608efef002331258ba5427",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

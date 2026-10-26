@@ -1,0 +1,150 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 581,
+        "output_tokens": 1461,
+        "seconds": 157.59079981099785
+      }
+    ],
+    "entities": [
+      {
+        "description": "Cận lâm sàng tìm dấu dày thất trái, loạn nhịp tim, bệnh cơ tim thiếu máu.",
+        "name": "Điện tim",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Cận lâm sàng tìm dấu hiệu tim lớn, đo tỉ số tim/lồng ngực, dấu hiệu sung huyết.",
+        "name": "X quang phổi",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chỉ số có giá trị tiên đoán âm cao, dùng để loại trừ chẩn đoán suy tim.",
+        "name": "BNP",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Chỉ số có giá trị tiên đoán âm cao, điểm cắt thay đổi theo tuổi và chức năng thận.",
+        "name": "ProBNP",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh lý được chẩn đoán dựa trên BNP/ProBNP và lâm sàng, có thể do bệnh mạch vành.",
+        "name": "Suy tim",
+        "type": "bệnh"
+      },
+      {
+        "description": "Có thể tăng cao trong suy tim mất bù cấp do thiếu máu dưới nội mạc.",
+        "name": "Troponin I",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nguyên nhân nghi ngờ dẫn đến suy tim, có thể cần thông tim.",
+        "name": "Bệnh mạch vành",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thủ thuật có thể cần thực hiện khi nghi suy tim do bệnh mạch vành.",
+        "name": "Thông tim",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Thể suy tim không thể phân biệt với suy tim tâm thu bằng BNP và ProBNP.",
+        "name": "Suy tim tâm trương",
+        "type": "bệnh"
+      },
+      {
+        "description": "Thể suy tim không thể phân biệt với suy tim tâm trương bằng BNP và ProBNP.",
+        "name": "Suy tim tâm thu",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh cần loại trừ khi chẩn đoán không chắc chắn, đặc biệt giai đoạn nặng.",
+        "name": "Bệnh phổi mạn tính",
+        "type": "bệnh"
+      },
+      {
+        "description": "Biện pháp điều trị ban đầu trước khi xử lý nguyên nhân làm suy tim trầm trọng.",
+        "name": "Điều trị triệu chứng sung huyết",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "cận lâm sàng, dấu hiệu",
+        "relation": "Điện tim giúp tìm dấu dày thất trái, loạn nhịp tim, bệnh cơ tim thiếu máu liên quan đến chẩn đoán.",
+        "source": "Điện tim",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "tỉ số tim/lồng ngực, sung huyết",
+        "relation": "X quang phổi tìm dấu hiệu tim lớn với tỉ số tim/lồng ngực >0,5 và sung huyết phổi.",
+        "source": "X quang phổi",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "tiên đoán âm, loại trừ",
+        "relation": "BNP có giá trị tiên đoán âm cao, kết quả âm tính loại trừ chẩn đoán suy tim.",
+        "source": "BNP",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "điểm cắt, chức năng thận",
+        "relation": "ProBNP có giá trị tiên đoán âm cao, điểm cắt thay đổi theo tuổi và chức năng thận.",
+        "source": "ProBNP",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "phân biệt, hạn chế",
+        "relation": "BNP không giúp phân biệt suy tim tâm trương và tâm thu.",
+        "source": "BNP",
+        "target": "Suy tim tâm trương"
+      },
+      {
+        "keywords": "phân biệt, hạn chế",
+        "relation": "ProBNP không giúp phân biệt suy tim tâm trương và tâm thu.",
+        "source": "ProBNP",
+        "target": "Suy tim tâm thu"
+      },
+      {
+        "keywords": "tăng cao, mất bù cấp",
+        "relation": "Troponin I có thể tăng cao trong suy tim mất bù cấp dù không có bệnh mạch vành.",
+        "source": "Troponin I",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "không có bệnh, nguyên nhân",
+        "relation": "Tăng Troponin I trong suy tim có thể xảy ra dù người bệnh không có bệnh mạch vành.",
+        "source": "Troponin I",
+        "target": "Bệnh mạch vành"
+      },
+      {
+        "keywords": "nghi ngờ, chẩn đoán",
+        "relation": "Thông tim có thể cần thực hiện khi nghi suy tim do bệnh mạch vành.",
+        "source": "Thông tim",
+        "target": "Bệnh mạch vành"
+      },
+      {
+        "keywords": "loại trừ, chẩn đoán không chắc chắn",
+        "relation": "Cần đo BNP khi chẩn đoán không chắc chắn để loại trừ bệnh phổi mạn tính giai đoạn nặng.",
+        "source": "BNP",
+        "target": "Bệnh phổi mạn tính"
+      },
+      {
+        "keywords": "trình tự điều trị, nguyên nhân",
+        "relation": "Điều trị triệu chứng sung huyết được thực hiện trước khi điều trị nguyên nhân làm suy tim trầm trọng.",
+        "source": "Điều trị triệu chứng sung huyết",
+        "target": "Suy tim"
+      },
+      {
+        "keywords": "nguyên nhân, chuyên khoa",
+        "relation": "Suy tim có thể do bệnh mạch vành, cần ý kiến bác sĩ chuyên khoa tim mạch để điều trị.",
+        "source": "Suy tim",
+        "target": "Bệnh mạch vành"
+      }
+    ]
+  },
+  "result_sha256": "fc567c88a70315b1e658d7d297b84b2edffe0e0957224333457fcfcc64557a01",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

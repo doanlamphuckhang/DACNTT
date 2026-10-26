@@ -1,0 +1,128 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 785,
+        "output_tokens": 1318,
+        "seconds": 142.4064197080006
+      }
+    ],
+    "entities": [
+      {
+        "description": "Nhóm thuốc làm tăng tiết insulin tùy thuộc mức glucose và ít nguy cơ gây hạ glucose máu.",
+        "name": "Thuốc có tác dụng Incretin",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Hormon glucagon like peptide-1 được tiết ra ở ruột, có tác dụng tăng tiết insulin sau ăn.",
+        "name": "GLP-1",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Enzyme dipeptidyl peptidase-4 có vai trò thoái giáng GLP-1.",
+        "name": "DPP-4",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm thuốc ức chế enzyme DPP-4 để duy trì nồng độ GLP-1 nội sinh.",
+        "name": "Thuốc ức chế enzyme DPP-4",
+        "type": "nhóm thuốc"
+      },
+      {
+        "description": "Chỉ số được giảm từ 0,5 – 1,4% khi dùng thuốc ức chế enzyme DPP-4.",
+        "name": "HbA1c",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc ức chế enzyme DPP-4 dạng viên uống, liều thường dùng 100 mg/ngày.",
+        "name": "Sitagliptin",
+        "type": "thuốc"
+      },
+      {
+        "description": "Tình trạng đường huyết thấp, ít xảy ra khi dùng đơn độc thuốc ức chế DPP-4.",
+        "name": "Hạ glucose máu",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tác dụng phụ có thể gặp khi sử dụng Sitagliptin.",
+        "name": "Viêm hầu họng",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tác dụng phụ có thể gặp khi sử dụng Sitagliptin.",
+        "name": "Nhiễm khuẩn hô hấp trên",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Chỉ số chức năng thận dùng để điều chỉnh liều Sitagliptin.",
+        "name": "Độ lọc cầu thận",
+        "type": "chỉ số"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "incretin, hạ đường huyết, an toàn",
+        "relation": "Thuốc có tác dụng Incretin ít nguy cơ gây hạ glucose máu",
+        "source": "Thuốc có tác dụng Incretin",
+        "target": "Hạ glucose máu"
+      },
+      {
+        "keywords": "thoái giáng, enzyme, GLP-1",
+        "relation": "GLP-1 bị thoái giáng nhanh chóng bởi enzyme DPP-4",
+        "source": "GLP-1",
+        "target": "DPP-4"
+      },
+      {
+        "keywords": "ức chế, nồng độ, hoạt tính",
+        "relation": "Thuốc ức chế enzyme DPP-4 làm tăng nồng độ GLP-1 có hoạt tính",
+        "source": "Thuốc ức chế enzyme DPP-4",
+        "target": "GLP-1"
+      },
+      {
+        "keywords": "giảm, HbA1c, hiệu quả",
+        "relation": "Thuốc ức chế enzyme DPP-4 làm giảm HbA1c từ 0,5 – 1,4%",
+        "source": "Thuốc ức chế enzyme DPP-4",
+        "target": "HbA1c"
+      },
+      {
+        "keywords": "đơn độc, không gây, hạ đường huyết",
+        "relation": "Dùng đơn độc thuốc ức chế enzyme DPP-4 không gây hạ glucose máu",
+        "source": "Thuốc ức chế enzyme DPP-4",
+        "target": "Hạ glucose máu"
+      },
+      {
+        "keywords": "phân loại, sitagliptin, DPP-4",
+        "relation": "Sitagliptin là một loại thuốc thuộc nhóm ức chế enzyme DPP-4",
+        "source": "Sitagliptin",
+        "target": "Thuốc ức chế enzyme DPP-4"
+      },
+      {
+        "keywords": "điều chỉnh liều, thận, 50mg",
+        "relation": "Liều Sitagliptin giảm xuống 50 mg/ngày khi độ lọc cầu thận ước tính còn 50-30mL/1 phút",
+        "source": "Sitagliptin",
+        "target": "Độ lọc cầu thận"
+      },
+      {
+        "keywords": "điều chỉnh liều, thận, 25mg",
+        "relation": "Liều Sitagliptin giảm xuống 25 mg/ngày khi độ lọc cầu thận giảm còn 30 mL/1 phút",
+        "source": "Sitagliptin",
+        "target": "Độ lọc cầu thận"
+      },
+      {
+        "keywords": "tác dụng phụ, viêm, hầu họng",
+        "relation": "Viêm hầu họng là tác dụng phụ có thể gặp khi dùng Sitagliptin",
+        "source": "Sitagliptin",
+        "target": "Viêm hầu họng"
+      },
+      {
+        "keywords": "tác dụng phụ, nhiễm khuẩn, hô hấp",
+        "relation": "Nhiễm khuẩn hô hấp trên là tác dụng phụ có thể gặp khi dùng Sitagliptin",
+        "source": "Sitagliptin",
+        "target": "Nhiễm khuẩn hô hấp trên"
+      }
+    ]
+  },
+  "result_sha256": "a2d7bfc30a2f3329eae874628dea096e261ed099409c184f98e044e68d265620",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 328,
+        "output_tokens": 1059,
+        "seconds": 113.57067250799992
+      }
+    ],
+    "entities": [
+      {
+        "description": "Bệnh tiểu đường, có các loại khác nhau ảnh hưởng đến việc lựa chọn thuốc.",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mức đường huyết, còn được gọi là mức đường trong máu.",
+        "name": "blood glucose levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Mức đường trong máu, tên gọi khác của mức đường huyết.",
+        "name": "blood sugar levels",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Thuốc điều trị tiểu đường, việc sử dụng phụ thuộc vào nhiều yếu tố.",
+        "name": "diabetes medicine",
+        "type": "thuốc"
+      },
+      {
+        "description": "Các tình trạng sức khỏe khác mà người bệnh có thể mắc phải.",
+        "name": "health conditions",
+        "type": "bệnh"
+      },
+      {
+        "description": "Chi phí thuốc, một yếu tố ảnh hưởng đến việc lựa chọn thuốc.",
+        "name": "medication costs",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Phạm vi bảo hiểm, ảnh hưởng đến khả năng chi trả và lựa chọn thuốc.",
+        "name": "insurance coverage",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Phí đồng chi trả, yếu tố tài chính ảnh hưởng đến việc dùng thuốc.",
+        "name": "copays",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Khả năng tiếp cận dịch vụ chăm sóc y tế.",
+        "name": "access to care",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Lối sống của người bệnh, ảnh hưởng đến việc lựa chọn thuốc tiểu đường.",
+        "name": "lifestyle",
+        "type": "lối sống"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "loại bệnh, lựa chọn thuốc",
+        "relation": "Loại thuốc tiểu đường phụ thuộc vào loại bệnh tiểu đường mà người bệnh mắc phải.",
+        "source": "diabetes medicine",
+        "target": "diabetes"
+      },
+      {
+        "keywords": "kiểm soát đường huyết, hiệu quả thuốc",
+        "relation": "Việc lựa chọn thuốc phụ thuộc vào mức độ kiểm soát đường huyết của thuốc.",
+        "source": "diabetes medicine",
+        "target": "blood glucose levels"
+      },
+      {
+        "keywords": "đồng nghĩa, chỉ số",
+        "relation": "Mức đường huyết còn được gọi là mức đường trong máu.",
+        "source": "blood glucose levels",
+        "target": "blood sugar levels"
+      },
+      {
+        "keywords": "bệnh nền, yếu tố ảnh hưởng",
+        "relation": "Các tình trạng sức khỏe khác có thể ảnh hưởng đến việc lựa chọn thuốc tiểu đường.",
+        "source": "diabetes medicine",
+        "target": "health conditions"
+      },
+      {
+        "keywords": "chi phí, tài chính",
+        "relation": "Chi phí thuốc có thể ảnh hưởng đến việc lựa chọn thuốc tiểu đường.",
+        "source": "diabetes medicine",
+        "target": "medication costs"
+      },
+      {
+        "keywords": "bảo hiểm, chi trả",
+        "relation": "Phạm vi bảo hiểm có thể ảnh hưởng đến việc lựa chọn thuốc tiểu đường.",
+        "source": "diabetes medicine",
+        "target": "insurance coverage"
+      },
+      {
+        "keywords": "phí đồng chi trả, tài chính",
+        "relation": "Phí đồng chi trả có thể ảnh hưởng đến việc lựa chọn thuốc tiểu đường.",
+        "source": "diabetes medicine",
+        "target": "copays"
+      },
+      {
+        "keywords": "tiếp cận y tế, dịch vụ",
+        "relation": "Khả năng tiếp cận dịch vụ chăm sóc có thể ảnh hưởng đến việc lựa chọn thuốc tiểu đường.",
+        "source": "diabetes medicine",
+        "target": "access to care"
+      },
+      {
+        "keywords": "lối sống, yếu tố cá nhân",
+        "relation": "Lối sống có thể ảnh hưởng đến việc lựa chọn thuốc tiểu đường.",
+        "source": "diabetes medicine",
+        "target": "lifestyle"
+      }
+    ]
+  },
+  "result_sha256": "a2c1948f57c51ee079c0e7fb5a71d4708fb2899a1d24357f558b48ba0592f7d4",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

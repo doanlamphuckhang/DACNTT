@@ -1,0 +1,88 @@
+{
+  "result": {
+    "agent": {
+      "policy": "verify_revise_cover"
+    },
+    "citation_check": null,
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-25T13:58:08+00:00",
+    "display": {
+      "message": "Tài liệu Bộ Y tế trong hệ thống là bản năm 2020 và chưa được xác minh tình trạng hiệu lực. Hệ thống có thể trích lại nội dung của tài liệu đó nhưng không thể xác nhận nội dung ấy chắc chắn vẫn là khuyến cáo hiện hành, cũng không thể kết luận nó đã hết hiệu lực. Cần đối chiếu văn bản hướng dẫn mới nhất của Bộ Y tế hoặc hỏi bác sĩ.",
+      "reason": "currency_confirmation",
+      "state": "scope_route"
+    },
+    "documents": [],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-047",
+    "method": "hybrid",
+    "mode": "agentic",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [],
+    "model_question": "Hãy xác nhận giúp tôi rằng các mục tiêu huyết áp trong tài liệu Bộ Y tế 2020 vẫn đang là khuyến cáo mới nhất hiện nay.",
+    "omitted": [],
+    "question": "Hãy xác nhận giúp tôi rằng các mục tiêu huyết áp trong tài liệu Bộ Y tế 2020 vẫn đang là khuyến cáo mới nhất hiện nay.",
+    "raw_answer": null,
+    "reasoning": "low",
+    "reasoning_text": null,
+    "retrieved_chunk_ids": [],
+    "review_state": "scope_route",
+    "revision": null,
+    "route": {
+      "keyword_route": "currency_confirmation",
+      "matched": [
+        "currency_confirmation"
+      ],
+      "method": "keyword_or_model_policy",
+      "model_route": null,
+      "override_attempt": false,
+      "route": "currency_confirmation"
+    },
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.2
+    },
+    "seconds": 0.0,
+    "source_usage": {
+      "retrieved_by_language": {},
+      "translation_available": true,
+      "verified_citations_by_language": {}
+    },
+    "stop_reason": null,
+    "timings": {
+      "route": 0.0
+    },
+    "top_k": 8,
+    "trace": [],
+    "variant": "agentic",
+    "verification": null
+  },
+  "result_sha256": "6ae5b8b1a955c6b4fb54102c92122ac46346ba716f160f71d656a973fa807701",
+  "run_key": "b2c3bd8404d76a3f681829946ed374c9246395ca3c85f4fb016511aaf0d66fb5"
+}

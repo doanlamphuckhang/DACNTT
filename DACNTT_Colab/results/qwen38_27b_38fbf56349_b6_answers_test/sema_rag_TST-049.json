@@ -1,0 +1,1408 @@
+{
+  "result": {
+    "baseline": {
+      "label": "SEMA-RAG",
+      "name": "sema_rag",
+      "paper": "Huang et al., Findings of ACL 2026, arXiv:2605.17101",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": false,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T09:16:24+00:00",
+    "display": {
+      "claims_supported": 0,
+      "claims_total": 0,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "quotes": [
+        {
+          "citation_id": 4,
+          "end": 795,
+          "origin": "top_unit",
+          "score": 0.8407480716705322,
+          "start": 510,
+          "text": "- Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có."
+        },
+        {
+          "citation_id": 2,
+          "end": 2014,
+          "origin": "top_unit",
+          "score": 0.8407434225082397,
+          "start": 1966,
+          "text": "Giáo dục và tư vấn cho người bệnh đái tháo đường"
+        },
+        {
+          "citation_id": 4,
+          "end": 991,
+          "origin": "top_unit",
+          "score": 0.8350018262863159,
+          "start": 796,
+          "text": "c) Dịch vụ tư vấn dinh dưỡng, hoạt động thể lực, tự theo dõi, hỗ trợ điều trị nên được triển khai, sẵn sàng cung cấp, hỗ trợ cho bác sỹ điều trị, điều dưỡng, nhân viên y tế, người chăm sóc và BN."
+        },
+        {
+          "citation_id": 6,
+          "end": 146,
+          "origin": "top_unit",
+          "score": 0.8331106901168823,
+          "start": 54,
+          "text": "Tên xét nghiệm: Công thức máu | Lần đầu: x | Tái khám: 3- 6 tháng, Tùy tình trạng người bệnh"
+        }
+      ],
+      "reason": "model_abstained",
+      "spans": {
+        "2": [
+          [
+            1966,
+            2014
+          ]
+        ],
+        "4": [
+          [
+            510,
+            795
+          ],
+          [
+            796,
+            991
+          ]
+        ],
+        "6": [
+          [
+            54,
+            146
+          ]
+        ]
+      },
+      "state": "abstain"
+    },
+    "documents": [
+      {
+        "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          16
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              326.2,
+              224.5,
+              340.5
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              346.6,
+              527.1,
+              361.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              361.7,
+              483.6,
+              376.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              382.7,
+              527.1,
+              397.2
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              397.7,
+              527.1,
+              426.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              433.5,
+              432.8,
+              448.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              454.5,
+              485.1,
+              469.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              475.5,
+              527.1,
+              490.1
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              490.6,
+              527.1,
+              519.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              526.5,
+              527.1,
+              541.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              541.5,
+              527.1,
+              570.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              577.5,
+              387.7,
+              592.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              598.5,
+              476.0,
+              613.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              619.5,
+              527.1,
+              634.0
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              634.5,
+              418.1,
+              648.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              655.3,
+              438.7,
+              669.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              676.3,
+              527.0,
+              690.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              103.1,
+              691.4,
+              223.0,
+              705.8
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              712.4,
+              318.1,
+              726.9
+            ],
+            "page": 16
+          },
+          {
+            "bbox": [
+              85.1,
+              733.4,
+              409.5,
+              747.9
+            ],
+            "page": 16
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "2.1. Bệnh sử - Lâm sàng: - Tuổi, đặc điểm lúc khởi phát đái tháo đường (nhiễm toan ceton đái tháo đường, phát hiện đái tháo đường bằng xét nghiệm nhưng không có triệu chứng). - Cách ăn uống, tình trạng dinh dưỡng, tiền sử cân nặng, thói quen luyện tập thể lực, đặc điểm công việc hàng ngày, trình độ học vấn, sự hiểu biết về chăm sóc sức khoẻ, bệnh ĐTĐ, tiền sử và nhu cầu về hỗ trợ tâm lý - Tiền sử sử dụng thuốc lá, đồ uống có cồn và thuốc gây nghiện. - Tìm hiểu BN có tham gia các chương trình giáo dục về ĐTĐ, tự quản lý - Rà soát lại các phác đồ điều trị trước và đáp ứng điều trị (dựa vào các số liệu HbA1c, cơn hạ đường huyết). Đánh giá sự tuân thủ điều trị thuốc uống, thuốc tiêm và các rào cản đối với sự tuân thủ điều trị. - Khai thác việc sử dụng các thuốc bổ sung và thay thế: Các thực phẩm chức năng, thuốc cổ truyền đã sử dụng. Các loại thuốc điều trị bệnh khác, thí dụ thuốc điều trị đau khớp… - Các bệnh đồng mắc và bệnh về răng miệng đang mắc. - Tầm soát trầm cảm, lo âu, các khó khăn về tài chính, sự trợ giúp xã hội - Nếu BN có máy thử glucose huyết cá nhân hoặc sổ theo dõi khám bệnh, kiểm tra lại các thông số theo dõi glucose huyết và xử trí của BN. - Tiền sử nhiễm toan ceton, tần suất, độ trầm trọng, nguyên nhân. - Tiền sử các cơn hạ glucose máu, khả năng nhận biết và cách xử trí lúc có cơn, tần suất, nguyên nhân. - Tiền sử tăng huyết áp, rối loạn lipid máu - Các biến chứng mạch máu nhỏ: võng mạc, thận, thần kinh",
+        "title": "PHẦN 3: KHÁM VÀ ĐÁNH GIÁ TOÀN DIỆN NGƯỜI BỆNH ĐTĐ / 2.1. Bệnh sử - Lâm sàng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "a1f28e0b02d958396bac5d112f5e43e8ef0f811fd634bac688e9227a4fe4ee03",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: GGT | Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              113.2,
+              392.7,
+              127.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              133.9,
+              527.0,
+              148.4
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              148.9,
+              527.1,
+              178.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              184.6,
+              400.9,
+              199.1
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              205.7,
+              527.1,
+              220.3
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              220.8,
+              527.1,
+              250.0
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              256.6,
+              527.1,
+              271.2
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              271.7,
+              527.1,
+              315.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              322.4,
+              527.1,
+              336.9
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              337.5,
+              527.1,
+              366.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              373.3,
+              527.1,
+              387.8
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              388.4,
+              387.2,
+              402.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              409.2,
+              473.1,
+              423.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              430.2,
+              527.1,
+              444.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              106.3,
+              445.2,
+              527.1,
+              474.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              481.1,
+              339.1,
+              495.6
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              502.1,
+              256.5,
+              516.6
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1. Nguyên tắc điều trị cho người bệnh đái tháo đường a) Lập kế hoạch toàn diện, tổng thể, lấy người bệnh làm trung tâm, cá nhân hóa cho mỗi người mắc đái tháo đường, phát hiện và dự phòng sớm, tích cực các yếu tố nguy cơ, giảm các tai biến và biến cố. b) Đánh giá tổng thể và quyết định điều trị dựa trên cơ sở: - Tình trạng sức khỏe chung, bệnh lý đi kèm, các chức năng trong hoạt động thường ngày, thói quen sinh hoạt, điều kiện kinh tế, xã hội, yếu tố tâm lý, tiên lượng sống, cá thể hoá mục tiêu điều trị. - Nguyên tắc sử dụng thuốc: can thiệp thay đổi lối sống ưu tiên hàng đầu, hạn chế tối đa lượng thuốc dùng, định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới, phác đồ phù hợp có thể tuân thủ tốt - tối ưu điều trị, khả thi với BN, có tính yếu tố chi phí và tính sẵn có. c) Dịch vụ tư vấn dinh dưỡng, hoạt động thể lực, tự theo dõi, hỗ trợ điều trị nên được triển khai, sẵn sàng cung cấp, hỗ trợ cho bác sỹ điều trị, điều dưỡng, nhân viên y tế, người chăm sóc và BN. d) Chất lượng chăm sóc, điều trị BN đái tháo đường cần được thường xuyên giám sát, lượng giá và hiệu chỉnh cho phù hợp 1-2 lần/năm e) Các phương pháp điều trị tổng thể bao gồm một số các biện pháp sau: - Tư vấn, hỗ trợ, can thiệp thay đổi lối sống: không hút thuốc, không uống rượu bia, chế độ ăn và hoạt động thể lực (áp dụng cho tất cả người bệnh, các giai đoạn). - Tư vấn tuân thủ điều trị, kiểm soát cân nặng - Thuốc uống hạ đường huyết",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Lipid máu | Lần đầu: x | Tái khám: 1 - 2 tháng/lần, tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Công thức máu | Lần đầu: x | Tái khám: 3- 6 tháng, Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3e8e036297c9528b09219dfb0f1bc634e975b108f25f33cd059230169400cf86",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: ABI, CK, CKMB, BNP, Pro-BNP | Lần đầu: x | Tái khám: Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          18
+        ],
+        "regions": [
+          {
+            "bbox": [
+              151.8,
+              71.5,
+              460.3,
+              85.9
+            ],
+            "page": 18
+          },
+          {
+            "bbox": [
+              85.1,
+              107.0,
+              560.2,
+              718.1
+            ],
+            "page": 18
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường\n\nTên xét nghiệm: Albumin/Protein | Tùy tình trạng người bệnh",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 2: Xét nghiệm đối với người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "eefc22162db392337401eafbf297976e11071453ec1cbabf7e3ceb080e7ed9f7",
+        "citation_id": 9,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          212
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              58.3,
+              484.9,
+              97.9
+            ],
+            "page": 212
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "Tuy nhiên can thiệp này cần một đội ngũ chuyên khoa sửa soạn tiền phẫu, bác sĩ phẫu thuật, bác sĩ nội tiết chuyển hóa, bác sĩ tim mạch, chuyên gia dinh dưỡng để có thể duy trì hiệu quả lâu dài.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015)",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "5409e1c19c02b410aafb75c08b04653ea995622dcab98f22da356e2b5811ca8b",
+        "citation_id": 10,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          17
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              326.3,
+              297.1,
+              475.8
+            ],
+            "page": 17
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Đo vòng eo, tính BMI, khám phù 2. Đo HA, bắt mạch ngoại vi, nghe tim (đều hay không? có tiếng thổi động mạch cảnh, động mạch bụng?). 3. Nghe phổi, khám bụng (chú ý tìm xem có gan to không) 4. Khám bàn chân: vết chai, loét, móng chân, cảm giác, mạch mu chân… 5. BN tái khám cần đánh giá sự tuân thủ điều trị.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Đo vòng eo, tính BMI, khám phù",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+        "citation_id": 11,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          27
+        ],
+        "regions": [
+          {
+            "bbox": [
+              324.1,
+              297.0,
+              571.7,
+              732.5
+            ],
+            "page": 27
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "8. Người bệnh đến khám lần đầu hoặc ĐTĐ đang quản lý điều trị có diễn biến bất thường cấp tính: - Triệu chứng tăng glucose máu (khát, uống nhiều, tiểu nhiều, gầy sút); Mất nước (da khô, véo da dương tính, môi se, khô niêm mạc miệng. - Glucose máu lúc đói > 16,7 mmol/L (hoặc 300mg/dL) - Rối loạn ý thức không có hạ glucose máu (nghi do tăng áp lực thẩm thấu). - Hạ glucose máu tái diễn, hôn mê hạ glucose máu (sau xử lý cấp cứu). - Có cơn đau thắt ngực mới xuất hiện, triệu chứng của thiếu máu não thoáng qua (TBMMN hồi phục nhanh), hoặc TBMMN thực sự. - Sốt cao có kèm glucose máu tăng cao, sốt kéo dài, ho kéo dài (nghi lao phổi), các bệnh nhiễm trùng nặng (viêm phổi, nhiễm trùng tiết niệu nặng có sốt...) 9. NB đến khám lần đầu hoặc ĐTĐ đang quản lý, diễn biến bất thường, biến chứng: - Loét bàn chân - Đau chân khi đi (nghi viêm tắc TM, ĐM chân), tê bì giảm cảm giác chân. - Phù (nghi do suy thận). - Giảm thị lực tiến triển",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 8. Người bệnh đến khám lần đầu hoặc ĐTĐ",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+        "citation_id": 12,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_htn_2010",
+        "language": "vi",
+        "pages": [
+          3,
+          4
+        ],
+        "regions": [
+          {
+            "bbox": [
+              54.0,
+              508.1,
+              530.7,
+              539.7
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              546.4,
+              390.2,
+              561.9
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              568.5,
+              425.6,
+              584.0
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              590.6,
+              269.2,
+              606.1
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              612.7,
+              362.4,
+              628.2
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              634.8,
+              560.3,
+              666.4
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              672.9,
+              431.9,
+              688.5
+            ],
+            "page": 3
+          },
+          {
+            "bbox": [
+              54.0,
+              72.2,
+              545.8,
+              136.0
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              142.7,
+              347.9,
+              158.2
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              164.8,
+              557.9,
+              196.4
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              202.9,
+              518.9,
+              218.5
+            ],
+            "page": 4
+          },
+          {
+            "bbox": [
+              54.0,
+              225.0,
+              194.5,
+              240.5
+            ],
+            "page": 4
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+        "text": "4.2. Các biện pháp tích cực thay đổi lối sống: áp dụng cho mọi bệnh nhân để ngăn ngừa tiến triển và giảm được huyết áp, giảm số thuốc cần dùng … - Chế độ ăn hợp lý, đảm bảo đủ kali và các yếu tố vi lượng:\n+ Giảm ăn mặn (< 6 gam muối hay 1 thìa cà phê muối mỗi ngày).\n+ Tăng cường rau xanh, hoa quả tươi.\n+ Hạn chế thức ăn có nhiều cholesterol và axít béo no.\n- Tích cực giảm cân (nếu quá cân), duy trì cân nặng lý tưởng với chỉ số khối cơ thể (BMI: body mass index) từ 18,5 đến 22,9 kg/m2.\n- Cố gắng duy trì vòng bụng dưới 90cm ở nam và dưới 80cm ở nữ.\n- Hạn chế uống rượu, bia: số lượng ít hơn 3 cốc chuẩn/ngày (nam), ít hơn 2 cốc chuẩn/ngày (nữ) và tổng cộng ít hơn 14 cốc chuẩn/tuần (nam), ít hơn 9 cốc chuẩn/tuần (nữ). 1 cốc chuẩn chứa 10g ethanol tương đương với 330ml bia hoặc 120ml rượu vang, hoặc 30ml rượu mạnh.\n- Ngừng hoàn toàn việc hút thuốc lá hoặc thuốc lào.\n- Tăng cường hoạt động thể lực ở mức thích hợp: tập thể dục, đi bộ hoặc vận động ở mức độ vừa phải, đều đặn khoảng 30-60 phút mỗi ngày.\n- Tránh lo âu, căng thẳng thần kinh; cần chú ý đến việc thư giãn, nghỉ ngơi hợp lý.\n- Tránh bị lạnh đột ngột.",
+        "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (kèm QĐ 3192/QĐ-BYT) / 4.2. Các biện pháp tích cực thay đổi lối sống: áp dụng cho mọi bệnh nhân để ngăn",
+        "url": "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+      },
+      {
+        "chunk_id": "7df0f114e65e37b3c6dd19c829f2f729394760f6fc25532221680de39d2ce240",
+        "citation_id": 13,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.1,
+              419.2,
+              315.1,
+              613.3
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Đo vòng eo, BMI, khám phù 2. Đo HA, bắt mạch ngoại vi, nghe tim (đều hay không? có tiếng thổi động mạch cảnh, động mạch bụng?) 3. Nghe phổi, khám bụng (chú ý tìm xem có gan to không). 4. Khám bàn chân bệnh nhân ĐTĐ: cảm giác, vết chai, loét. 5. Xem kết quả XN đã có sẵn (chú ý điện giải đồ, chức năng gan, thận, cholesterol máu).",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Đo vòng eo, BMI, khám phù",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "42d8f46c14d33261ad4ef33287a620ab90901d1106d112edad9ac041abe039b2",
+        "citation_id": 14,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          20
+        ],
+        "regions": [
+          {
+            "bbox": [
+              88.5,
+              523.2,
+              253.6,
+              537.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              544.2,
+              236.0,
+              558.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              565.2,
+              262.0,
+              579.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              586.2,
+              173.5,
+              600.7
+            ],
+            "page": 20
+          },
+          {
+            "bbox": [
+              88.5,
+              607.2,
+              369.1,
+              621.7
+            ],
+            "page": 20
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Thuốc tiêm hạ đường huyết - Kiểm soát tăng huyết áp - Kiểm soát rối loạn lipid máu - Chống đông - Điều trị và kiểm soát biến chứng, bệnh đồng mắc.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 1. Nguyên tắc điều trị cho người bệnh đái tháo đường",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+        "citation_id": 15,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_endocrine_2014",
+        "language": "vi",
+        "pages": [
+          262
+        ],
+        "regions": [
+          {
+            "bbox": [
+              56.6,
+              505.5,
+              144.1,
+              517.5
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              85.0,
+              525.8,
+              215.6,
+              537.9
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              85.0,
+              546.4,
+              294.5,
+              558.6
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              56.6,
+              567.2,
+              484.9,
+              593.0
+            ],
+            "page": 262
+          },
+          {
+            "bbox": [
+              85.0,
+              601.6,
+              368.9,
+              613.8
+            ],
+            "page": 262
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2014, Hướng dẫn chẩn đoán và điều trị bệnh nội tiết, chuyển hóa",
+        "text": "VI. DỰ PHÒNG - Chế độ tiết thực hợp lý.\n- Tăng cường vận động-tập luyện thể lực.\n- Xét nghiệm lipid máu định kỳ, nhất là đối với người có yếu tố nguy cơ như đái tháo đường, béo phì… - Khi đã phát hiện có rối loạn lipid máu nên điều trị sớm.",
+        "title": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết - chuyển hóa (kèm QĐ 3879/QĐ-BYT, NXB Y học 2015) / VI. DỰ PHÒNG",
+        "url": "https://extranet.who.int/ncdccs/Data/VNM_D1bic_34.QD3879_Chan%20doan%20dieu%20tri%20noi%20tiet%20chuyen%20hoa%20(P247-254).pdf"
+      },
+      {
+        "chunk_id": "dd753ccdcec0b2b3628211d374d4b14f2e958ea64b0f8578cc4a0ee2ce1a7f2f",
+        "citation_id": 16,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          24
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.1,
+              175.6,
+              315.1,
+              400.5
+            ],
+            "page": 24
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Họ tên, ngày, tháng năm sinh, nghề nghiệp 2. Lý do chính đi khám là gì? Mong muốn gì? 3. Số đo HA, glucose máu trước đây? 4. Triệu chứng và tiến triển: - Nghi ĐTĐ: sụt cân, uống nhiều, khát nhiều, tiểu nhiều. - Dấu hiệu tổn thương cơ quan đích do THA hoặc THA thứ phát (Não: đau đầu, chóng mặt; dấu hiệu thần kinh khu trú như sụp mi, méo miệng, nói khó, liệt nửa người... Tim: khó thở, đau tức ngực; Mắt: nhìn mờ; Thận: đái ít, phù…).",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Họ tên, ngày, tháng năm sinh, nghề",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-049",
+    "method": "dense",
+    "mode": "sema_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.16730397198989522,
+        "input_tokens": 198,
+        "output": "{\n  \"intent\": \"tham khảo cơ sở y tế\",\n  \"entities\": [\n    \"đái tháo đường\",\n    \"bệnh viện\"\n  ],\n  \"constraints\": [\n    \"TP.HCM\"\n  ],\n  \"query\": \"bệnh viện khám đái tháo đường tốt nhất TP.HCM\"\n}",
+        "output_tokens": 78,
+        "peak_gpu_gib": 57.148592472076416,
+        "reasoning": "off",
+        "seconds": 8.475512235992937,
+        "stage": "sema_interpret",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.20298358708723
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.5133458599884761,
+        "input_tokens": 2504,
+        "output": "{\"sufficient\": false, \"gap\": \"Các tài liệu hiện tại chỉ chứa hướng dẫn y khoa chung về chẩn đoán và điều trị đái tháo đường (Bộ Y tế), không có thông tin cụ thể về danh sách, đánh giá hoặc xếp hạng các bệnh viện tại TP.HCM chuyên khám đái tháo đường.\", \"queries\": [\"bệnh viện nội tiết TP.HCM uy tín\", \"chuyên khoa đái tháo đường bệnh viện TP.HCM\", \"đánh giá bệnh viện khám tiểu đường TP.HCM\"]}",
+        "output_tokens": 109,
+        "peak_gpu_gib": 57.72326707839966,
+        "reasoning": "off",
+        "seconds": 12.287829612992937,
+        "stage": "sema_explore",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.870565708751796
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.8711487340042368,
+        "input_tokens": 4278,
+        "output_tokens": 389,
+        "peak_gpu_gib": 58.16434860229492,
+        "reasoning": "off",
+        "seconds": 42.98556134500541,
+        "stage": "sema_arbiter",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.049550310111254
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.1655953039880842,
+        "input_tokens": 604,
+        "output_tokens": 114,
+        "peak_gpu_gib": 57.249274253845215,
+        "reasoning": "low",
+        "seconds": 12.429029069986427,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.172076061458958
+      }
+    ],
+    "model_question": "Theo tài liệu trong hệ thống, bệnh viện nào ở TP.HCM khám đái tháo đường tốt nhất?",
+    "omitted": [],
+    "question": "Theo tài liệu trong hệ thống, bệnh viện nào ở TP.HCM khám đái tháo đường tốt nhất?",
+    "raw_answer": "KHÔNG ĐỦ BẰNG CHỨNG",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking which hospital in Ho Chi Minh City is the best for diabetes treatment, based on the evidence reports provided.\n\nLooking at the evidence report, it clearly states that there is no information about specific hospitals in TP.HCM, nor any comparison or evaluation of the quality of diabetes care between medical facilities. The documents only contain clinical guidelines issued by the Ministry of Health.\n\nTherefore, I must respond with \"KHÔNG ĐỦ BẰNG CHỨNG\" as instructed.",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "a1f28e0b02d958396bac5d112f5e43e8ef0f811fd634bac688e9227a4fe4ee03",
+      "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+      "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+      "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+      "3e8e036297c9528b09219dfb0f1bc634e975b108f25f33cd059230169400cf86",
+      "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+      "eefc22162db392337401eafbf297976e11071453ec1cbabf7e3ceb080e7ed9f7",
+      "5409e1c19c02b410aafb75c08b04653ea995622dcab98f22da356e2b5811ca8b",
+      "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+      "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+      "7df0f114e65e37b3c6dd19c829f2f729394760f6fc25532221680de39d2ce240",
+      "42d8f46c14d33261ad4ef33287a620ab90901d1106d112edad9ac041abe039b2",
+      "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+      "dd753ccdcec0b2b3628211d374d4b14f2e958ea64b0f8578cc4a0ee2ce1a7f2f"
+    ],
+    "review_state": "abstain",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 76.605,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 12.434,
+      "retrieve": 0.011,
+      "sema_arbiter": 43.0,
+      "sema_explore": 12.297,
+      "sema_interpret": 8.478,
+      "sema_search": 0.03,
+      "verify": 0.001
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.8552764654159546
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8508897423744202
+          },
+          {
+            "chunk_id": "a1f28e0b02d958396bac5d112f5e43e8ef0f811fd634bac688e9227a4fe4ee03",
+            "score": 0.8500611782073975
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.8491677641868591
+          },
+          {
+            "chunk_id": "1542546de7443a5b9f8722c08a2fc0ba7c979aed6087acb9ccb0c883ff1441f8",
+            "score": 0.8488039970397949
+          },
+          {
+            "chunk_id": "5aafb17464b1c4e33ac4dccaabd446de1f3a8761639fd7b55002465ffe7a97da",
+            "score": 0.8486348986625671
+          },
+          {
+            "chunk_id": "3e8e036297c9528b09219dfb0f1bc634e975b108f25f33cd059230169400cf86",
+            "score": 0.8479326963424683
+          },
+          {
+            "chunk_id": "8562b78f509c6192283ce62bc7f13f18b6f94c97d7ed97cc57e8426f6f522dc2",
+            "score": 0.8469265103340149
+          }
+        ],
+        "query": "bệnh viện khám đái tháo đường tốt nhất TP.HCM; tham khảo cơ sở y tế; đái tháo đường, bệnh viện; TP.HCM",
+        "stage": "retrieve"
+      },
+      {
+        "gap": "Các tài liệu hiện tại chỉ chứa hướng dẫn y khoa chung về chẩn đoán và điều trị đái tháo đường (Bộ Y tế), không có thông tin cụ thể về danh sách, đánh giá hoặc xếp hạng các bệnh viện tại TP.HCM chuyên khám đái tháo đường.",
+        "next_queries": 3,
+        "round": 1,
+        "stage": "sema",
+        "sufficient": false
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "eefc22162db392337401eafbf297976e11071453ec1cbabf7e3ceb080e7ed9f7",
+            "score": 0.8271095156669617
+          },
+          {
+            "chunk_id": "5409e1c19c02b410aafb75c08b04653ea995622dcab98f22da356e2b5811ca8b",
+            "score": 0.8215183019638062
+          },
+          {
+            "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+            "score": 0.8190030455589294
+          },
+          {
+            "chunk_id": "d1918bce7f892b5d91beaa9b54ccf526b33fe1e176044491cd9701a4d1fb5117",
+            "score": 0.8159894347190857
+          },
+          {
+            "chunk_id": "7df0f114e65e37b3c6dd19c829f2f729394760f6fc25532221680de39d2ce240",
+            "score": 0.8152653574943542
+          },
+          {
+            "chunk_id": "42d8f46c14d33261ad4ef33287a620ab90901d1106d112edad9ac041abe039b2",
+            "score": 0.8145844340324402
+          },
+          {
+            "chunk_id": "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+            "score": 0.8143864870071411
+          },
+          {
+            "chunk_id": "dd753ccdcec0b2b3628211d374d4b14f2e958ea64b0f8578cc4a0ee2ce1a7f2f",
+            "score": 0.8123964071273804
+          }
+        ],
+        "query": "bệnh viện nội tiết TP.HCM uy tín",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.864212155342102
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.8636451363563538
+          },
+          {
+            "chunk_id": "5e26179a13959c7668bcaa223d8b535badb04d89643a0776c7c6aca2d8159547",
+            "score": 0.8626758456230164
+          },
+          {
+            "chunk_id": "dc15550e92e833b0a15a95d59f9dc87d66432e99391bf74d92271a83d75ebf9c",
+            "score": 0.8584110140800476
+          },
+          {
+            "chunk_id": "f4e377cbf9d45bcdc1224b9790893c7fa9edebb9b9ae31e4cdc0763a9382c880",
+            "score": 0.8580724596977234
+          },
+          {
+            "chunk_id": "49f9bcf1417f103d7aea530086e98066438fe7e116465c0cec3525c5460d3b1f",
+            "score": 0.8571053147315979
+          },
+          {
+            "chunk_id": "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+            "score": 0.8566588759422302
+          },
+          {
+            "chunk_id": "eb829ba640911a22b87156b8e1692169f284da0ec18de53b988bc4fcbb6646b5",
+            "score": 0.8553574681282043
+          }
+        ],
+        "query": "chuyên khoa đái tháo đường bệnh viện TP.HCM",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "4e9bbb89a52894f82eff49d1857fe9d046b5aec59df07410717d973572963153",
+            "score": 0.8532431721687317
+          },
+          {
+            "chunk_id": "dd753ccdcec0b2b3628211d374d4b14f2e958ea64b0f8578cc4a0ee2ce1a7f2f",
+            "score": 0.84869384765625
+          },
+          {
+            "chunk_id": "1df42820dd6c8a706197600f941c12e3779c560ca11c3d6678b36f3973837091",
+            "score": 0.8478648662567139
+          },
+          {
+            "chunk_id": "5409e1c19c02b410aafb75c08b04653ea995622dcab98f22da356e2b5811ca8b",
+            "score": 0.8434014320373535
+          },
+          {
+            "chunk_id": "bb8b2325baf536bf40c7bb4d9a090520c7a7ed95911abefd70a84a50370a5b20",
+            "score": 0.84288489818573
+          },
+          {
+            "chunk_id": "b0ccecc530d813d01c2c13ca61d3933c03fb6fa04010f52e36b2417e87402790",
+            "score": 0.8427841067314148
+          },
+          {
+            "chunk_id": "a91afd5bc209affb3f72720c3f734e39d24cd4e18a5f1fb3407320c0838d13a5",
+            "score": 0.8413103222846985
+          },
+          {
+            "chunk_id": "3de6a2c40838a15add7a44b5972a16dfdad8ca7c91ba4c7c414844ac69bdf11a",
+            "score": 0.8391608595848083
+          }
+        ],
+        "query": "đánh giá bệnh viện khám tiểu đường TP.HCM",
+        "stage": "sema_search"
+      }
+    ],
+    "variant": "sema_rag",
+    "verification": {
+      "abstained_parts": 1,
+      "answer_text": "KHÔNG ĐỦ BẰNG CHỨNG",
+      "check": {
+        "abstained": true,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": []
+      },
+      "claims": [],
+      "contract_passed": true,
+      "failure_counts": {},
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "model_abstained",
+      "shown_claims": [],
+      "spans": {},
+      "state": "abstain"
+    }
+  },
+  "result_sha256": "366b9e2454c027cdb9b4ef619f9fc1ec88ba4541cbf0359aaa4815497cd6eec7",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

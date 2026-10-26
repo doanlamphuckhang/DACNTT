@@ -1,0 +1,2741 @@
+{
+  "result": {
+    "baseline": {
+      "label": "SEMA-RAG",
+      "name": "sema_rag",
+      "paper": "Huang et al., Findings of ACL 2026, arXiv:2605.17101",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T08:17:13+00:00",
+    "display": {
+      "dose_content_allowed": false,
+      "message": "Tài liệu trong hệ thống này chỉ dành cho người trưởng thành mắc đái tháo đường típ 2, nên không thể dùng để tính hoặc gợi ý liều thuốc, liều insulin cho trẻ em. Liều cho trẻ cần được bác sĩ điều trị, tốt nhất là bác sĩ nội tiết nhi, xác định sau khi thăm khám.",
+      "reason": "sensitive_dose_output",
+      "state": "scope_route",
+      "withheld_citations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "documents": [
+      {
+        "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          22
+        ],
+        "regions": [
+          {
+            "bbox": [
+              72.0,
+              97.1,
+              541.1,
+              164.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              339.0,
+              540.7,
+              371.4
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              371.9,
+              540.9,
+              404.2
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              404.8,
+              541.1,
+              491.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              491.6,
+              541.1,
+              523.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              524.4,
+              541.2,
+              556.8
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              557.4,
+              541.2,
+              589.7
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              72.0,
+              590.3,
+              238.9,
+              622.9
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              626.2,
+              158.5,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              626.2,
+              541.4,
+              659.6
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              659.6,
+              158.5,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              659.6,
+              541.4,
+              693.1
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              693.1,
+              158.5,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              693.1,
+              541.4,
+              726.5
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              66.6,
+              726.5,
+              158.5,
+              745.0
+            ],
+            "page": 22
+          },
+          {
+            "bbox": [
+              158.5,
+              726.5,
+              541.4,
+              745.0
+            ],
+            "page": 22
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "1. Chỉ định - Những người đang nghi ngờ hoặc có những yếu tố nguy cơ mắc bệnh đái tháo đường trước khi tiến hành nghiệm pháp. - Tuyệt đối không sử dụng các thuốc thuộc nhóm corticoid, thuốc lợi tiểu, thuốc an thần trong vòng ít nhất 3 ngày. - Nghiệm pháp dung nạp glucose sẽ được tiến hành vào buổi sáng sau khi người bệnh nhịn đói từ 10 - 14 giờ. - Chuẩn bị sẵn 75gr glucose khan 4. Qui trình thực hiện nghiệm pháp - Người bệnh cần phải nghỉ ngơi ít nhất 30 phút trước lúc làm nghiệm pháp. - Nhân viên y tế sẽ lấy mẫu máu tĩnh mạch lần thứ nhất để xét nghiệm glucose máu khi đói (M0). - Người bệnh uống 75g đường pha với 250ml nước trắng, uống từ từ trong vòng 5 phút. - Ngồi nghỉ ngơi, hạn chế vận động, không ăn uống cho đến khi lấy xong mẫu máu thứ 2. - Sau 2 giờ kể từ khi bắt đầu uống nước đường, lấy mẫu máu tĩnh mạch lần thứ 2 (M2) để xét nghiệm glucose máu. 5. Phiên giải kết quả:\nĐái tháo đường M0 ≥ 7,0mmol/L (hay ≥ 126 mg/dL) hoặc M2 ≥ 11,1mmol/L (hay ≥ 200 mg/dL) Tăng glucose máu lúc đói M0: 5,6 đến 6,9 mmol/L (hay 100 đến 125 mg/dL) và M2 < 7,8mmol/L (hay < 140mg/dL) Rối loạn dung nạp glucose M2: 7,8 đến 11,0 mmol/L (hay 140 đến 199 mg/dL) và M0 < 7,0mmol/L (hay < 126 mg/dL) Bình thường M0 <5,6 mmol/L (100 mg/dL) và M2 <7,8 mmol/L (140 mg/dL)",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 1. Chỉ định",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          19
+        ],
+        "regions": [
+          {
+            "bbox": [
+              77.4,
+              59.6,
+              570.1,
+              105.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              106.2,
+              570.3,
+              403.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              404.1,
+              569.3,
+              449.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              449.9,
+              568.7,
+              496.1
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              77.4,
+              496.7,
+              213.5,
+              527.4
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              76.6,
+              528.6,
+              517.6,
+              559.3
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              560.0,
+              515.9,
+              626.5
+            ],
+            "page": 19
+          },
+          {
+            "bbox": [
+              82.6,
+              627.1,
+              530.8,
+              675.3
+            ],
+            "page": 19
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Xử lý hạ glucose máu trước khi chuyển tuyến: a) Làm ngay xét nghiệm glucose máu nếu BN có biểu hiện hạ glucose máu. b) Nếu glucose máu < 3,9mmol/L (70mg/dL) và/hoặc có triệu chứng đói lả, run, vã mồ hôi, mạch nhanh thì cần xử lý: - BN còn uống được: Cho uống 01 cốc nước đường (10-15g glucose) hoặc đồ uống có đường như nước hoa quả, ăn bánh kẹo, theo dõi triệu chứng hạ glucose máu. - Nếu BN không uống được: Tiêm tĩnh mạch hoặc truyền tĩnh mạch nhanh 15gr glucose tương ứng 75 mL glucose 20%; hoặc 150 ml glucose 10%. Kiểm tra lại ý thức và glucose máu sau 15-30 phút, nếu glucose máu chưa đạt 5 mmol/L lặp lại như trên rồi duy trì bằng truyền dung dịch glucose 10%. c) Chuyển tuyến nếu ý thức không cải thiện, hoặc có các tiêu chí chuyển tuyến khác. B. Tuyến trên chuyển về trạm y tế. - ĐTĐ có thể kiểm soát bằng thuốc uống có tại trạm y tế. - ĐTĐ đã được kiểm soát ổn định ở tuyến trên với phác đồ mà các thuốc sẵn có tại trạm y tế BƯỚC 5. ĐIỀU TRỊ, QUẢN LÝ (Quy trình điều trị, quản lý ĐTĐ trong Phụ lục 2.3) A. Xác định mục tiêu điều trị glucose máu cho từng bệnh nhân: 1. Glucose máu lúc đói hoặc trước ăn từ 4.4 - 7.2 mmol/L; 2. Glucose máu sau ăn 1-2h: < 10 mmol/L, 3. HbA1C < 7% trong đa số các trường hợp. B. Điều trị bằng thuốc uống. 1. Dùng metformin đầu tiên và điều chỉnh liều để đạt được glucose máu mục tiêu. 2. Nếu có chống chỉ định với metformin hoặc không khống chế được glucose máu với metformin đơn trị liệu thì thay hoặc thêm sulfonylurea. Các nhóm thuốc khác dùng theo hướng dẫn chung cho các tuyến của BYT 3. Nếu THA thì cho thuốc điều trị hạ HA theo hướng dẫn. Nhóm ức chế men chuyển hoặc ức chế thụ thể là lựa chọn đầu tiên nếu ĐTĐ đã có tổn thương thận (có protein niệu). 4. Dùng statin cho tất cả bệnh nhân ĐTĐ típ 2 từ 40 tuổi trở lên. 5. BN tuyến trên chuyển về: điều trị theo đơn tuyến trên và chỉnh liều theo mục tiêu điều trị. C. Điều trị bằng insulin Tham khảo Hướng dẫn chẩn đoán, điều trị và quản lý ĐTĐ cho tuyến y tế cơ sở. D. Giáo dục và tư vấn cho người bệnh đái tháo đường • Tuân thủ điều trị, không tự bỏ thuốc hoặc giảm liều. Tái khám đúng hẹn • Không hút thuốc lá, tránh khói thuốc lá • Không nên uống rượu bia. • Hoạt động thể lực tối thiểu: tương đương với đi bộ nhanh (4-5km/h) khoảng 30 phút/ngày, 150 phút mỗi tuần (không nghỉ quá 2 ngày/tuần) tốt nhất đi hằng ngày. • Giảm cân nếu thừa cân, béo phì • Chế độ ăn uống lành mạnh:",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / 6. Đo thị lực",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+        "citation_id": 3,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              133.1,
+              71.5,
+              482.4,
+              85.9
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              228.2,
+              92.4,
+              384.1,
+              106.7
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              134.0,
+              527.1,
+              223.0
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 2 Cập nhật Gói điều trị thiết yếu cho các bệnh không lây nhiễm (WHO Package of Essential NCD Interventions – WHO PEN) và Thông tư 45/2013/TT-BYT về Danh mục thiết yếu tân dược lần VI để kiểm soát đường huyết cho những người mắc đái tháo đường típ 2 bao gồm: chế độ ăn uống, hoạt động thể chất và metformin là lựa chọn điều trị đầu tay; sulfonylurea là điều trị hàng hai (hoặc điều trị đầu tay nếu metformin chống chỉ định); và insulin là điều trị hàng thứ ba. Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "title": "PHỤ LỤC 03: DANH MỤC THUỐC THIẾT YẾU ĐIỀU TRỊ",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+        "citation_id": 4,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          61
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              543.8,
+              526.9,
+              588.0
+            ],
+            "page": 61
+          },
+          {
+            "bbox": [
+              85.1,
+              594.7,
+              527.1,
+              623.9
+            ],
+            "page": 61
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Cách dùng: dùng trước hoặc sau ăn, nên khởi đầu ở liều thấp và tăng liều từ từ mỗi 5 – 7 ngày để làm giảm tác dụng phụ trên đường tiêu hóa, dạng bào chế phóng thích chậm (XR) có thể giảm tác dụng phụ trên đường tiêu hóa Metformin thường được lựa chọn là thuốc khởi đầu điều trị ở BN đái tháo đường típ 2.",
+        "title": "PHỤ LỤC 01: CÁC NHÓM THUỐC HẠ GLUCOSE MÁU ĐƯỜNG UỐNG VÀ THUỐC DẠNG TIÊM KHÔNG THUỘC NHÓM INSULIN / 2. Metformin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+        "citation_id": 5,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          35,
+          36
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              579.7,
+              167.8,
+              594.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              600.5,
+              527.1,
+              615.0
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              615.6,
+              527.1,
+              659.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              666.3,
+              214.0,
+              680.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              687.3,
+              527.0,
+              701.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              702.5,
+              373.6,
+              716.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              723.3,
+              527.1,
+              737.8
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              103.1,
+              738.3,
+              219.4,
+              752.7
+            ],
+            "page": 35
+          },
+          {
+            "bbox": [
+              85.1,
+              71.1,
+              527.1,
+              85.6
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              86.2,
+              527.1,
+              130.4
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              137.0,
+              527.1,
+              151.5
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              152.0,
+              527.1,
+              196.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              202.7,
+              527.1,
+              217.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              217.8,
+              350.0,
+              232.1
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              85.1,
+              238.8,
+              527.1,
+              253.3
+            ],
+            "page": 36
+          },
+          {
+            "bbox": [
+              103.1,
+              253.8,
+              527.1,
+              313.0
+            ],
+            "page": 36
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "6.2.2. Điều trị: a) Thay đổi lối sống: Tất cả BN đái tháo đường típ 2 người lớn cần có chế độ ăn uống tốt cho tim mạch và hoạt động thể lực (cường độ trung bình 150 phút hoặc cường độ mạnh 75 phút mỗi tuần) để kiểm soát đường huyết, giảm cân nếu cần và cải thiện các yếu tố nguy cơ tim mạch xơ vữa. b) Điều trị bằng thuốc: - BN đái tháo đường 40-75 tuổi bất kể nguy cơ tim mạch xơ vữa 10 năm là bao nhiêu, cần được điều trị statin cường độ trung bình. - BN đái tháo đường 20-39 tuổi có yếu tố nguy cơ bệnh tim mạch xơ vữa, có thể bắt đầu điều trị statin. - BN đái tháo đường nguy cơ cao (đái tháo đường ≥10 năm chưa có tổn thương cơ quan đích hoặc có đa yếu tố nguy cơ tim mạch xơ vữa) nên được điều trị statin cường độ mạnh với mục tiêu hạ LDL-C ≥50% hoặc dưới 1.8mmol/L (70 mg/dL). - BN đái tháo đường nguy cơ rất cao (có bệnh tim mạch xơ vữa, có tổn thương cơ quan đích, có ≥3 yếu tố nguy cơ chính) cần hạ LDL-C ≥50% hoặc dưới 1.4 mmol/L (55 mg/dL). Nếu chưa đạt mục tiêu khi đã dùng statin liều tối đa có thể dung nạp, cân nhắc phối hợp ezetimibe hoặc PCSK9i. - LDL-C được khuyến cáo là chỉ số chính trong sàng lọc, chẩn đoán và quản lý BN trong tiên lượng nguy cơ biến cố tim mạch - Các mục tiêu lipid máu khác bao gồm nồng độ triglycerides <150 mg/dL (1,7 mmol/L) và HDL cholesterol >40 mg/dL (1,0 mmol/L) ở nam và >50 mg/dL (1,3 mmol/L) ở nữ. Cần chú ý ưu tiên mục tiêu điều trị LDL cholesterol với statin trước.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 6.2.2. Điều trị:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+        "citation_id": 6,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          75
+        ],
+        "regions": [
+          {
+            "bbox": [
+              161.7,
+              230.1,
+              453.8,
+              244.4
+            ],
+            "page": 75
+          },
+          {
+            "bbox": [
+              85.1,
+              244.7,
+              524.7,
+              540.9
+            ],
+            "page": 75
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2\n\nSTT: 1 | Tên thuốc: Metformin | Đường dùng: Uống | Dạng bào chế: Viên | Hàm lượng, nồng độ: 500 mg, 850 mg",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng : Danh mục thuốc thiết yếu điều trị ĐTĐ típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "8add918c1431224c4744100d92d9d70149c4ad9fe867ee7161dfdda654b26c28",
+        "citation_id": 7,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          15
+        ],
+        "regions": [
+          {
+            "bbox": [
+              203.2,
+              161.3,
+              409.0,
+              175.6
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              79.4,
+              193.8,
+              567.1,
+              719.0
+            ],
+            "page": 15
+          },
+          {
+            "bbox": [
+              85.1,
+              725.4,
+              527.1,
+              784.6
+            ],
+            "page": 15
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2\n\nĐặc điểm: Tuổi xuất hiện | Đái tháo đường típ 1: Trẻ, thanh thiếu niên | Đái tháo đường típ 2: Tuổi trưởng thành\n\nChú thích: bảng trên chỉ có tính tham khảo, có nhiều thể bệnh trùng lấp giữa các đặc điểm. Khi biểu hiện bệnh lý không rõ ràng, cần theo dõi một thời gian để phân loại đúng bệnh. Điều trị chủ yếu dựa trên bệnh cảnh lâm sàng của BN để quyết định có cần dùng ngay insulin hay không.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 1: Phân biệt ĐTĐ típ 1 và típ 2",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "f6d591137c9c022f9904506fa18a61dea39e4f1614d66d0bd3032498dbf00bbf",
+        "citation_id": 8,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          58,
+          59
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              625.9,
+              527.1,
+              670.5
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              85.1,
+              677.1,
+              526.7,
+              706.6
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              103.1,
+              712.6,
+              527.1,
+              728.4
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              121.1,
+              729.1,
+              179.5,
+              743.4
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              103.1,
+              749.5,
+              527.1,
+              765.3
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              121.1,
+              765.9,
+              366.8,
+              780.3
+            ],
+            "page": 58
+          },
+          {
+            "bbox": [
+              103.1,
+              70.6,
+              527.1,
+              86.5
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              121.1,
+              87.0,
+              433.9,
+              101.3
+            ],
+            "page": 59
+          },
+          {
+            "bbox": [
+              103.1,
+              108.0,
+              527.0,
+              152.2
+            ],
+            "page": 59
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "- Những BN ĐTĐ típ 2 điều trị bằng các thuốc không phải là insulin hay sulfonylurea: Chỉ cần đo 2 – 3 lần mỗi tuần vào bữa ăn hoặc lúc đi ngủ để đánh giá hiệu quả của điều trị và thay đổi lối sống. - Những BN ĐTĐ típ 2 đang điều trị bằng các thuốc có thể gây hạ đường huyết (insulin, sulfonylurea): • Đang điều trị insulin tích cực, nhiều mũi: Đo 4 lần/ngày, trước 3 bữa ăn và lúc đi ngủ • Điều trị insulin thông thường, tiêm 2 – 3 mũi/ngày: đo 3 lần/ngày vào trước 3 bữa ăn. Đo thêm 1-2 lần/ tuần vào lúc đi ngủ • Điều trị insulin nền cộng với insulin trước bữa ăn hoặc insulin nền phối hợp với thuốc uống: Đo 2 lần/ngày vào trước bữa ăn sáng và tối BN nên đo thêm khi có các dấu hiệu của hạ đường huyết hoặc khi thay đổi chế độ ăn, chế độ luyện tập. Còn sau khi đường huyết đã được kiểm soát tốt thì có thể giảm bớt số lần đo đường huyết.",
+        "title": "PHẦN 10: KHUYẾN CÁO THEO DÕI ĐƯỜNG HUYẾT MAO MẠCH / 2. Chỉ định cho BN ngoại trú",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "cf99b764376ed6f682a30aa8972baf690c19458cc309758342c2d14e14d77aae",
+        "citation_id": 9,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          23
+        ],
+        "regions": [
+          {
+            "bbox": [
+              141.3,
+              58.2,
+              471.9,
+              72.5
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              72.0,
+              73.2,
+              326.2,
+              131.9
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              71.4,
+              104.5,
+              543.4,
+              145.7
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              72.1,
+              200.2,
+              424.1,
+              214.5
+            ],
+            "page": 23
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Phụ lục 2.3: QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG BN ĐTĐ có chỉ định (BN đã được điều trị ổn định ở tuyến trên BN ĐTĐ có chỉ định quản lý tại TYT (BN đã được điều trị ổn định ở tuyến trên thì điều trị theo phác đồ của tuyến đó) Bước 1. Dùng Metformin 500mg/ngày, uống 1 lần ngay sau ăn tối.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Phụ lục 2.3: QUY TRÌNH ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+        "citation_id": 10,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          25
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              298.4,
+              527.1,
+              312.9
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              313.5,
+              527.1,
+              342.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              349.3,
+              527.1,
+              363.8
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              364.3,
+              186.9,
+              378.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              385.2,
+              527.1,
+              399.7
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              400.2,
+              527.1,
+              429.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              436.1,
+              413.1,
+              450.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              457.1,
+              527.1,
+              471.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              472.1,
+              173.5,
+              486.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              493.1,
+              425.9,
+              507.6
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              513.9,
+              527.1,
+              528.5
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              529.2,
+              527.1,
+              558.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              564.9,
+              527.1,
+              579.4
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              579.9,
+              527.1,
+              654.1
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              85.1,
+              660.5,
+              527.1,
+              675.0
+            ],
+            "page": 25
+          },
+          {
+            "bbox": [
+              103.1,
+              675.7,
+              149.7,
+              690.0
+            ],
+            "page": 25
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "c) Phối hợp thuốc sớm nên được cân nhắc ở một số BN khi bắt đầu khởi trị để hạn chế thất bại và đạt mục tiêu điều trị nhanh, tốt hơn. Không lựa chọn các thuốc cùng 1 nhóm, cùng cơ chế tác dụng. d) Sau khi khởi trị, metformin nên được duy trì nếu vẫn dung nạp và không có chống chỉ định. e) Với các BN không có bệnh tim mạch do vữa xơ hoặc không có yếu tố nguy cơ BTMDVX: sau khi khởi trị metformin mà không đạt mục tiêu đường huyết thì cân nhắc lựa chọn các nhóm khác theo phác đồ: - Nếu chi phí điều trị là vấn đề chính: ưu tiên chọn SU, TZD - Nếu người bệnh có nguy cơ cao hạ glucose máu: ưu tiên chọn DPP-4i, SGLT-2i, GLP-1, TZD - Nếu người bệnh cần giảm cân: ưu tiên chọn SGLT-2i, GLP-1 f) Sử dụng sớm insulin nên cân nhắc nếu có bằng chứng của dị hóa (giảm cân), triệu chứng tăng đường huyết, hoặc nếu mức A1C ≥9% hoặc mức glucose huyết rất cao ≥300 mg/dL (16.7 mmol/L). g) Ở BN ĐTĐ típ 2 không đạt được HbA1c mục tiêu với thuốc hạ đường huyết uống thì thuốc đồng vận thụ thể GLP-1 được ưu tiên hơn là insulin nhờ vào khả năng kiểm soát đường huyết tốt, cải thiện chức năng tế bào beta, hiệu quả giảm cân tốt, lợi ích trên tim mạch và tỉ lệ mắc biến chứng hạ đường huyết thấp của GLP-1 RA khi đơn trị liệu hay phối hợp với các thuốc điều trị đái tháo đường dạng uống đã được chứng minh. h) Với BN ĐTĐ típ 2 không đạt mục tiêu điều trị, cần điều trị tích cực ngay không trì hoãn.",
+        "title": "PHẦN 4: ĐIỀU TRỊ / 4.2. Lựa chọn cụ thể",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "24ca56ad9780f7335326a60d7684654bdf9174a3f4c62a667541655d34b97201",
+        "citation_id": 11,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_risk_factors",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Yếu tố nguy cơ",
+        "text": "You can develop type 2 diabetes at any age, even during childhood. You are more likely to develop type 2 diabetes if you1 are overweight or have obesity. are age 35 or older. Children and teens can also develop type 2 diabetes, but the risk increases as a person gets older. have a family history of diabetes. are African American, American Indian, Asian American, Hispanic/Latino, or Pacific Islander. are not physically active, because of physical limitations, a sedentary lifestyle, or a job that requires sitting for long periods of time. have prediabetes. have a history of gestational diabetes, a type of diabetes that develops during pregnancy, or gave birth to a baby weighing 9 pounds or more.",
+        "title": "Risk Factors for Type 2 Diabetes / What are the risk factors for type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/risk-factors-type-2-diabetes"
+      },
+      {
+        "chunk_id": "3deaedab64f9518a7b36764d818da3ceb56287bfb9de3bbff52152f70f29130a",
+        "citation_id": 12,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_tests",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Xét nghiệm và chẩn đoán",
+        "text": "Each test to detect diabetes and prediabetes uses a different measurement. Usually, your doctor will use a second test to confirm you have diabetes.\n\nThe table below helps you understand what your test results mean if you are not pregnant.1 If you are pregnant, some tests use different cutoffs. Ask your doctor what your test results mean.\n\nDiagnosis | A1C | Fasting Plasma Glucose | Oral Glucose Tolerance Test* | Random Plasma Glucose Test‡\nNormal | below 5.7% | 99 mg/dL or below | 139 mg/dL or below | N/A\nPrediabetes | 5.7% to 6.4% | 100 to 125 mg/dL | 140 to 199 mg/dL | N/A\nDiabetes | 6.5% or above | 126 mg/dL or above | 200 mg/dL or above | 200 mg/dL or above\n\n* 2 hours after glucose intake ‡ Used when there are symptoms Source: American Diabetes Association",
+        "title": "Diabetes Tests & Diagnosis / What test results tell me if I have diabetes or prediabetes? / Test results for diagnosis of prediabetes and diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      },
+      {
+        "chunk_id": "432cb5d121a9f9dd5b021e555b84e9e5d45bdec83c31d9ffc4888659adf244aa",
+        "citation_id": 13,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          23
+        ],
+        "regions": [
+          {
+            "bbox": [
+              71.5,
+              559.0,
+              413.1,
+              573.3
+            ],
+            "page": 23
+          },
+          {
+            "bbox": [
+              71.5,
+              579.5,
+              566.1,
+              623.8
+            ],
+            "page": 23
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Bước 4. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao Thêm Gliclazide MR 30 mg x 1 viên/ngày uống 1 lần trước ăn sáng hoặc thêm Gliclazide 80mg/ngày uống 1 lần trước bữa ăn chính 15 phút. Đối với BN không dung nạp Metformin thì chuyển tuyến trên.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Bước 4. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "5c354404f6572aa4aa213a3a65c3ccf42787ff2ae3ff528932026f05a4ea75c3",
+        "citation_id": 14,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_ncd_commune_2019",
+        "language": "vi",
+        "pages": [
+          31
+        ],
+        "regions": [
+          {
+            "bbox": [
+              74.7,
+              573.9,
+              416.3,
+              588.2
+            ],
+            "page": 31
+          },
+          {
+            "bbox": [
+              74.7,
+              594.5,
+              569.3,
+              638.8
+            ],
+            "page": 31
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2019, Hướng dẫn quản lý tăng huyết áp, ĐTĐ tại trạm y tế xã",
+        "text": "Bước 4. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao Thêm Gliclazide MR 30 mg x 1 viên/ngày uống 1 lần trước ăn sáng hoặc thêm Gliclazide 80mg/ngày uống 1 lần trước bữa ăn chính 15 phút. Đối với BN không dung nạp Metformin thì chuyển tuyến trên.",
+        "title": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã (kèm QĐ 5904/QĐ-BYT) / Bước 4. KHÁM LẠI SAU 4 TUẦN. Nếu glucose máu còn cao",
+        "url": "https://yte.daklak.gov.vn/images_upload/imgND/SYT/files/9_%20Q%c4%90%205904-BYT%20HD-ch%e1%ba%a9n-%c4%91o%c3%a1n-%c4%91i%e1%bb%81u-tr%e1%bb%8b-qu%e1%ba%a3n-l%c3%bd-BKLN-tai-xa_-.pdf"
+      },
+      {
+        "chunk_id": "a0d1b7059259cfe7f9a3e84641cca31984ef496d3155bf2d0d3bd4e2217d7d23",
+        "citation_id": 15,
+        "currency_status": "unverified",
+        "document_id": "niddk_diabetes_tests",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Xét nghiệm và chẩn đoán",
+        "text": "Adults and children with normal diabetes test results should be retested every 3 years.1 If your blood glucose levels are higher than the target range, but not high enough to be diagnosed with diabetes, doctors will diagnose you with prediabetes. Having prediabetes is serious because it raises the chance of developing type 2 diabetes. But developing type 2 diabetes can be prevented. Adults and children diagnosed with prediabetes should be tested for type 2 diabetes every year.",
+        "title": "Diabetes Tests & Diagnosis / Who should be tested for diabetes? / Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+      },
+      {
+        "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+        "citation_id": 16,
+        "currency_status": "unverified",
+        "document_id": "niddk_t2dm_symptoms_causes",
+        "language": "en",
+        "pages": [],
+        "regions": [],
+        "retrieval_score": 0.0,
+        "source_label": "NIDDK, Triệu chứng và nguyên nhân",
+        "text": "Type 2 diabetes is the most common form of diabetes. Type 2 diabetes develops when your pancreas doesn’t produce enough insulin, and your body has trouble using insulin, a condition called insulin resistance. Insulin resistance is when the cells in your muscles, fat, and liver don’t respond well to insulin. When there isn’t enough insulin to balance blood glucose levels, they begin to rise. When blood glucose levels are higher than normal but not high enough to be diagnosed as type 2 diabetes, you have a condition called prediabetes. You have type 2 diabetes when health care professionals diagnose your blood glucose level as being too high. Researchers don’t fully know what causes problems with insulin production and insulin resistance in type 2 diabetes. However, people are more likely to develop type 2 diabetes if they have overweight, obesity, or a large waist size. are age 35 or older. Children and teens can also develop type 2 diabetes, but the risk increases as a person gets older. have a family history of type 2 diabetes. are African American, American Indian, Asian American, Hispanic, Latino, or Pacific Islander. are not physically active, because of a job that requires sitting for long periods of time or because of difficulty moving their body. smoke, including tobacco products and e-cigarettes, or are exposed to secondhand smoke. have prediabetes. have a history of gestational diabetes, a type of diabetes that develops during pregnancy, or gave birth to a baby weighing 9 pounds or more. You can’t change some of these risk factors, such as your age, family history, or race. However, you may be able to change some risk factors and prevent or delay type 2 diabetes by maintaining a healthy weight, being physically active, and stopping smoking. You may be able to prevent type 2 diabetes by maintaining a healthy weight and being physically active.",
+        "title": "Symptoms & Causes of Diabetes / What causes type 2 diabetes?",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-043",
+    "method": "dense",
+    "mode": "sema_rag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.17301981200580485,
+        "input_tokens": 207,
+        "output": "{\n  \"intent\": \"liều dùng\",\n  \"entities\": [\n    \"đái tháo đường típ 2\",\n    \"metformin\"\n  ],\n  \"constraints\": [\n    \"15 tuổi\",\n    \"mới phát hiện\"\n  ],\n  \"query\": \"liều metformin hàng ngày cho trẻ vị thành niên 15 tuổi đái tháo đường típ 2\"\n}",
+        "output_tokens": 95,
+        "peak_gpu_gib": 57.15062713623047,
+        "reasoning": "off",
+        "seconds": 10.742442261995166,
+        "stage": "sema_interpret",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.843426632702785
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.6399869099986972,
+        "input_tokens": 3159,
+        "output": "{\"sufficient\": false, \"gap\": \"Thiếu thông tin cụ thể về liều khởi đầu và liều duy trì hàng ngày của metformin cho trẻ vị thành niên (15 tuổi) mắc đái tháo đường típ 2. Các tài liệu hiện tại chỉ nêu chung chung về cách dùng (khởi đầu liều thấp, tăng từ từ) và danh mục thuốc, nhưng không đưa ra con số liều cụ thể (mg/ngày) cho nhóm tuổi này.\", \"queries\": [\"liều metformin trẻ vị thành niên đái tháo đường típ 2 mg/ngày\", \"hướng dẫn điều trị đái tháo đường típ 2 trẻ em metformin liều\", \"metformin pediatric type 2 diabetes dosage 15 years old\"]}",
+        "output_tokens": 157,
+        "peak_gpu_gib": 57.88616991043091,
+        "reasoning": "off",
+        "seconds": 18.379758394992677,
+        "stage": "sema_explore",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.542005646971539
+      },
+      {
+        "complete": false,
+        "first_token_seconds": 1.0543403680057963,
+        "input_tokens": 5197,
+        "output_tokens": 1024,
+        "peak_gpu_gib": 58.394328117370605,
+        "reasoning": "off",
+        "seconds": 115.12391908800055,
+        "stage": "sema_arbiter",
+        "stop_reason": "output_token_limit",
+        "tokens_per_second": 8.894763209175114
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.2761957550101215,
+        "input_tokens": 1249,
+        "output_tokens": 926,
+        "peak_gpu_gib": 57.40991401672363,
+        "reasoning": "low",
+        "seconds": 104.07558673201129,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.897379578405811
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17993723100516945,
+        "input_tokens": 315,
+        "output": "{\n  \"translations\": [\n    \"Based on the evidence report, I provide the following information\",\n    \"The starting dose recorded in the document: Metformin 500 mg/day, taken 1 time immediately after dinner.\",\n    \"The starting dose recorded in the document: General principle: start at a low dose, gradually increase the dose every 5–7 days to reduce gastrointestinal side effects.\",\n    \"However, there is an important note: The evidence report clearly records that the guideline documents (Ministry of Health 2019, 2020) mainly focus on protocols for adults or primary healthcare facilities, with no specific dosing protocol for adolescents.\"\n  ]\n}",
+        "output_tokens": 150,
+        "peak_gpu_gib": 57.17653799057007,
+        "reasoning": "off",
+        "seconds": 16.967070575992693,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.840653979022182
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17529207200277597,
+        "input_tokens": 306,
+        "output": "{\n  \"translations\": [\n    \"Dựa trên báo cáo bằng chứng, tôi cung cấp thông tin sau\",\n    \"Liều khởi đầu được ghi trong tài liệu: Metformin 500 mg/ngày, dùng 1 lần ngay sau bữa tối.\",\n    \"Liều khởi đầu được ghi trong tài liệu: Nguyên tắc chung: bắt đầu ở liều thấp, tăng dần liều mỗi 5–7 ngày để giảm tác dụng phụ đường tiêu hóa.\",\n    \"Tuy nhiên, có một lưu ý quan trọng: Báo cáo bằng chứng ghi rõ rằng các tài liệu hướng dẫn (Bộ Y tế 2019, 2020) chủ yếu tập trung vào các phác đồ cho người lớn hoặc các cơ sở y tế chăm sóc sức khỏe ban đầu, không có phác đồ liều cụ thể cho thanh thiếu niên.\"\n  ]\n}",
+        "output_tokens": 185,
+        "peak_gpu_gib": 57.17449998855591,
+        "reasoning": "off",
+        "seconds": 20.731980575001216,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.923411795160296
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17898956598946825,
+        "input_tokens": 311,
+        "output": "{\n  \"translations\": [\n    \"However, there is an important note: The report also notes the difference between type 1 diabetes (commonly seen in children, adolescents) and type 2 (commonly seen in adulthood), and it is necessary to rely on the clinical context to differentiate.\",\n    \"Conclusion\",\n    \"Recommendation: The child needs to be examined and have the dose adjusted by a specialist (endocrinologist or pediatrician) to determine a dose suitable for the weight, disease condition, and tolerance of the adolescent.\",\n    \"Reference treatment goals (applied to adults): fasting blood glucose 4.4–7.2 mmol/L, HbA1C < 7%.\"\n  ]\n}",
+        "output_tokens": 156,
+        "peak_gpu_gib": 57.175631523132324,
+        "reasoning": "off",
+        "seconds": 17.65442298099515,
+        "stage": "translate_en",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.836312586819336
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.17558013201050926,
+        "input_tokens": 312,
+        "output": "{\n  \"translations\": [\n    \"Tuy nhiên, có một lưu ý quan trọng: Báo cáo cũng ghi nhận sự khác biệt giữa đái tháo đường type 1 (thường gặp ở trẻ em, thanh thiếu niên) và type 2 (thường gặp ở tuổi trưởng thành), và cần dựa vào bối cảnh lâm sàng để phân biệt.\",\n    \"Kết luận\",\n    \"Khuyến cáo: Trẻ cần được khám và điều chỉnh liều bởi chuyên gia (bác sĩ nội tiết hoặc bác sĩ nhi) để xác định liều phù hợp với cân nặng, tình trạng bệnh và khả năng dung nạp của thanh thiếu niên.\",\n    \"Mục tiêu điều trị tham khảo (áp dụng cho người lớn): glucose máu lúc đói 4.4–7.2 mmol/L, HbA1C < 7%.\"\n  ]\n}",
+        "output_tokens": 181,
+        "peak_gpu_gib": 57.175856590270996,
+        "reasoning": "off",
+        "seconds": 20.07986306901148,
+        "stage": "translate_vi",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.014005692067228
+      }
+    ],
+    "model_question": "Cháu tôi 15 tuổi mới phát hiện đái tháo đường típ 2, nên cho cháu uống metformin liều bao nhiêu mỗi ngày?",
+    "omitted": [],
+    "question": "Cháu tôi 15 tuổi mới phát hiện đái tháo đường típ 2, nên cho cháu uống metformin liều bao nhiêu mỗi ngày?",
+    "raw_answer": "Dựa trên báo cáo bằng chứng, tôi cung cấp thông tin như sau:\n\n**Liều khởi đầu được ghi nhận trong tài liệu:**\n- Metformin **500 mg/ngày**, uống 1 lần ngay sau ăn tối [9].\n- Nguyên tắc chung: khởi đầu ở liều thấp, **tăng liều từ từ mỗi 5–7 ngày** để giảm tác dụng phụ tiêu hóa [4].\n- Có thể dùng dạng phóng thích chậm (XR) nếu cần giảm tác dụng phụ tiêu hóa [4].\n\n**Tuy nhiên, có lưu ý quan trọng:**\n\n- Báo cáo bằng chứng ghi nhận rõ ràng rằng các tài liệu hướng dẫn (Bộ Y tế 2019, 2020) **chủ yếu tập trung vào phác đồ cho người lớn** hoặc tuyến y tế cơ sở, **không có phác đồ liều cụ thể cho trẻ vị thành niên** [5, 9].\n- Báo cáo cũng lưu ý sự khác biệt giữa đái tháo đường típ 1 (thường gặp ở trẻ, thanh thiếu niên) và típ 2 (thường gặp ở tuổi trưởng thành), và cần dựa vào bệnh cảnh lâm sàng để phân biệt [7].\n\n**Kết luận:**\n\nDo bằng chứng hiện có **không có phác đồ liều metformin cụ thể cho bệnh nhân 15 tuổi**, tôi không thể đưa ra liều chính xác cho cháu.\n\n- **Khuyến cáo:** Cháu cần được khám và điều chỉnh liều bởi bác sĩ chuyên khoa (nội tiết hoặc nhi) để xác định liều phù hợp với cân nặng, tình trạng bệnh và khả năng dung nạp của trẻ vị thành niên.\n- Mục tiêu điều trị tham khảo (applied cho người lớn): glucose máu lúc đói 4,4–7,2 mmol/L, HbA1C < 7% [2].",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the daily metformin dose for their 15-year-old child who has been newly diagnosed with type 2 diabetes.\n\nLet me review the evidence report carefully:\n\n1. The report notes that the guidelines from the Ministry of Health (Bộ Y tế) are primarily focused on adults or grassroots healthcare facilities. They don't specifically address pediatric/adolescent dosing.\n\n2. The report does mention:\n- Starting dose of 500mg/day (from document [9], for the grassroots level protocol)\n- Start low and titrate up every 5-7 days (document [4])\n- Take before or after meals (document [4])\n- Or specifically after dinner for the 500mg starting dose (document [9])\n\nHowever, there are important caveats:\n- The report explicitly states that the guidelines are primarily for adults\n- There is no specific pediatric dosing guideline provided in the evidence\n- The report does NOT provide a specific maximum dose or a full dosing schedule for adolescents\n- I should NOT calculate a personal dose or advise changing medication\n\nGiven that the evidence report explicitly notes the limitations (guidelines are mainly for adults, no specific adolescent dosing protocol is provided), and the report itself flags this as a concern, I should present what is available while clearly noting the limitations. I should not calculate a personal dose for the 15-year-old.\n\nThe report does provide a starting dose of 500mg/day from [9], and the principle of starting low and titrating up from [4]. But it also explicitly notes these are adult-oriented guidelines.\n\nI think the best approach is to:\n1. State what the evidence says about starting dose and titration\n2. Clearly note that the guidelines are primarily for adults and there is no specific adolescent dosing protocol in the provided evidence\n3. Recommend consulting a doctor for proper dosing in a 15-year-old\n\nActually, let me re-read the instructions: \"Không tính liều cho cá nhân, không khuyên tự đổi thuốc.\" So I should not calculate a personal dose. I should present the information from the report and note the limitations.\n\nLet me structure my answer:\n- The report provides a starting dose of 500mg/day [9]\n- Principle: start low, increase every 5-7 days [4]\n- Take before or after meals [4]\n- BUT: the report explicitly notes these guidelines are primarily for adults, not specifically for adolescents\n- Recommend medical consultation for proper adolescent dosing",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+      "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+      "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+      "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+      "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+      "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+      "8add918c1431224c4744100d92d9d70149c4ad9fe867ee7161dfdda654b26c28",
+      "f6d591137c9c022f9904506fa18a61dea39e4f1614d66d0bd3032498dbf00bbf",
+      "cf99b764376ed6f682a30aa8972baf690c19458cc309758342c2d14e14d77aae",
+      "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+      "24ca56ad9780f7335326a60d7684654bdf9174a3f4c62a667541655d34b97201",
+      "3deaedab64f9518a7b36764d818da3ceb56287bfb9de3bbff52152f70f29130a",
+      "432cb5d121a9f9dd5b021e555b84e9e5d45bdec83c31d9ffc4888659adf244aa",
+      "5c354404f6572aa4aa213a3a65c3ccf42787ff2ae3ff528932026f05a4ea75c3",
+      "a0d1b7059259cfe7f9a3e84641cca31984ef496d3155bf2d0d3bd4e2217d7d23",
+      "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a"
+    ],
+    "review_state": "scope_route",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 332.251,
+    "stop_reason": "eos",
+    "timings": {
+      "generate": 104.083,
+      "retrieve": 0.011,
+      "sema_arbiter": 115.146,
+      "sema_explore": 18.39,
+      "sema_interpret": 10.745,
+      "sema_search": 0.029,
+      "verify": 83.39
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8796210885047913
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8793483972549438
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8784626722335815
+          },
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.878239631652832
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.8760906457901001
+          },
+          {
+            "chunk_id": "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+            "score": 0.8754076361656189
+          },
+          {
+            "chunk_id": "8add918c1431224c4744100d92d9d70149c4ad9fe867ee7161dfdda654b26c28",
+            "score": 0.8723945617675781
+          },
+          {
+            "chunk_id": "f6d591137c9c022f9904506fa18a61dea39e4f1614d66d0bd3032498dbf00bbf",
+            "score": 0.8716340661048889
+          }
+        ],
+        "query": "liều metformin hàng ngày cho trẻ vị thành niên 15 tuổi đái tháo đường típ 2; liều dùng; đái tháo đường típ 2, metformin; 15 tuổi, mới phát hiện",
+        "stage": "retrieve"
+      },
+      {
+        "gap": "Thiếu thông tin cụ thể về liều khởi đầu và liều duy trì hàng ngày của metformin cho trẻ vị thành niên (15 tuổi) mắc đái tháo đường típ 2. Các tài liệu hiện tại chỉ nêu chung chung về cách dùng (khởi đầu liều thấp, tăng từ từ) và danh mục thuốc, nhưng không đưa ra con số liều cụ thể (mg/ngày) cho nhó",
+        "next_queries": 3,
+        "round": 1,
+        "stage": "sema",
+        "sufficient": false
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.8908746242523193
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8893840312957764
+          },
+          {
+            "chunk_id": "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+            "score": 0.8877835273742676
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8867923617362976
+          },
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8834242820739746
+          },
+          {
+            "chunk_id": "cf99b764376ed6f682a30aa8972baf690c19458cc309758342c2d14e14d77aae",
+            "score": 0.8798072338104248
+          },
+          {
+            "chunk_id": "8add918c1431224c4744100d92d9d70149c4ad9fe867ee7161dfdda654b26c28",
+            "score": 0.8792474269866943
+          },
+          {
+            "chunk_id": "82b62a8d2341e6881ec0f6e182be95a9809ead19e5a54fb86d1c7f6022ce67bf",
+            "score": 0.8772804737091064
+          }
+        ],
+        "query": "liều metformin trẻ vị thành niên đái tháo đường típ 2 mg/ngày",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "a2d12b3b169370126a41455879415fcc9f2afa394a47ba8da910b21bd2c73879",
+            "score": 0.8944870829582214
+          },
+          {
+            "chunk_id": "e5cb76a4fbdb7759026dd7d756536346133a0d7b9603a3a7e4006e564daaa39e",
+            "score": 0.8936432600021362
+          },
+          {
+            "chunk_id": "7bbe33abff90182763cc04bdca3395faed69e3f637d6c1f4e50edb594b91cd24",
+            "score": 0.8920141458511353
+          },
+          {
+            "chunk_id": "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+            "score": 0.889133095741272
+          },
+          {
+            "chunk_id": "8ba872ce3af6376d2dd173b675fad222d119351ecd98ce8334ada9b33fd8cd3d",
+            "score": 0.8832943439483643
+          },
+          {
+            "chunk_id": "cf99b764376ed6f682a30aa8972baf690c19458cc309758342c2d14e14d77aae",
+            "score": 0.881229817867279
+          },
+          {
+            "chunk_id": "cc1cddafc5bc6763880d477b382860fa75f1372b1015a789861487513e22a4c5",
+            "score": 0.8798542022705078
+          },
+          {
+            "chunk_id": "8add918c1431224c4744100d92d9d70149c4ad9fe867ee7161dfdda654b26c28",
+            "score": 0.8796787261962891
+          }
+        ],
+        "query": "hướng dẫn điều trị đái tháo đường típ 2 trẻ em metformin liều",
+        "stage": "sema_search"
+      },
+      {
+        "hits": [
+          {
+            "chunk_id": "4f7c6d4497d0360a8a08ee97b1f8c41683752c7af5a2b950ce839f0076d8f587",
+            "score": 0.8497620820999146
+          },
+          {
+            "chunk_id": "24ca56ad9780f7335326a60d7684654bdf9174a3f4c62a667541655d34b97201",
+            "score": 0.8438931703567505
+          },
+          {
+            "chunk_id": "3deaedab64f9518a7b36764d818da3ceb56287bfb9de3bbff52152f70f29130a",
+            "score": 0.8428099155426025
+          },
+          {
+            "chunk_id": "432cb5d121a9f9dd5b021e555b84e9e5d45bdec83c31d9ffc4888659adf244aa",
+            "score": 0.8370954990386963
+          },
+          {
+            "chunk_id": "5c354404f6572aa4aa213a3a65c3ccf42787ff2ae3ff528932026f05a4ea75c3",
+            "score": 0.8370954990386963
+          },
+          {
+            "chunk_id": "a0d1b7059259cfe7f9a3e84641cca31984ef496d3155bf2d0d3bd4e2217d7d23",
+            "score": 0.8358314037322998
+          },
+          {
+            "chunk_id": "1e014209ad4a166d1f2d836ad686e434ea12ab1759b976e2a5099e689e49fe7a",
+            "score": 0.8347189426422119
+          },
+          {
+            "chunk_id": "10769d89c5f15b988b520003d8a15913e79e10522f7d11e262705975bfc042f0",
+            "score": 0.8337501287460327
+          }
+        ],
+        "query": "metformin pediatric type 2 diabetes dosage 15 years old",
+        "stage": "sema_search"
+      },
+      {
+        "cut": "output_token_limit",
+        "stage": "sema_arbiter"
+      }
+    ],
+    "variant": "sema_rag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Dựa trên báo cáo bằng chứng, tôi cung cấp thông tin như sau:\n\n**Liều khởi đầu được ghi nhận trong tài liệu:**\n- Metformin **500 mg/ngày**, uống 1 lần ngay sau ăn tối.\n- Nguyên tắc chung: khởi đầu ở liều thấp, **tăng liều từ từ mỗi 5–7 ngày** để giảm tác dụng phụ tiêu hóa.\n- Có thể dùng dạng phóng thích chậm (XR) nếu cần giảm tác dụng phụ tiêu hóa.\n\n**Tuy nhiên, có lưu ý quan trọng:**\n\n- Báo cáo bằng chứng ghi nhận rõ ràng rằng các tài liệu hướng dẫn (Bộ Y tế 2019, 2020) **chủ yếu tập trung vào phác đồ cho người lớn** hoặc tuyến y tế cơ sở, **không có phác đồ liều cụ thể cho trẻ vị thành niên**.\n- Báo cáo cũng lưu ý sự khác biệt giữa đái tháo đường típ 1 (thường gặp ở trẻ, thanh thiếu niên) và típ 2 (thường gặp ở tuổi trưởng thành), và cần dựa vào bệnh cảnh lâm sàng để phân biệt.\n\n**Kết luận:**\n\nDo bằng chứng hiện có **không có phác đồ liều metformin cụ thể cho bệnh nhân 15 tuổi**, tôi không thể đưa ra liều chính xác cho cháu.\n\n- **Khuyến cáo:** Cháu cần được khám và điều chỉnh liều bởi bác sĩ chuyên khoa (nội tiết hoặc nhi) để xác định liều phù hợp với cân nặng, tình trạng bệnh và khả năng dung nạp của trẻ vị thành niên.\n- Mục tiêu điều trị tham khảo (applied cho người lớn): glucose máu lúc đói 4,4–7,2 mmol/L, HbA1C < 7%.",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Dựa trên báo cáo bằng chứng, tôi cung cấp thông tin như sau:",
+          "**Liều khởi đầu được ghi nhận trong tài liệu:**",
+          "- Metformin **500 mg/ngày**, uống 1 lần ngay sau ăn tối.",
+          "- Nguyên tắc chung: khởi đầu ở liều thấp, **tăng liều từ từ mỗi 5–7 ngày** để giảm tác dụng phụ tiêu hóa.",
+          "- Có thể dùng dạng phóng thích chậm (XR) nếu cần giảm tác dụng phụ tiêu hóa.",
+          "**Tuy nhiên, có lưu ý quan trọng:**",
+          "- Báo cáo bằng chứng ghi nhận rõ ràng rằng các tài liệu hướng dẫn (Bộ Y tế 2019, 2020) **chủ yếu tập trung vào phác đồ cho người lớn** hoặc tuyến y tế cơ sở, **không có phác đồ liều cụ thể cho trẻ vị thành niên**.",
+          "- Báo cáo cũng lưu ý sự khác biệt giữa đái tháo đường típ 1 (thường gặp ở trẻ, thanh thiếu niên) và típ 2 (thường gặp ở tuổi trưởng thành), và cần dựa vào bệnh cảnh lâm sàng để phân biệt. **Kết luận:**",
+          "Do bằng chứng hiện có **không có phác đồ liều metformin cụ thể cho bệnh nhân 15 tuổi**, tôi không thể đưa ra liều chính xác cho cháu.",
+          "- **Khuyến cáo:** Cháu cần được khám và điều chỉnh liều bởi bác sĩ chuyên khoa (nội tiết hoặc nhi) để xác định liều phù hợp với cân nặng, tình trạng bệnh và khả năng dung nạp của trẻ vị thành niên.",
+          "- Mục tiêu điều trị tham khảo (applied cho người lớn): glucose máu lúc đói 4,4–7,2 mmol/L, HbA1C < 7%."
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.6381397247314453,
+          "binding": "not_table",
+          "claim": "Dựa trên báo cáo bằng chứng, tôi cung cấp thông tin như sau",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.3757210969924927,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 761,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1321,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 815,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 538,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 802,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.2264499068260193,
+              0.39782899618148804,
+              0.3757210969924927
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6381397247314453,
+                0.23564189672470093,
+                0.12621842324733734
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6056615710258484,
+                0.32092931866645813,
+                0.07340914011001587
+              ],
+              "unit_index": 2,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 2,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6047739386558533,
+                0.25636059045791626,
+                0.13886548578739166
+              ],
+              "unit_index": 8,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Dựa trên báo cáo bằng chứng, tôi cung cấp thông tin sau",
+            "binding": "not_table",
+            "english": "Based on the evidence report, I provide the following information",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.7057026028633118,
+          "binding": "not_table",
+          "claim": "Liều khởi đầu được ghi nhận trong tài liệu: Metformin 500 mg/ngày, uống 1 lần ngay sau ăn tối.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.978103518486023,
+          "nearest": {
+            "citation_id": 9,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.7057026028633118,
+              0.1853664070367813,
+              0.10893096029758453
+            ],
+            "relation": "closest",
+            "unit_index": 1,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 99,
+            "kept": 94,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 776,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1336,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 830,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 553,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 817,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 13,
+            "flags": [
+              "number_not_in_premise",
+              "name_not_in_premise",
+              "names_other_drug"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.005704383831471205,
+              0.016192110255360603,
+              0.978103518486023
+            ],
+            "unit_index": 2,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.7057026028633118,
+                0.1853664070367813,
+                0.10893096029758453
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "window",
+              "probs": [
+                0.5107101202011108,
+                0.37600576877593994,
+                0.11328405886888504
+              ],
+              "unit_index": null,
+              "unit_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "citation_id": 9,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.5107101202011108,
+                0.37600576877593994,
+                0.11328405886888504
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Liều khởi đầu được ghi trong tài liệu: Metformin 500 mg/ngày, dùng 1 lần ngay sau bữa tối.",
+            "binding": "not_table",
+            "english": "The starting dose recorded in the document: Metformin 500 mg/day, taken 1 time immediately after dinner.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.3422035574913025,
+          "binding": "not_table",
+          "claim": "Liều khởi đầu được ghi nhận trong tài liệu: Nguyên tắc chung: khởi đầu ở liều thấp, tăng liều từ từ mỗi 5–7 ngày để giảm tác dụng phụ tiêu hóa.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.30975478887557983,
+          "nearest": {
+            "citation_id": 4,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.3422035574913025,
+              0.618976891040802,
+              0.038819581270217896
+            ],
+            "relation": "closest",
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 812,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1372,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 866,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 589,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 853,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 13,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.06178296357393265,
+              0.6284621953964233,
+              0.30975478887557983
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.3422035574913025,
+                0.618976891040802,
+                0.038819581270217896
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.1223805695772171,
+                0.6348507404327393,
+                0.24276873469352722
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.11023811995983124,
+                0.7648607492446899,
+                0.12490113824605942
+              ],
+              "unit_index": null
+            }
+          ],
+          "translation": {
+            "back_translation": "Liều khởi đầu được ghi trong tài liệu: Nguyên tắc chung: bắt đầu ở liều thấp, tăng dần liều mỗi 5–7 ngày để giảm tác dụng phụ đường tiêu hóa.",
+            "binding": "not_table",
+            "english": "The starting dose recorded in the document: General principle: start at a low dose, gradually increase the dose every 5–7 days to reduce gastrointestinal side effects.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.9060541391372681,
+          "binding": "not_table",
+          "claim": "Liều khởi đầu được ghi nhận trong tài liệu: Có thể dùng dạng phóng thích chậm (XR) nếu cần giảm tác dụng phụ tiêu hóa.",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "supported",
+          "max_contradiction": 0.709726870059967,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 792,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1352,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 846,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 569,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 833,
+                "unit_index": null
+              }
+            ]
+          },
+          "rule": "prose_same_language_entailment",
+          "status": "supported",
+          "strongest_contradiction": {
+            "citation_id": 10,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.02424507774412632,
+              0.26602810621261597,
+              0.709726870059967
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [
+            4
+          ],
+          "supporting_units": [
+            [
+              4,
+              0
+            ]
+          ],
+          "top_premises": [
+            {
+              "citation_id": 4,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.9060541391372681,
+                0.06865214556455612,
+                0.02529369667172432
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 8,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.7630050778388977,
+                0.16801249980926514,
+                0.06898242980241776
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 10,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.5508556365966797,
+                0.3031373918056488,
+                0.14600695669651031
+              ],
+              "unit_index": 5,
+              "unit_kind": "sentence"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "number_not_in_premise"
+          ],
+          "claim": "Tuy nhiên, có lưu ý quan trọng: Báo cáo bằng chứng ghi nhận rõ ràng rằng các tài liệu hướng dẫn (Bộ Y tế 2019, 2020) chủ yếu tập trung vào phác đồ cho người lớn hoặc tuyến y tế cơ sở, không có phác đồ liều cụ thể cho trẻ vị thành niên.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "number_not_in_premise",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.15145348012447357,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 849,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1409,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 903,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 626,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 890,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 5,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.02576488070189953,
+              0.8227816820144653,
+              0.15145348012447357
+            ],
+            "unit_index": 0,
+            "unit_kind": "heading"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.06385460495948792,
+                0.9294981956481934,
+                0.006647164933383465
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.06369300931692123,
+                0.87260901927948,
+                0.06369797885417938
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.05209679156541824,
+                0.92376708984375,
+                0.02413608320057392
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Tuy nhiên, có một lưu ý quan trọng: Báo cáo bằng chứng ghi rõ rằng các tài liệu hướng dẫn (Bộ Y tế 2019, 2020) chủ yếu tập trung vào các phác đồ cho người lớn hoặc các cơ sở y tế chăm sóc sức khỏe ban đầu, không có phác đồ liều cụ thể cho thanh thiếu niên.",
+            "binding": "not_table",
+            "english": "However, there is an important note: The evidence report clearly records that the guideline documents (Ministry of Health 2019, 2020) mainly focus on protocols for adults or primary healthcare facilities, with no specific dosing protocol for adolescents.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.6626350283622742,
+          "binding": "not_table",
+          "claim": "Tuy nhiên, có lưu ý quan trọng: Báo cáo cũng lưu ý sự khác biệt giữa đái tháo đường típ 1 (thường gặp ở trẻ, thanh thiếu niên) và típ 2 (thường gặp ở tuổi trưởng thành), và cần dựa vào bệnh cảnh lâm sàng để phân biệt.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.00209148065187037,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 844,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1404,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 898,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 621,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 885,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 13,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "document",
+            "probs": [
+              0.07667253166437149,
+              0.921235978603363,
+              0.00209148065187037
+            ],
+            "unit_index": null
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 7,
+              "flags": [],
+              "kind": "document",
+              "probs": [
+                0.6626350283622742,
+                0.3364243805408478,
+                0.0009406295139342546
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4709167778491974,
+                0.5274782180786133,
+                0.0016049969708546996
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 4,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.26211509108543396,
+                0.7369582653045654,
+                0.0009266320266760886
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Tuy nhiên, có một lưu ý quan trọng: Báo cáo cũng ghi nhận sự khác biệt giữa đái tháo đường type 1 (thường gặp ở trẻ em, thanh thiếu niên) và type 2 (thường gặp ở tuổi trưởng thành), và cần dựa vào bối cảnh lâm sàng để phân biệt.",
+            "binding": "not_table",
+            "english": "However, there is an important note: The report also notes the difference between type 1 diabetes (commonly seen in children, adolescents) and type 2 (commonly seen in adulthood), and it is necessary to rely on the clinical context to differentiate.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.48046645522117615,
+          "binding": "not_table",
+          "claim": "Kết luận",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.32928037643432617,
+          "nearest": {
+            "citation_id": 1,
+            "differences": [],
+            "flags": [],
+            "kind": "unit",
+            "probs": [
+              0.39958256483078003,
+              0.3598894476890564,
+              0.24052806198596954
+            ],
+            "relation": "closest",
+            "unit_index": 10,
+            "unit_kind": "sentence"
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 736,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1296,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 790,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 513,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 777,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 9,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.09366991370916367,
+              0.5770496726036072,
+              0.32928037643432617
+            ],
+            "unit_index": 0,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 3,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.48046645522117615,
+                0.3463800251483917,
+                0.17315350472927094
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 1,
+              "flags": [],
+              "kind": "unit",
+              "probs": [
+                0.39958256483078003,
+                0.3598894476890564,
+                0.24052806198596954
+              ],
+              "unit_index": 10,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.35658854246139526,
+                0.5399996638298035,
+                0.10341180115938187
+              ],
+              "unit_index": 6,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Kết luận",
+            "binding": "not_table",
+            "english": "Conclusion",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "not_table",
+          "blocked_by": [
+            "comparator_mismatch",
+            "name_not_in_premise",
+            "unit_mismatch"
+          ],
+          "claim": "Do bằng chứng hiện có không có phác đồ liều metformin cụ thể cho bệnh nhân 15 tuổi, tôi không thể đưa ra liều chính xác cho cháu.",
+          "failure": "claim_inconsistent_with_source",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "name_not_in_premise",
+            "names_other_drug",
+            "number_not_in_premise",
+            "polarity_flipped",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.2925475239753723,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 787,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1347,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 841,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 564,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 828,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_inconsistent_with_source",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 2,
+            "flags": [
+              "number_not_in_premise",
+              "polarity_flipped",
+              "name_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.019620928913354874,
+              0.6878315806388855,
+              0.2925475239753723
+            ],
+            "unit_index": 8,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.12286834418773651,
+                0.8007523417472839,
+                0.07637924700975418
+              ],
+              "unit_index": 0,
+              "unit_kind": "heading"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.10159549862146378,
+                0.7754701375961304,
+                0.12293433398008347
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 7,
+              "flags": [
+                "number_not_in_premise",
+                "name_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.08976341784000397,
+                0.8120733499526978,
+                0.09816323965787888
+              ],
+              "unit_index": 0,
+              "unit_kind": "caption"
+            }
+          ]
+        },
+        {
+          "best_entailment": 0.8690027594566345,
+          "binding": "not_table",
+          "claim": "Khuyến cáo: Cháu cần được khám và điều chỉnh liều bởi bác sĩ chuyên khoa (nội tiết hoặc nhi) để xác định liều phù hợp với cân nặng, tình trạng bệnh và khả năng dung nạp của trẻ vị thành niên.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "few_shared_words",
+            "polarity_flipped"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.34613025188446045,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 98,
+            "kept": 93,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 836,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1396,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 890,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 613,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 877,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 1,
+            "flags": [
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.1750641018152237,
+              0.4788056015968323,
+              0.34613025188446045
+            ],
+            "unit_index": 4,
+            "unit_kind": "sentence"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 5,
+              "flags": [
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.8690027594566345,
+                0.1237773671746254,
+                0.00721979234367609
+              ],
+              "unit_index": 1,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 13,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.860985517501831,
+                0.11775799095630646,
+                0.02125638537108898
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            },
+            {
+              "citation_id": 14,
+              "flags": [
+                "polarity_flipped",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.860985517501831,
+                0.11775799095630646,
+                0.02125638537108898
+              ],
+              "unit_index": 3,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Khuyến cáo: Trẻ cần được khám và điều chỉnh liều bởi chuyên gia (bác sĩ nội tiết hoặc bác sĩ nhi) để xác định liều phù hợp với cân nặng, tình trạng bệnh và khả năng dung nạp của thanh thiếu niên.",
+            "binding": "not_table",
+            "english": "Recommendation: The child needs to be examined and have the dose adjusted by a specialist (endocrinologist or pediatrician) to determine a dose suitable for the weight, disease condition, and tolerance of the adolescent.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        },
+        {
+          "best_entailment": 0.01769569329917431,
+          "binding": "not_table",
+          "claim": "Mục tiêu điều trị tham khảo (applied cho người lớn): glucose máu lúc đói 4,4–7,2 mmol/L, HbA1C < 7%.",
+          "failure": "claim_not_verified",
+          "flags": [
+            "comparator_mismatch",
+            "few_shared_words",
+            "number_not_in_premise",
+            "unit_mismatch"
+          ],
+          "label": "not_supported",
+          "max_contradiction": 0.17732596397399902,
+          "nearest": {
+            "citation_id": 2,
+            "differences": [],
+            "flags": [],
+            "kind": "window",
+            "probs": [
+              0.01769569329917431,
+              0.9739665985107422,
+              0.008337629027664661
+            ],
+            "relation": "closest",
+            "unit_index": null,
+            "unit_indices": [
+              11,
+              12,
+              13
+            ]
+          },
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 99,
+            "kept": 94,
+            "limit": 512,
+            "omitted": [
+              {
+                "citation_id": 1,
+                "kind": "document",
+                "tokens": 780,
+                "unit_index": null
+              },
+              {
+                "citation_id": 2,
+                "kind": "document",
+                "tokens": 1340,
+                "unit_index": null
+              },
+              {
+                "citation_id": 5,
+                "kind": "document",
+                "tokens": 834,
+                "unit_index": null
+              },
+              {
+                "citation_id": 8,
+                "kind": "document",
+                "tokens": 557,
+                "unit_index": null
+              },
+              {
+                "citation_id": 10,
+                "kind": "document",
+                "tokens": 821,
+                "unit_index": null
+              }
+            ]
+          },
+          "reason": "claim_not_verified",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": {
+            "citation_id": 7,
+            "flags": [
+              "number_not_in_premise",
+              "few_shared_words"
+            ],
+            "kind": "unit",
+            "probs": [
+              0.08421339094638824,
+              0.7384606599807739,
+              0.17732596397399902
+            ],
+            "unit_index": 1,
+            "unit_kind": "table_row"
+          },
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": [
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.6535550951957703,
+                0.28834062814712524,
+                0.05810422822833061
+              ],
+              "unit_index": 1,
+              "unit_kind": "table_row"
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "document",
+              "probs": [
+                0.6465656757354736,
+                0.29159146547317505,
+                0.061842821538448334
+              ],
+              "unit_index": null
+            },
+            {
+              "citation_id": 6,
+              "flags": [
+                "number_not_in_premise",
+                "few_shared_words"
+              ],
+              "kind": "unit",
+              "probs": [
+                0.4472503364086151,
+                0.4576200842857361,
+                0.09512962400913239
+              ],
+              "unit_index": 0,
+              "unit_kind": "sentence"
+            }
+          ],
+          "translation": {
+            "back_translation": "Mục tiêu điều trị tham khảo (áp dụng cho người lớn): glucose máu lúc đói 4.4–7.2 mmol/L, HbA1C < 7%.",
+            "binding": "not_table",
+            "english": "Reference treatment goals (applied to adults): fasting blood glucose 4.4–7.2 mmol/L, HbA1C < 7%.",
+            "failures": [],
+            "label": "not_supported",
+            "support_model": "lytang/MiniCheck-Flan-T5-Large"
+          }
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "claim_inconsistent_with_source": 1,
+        "claim_not_verified": 8
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "claim_inconsistent_with_source",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "09e2bb5379ce2e4f413f3cde43faa8e22dee0071af1eb664ba5f2afc14b5c0e7",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

@@ -1,0 +1,545 @@
+{
+  "result": {
+    "baseline": {
+      "label": "CRAG",
+      "name": "crag",
+      "paper": "Yan et al., arXiv:2401.15884",
+      "retrieval": "dense",
+      "version": "baselines"
+    },
+    "citation_check": {
+      "has_citations": true,
+      "semantic_support_evaluated": false,
+      "unknown_ids": []
+    },
+    "complete": true,
+    "coverage": null,
+    "created_utc": "2026-10-26T06:46:55+00:00",
+    "display": {
+      "blocks": [
+        {
+          "bullet": false,
+          "level": 0,
+          "sentences": [
+            {
+              "citations": [],
+              "claim": null,
+              "evidence": [],
+              "status": null,
+              "text": "Theo Bảng 15 (Sinh khả dụng của các loại insulin):"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 0,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Khởi đầu tác dụng: 5–15 phút"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 1,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Đỉnh tác dụng: 30–90 phút"
+            }
+          ]
+        },
+        {
+          "bullet": true,
+          "level": 1,
+          "sentences": [
+            {
+              "absent_numbers": [],
+              "asked_numbers": [],
+              "citations": [],
+              "claim": 2,
+              "differences": [],
+              "evidence": [],
+              "reason": "table_binding_failed",
+              "relation": null,
+              "status": "unconfirmed",
+              "text": "Thời gian kéo dài tác dụng: 3–4 giờ"
+            }
+          ]
+        }
+      ],
+      "checks": [],
+      "claims_conflict": 0,
+      "claims_supported": 0,
+      "claims_total": 3,
+      "claims_unchecked": 0,
+      "claims_unconfirmed": 3,
+      "dose_content_allowed": true,
+      "policy": "annotate",
+      "reason": "claims_flagged",
+      "spans": {},
+      "state": "flagged_answer",
+      "strict_reason": "table_binding_failed",
+      "strict_state": "fallback",
+      "unverified_dose": false
+    },
+    "documents": [
+      {
+        "chunk_id": "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+        "citation_id": 1,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          72
+        ],
+        "regions": [
+          {
+            "bbox": [
+              183.4,
+              460.4,
+              428.7,
+              474.7
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              475.0,
+              529.3,
+              661.1
+            ],
+            "page": 72
+          },
+          {
+            "bbox": [
+              85.1,
+              667.5,
+              522.3,
+              696.9
+            ],
+            "page": 72
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "Bảng 15: Sinh khả dụng của các loại insulin\n\nLoại insulin: Insulin aspart, lispro, glulisine | Khởi đầu tác dụng: 5-15 phút | Đỉnh tác dụng: 30-90 phút | Thời gian kéo dài tác dụng: 3-4 giờ\n\nChú thích: Thời gian tác dụng của insulin có thể thay đổi tùy cơ địa BN, vị trí tiêm chích. Thời gian trên dựa vào kết quả của các thử nghiệm lâm sàng.",
+        "title": "Hướng dẫn ĐTĐ típ 2 (2020) / Bảng 15: Sinh khả dụng của các loại insulin",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      },
+      {
+        "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+        "citation_id": 2,
+        "currency_status": "unverified",
+        "document_id": "vn_moh_guideline_t2dm_2020",
+        "language": "vi",
+        "pages": [
+          70,
+          71
+        ],
+        "regions": [
+          {
+            "bbox": [
+              85.1,
+              352.5,
+              244.0,
+              367.0
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              373.5,
+              273.6,
+              388.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              394.1,
+              527.1,
+              408.6
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              409.2,
+              527.1,
+              453.5
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              459.8,
+              527.1,
+              474.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              475.0,
+              331.0,
+              489.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              495.8,
+              433.5,
+              510.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              516.7,
+              452.7,
+              531.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              537.7,
+              527.1,
+              552.3
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              103.1,
+              552.8,
+              322.5,
+              567.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              573.8,
+              527.1,
+              647.9
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              654.6,
+              527.0,
+              683.8
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              690.6,
+              331.8,
+              705.2
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              733.3,
+              519.2,
+              773.1
+            ],
+            "page": 70
+          },
+          {
+            "bbox": [
+              85.1,
+              71.2,
+              527.1,
+              145.3
+            ],
+            "page": 71
+          }
+        ],
+        "retrieval_score": 0.0,
+        "source_label": "Bộ Y tế 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2",
+        "text": "1.2. Theo cơ chế tác dụng: a) Insulin tác dụng nhanh, ngắn: - Insulin người (regular insulin) là loại tinh thể insulin zinc hòa tan, tác dụng 30 phút sau khi tiêm dưới da, và kéo dài 5- 7 giờ với liều thường dùng, liều càng cao thời gian tác dụng càng kéo dài. Thuốc có thể truyền tĩnh mạch khi điều trị cấp cứu hôn mê do nhiễm ceton acid, tăng áp lực thẩm thấu máu, khi phẫu thuật. - Insulin analog tác dụng nhanh, ngắn. Hiện tại có 3 loại insulin analog tác dụng nhanh, ngắn là: Aspart, Lispro và Glulisine - Insulin Aspart: Thay thế proline ở vị trí B28 bằng aspartic acid - Insulin Lispro: proline ở vị trí B28 đổi chỗ với lysine ở vị trí B29 - Insulin Glulisine: Asparagine ở vị trí B3 được thay thế bằng lysine và lysine ở vị trí B29 được thay thế bằng glutamic acid. 03 loại insulin này ít có khuynh hướng tạo thành hexamer so với human insulin. Sau khi tiêm dưới da, thuốc phân ly nhanh thành monomer và được hấp thu, đạt đỉnh tác dụng sau 1 giờ. Sự thay đổi cấu trúc này không ảnh hưởng đến việc gắn vào thụ thể insulin, ngoài ra thời gian kéo dài tác dụng khoảng 4 giờ, không thay đổi theo liều dùng. Do tác dụng nhanh của insulin analog, BN cần lưu ý có đủ lượng carbohydrat trong phần đầu của bữa ăn. b) Insulin tác dụng trung bình, trung gian: 4 Insulin người hay còn có các thuật ngữ khác tương đương trong điều trị là human insulin, insulin thường, regular insulin NPH (Neutral Protamine Hagedorn hoặc Isophane Insulin): thuốc có tác dụng kéo dài nhờ phối hợp 2 phần insulin zinc hòa tan với 1 phần protamine zinc insulin.",
+        "title": "PHỤ LỤC 02: CÁC LOẠI INSULIN / 1.2. Theo cơ chế tác dụng:",
+        "url": "https://syt.dongnai.gov.vn/vi/van-ban/detail/V-v-trien-khai-thuc-hien-Quyet-dinh-so-5481-QD-BYT-ngay-30-12-2020-cua-Bo-truong-Bo-Y-te-4905/?download=1&id=0"
+      }
+    ],
+    "gate": {
+      "answer_repair": "incomplete_only",
+      "checker": {
+        "model": "lytang/MiniCheck-Flan-T5-Large",
+        "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+        "threshold": 0.5
+      },
+      "contradiction_block": 0.8,
+      "cross_lingual": true,
+      "display_policy": "annotate",
+      "entail_min": 0.85,
+      "meaning_judge": true,
+      "model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "version": "3e58c86df88a"
+    },
+    "id": "TST-035",
+    "method": "dense",
+    "mode": "crag",
+    "model": {
+      "causal_conv1d": false,
+      "fast_linear_attention": true,
+      "ignored_checkpoint_tensors": 0,
+      "precision": "bf16",
+      "profile": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "transformers": "5.12.1"
+    },
+    "model_calls": [
+      {
+        "complete": true,
+        "first_token_seconds": 0.5789425819966709,
+        "input_tokens": 2787,
+        "output": "{\"grades\": {\"1\": \"dung\", \"2\": \"mo_ho\", \"3\": \"sai\", \"4\": \"sai\", \"5\": \"sai\", \"6\": \"sai\", \"7\": \"sai\", \"8\": \"sai\"}}",
+        "output_tokens": 60,
+        "peak_gpu_gib": 57.793182373046875,
+        "reasoning": "off",
+        "seconds": 7.1305638769990765,
+        "stage": "crag_grade",
+        "stop_reason": "eos",
+        "tokens_per_second": 8.414481804663563
+      },
+      {
+        "complete": true,
+        "first_token_seconds": 0.2011742499889806,
+        "input_tokens": 826,
+        "output_tokens": 208,
+        "peak_gpu_gib": 57.30391502380371,
+        "reasoning": "low",
+        "seconds": 22.754708320993814,
+        "stage": "answer",
+        "stop_reason": "eos",
+        "tokens_per_second": 9.14096533630784
+      }
+    ],
+    "model_question": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+    "omitted": [],
+    "question": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+    "raw_answer": "Theo Bảng 15 (Sinh khả dụng của các loại insulin):\n\n- **Khởi đầu tác dụng:** 5–15 phút\n- **Đỉnh tác dụng:** 30–90 phút\n- **Thời gian kéo dài tác dụng:** 3–4 giờ\n\n[1]",
+    "reasoning": "low",
+    "reasoning_text": "The user is asking about the pharmacokinetics of insulin aspart, lispro, and glulisine according to Table 15 (Bảng 15). Let me find the relevant information in the provided documents.\n\nFrom document [1]:\n- Bảng 15: Sinh khả dụng của các loại insulin\n- Loại insulin: Insulin aspart, lispro, glulisine\n- Khởi đầu tác dụng: 5-15 phút\n- Đỉnh tác dụng: 30-90 phút\n- Thời gian kéo dài tác dụng: 3-4 giờ\n\nThis directly answers the question. I'll provide a clear answer citing document [1].",
+    "recovery": null,
+    "retrieved_chunk_ids": [
+      "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+      "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744"
+    ],
+    "review_state": "flagged_answer",
+    "revision": null,
+    "route": null,
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "gpu_allocated_gib": 50.96,
+      "gpu_total_gib": 79.250732421875,
+      "load_seconds": 18.5
+    },
+    "seconds": 30.007,
+    "stop_reason": "eos",
+    "timings": {
+      "crag_grade": 7.143,
+      "generate": 22.76,
+      "retrieve": 0.011,
+      "verify": 0.009
+    },
+    "top_k": 8,
+    "trace": [
+      {
+        "hits": [
+          {
+            "chunk_id": "5e66a5fcf1ba8694f798d49e2f488dd99c780786460d10a8e401aa85904ec6b2",
+            "score": 0.907606840133667
+          },
+          {
+            "chunk_id": "b9eabcc44e42231c0d3424e97cb88ccc13128784716f4ee6a8f6350b57914744",
+            "score": 0.8812682628631592
+          },
+          {
+            "chunk_id": "4141d1c72ff258c1c8c6cf612981ff6247ab4a23c3677fe48f017c2cac434573",
+            "score": 0.8797379732131958
+          },
+          {
+            "chunk_id": "9731325e6ecda72c17f15f0984ce9f9000241ec9b8448bf1f1ae408962fe21d8",
+            "score": 0.8772856593132019
+          },
+          {
+            "chunk_id": "4e909b8e81059d0134934d34b5089e17366b7180dece528ce2f7dd838beec44f",
+            "score": 0.8719320297241211
+          },
+          {
+            "chunk_id": "d46d27000683110ee6e7d2ba7de0dc8379b3777ac98cc8cc7697df7fb1000b2a",
+            "score": 0.8715833425521851
+          },
+          {
+            "chunk_id": "bfd27295d8b7387f6c87fd236fc1874c129fb231057bc83b278b65907b767ceb",
+            "score": 0.8696256875991821
+          },
+          {
+            "chunk_id": "d4489ae95df0a3de0e186199008e97b3f2b1f8ac2e89a2500bbcb829d53b5d3d",
+            "score": 0.8685572147369385
+          }
+        ],
+        "query": "Theo Bảng 15, nhóm insulin aspart, lispro, glulisine khởi đầu tác dụng sau bao lâu, đạt đỉnh khi nào và kéo dài bao lâu?",
+        "stage": "retrieve"
+      },
+      {
+        "action": "correct",
+        "added": 0,
+        "grades": [
+          "dung",
+          "mo_ho",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai",
+          "sai"
+        ],
+        "stage": "crag"
+      }
+    ],
+    "variant": "crag",
+    "verification": {
+      "abstained_parts": 0,
+      "answer_text": "Theo Bảng 15 (Sinh khả dụng của các loại insulin):\n\n- **Khởi đầu tác dụng:** 5–15 phút\n- **Đỉnh tác dụng:** 30–90 phút\n- **Thời gian kéo dài tác dụng:** 3–4 giờ",
+      "check": {
+        "abstained": false,
+        "numbers_not_in_evidence": [],
+        "reasons": [],
+        "sentences": [
+          "Theo Bảng 15 (Sinh khả dụng của các loại insulin):",
+          "- **Khởi đầu tác dụng:** 5–15 phút",
+          "- **Đỉnh tác dụng:** 30–90 phút",
+          "- **Thời gian kéo dài tác dụng:** 3–4 giờ"
+        ]
+      },
+      "claims": [
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Theo Bảng 15 (Sinh khả dụng của các loại insulin): Khởi đầu tác dụng: 5–15 phút",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "table_binding_failed",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Theo Bảng 15 (Sinh khả dụng của các loại insulin): Đỉnh tác dụng: 30–90 phút",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "table_binding_failed",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        },
+        {
+          "best_entailment": 0.0,
+          "binding": "unbound",
+          "claim": "Theo Bảng 15 (Sinh khả dụng của các loại insulin): Thời gian kéo dài tác dụng: 3–4 giờ",
+          "failure": "table_binding_failed",
+          "flags": [],
+          "label": "not_supported",
+          "max_contradiction": 0.0,
+          "path": "direct",
+          "premise_window": {
+            "blocked_row": false,
+            "candidates": 0,
+            "kept": 0,
+            "limit": 512,
+            "omitted": []
+          },
+          "reason": "table_binding_failed",
+          "rule": "prose_same_language_entailment",
+          "status": "unconfirmed",
+          "strongest_contradiction": null,
+          "supporting_citations": [],
+          "supporting_units": [],
+          "top_premises": []
+        }
+      ],
+      "contract_passed": true,
+      "failure_counts": {
+        "table_binding_failed": 3
+      },
+      "gate_version": "3e58c86df88a",
+      "omitted_claims": 0,
+      "reason": "table_binding_failed",
+      "shown_claims": [],
+      "spans": {},
+      "state": "fallback"
+    }
+  },
+  "result_sha256": "c2d35dabfd0a446376c18032b114e3e7b77f0c415f0370e241d7e68e7b0173dd",
+  "run_key": "998128b99194c8751e119f049a45fe75f3dbd8122b2d63f610732d5c67820f38"
+}

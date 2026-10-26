@@ -1,0 +1,73 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 406,
+        "output_tokens": 632,
+        "seconds": 69.2356395129973
+      }
+    ],
+    "entities": [
+      {
+        "description": "Dụng cụ dùng để quấn khi đo huyết áp, cần đủ chặt và tương xứng kích thước.",
+        "name": "băng quấn",
+        "type": "biện pháp điều trị"
+      },
+      {
+        "description": "Bộ phận của máy đo huyết áp tiếp xúc với chi thể, có bề dài và bề rộng quy định.",
+        "name": "bao đo",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Huyết áp, chỉ số cần được đo chính xác theo kỹ thuật quấn băng.",
+        "name": "HA",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Vị trí chi thể được đo huyết áp, có chu vi ảnh hưởng đến kích thước bao đo.",
+        "name": "cánh tay",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Vị trí giải phẫu tham chiếu để đặt băng quấn ngang bằng.",
+        "name": "tim",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "kỹ thuật đo, quấn chặt, tương xứng",
+        "relation": "Cần quấn đủ chặt và đảm bảo kích thước bao đo tương xứng để đo HA chính xác.",
+        "source": "băng quấn",
+        "target": "HA"
+      },
+      {
+        "keywords": "kích thước, 80%, chu vi cánh tay",
+        "relation": "Bề dài bao đo tối thiểu bằng 80% chu vi cánh tay khi đo ở cánh tay.",
+        "source": "bao đo",
+        "target": "cánh tay"
+      },
+      {
+        "keywords": "kích thước, 40%, chu vi cánh tay",
+        "relation": "Bề rộng bao đo tối thiểu bằng 40% chu vi cánh tay khi đo ở cánh tay.",
+        "source": "bao đo",
+        "target": "cánh tay"
+      },
+      {
+        "keywords": "vị trí đặt, nếp lằn khuỷu, 1,5-2 cm",
+        "relation": "Vị trí đặt bờ dưới của bao đo ở trên nếp lằn khuỷu 1,5 – 2 cm.",
+        "source": "bao đo",
+        "target": "cánh tay"
+      },
+      {
+        "keywords": "vị trí, ngang tim, giải phẫu",
+        "relation": "Vị trí băng quấn cần ngang với vị trí của tim người cần đo.",
+        "source": "băng quấn",
+        "target": "tim"
+      }
+    ]
+  },
+  "result_sha256": "93b1aadcc881092f1e4eb5c648a33b20d93a9a19569912094734d9b4e836eb20",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

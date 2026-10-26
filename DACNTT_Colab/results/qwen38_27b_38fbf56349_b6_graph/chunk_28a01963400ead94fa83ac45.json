@@ -1,0 +1,122 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 444,
+        "output_tokens": 1027,
+        "seconds": 110.65916631299979
+      }
+    ],
+    "entities": [
+      {
+        "description": "Xét nghiệm máu cho thấy mức đường huyết trung bình trong 3 tháng qua",
+        "name": "A1C",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Mức đường trong máu",
+        "name": "blood glucose",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Bệnh tiểu đường",
+        "name": "diabetes",
+        "type": "bệnh"
+      },
+      {
+        "description": "Cơ quan cần được bảo vệ khỏi tổn thương do tiểu đường",
+        "name": "kidneys",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Việc kiểm tra đường huyết tự thực hiện",
+        "name": "blood glucose checks",
+        "type": "xét nghiệm"
+      },
+      {
+        "description": "Chế độ ăn uống",
+        "name": "food",
+        "type": "lối sống"
+      },
+      {
+        "description": "Hoạt động thể chất",
+        "name": "physical activity",
+        "type": "lối sống"
+      },
+      {
+        "description": "Các loại thuốc điều trị",
+        "name": "medicines",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chuyên gia y tế (trong ngữ cảnh này là người cung cấp dịch vụ, nhưng theo danh sách loại cho phép, đây là tác nhân liên quan đến nhóm người bệnh được chăm sóc)",
+        "name": "health care professional",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Những người mắc bệnh tiểu đường",
+        "name": "people with diabetes",
+        "type": "nhóm người bệnh"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "A1C, blood glucose, 3 months, average",
+        "relation": "A1C là xét nghiệm máu cho thấy mức đường huyết trung bình trong 3 tháng qua",
+        "source": "A1C",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "A1C, blood glucose checks, different",
+        "relation": "A1C khác với các lần kiểm tra đường huyết tự thực hiện",
+        "source": "A1C",
+        "target": "blood glucose checks"
+      },
+      {
+        "keywords": "A1C, blood glucose, higher, correlation",
+        "relation": "Số A1C càng cao thì mức đường huyết trong 3 tháng qua càng cao",
+        "source": "A1C",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "A1C, diabetes, goal, below 7 percent",
+        "relation": "Mục tiêu A1C cho nhiều người mắc tiểu đường là dưới 7 phần trăm",
+        "source": "A1C",
+        "target": "people with diabetes"
+      },
+      {
+        "keywords": "blood glucose, kidneys, protect, control",
+        "relation": "Kiểm soát đường huyết giúp bảo vệ thận",
+        "source": "blood glucose",
+        "target": "kidneys"
+      },
+      {
+        "keywords": "health care professional, blood glucose, check, A1C goal",
+        "relation": "Chuyên gia y tế có thể yêu cầu kiểm tra mức đường huyết để đạt mục tiêu A1C",
+        "source": "health care professional",
+        "target": "blood glucose"
+      },
+      {
+        "keywords": "blood glucose, food, decisions, guide",
+        "relation": "Kết quả đường huyết giúp định hướng quyết định về chế độ ăn",
+        "source": "blood glucose",
+        "target": "food"
+      },
+      {
+        "keywords": "blood glucose, physical activity, decisions, guide",
+        "relation": "Kết quả đường huyết giúp định hướng quyết định về hoạt động thể chất",
+        "source": "blood glucose",
+        "target": "physical activity"
+      },
+      {
+        "keywords": "blood glucose, medicines, decisions, guide",
+        "relation": "Kết quả đường huyết giúp định hướng quyết định về thuốc",
+        "source": "blood glucose",
+        "target": "medicines"
+      }
+    ]
+  },
+  "result_sha256": "00fe9661acfb215ff2fc387a925790526e8781e6e404435811ee1dda247e0c9b",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}

@@ -1,0 +1,144 @@
+{
+  "result": {
+    "calls": [
+      {
+        "input_tokens": 634,
+        "output_tokens": 1515,
+        "seconds": 164.02063633799844
+      }
+    ],
+    "entities": [
+      {
+        "description": "Thuốc hạ glucose máu đường uống và thuốc dạng tiêm không thuộc nhóm insulin, có tác dụng Incretin.",
+        "name": "liraglutide",
+        "type": "thuốc"
+      },
+      {
+        "description": "Chỉ số huyết áp được ghi nhận giảm khi sử dụng liraglutide.",
+        "name": "huyết áp tâm thu",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Nhóm biến cố bao gồm tử vong liên quan đến tim mạch, nhồi máu cơ tim không, tử vong và đột quị không tử vong.",
+        "name": "biến cố tim mạch chính",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Tác dụng phụ chính của liraglutide, gặp khoảng 10% trường hợp.",
+        "name": "buồn nôn, nôn",
+        "type": "triệu chứng"
+      },
+      {
+        "description": "Tác dụng phụ hiếm gặp của liraglutide.",
+        "name": "viêm tụy cấp",
+        "type": "biến chứng"
+      },
+      {
+        "description": "Bệnh lý cần thận trọng khi sử dụng liraglutide nếu có tiền sử cá nhân hoặc gia đình.",
+        "name": "ung thư giáp dạng tủy",
+        "type": "bệnh"
+      },
+      {
+        "description": "Bệnh lý cần thận trọng khi sử dụng liraglutide nếu có tiền sử cá nhân hoặc gia đình.",
+        "name": "bệnh đa u tuyến nội tiết loại 2",
+        "type": "bệnh"
+      },
+      {
+        "description": "Nhóm người bệnh lớn tuổi không cần chỉnh liều liraglutide.",
+        "name": "BN > 65 tuổi",
+        "type": "nhóm người bệnh"
+      },
+      {
+        "description": "Tình trạng suy thận (nhẹ, trung bình, nặng) không cần chỉnh liều liraglutide.",
+        "name": "suy thận",
+        "type": "bệnh"
+      },
+      {
+        "description": "Tình trạng suy gan (nhẹ, trung bình) không cần chỉnh liều liraglutide.",
+        "name": "suy gan",
+        "type": "bệnh"
+      },
+      {
+        "description": "Mức lọc cầu thận ước tính, ngưỡng sử dụng liraglutide là ≥15 mL/phút/1.73m2.",
+        "name": "eGFR",
+        "type": "chỉ số"
+      },
+      {
+        "description": "Cách dùng của liraglutide.",
+        "name": "tiêm dưới da",
+        "type": "biện pháp điều trị"
+      }
+    ],
+    "failed": false,
+    "relations": [
+      {
+        "keywords": "hạ huyết áp, hiệu quả, mmHg",
+        "relation": "Giảm huyết áp tâm thu trung bình 2,3 đến 6,7 mmHg so với ban đầu và 1,9 đến 4,5 mmHg so với thuốc đối chứng.",
+        "source": "liraglutide",
+        "target": "huyết áp tâm thu"
+      },
+      {
+        "keywords": "tim mạch, nguy cơ, thống kê",
+        "relation": "Giảm đáng kể 13% có ý nghĩa thống kê nguy cơ mắc biến cố tim mạch chính.",
+        "source": "liraglutide",
+        "target": "biến cố tim mạch chính"
+      },
+      {
+        "keywords": "tác dụng phụ, tiêu hóa, tần suất",
+        "relation": "Gây buồn nôn, nôn gặp khoảng 10% trường hợp.",
+        "source": "liraglutide",
+        "target": "buồn nôn, nôn"
+      },
+      {
+        "keywords": "tác dụng phụ, hiếm gặp, tụy",
+        "relation": "Có thể gặp viêm tụy cấp nhưng hiếm.",
+        "source": "liraglutide",
+        "target": "viêm tụy cấp"
+      },
+      {
+        "keywords": "chống chỉ định tương đối, thận trọng, tiền sử",
+        "relation": "Nên được sử dụng thận trọng ở người có tiền sử cá nhân hoặc gia đình bị ung thư giáp dạng tủy.",
+        "source": "liraglutide",
+        "target": "ung thư giáp dạng tủy"
+      },
+      {
+        "keywords": "chống chỉ định tương đối, thận trọng, tiền sử",
+        "relation": "Nên được sử dụng thận trọng ở người có tiền sử cá nhân hoặc gia đình bị bệnh đa u tuyến nội tiết loại 2.",
+        "source": "liraglutide",
+        "target": "bệnh đa u tuyến nội tiết loại 2"
+      },
+      {
+        "keywords": "liều dùng, cách dùng, liều tối đa",
+        "relation": "Liều sử dụng là 0,6 mg tiêm dưới da mỗi ngày, sau 1 tuần có thể tăng đến 1,2 mg/ngày, liều tối đa 1,8 mg/ngày.",
+        "source": "liraglutide",
+        "target": "tiêm dưới da"
+      },
+      {
+        "keywords": "chỉnh liều, người cao tuổi, liều dùng",
+        "relation": "Không cần chỉnh liều trên các đối tượng BN > 65 tuổi.",
+        "source": "liraglutide",
+        "target": "BN > 65 tuổi"
+      },
+      {
+        "keywords": "chỉnh liều, thận, liều dùng",
+        "relation": "Không cần chỉnh liều trên các đối tượng suy thận nhẹ, trung bình, nặng.",
+        "source": "liraglutide",
+        "target": "suy thận"
+      },
+      {
+        "keywords": "chỉnh liều, gan, liều dùng",
+        "relation": "Không cần chỉnh liều trên các đối tượng suy gan nhẹ, trung bình.",
+        "source": "liraglutide",
+        "target": "suy gan"
+      },
+      {
+        "keywords": "ngưỡng sử dụng, chức năng thận, eGFR",
+        "relation": "Có thể sử dụng khi mức lọc cầu thận ước tính eGFR ≥ 15 mL/phút/1.73m2.",
+        "source": "liraglutide",
+        "target": "eGFR"
+      }
+    ]
+  },
+  "result_sha256": "b2f9b80e2c8c9ed8ac8219b2e5584c3e26f28b517c8a1f23fd12e84b637b4011",
+  "run_key": "20784b34244cc45fc3e16a6ac5e2150374a43131e0451e749176cefb4d82bd8d"
+}
