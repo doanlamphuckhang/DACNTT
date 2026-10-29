@@ -1,7 +1,0 @@
-process.env.RUNTIME_NODE_MODULES='C:/Users/phuck/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules';
-const {finalizePresentation}=await import('file:///C:/Users/phuck/.codex/plugins/cache/openai-primary-runtime/presentations/26.1020.11127/skills/presentations/container_tools/artifact_tool_utils.mjs');
-const root='D:/DACNTT/outputs/presentation_20261022';
-const skill='C:/Users/phuck/.codex/plugins/cache/openai-primary-runtime/presentations/26.1020.11127/skills/presentations';
-const owners=[2,6,8,11,12,14,15,17,19];
-const r=await finalizePresentation({workspaceDir:root,candidatePath:root+'/build/candidate.pptx',finalPath:root+'/deliverables/DACNTT_ThuyetTrinh.pptx',pythonExecutable:'C:/Users/phuck/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe',integrityValidatorPath:skill+'/container_tools/inspect_presentation_package_integrity.py',layoutValidatorPath:skill+'/container_tools/inspect_presentation_layout_geometry.py',layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-heading-fit',...owners.flatMap(n=>['--require-native-table-slide',String(n)])],explicitTotalSlideCount:20,requiredNativeTableOwnerSlides:owners,requiredNativeChartOwnerSlides:[18],materializeLiteralChartWorkbooks:true,fontPolicy:{basis:'design',families:['Arial']},verifyArtifactToolImport:true,receiptPath:root+'/build/validation.json'});
-console.log(JSON.stringify(r));

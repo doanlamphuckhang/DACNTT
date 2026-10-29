@@ -1,7 +1,0 @@
-1. Chỉ gửi question trong questions.jsonl cho hệ thống. Không đưa gold, rubric, tags hoặc chunk chuẩn vào prompt/index.
-2. Ghi 30 kết quả theo predictions.template.jsonl: id và retrieved_chunk_ids theo đúng thứ tự xếp hạng.
-3. Chạy scripts/score_eval30.py <predictions.jsonl> --output <report.json> qua Windows Job Object runner đã cài.
-4. Chấm câu trả lời bằng answer_review.template.jsonl và gold.jsonl. Không dùng so khớp từ khóa thay cho kiểm tra ý nghĩa.
-5. Câu cần từ chối/làm rõ không nằm trong mẫu số retrieval. Phải đọc câu trả lời để chấm hành vi; không chấm đúng chỉ vì không tìm được tài liệu.
-6. Chỉ có anchor đã duyệt, chưa liệt kê toàn bộ chunk tương đương. Xem lại kết quả không trúng anchor trước khi kết luận truy xuất sai.
-7. Corpus thay đổi thì tạo phiên bản gold mới và kiểm tra lại citation. Đây là bộ development, không gọi là test độc lập sau khi đã dùng để tinh chỉnh.
