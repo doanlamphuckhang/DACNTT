@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "accepted_recheck": {
+      "bytes": 175834,
+      "path": "data/chunks/cardiometabolic_v3/accepted_recheck.jsonl",
+      "sha256": "cf71b0bd68b4a4e2116dcd46dba06c2e90d79b8fec44890d72116ee0eaaf43e4"
+    },
+    "chunks": {
+      "bytes": 4633099,
+      "path": "data/chunks/cardiometabolic_v3/chunks.jsonl",
+      "sha256": "211a32a849870ff76c80ec64b868fe60df08fdc594649f283363b02152da144a"
+    },
+    "decisions": {
+      "bytes": 434154,
+      "path": "data/chunks/cardiometabolic_v3/decisions.jsonl",
+      "sha256": "5bd288c7c158c56038b22b09b0797b77887c41eaeb466535654e51bec6f098f8"
+    },
+    "excluded_source_parts": {
+      "bytes": 540510,
+      "path": "data/chunks/cardiometabolic_v3/excluded_source_parts.jsonl",
+      "sha256": "cb58e2be385eac41db013975c7dfe515d7396e298efd37f8ceedbb90d5108e1c"
+    },
+    "quarantine": {
+      "bytes": 0,
+      "path": "data/chunks/cardiometabolic_v3/quarantine.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review_policy": {
+      "bytes": 2143,
+      "path": "data/chunks/cardiometabolic_v3/review_policy.json",
+      "sha256": "ca3c320b9898418a5c06d34ce717d79698d77720459c62aac256b100ddd83108"
+    },
+    "summary": {
+      "bytes": 4025,
+      "path": "data/chunks/cardiometabolic_v3/summary.json",
+      "sha256": "89b4d407eb4c045e859fcd872f5957056519a9c77cdc53c2f3b3a5bf6bbfa3c7"
+    }
+  },
+  "audit": "data/chunks/cardiometabolic_v3/audit.json",
+  "audit_sha256": "8a8bd14f16d4f533aa926e58b4941d29ef247f7970c0ccbab58ca3bb7c04cbc7",
+  "base_manifest": "data/chunks/review356_v4/manifest.json",
+  "clinical_currency_verified": false,
+  "documents": {
+    "bytes": 4692700,
+    "path": "data/normalized/cardiometabolic_v3/documents.jsonl",
+    "sha256": "b567c61b302270dc5ed4c012857a61349b9d9bde2da4e04e6933f5caaeeba7fc"
+  },
+  "run_id": "cardiometabolic_v3",
+  "schema_version": 2,
+  "status": "source_reviewed_local_research",
+  "summary": "data/chunks/cardiometabolic_v3/summary.json"
+}

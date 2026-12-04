@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes",
+  "final_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes",
+  "retrieved_at": "2026-11-15T12:58:32.127909+00:00",
+  "sha256": "18c7f81f96f21a3bcaac311578848bbfaf43aaace693a9dda647d431b7c4909b",
+  "size_bytes": 83068,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794746555\"",
+  "last_modified": "Sun, 15 Nov 2026 12:42:35 GMT"
+}

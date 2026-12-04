@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-failure",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-failure",
+  "retrieved_at": "2026-11-15T12:59:00.716494+00:00",
+  "sha256": "dcbc6cffe6066e80d86551508a2321d2bacfb272571651fcb51dabc10884556e",
+  "size_bytes": 64572,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794745478\"",
+  "last_modified": "Sun, 15 Nov 2026 12:24:38 GMT"
+}

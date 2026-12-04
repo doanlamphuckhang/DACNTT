@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "reasoning_hard_24",
+  "purpose": "reasoning_and_hard_question_suite",
+  "corpus_manifest_sha256": "be51539e131cbf8c00ad929e9cc61e3e8915bd70c809d3c8846d0bfa983f088f",
+  "corpus_run_id": "cardiometabolic_v3",
+  "question_count": 24,
+  "language": "vi",
+  "authoring": "Claude, same author as the pipeline, written on 2026-11-20 on request for harder questions and questions that need reasoning; set B questions give a case and ask to apply a threshold, rule or table of the corpus to it, or compute from it (reasoning), or carry a false premise, a negation trap or two easily mixed targets (hard); set C asks about drugs the corpus never names, checked absent from every chunk; every quote checked against the corpus; questions chosen before any system or retrieval run on them; not human or clinician validated",
+  "sets": {
+    "B": "answerable from the corpus by applying what it states",
+    "C": "topic absent from the corpus"
+  },
+  "authoring_script_sha256": "e5992ad311cc16e826ea9a0be7491cbd308e5d1137be00365a41b2e77cccde7b",
+  "usage_rules": [
+    "Send only questions.jsonl text to the system.",
+    "Do not change routes, thresholds, prompts or selection after viewing results on this suite.",
+    "Any post-hoc change makes this suite development data; author a new suite to measure it."
+  ],
+  "files": {
+    "questions.jsonl": {
+      "path": "data/evaluation/reasoning_hard_24/questions.jsonl",
+      "sha256": "6c86868543c0f044f9ed74d13655ff6231605aa0b378dc1d218e4ac7ffc0d3ab",
+      "bytes": 4808
+    },
+    "gold.jsonl": {
+      "path": "data/evaluation/reasoning_hard_24/gold.jsonl",
+      "sha256": "d3d7c1287aa18c75a979306ae5018d1c35c51673fd1a316dcf49fe84dcfb11a6",
+      "bytes": 50328
+    },
+    "validation.json": {
+      "path": "data/evaluation/reasoning_hard_24/validation.json",
+      "sha256": "2e3954b97861aa710aea2d80c194f628d50434a79d093e6f4e8322184b23b09e",
+      "bytes": 1167
+    }
+  },
+  "corpus_chunks_sha256": "211a32a849870ff76c80ec64b868fe60df08fdc594649f283363b02152da144a"
+}

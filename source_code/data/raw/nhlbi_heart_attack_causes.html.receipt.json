@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-attack/causes",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-attack/causes",
+  "retrieved_at": "2026-11-15T12:58:41.486174+00:00",
+  "sha256": "475ec593a436420014c79319bfcceba0b9250b43a8aae734c04fa43912089f06",
+  "size_bytes": 82214,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794744330\"",
+  "last_modified": "Sun, 15 Nov 2026 12:05:30 GMT"
+}

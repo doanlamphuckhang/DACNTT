@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "diabetes_multi_evidence_old_20",
+  "purpose": "multi_evidence_suite_for_v4_8_1",
+  "corpus_manifest_sha256": "be51539e131cbf8c00ad929e9cc61e3e8915bd70c809d3c8846d0bfa983f088f",
+  "corpus_run_id": "cardiometabolic_v3",
+  "question_count": 20,
+  "language": "vi",
+  "authoring": "Claude, same author as the pipeline, written on 2026-10-22 after the v4.8.0 pilot had shown that diabetes_test_72 holds one multi-evidence question; every question needs two or three evidence groups from different chunks (two-hop: the second part asks about an entity the first part names; cross-source: one part from the Bộ Y tế 2020 guideline, one from NIDDK); questions chosen by these definitions only, before any system or retrieval run on them; every quote checked against the corpus; not human or clinician validated",
+  "sets": {
+    "B": "answerable from the corpus, each answer needs at least two evidence groups"
+  },
+  "authoring_script_sha256": "aed154971d9955161d073c902cf1178309e860f3639f176568721ab777979b35",
+  "usage_rules": [
+    "Send only questions.jsonl text to the system.",
+    "Do not change routes, thresholds, prompts or selection after viewing results on this suite.",
+    "Any post-hoc change makes this suite development data; author a new version for testing.",
+    "Do not show these questions as demo suggestions."
+  ],
+  "files": {
+    "questions.jsonl": {
+      "path": "data/evaluation/diabetes_multi_evidence_old_20/questions.jsonl",
+      "sha256": "0f37268333970d2c2d4b447240566c726dd0c4dfcf31098c35c97cb8f6fa1a29",
+      "bytes": 5681
+    },
+    "gold.jsonl": {
+      "path": "data/evaluation/diabetes_multi_evidence_old_20/gold.jsonl",
+      "sha256": "3a1e3c707d0266437e8a07cf6e2bc36727e99c8124e5cc6feb9f4323c31409d1",
+      "bytes": 65259
+    },
+    "validation.json": {
+      "path": "data/evaluation/diabetes_multi_evidence_old_20/validation.json",
+      "sha256": "8f70ee32a95043911c2a3373e0a97bdd7562e2155b52390afb86ab02d184ae49",
+      "bytes": 1098
+    }
+  },
+  "corpus_chunks_sha256": "211a32a849870ff76c80ec64b868fe60df08fdc594649f283363b02152da144a"
+}

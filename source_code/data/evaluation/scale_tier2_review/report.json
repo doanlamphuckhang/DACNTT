@@ -1,0 +1,41 @@
+{
+  "calls": 18111,
+  "chunks": 826,
+  "corpus_run_id": "cardiometabolic_v3",
+  "failed_jobs": 0,
+  "identity": {
+    "chunks": "ffc14aa36fa847a68a9f004a1047d8f46ee8b2d1348a965d2f54da125f4d7a15",
+    "kind": "scale_suite",
+    "methods": [
+      "bm25",
+      "dense"
+    ],
+    "model": {
+      "precision": "bf16",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+    },
+    "negative_check": 5,
+    "pool": 8,
+    "prompts": "8efbdf85650cf46dac5406d0ebd3c5ef9e73924937b2f624107ea794865af7b3",
+    "topics": "68c56c321f648f0d935332f495a2b20c0c27f6e7f5bc174e773a61b84f9d33f1",
+    "version": "scale_v1"
+  },
+  "issues": {
+    "answered_by_corpus": 7,
+    "copies_source": 291,
+    "length": 1,
+    "near_duplicate": 65,
+    "source_does_not_answer": 82,
+    "span_not_in_chunk": 7
+  },
+  "kept": 1146,
+  "output_tokens": 251374,
+  "set_counts": {
+    "B": 1078,
+    "C": 68
+  },
+  "topics": 38,
+  "with_alternatives": 479,
+  "written": 1597
+}

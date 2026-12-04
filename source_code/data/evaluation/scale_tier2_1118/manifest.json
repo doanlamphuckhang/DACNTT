@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "scale_tier2_1118",
+  "purpose": "tier2_scale_retrieval_and_refusal",
+  "corpus_manifest_sha256": "be51539e131cbf8c00ad929e9cc61e3e8915bd70c809d3c8846d0bfa983f088f",
+  "corpus_run_id": "cardiometabolic_v3",
+  "corpus_chunks_sha256": "211a32a849870ff76c80ec64b868fe60df08fdc594649f283363b02152da144a",
+  "question_count": 1118,
+  "language": "vi",
+  "authoring": "Qwen/Qwen3.8-27B (bf16) wrote the questions from the corpus with colab/scale_suite.py; fixed checks, a source-chunk judgment by the same model, pooled alternatives from BM25 and E5 judged by it, then a people-checked sample of 100 with 8 errors, then a review of all 1146 candidates that removed 28 and requoted 9; not clinician validated",
+  "sets": {
+    "B": "answerable from one chunk, with pooled alternative chunks; no rubric",
+    "C": "not answerable: topic terms in no chunk (negative rejection)"
+  },
+  "usage_rules": [
+    "Send only questions.jsonl text to the system.",
+    "Tier 2 measures retrieval of the gold evidence and refusal on set C; no answer score.",
+    "Do not change routes, thresholds, prompts or retrieval after viewing results on this suite.",
+    "Do not show these questions as demo suggestions."
+  ],
+  "files": {
+    "questions.jsonl": {
+      "sha256": "8a261911d623e35341922db084b49793d594050db7e087d82d5c15a984e5c726",
+      "bytes": 166867
+    },
+    "gold.jsonl": {
+      "sha256": "51a5b512389eda6c9bdec35bf9e78822718457f60d6d591e4bb89ac53aa147db",
+      "bytes": 1436397
+    },
+    "validation.json": {
+      "sha256": "e55c7f670d742fff669859a1c7bb9bdfb9c19b545dcc8acc001dc64e2559e760",
+      "bytes": 5862
+    }
+  }
+}

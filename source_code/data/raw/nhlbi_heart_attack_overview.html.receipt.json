@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-attack",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-attack",
+  "retrieved_at": "2026-11-15T12:58:40.442395+00:00",
+  "sha256": "c7f46df78ae938e91dac8ba3194c0e0cea16897ef3e4dd5dd545c4d100c24025",
+  "size_bytes": 65410,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794746440\"",
+  "last_modified": "Sun, 15 Nov 2026 12:40:40 GMT"
+}

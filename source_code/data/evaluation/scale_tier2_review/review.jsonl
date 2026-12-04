@@ -1,0 +1,37 @@
+{"id": "T2-0021", "question": "248f74ccc057d2c9", "action": "remove", "reason": "context"}
+{"id": "T2-0116", "question": "1ab99b4ba274c61a", "action": "remove", "reason": "premise"}
+{"id": "T2-0149", "question": "4e905bfda4f5db84", "action": "remove", "reason": "premise"}
+{"id": "T2-0200", "question": "45902e607f063b8f", "action": "remove", "reason": "document"}
+{"id": "T2-0207", "question": "3dd029e4cae71a97", "action": "quote", "quote_start": 164, "quote_end": 533}
+{"id": "T2-0214", "question": "84ae119a2dd44964", "action": "remove", "reason": "duplicate"}
+{"id": "T2-0216", "question": "8e22029ac3343796", "action": "remove", "reason": "duplicate"}
+{"id": "T2-0229", "question": "1ac7dae810884c08", "action": "remove", "reason": "premise"}
+{"id": "T2-0270", "question": "8f9337a9cdcaaef3", "action": "remove", "reason": "wrong_source"}
+{"id": "T2-0275", "question": "11954fb63bb78789", "action": "remove", "reason": "context"}
+{"id": "T2-0310", "question": "dd15f26cb04671d1", "action": "remove", "reason": "context"}
+{"id": "T2-0323", "question": "032a584f0fedb73d", "action": "remove", "reason": "context"}
+{"id": "T2-0354", "question": "2bd17710bf278e7a", "action": "quote", "quote_start": 104, "quote_end": 276}
+{"id": "T2-0381", "question": "3c9cdf56af7df0f3", "action": "remove", "reason": "context"}
+{"id": "T2-0397", "question": "094b4c826ff781ce", "action": "quote", "quote_start": 0, "quote_end": 383}
+{"id": "T2-0415", "question": "c809950cc36ecc45", "action": "remove", "reason": "context"}
+{"id": "T2-0517", "question": "e40bd2b80bb6ee9f", "action": "quote", "quote_start": 60, "quote_end": 179}
+{"id": "T2-0531", "question": "ba7b79705ff49dec", "action": "remove", "reason": "context"}
+{"id": "T2-0532", "question": "8ddd69e054a9022e", "action": "remove", "reason": "context"}
+{"id": "T2-0567", "question": "3eb7bf94e5295619", "action": "remove", "reason": "context"}
+{"id": "T2-0590", "question": "81ffe255a89dc3fa", "action": "quote", "quote_start": 0, "quote_end": 172}
+{"id": "T2-0645", "question": "f4f956d39da890f2", "action": "quote", "quote_start": 966, "quote_end": 1230}
+{"id": "T2-0661", "question": "b035ae686361491a", "action": "remove", "reason": "context"}
+{"id": "T2-0666", "question": "5b987602370d86a8", "action": "quote", "quote_start": 91, "quote_end": 260}
+{"id": "T2-0682", "question": "48f143581ae6daf0", "action": "remove", "reason": "context"}
+{"id": "T2-0780", "question": "c98bb1a1b67ccad5", "action": "remove", "reason": "table"}
+{"id": "T2-0811", "question": "30a486c0ca2ff40e", "action": "remove", "reason": "context"}
+{"id": "T2-0842", "question": "7e15f775dffc0b2a", "action": "remove", "reason": "context"}
+{"id": "T2-0858", "question": "326c4fd846dd0ef7", "action": "quote", "quote_start": 0, "quote_end": 243}
+{"id": "T2-0900", "question": "4fc2392ab033ffa8", "action": "remove", "reason": "context"}
+{"id": "T2-0914", "question": "6eb1315ca86effa6", "action": "quote", "quote_start": 0, "quote_end": 336}
+{"id": "T2-1019", "question": "08715436f3229d82", "action": "remove", "reason": "premise"}
+{"id": "T2-1066", "question": "d89eee7e411e132b", "action": "remove", "reason": "context"}
+{"id": "T2-1082", "question": "67363c06fc7c80d6", "action": "remove", "reason": "answerable"}
+{"id": "T2-1083", "question": "f89349f0890d3830", "action": "remove", "reason": "answerable"}
+{"id": "T2-1094", "question": "9e89e4d67b8ff059", "action": "remove", "reason": "answerable"}
+{"id": "T2-1135", "question": "eb48e31d16aa6f49", "action": "remove", "reason": "answerable"}

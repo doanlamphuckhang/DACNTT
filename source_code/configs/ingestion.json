@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "source_manifest": "data/sources/source_candidates.jsonl",
+  "max_download_bytes": 50000000,
+  "max_file_bytes": 15000000,
+  "timeout_seconds": 30,
+  "min_free_disk_bytes": 1073741824,
+  "chunk_max_words": 320,
+  "chunk_overlap_words": 40,
+  "min_block_chars": 30,
+  "allowed_hosts": ["syt.dongnai.gov.vn", "www.niddk.nih.gov", "www.ncbi.nlm.nih.gov", "kcb.vn", "extranet.who.int", "yte.daklak.gov.vn", "www.nhlbi.nih.gov"]
+}

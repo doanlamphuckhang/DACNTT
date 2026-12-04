@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis",
+  "final_url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis",
+  "retrieved_at": "2026-10-22T08:41:41.795720+00:00",
+  "sha256": "f9bf64ae5f47dcb5b7636e4aa14267033d23756952d508e1a94115b3b327d054",
+  "size_bytes": 84689,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1792655161\"",
+  "last_modified": "Thu, 22 Oct 2026 07:46:01 GMT"
+}

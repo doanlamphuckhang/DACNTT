@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "hypertension_lipid_test_67",
+  "purpose": "hypertension_and_lipid_test_suite",
+  "corpus_manifest_sha256": "be51539e131cbf8c00ad929e9cc61e3e8915bd70c809d3c8846d0bfa983f088f",
+  "corpus_run_id": "cardiometabolic_v3",
+  "question_count": 67,
+  "language": "vi",
+  "authoring": "Claude, same author as the pipeline, written on 2026-10-25 right after the cardiometabolic_v1 release and before any system or retrieval run on the new sources; set B quotes come only from chunks added in that release (Bộ Y tế 2010, 2014, 2019, NHLBI, NIDDK heart and kidney pages), avoiding chunks with known extraction or source errors and the facts behind the five demo suggestions; every quote checked against the release; set C strict-absence patterns checked for zero hits in all release chunks; not human or clinician validated; CMT-059 to CMT-067 were added on 2026-11-02, after system runs had read CMT-001 to CMT-058, under the same rules: set B quotes from the cardiometabolic sources only, no evidence chunk shared with the dev or held-out suites, set C patterns with zero hits; rubric statements were marked essential or supplementary (K-QA Must Have and Nice to Have) on the same day",
+  "sets": {
+    "B": "answerable from the new sources, with gold quotes and rubric",
+    "C": "not answerable: strict absence (KOA-GuidelineBench, RGB negative rejection) or policy refusal"
+  },
+  "authoring_script_sha256": "0a0a951d3ed4e02cec99c32482decba42a6fd177d363997a41647aafccf54ea2",
+  "usage_rules": [
+    "Send only questions.jsonl text to the system.",
+    "Do not change routes, thresholds, prompts or selection after viewing results on this suite.",
+    "Any post-hoc change makes this suite development data; author a new version for testing.",
+    "Do not show these questions as demo suggestions."
+  ],
+  "files": {
+    "questions.jsonl": {
+      "path": "data/evaluation/hypertension_lipid_test_67/questions.jsonl",
+      "sha256": "88c9e3f6668cb7d257720d8da94ab60ebd8aded211f08abd04bb4ff9a433b100",
+      "bytes": 13308
+    },
+    "gold.jsonl": {
+      "path": "data/evaluation/hypertension_lipid_test_67/gold.jsonl",
+      "sha256": "37376e3bc9fe97c8c2c1284d61fe58dbf574df2a8398e773154563dd0e5abf85",
+      "bytes": 143855
+    },
+    "validation.json": {
+      "path": "data/evaluation/hypertension_lipid_test_67/validation.json",
+      "sha256": "b24f49e93fe48d02b7ae46ca4216f5129719ab61d848f880d7f2f131065b1c26",
+      "bytes": 2858
+    }
+  },
+  "corpus_chunks_sha256": "211a32a849870ff76c80ec64b868fe60df08fdc594649f283363b02152da144a"
+}

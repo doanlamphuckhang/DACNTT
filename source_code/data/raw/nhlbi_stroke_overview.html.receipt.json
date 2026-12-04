@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/stroke",
+  "final_url": "https://www.nhlbi.nih.gov/health/stroke",
+  "retrieved_at": "2026-11-15T12:58:50.667728+00:00",
+  "sha256": "c376d7d414828694b8e13b898a028b50281b906fe9955c1a92ec5d33f88bdc09",
+  "size_bytes": 64221,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794741927\"",
+  "last_modified": "Sun, 15 Nov 2026 11:25:27 GMT"
+}

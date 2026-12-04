@@ -1,0 +1,22 @@
+{
+  "embedding_repo": "intfloat/multilingual-e5-base",
+  "embedding_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "files": {
+    "index.json": {
+      "bytes": 545,
+      "sha256": "b39f64329f317420c07d2c873b53337857816f532a1e2f4b50634ddc226b59a7"
+    },
+    "run.json": {
+      "bytes": 563,
+      "sha256": "1604701f62a80c53c2ee81757869dd05e4fc3e05cac4df2f2f550362a6c1816d"
+    },
+    "sentence_windows.vectors.npy": {
+      "bytes": 1720448,
+      "sha256": "624eb361d2d6ea80941084113d88656cd607bf49071ab7c1f191e805756499c6"
+    },
+    "sentence_windows.windows.jsonl": {
+      "bytes": 906366,
+      "sha256": "55578d4f4caed6a39d931885a2a376048f4429be768ea5e0ff0adb4fa01a9497"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "artifact_sha256": {
+    "sentence_windows.vectors.npy": "b25c32599c244b9f856636800cbd7f6e856069610bfc40cc060abb01e1b4f662",
+    "sentence_windows.windows.jsonl": "9aeb94ff6dddb89c219b53ee78959c52b4d53baf1a636ec26797784a6c3758ba"
+  },
+  "base_index": "data/index/e5_sentence_windows_v3",
+  "dropped_windows": 0,
+  "end_reasons": {
+    "parent_end": 946,
+    "sentence_or_line": 1
+  },
+  "inference_complete": true,
+  "new_embedding_inputs": 387,
+  "reused_windows": 560,
+  "seconds": 26.1,
+  "status": "COMPLETE",
+  "training": false,
+  "window_tokens": 500
+}

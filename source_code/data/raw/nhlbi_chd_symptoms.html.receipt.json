@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/symptoms",
+  "final_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/symptoms",
+  "retrieved_at": "2026-11-15T12:58:33.757789+00:00",
+  "sha256": "430023bc94c152cdae5f8b4c803fd80a6ca2ba26dfd2b31f1bfa30d10cd593f1",
+  "size_bytes": 75663,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794741761\"",
+  "last_modified": "Sun, 15 Nov 2026 11:22:41 GMT"
+}

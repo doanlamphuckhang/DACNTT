@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-failure/diagnosis",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-failure/diagnosis",
+  "retrieved_at": "2026-11-15T12:59:05.696626+00:00",
+  "sha256": "0064bd00982147d252cd394706a32e3d76e2298eb58c3bb5bce05ab334069739",
+  "size_bytes": 66825,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794743149\"",
+  "last_modified": "Sun, 15 Nov 2026 11:45:49 GMT"
+}

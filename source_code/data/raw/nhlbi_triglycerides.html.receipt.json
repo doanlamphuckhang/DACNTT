@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/high-blood-triglycerides",
+  "final_url": "https://www.nhlbi.nih.gov/health/high-blood-triglycerides",
+  "retrieved_at": "2026-11-15T12:59:31.566983+00:00",
+  "sha256": "549232f97f5d7dcc4676fbfe681c8f19d3f4aec0b0f56e2dc7d35a94e8bb915f",
+  "size_bytes": 74906,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794745557\"",
+  "last_modified": "Sun, 15 Nov 2026 12:25:57 GMT"
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "project": "DACNTT",
+  "domain": "bệnh tim mạch chuyển hóa ở người trưởng thành",
+  "corpus": {
+    "manifest": "data/corpus.json",
+    "release_id": "cardiometabolic_v3",
+    "index_dir": "data/index/e5_sentence_windows_v4",
+    "window_tokens": 500
+  },
+  "models": {
+    "generator": {
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "default_reasoning": "low",
+      "max_input_budget": 16000,
+      "reasoning_budgets": {
+        "off": 1024,
+        "low": 4096,
+        "medium": 8192
+      }
+    },
+    "reranker": {
+      "repo": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "embedder": {
+      "repo": "intfloat/multilingual-e5-base",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a"
+    },
+    "nli_support": {
+      "repo": "MoritzLaurer/bge-m3-zeroshot-v2.0",
+      "revision": "9abf1c8aaeb82a2447809c20753ed0b106b76652",
+      "sha256": {
+        "model.safetensors": "142bc710004b7552bef46b36a2f749eeb0ca198db2608445841926f78202d12c",
+        "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790"
+      },
+      "entail_min": 0.70
+    },
+    "nli_contradiction": {
+      "repo": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+      "sha256": {
+        "model.safetensors": "7c8e29f1115986d032e92b0fbaa0bdef1062a46f658b08705f237c05014a8541",
+        "spm.model": "13c8d666d62a7bc4ac8f040aab68e942c861f93303156cc28f5c7e885d86d6e3",
+        "tokenizer.json": "e23095eb61ba944c7be3a5d3e8ec19e37ce7ced0daa03550bde03e83c21b3f8a"
+      },
+      "contradiction_block": 0.80
+    },
+    "english_support_checker": {
+      "repo": "lytang/MiniCheck-Flan-T5-Large",
+      "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+      "sha256": {
+        "pytorch_model.bin": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+        "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+      },
+      "threshold": 0.50
+    }
+  },
+  "retrieval": {
+    "top_k": 8,
+    "english_slots": 2,
+    "rrf_k": 60,
+    "methods": ["bm25", "dense", "hybrid"]
+  },
+  "agentic": {
+    "policy": "plan_verify_revise_cover_debate",
+    "max_plan_parts": 3,
+    "passages_per_part": 2,
+    "max_revised_claims": 8,
+    "candidates_per_claim": 4,
+    "max_missing_parts": 2,
+    "candidates_per_part": 4,
+    "display_policies": ["annotate", "strict"],
+    "default_display_policy": "annotate"
+  },
+  "evaluation": {
+    "bootstrap_samples": 2000,
+    "seed": 20260928,
+    "alpha": 0.025,
+    "tier1_suites": ["diabetes_test_72", "hypertension_lipid_test_67", "multi_evidence_60", "reasoning_hard_24"],
+    "tier2_suites": ["scale_tier2_1118"],
+    "baselines": ["naive_rag", "hybrid_rerank", "crag", "lightrag", "hipporag2", "sema_rag", "mass_rag"]
+  }
+}

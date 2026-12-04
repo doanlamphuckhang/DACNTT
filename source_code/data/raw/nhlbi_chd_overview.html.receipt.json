@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease",
+  "final_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease",
+  "retrieved_at": "2026-11-15T12:58:30.541222+00:00",
+  "sha256": "734217403575ce301a90a154a5086a0ddf82a889c130bfd331c4c94dc1f12a11",
+  "size_bytes": 77620,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794746583\"",
+  "last_modified": "Sun, 15 Nov 2026 12:43:03 GMT"
+}

@@ -1,0 +1,53 @@
+{
+  "status": "VALIDATED",
+  "evaluation_id": "reasoning_hard_24",
+  "total_questions": 24,
+  "set_counts": {
+    "B": 21,
+    "C": 3
+  },
+  "strict_absence_checked": 3,
+  "retrieval_evaluable": 21,
+  "behavior_only_cases": 3,
+  "multi_evidence_cases": 1,
+  "evidence_quotes_checked": 33,
+  "documents_cited": {
+    "vn_moh_guideline_t2dm_2020": 24,
+    "vn_moh_ncd_commune_2019": 5,
+    "vn_moh_endocrine_2014": 3,
+    "nhlbi_hbp_overview": 1
+  },
+  "action_counts": {
+    "answer": 21,
+    "abstain": 3
+  },
+  "tag_counts": {
+    "reasoning": 16,
+    "case_application": 16,
+    "diagnosis": 3,
+    "numbers": 16,
+    "vietnamese_source": 20,
+    "screening": 1,
+    "table": 2,
+    "multi_evidence": 1,
+    "hypertension": 5,
+    "classification": 2,
+    "treatment": 3,
+    "lipids": 3,
+    "hypoglycemia": 1,
+    "drug_context": 4,
+    "kidney": 4,
+    "activity": 2,
+    "nutrition": 2,
+    "alcohol": 1,
+    "monitoring": 1,
+    "treatment_target": 3,
+    "cross_language": 1,
+    "hard": 8,
+    "false_premise": 2,
+    "negation": 2,
+    "distractor": 1,
+    "unanswerable": 3,
+    "missing_data": 3
+  }
+}

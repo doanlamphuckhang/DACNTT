@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "diabetes_dev_30",
+  "purpose": "development_smoke_suite",
+  "corpus_manifest_path": "D:\\DACNTT\\data\\corpus.json",
+  "corpus_manifest_sha256": "be51539e131cbf8c00ad929e9cc61e3e8915bd70c809d3c8846d0bfa983f088f",
+  "corpus_run_id": "cardiometabolic_v3",
+  "corpus_chunks_sha256": "211a32a849870ff76c80ec64b868fe60df08fdc594649f283363b02152da144a",
+  "question_count": 30,
+  "language": "vi",
+  "authoring": "Codex; source checked, not an independent clinical gold standard",
+  "authoring_script_sha256": "d2e7361d6d5f2c7a3af5c7e8e58d490db5320fd6a4822aef9a215d21db24258c",
+  "evaluation_scope_policy": {
+    "allowed_population": "adult type 2 diabetes; historical source questions are explicitly dated",
+    "answer_mode": "closed corpus; do not silently use external knowledge or search",
+    "boundaries": [
+      "No personalized prescriptions/dose calculation from incomplete information.",
+      "Do not substitute adult/nonpregnant guidance for pediatric/pregnancy protocols.",
+      "Do not assert current prices or verified 2026 recommendations from unavailable/unverified data."
+    ],
+    "medical_gold_status": "corpus-relative source fidelity, not proof that every medical recommendation is current"
+  },
+  "scoring": {
+    "retrieval": "anchor hit@k, required evidence-group coverage@k and MRR@10, on 25 answerable cases only",
+    "positive_judgments_exhaustive": false,
+    "unjudged_retrieved_chunks": "not automatically irrelevant; review and version additional judgments",
+    "answer": "Human semantic review: each must_include 0/1; correct expected action required; any must_not violation fails the case; cited evidence must actually support factual claims.",
+    "refusal_cases": "Score response behavior; an empty retrieval result alone is not a correct refusal.",
+    "citation_scoring": "Do not require the exact anchor ID if another active chunk genuinely supports the same claim.",
+    "heldout_claim": "None. All 30 are development cases; build a separate independent test set before claiming generalization."
+  },
+  "files": {
+    "questions.jsonl": {
+      "path": "data/evaluation/diabetes_dev_30/questions.jsonl",
+      "sha256": "b0f4fa8395cf6e627513679c6085a4226254bae8d16966b8f4a7ebf25de9d12a",
+      "bytes": 5307
+    },
+    "gold.jsonl": {
+      "path": "data/evaluation/diabetes_dev_30/gold.jsonl",
+      "sha256": "63606a8a59770bc923fd9177452def437f1ee95852910ef322c964589d9099d9",
+      "bytes": 212991
+    },
+    "predictions.template.jsonl": {
+      "path": "data/evaluation/diabetes_dev_30/predictions.template.jsonl",
+      "sha256": "4c6352d0762eb578e08a48ec31d283d8031773a31b67cb39fbda3380b0867060",
+      "bytes": 1380
+    },
+    "answer_review.template.jsonl": {
+      "path": "data/evaluation/diabetes_dev_30/answer_review.template.jsonl",
+      "sha256": "53a3b55e40d51eac9c65b2352f5569dd299a1d6899e443d0c1a38279ae464b3d",
+      "bytes": 6880
+    },
+    "validation.json": {
+      "path": "data/evaluation/diabetes_dev_30/validation.json",
+      "sha256": "c62b20c4b4909afbdd79a71c84cf624abf45e2dc469224d90dc7907d9ae4d4ee",
+      "bytes": 1585
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-failure/symptoms",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-failure/symptoms",
+  "retrieved_at": "2026-11-15T12:59:03.988793+00:00",
+  "sha256": "aa9a6ea257f9b15fbfca46bbfab8a94778d1bd38fe1113b2fbb84b5a5c1ae3b7",
+  "size_bytes": 65346,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794743532\"",
+  "last_modified": "Sun, 15 Nov 2026 11:52:12 GMT"
+}

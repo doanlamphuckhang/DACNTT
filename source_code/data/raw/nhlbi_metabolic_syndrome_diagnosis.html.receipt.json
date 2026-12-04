@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/metabolic-syndrome/diagnosis",
+  "final_url": "https://www.nhlbi.nih.gov/health/metabolic-syndrome/diagnosis",
+  "retrieved_at": "2026-11-15T12:59:22.554614+00:00",
+  "sha256": "3a23a0281d19dc6139c12c31a77bb9273709de02170007d7f90452ed0ce09bb9",
+  "size_bytes": 69089,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794747588\"",
+  "last_modified": "Sun, 15 Nov 2026 12:59:48 GMT"
+}

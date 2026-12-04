@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/angina",
+  "final_url": "https://www.nhlbi.nih.gov/health/angina",
+  "retrieved_at": "2026-11-15T12:59:33.154382+00:00",
+  "sha256": "42a0882f1b56612f88aefb2f9455a349bf61a968c24437e71db6d26f0d9d6ff8",
+  "size_bytes": 64086,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794744037\"",
+  "last_modified": "Sun, 15 Nov 2026 12:00:37 GMT"
+}

@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/stroke/causes",
+  "final_url": "https://www.nhlbi.nih.gov/health/stroke/causes",
+  "retrieved_at": "2026-11-15T12:58:52.378878+00:00",
+  "sha256": "693a0ec9076ed7b42a93d50bd00937c018551a4dd95479d12c9a053f898d429a",
+  "size_bytes": 81923,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794745625\"",
+  "last_modified": "Sun, 15 Nov 2026 12:27:05 GMT"
+}

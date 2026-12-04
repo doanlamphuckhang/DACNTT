@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/symptoms",
+  "final_url": "https://www.nhlbi.nih.gov/health/blood-cholesterol/symptoms",
+  "retrieved_at": "2026-10-22T08:41:41.308487+00:00",
+  "sha256": "fa4764521636dacb109361e3f1b34628f328aed5e327356b4b5c23e7bba9c5e7",
+  "size_bytes": 72163,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1792653048\"",
+  "last_modified": "Thu, 22 Oct 2026 07:10:48 GMT"
+}

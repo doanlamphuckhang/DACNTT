@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/diagnosis",
+  "final_url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/diagnosis",
+  "retrieved_at": "2026-11-15T12:58:35.436697+00:00",
+  "sha256": "07f8d23421a969a320caa4439f00a0351dbdc2312d11752b9845a1a47ac285d1",
+  "size_bytes": 94243,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794747107\"",
+  "last_modified": "Sun, 15 Nov 2026 12:51:47 GMT"
+}

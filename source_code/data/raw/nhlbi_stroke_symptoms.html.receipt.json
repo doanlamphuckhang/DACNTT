@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/stroke/symptoms",
+  "final_url": "https://www.nhlbi.nih.gov/health/stroke/symptoms",
+  "retrieved_at": "2026-11-15T12:58:54.200862+00:00",
+  "sha256": "bd2929fd1e5acd25a700eae82330b77180239f6e8f47eada78f35643664bd2ac",
+  "size_bytes": 68541,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794747560\"",
+  "last_modified": "Sun, 15 Nov 2026 12:59:20 GMT"
+}

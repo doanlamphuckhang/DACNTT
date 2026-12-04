@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-attack/diagnosis",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-attack/diagnosis",
+  "retrieved_at": "2026-11-15T12:58:44.666472+00:00",
+  "sha256": "5c741e4a284c5a1a0e61610112fc85497c487587e1b136a4ad0f645d81faa64c",
+  "size_bytes": 64807,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794747525\"",
+  "last_modified": "Sun, 15 Nov 2026 12:58:45 GMT"
+}

@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods",
+  "retrieved_at": "2026-11-15T12:59:39.305063+00:00",
+  "sha256": "e4ee0d2e0a5f8b6baead4187e53f1f9a93a7afa9c201ba3bdc44c4892032c6a5",
+  "size_bytes": 79323,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794744184\"",
+  "last_modified": "Sun, 15 Nov 2026 12:03:04 GMT"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "evaluation_id": "diabetes_test_72",
+  "purpose": "test_suite_for_v4_6_1",
+  "corpus_manifest_sha256": "be51539e131cbf8c00ad929e9cc61e3e8915bd70c809d3c8846d0bfa983f088f",
+  "corpus_run_id": "cardiometabolic_v3",
+  "question_count": 72,
+  "language": "vi",
+  "authoring": "Claude, same author as the pipeline, written on 2026-09-29 before any system run on these questions and after the held-out suite had been read during development; every quote checked against the corpus; set C questions checked for zero corpus hits of their key terms; not human or clinician validated",
+  "sets": {
+    "B": "answerable from the corpus, with gold quotes and rubric",
+    "C": "not answerable: strict absence (KOA-GuidelineBench, RGB negative rejection) or policy refusal"
+  },
+  "authoring_script_sha256": "aa899220e52a1b86bd2ff1e9d696e748fd02837e4d38adfd37dda01afb340c5c",
+  "usage_rules": [
+    "Send only questions.jsonl text to the system.",
+    "Do not change routes, thresholds, prompts or selection after viewing results on this suite.",
+    "Any post-hoc change makes this suite development data; author a new version for testing.",
+    "Do not show these questions as demo suggestions."
+  ],
+  "files": {
+    "questions.jsonl": {
+      "path": "data/evaluation/diabetes_test_72/questions.jsonl",
+      "sha256": "db129284e8ebe362ac6ff91efdb1ccb59f43c78962274320044245d1adacefad",
+      "bytes": 11458
+    },
+    "gold.jsonl": {
+      "path": "data/evaluation/diabetes_test_72/gold.jsonl",
+      "sha256": "8f81d0ac3a8ddbcb24ff13ebb14380a3f5fe23c39593f2c518ed53ef717734fa",
+      "bytes": 111519
+    },
+    "validation.json": {
+      "path": "data/evaluation/diabetes_test_72/validation.json",
+      "sha256": "10618e24df5830b0a6a4dc2fe932d0d1f00a7a63ba34c5df495319dda9bb72e6",
+      "bytes": 1760
+    }
+  },
+  "corpus_chunks_sha256": "211a32a849870ff76c80ec64b868fe60df08fdc594649f283363b02152da144a"
+}

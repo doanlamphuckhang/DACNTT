@@ -1,0 +1,11 @@
+{
+  "requested_url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+  "final_url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms",
+  "retrieved_at": "2026-11-15T12:58:43.082143+00:00",
+  "sha256": "3a2109912d9c00d35e40a279cf1b8c7641e09922fd77fce019dab3b0667133f9",
+  "size_bytes": 70286,
+  "content_type": "text/html",
+  "encoding": "utf-8",
+  "etag": "\"1794744058\"",
+  "last_modified": "Sun, 15 Nov 2026 12:00:58 GMT"
+}
