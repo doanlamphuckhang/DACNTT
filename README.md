@@ -1,4 +1,4 @@
-# Bài nộp học phần Dự án Công nghệ thông tin
+<img width="842" height="953" alt="image" src="https://github.com/user-attachments/assets/d99f16f1-3dec-48e1-9c7e-87772887bb7b" /># Bài nộp học phần Dự án Công nghệ thông tin
 
 **Trường Đại học Tôn Đức Thắng · Khoa Công nghệ thông tin · Ngành Khoa học máy tính**
 
@@ -26,3 +26,5 @@ Hệ thống hỗ trợ hỏi đáp về đái tháo đường típ 2, tăng huy
 | [source_code/](source_code/) | Mã nguồn, dữ liệu, notebook và gói chạy trên Colab |
 
 Xem [hướng dẫn chạy demo](source_code/readme.txt) hoặc [tài liệu mã nguồn](source_code/README.md).
+
+[Xem demo](https://youtu.be/NtFUSpspK00)
